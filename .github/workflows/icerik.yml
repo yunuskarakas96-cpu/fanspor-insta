@@ -48,8 +48,8 @@ jobs:
           prompt: |
             gorevler/${{ steps.g.outputs.gorev }}.md dosyasini oku ve oradaki talimatlari eksiksiz uygula.
             Icerik ekibi kurallari gorevler/icerik-ekibi.md dosyasinda. Depo zaten bu klasorde klonlu; git push dogrudan calisir.
+          show_full_output: true
           claude_args: >-
-            --model opus
             --max-turns 120
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
       - name: Rapor
