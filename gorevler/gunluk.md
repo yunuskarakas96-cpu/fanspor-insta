@@ -17,6 +17,9 @@ gorevler/icerik-ekibi.md dosyasını oku ve her gönderiyi oradaki yedi rolden s
 ## Yayın işçisini başlat (gönderi koyduysan ZORUNLU)
 Push ettikten hemen sonra: `gh workflow run yayinla.yml --ref main`. Başarısız olursa raporda belirt.
 
+## Fotoğraf öncelikli (kullanıcı kararı)
+Gönderiler genel olarak gerçek fotoğraflarla hazırlanır. fotograflar/ klasöründe konuya uygun fotoğraf varsa onu kullan (photo/duo şablonları). Yoksa foto_istek.py ile kullanıcıdan iste ve gönderiyi en az 30 dk sonraya koy; fallback mutlaka ekle. Yazı ağırlıklı kart sadece fotoğraf hiç mümkün değilse.
+
 ## Fotoğraflar
 - Kullanıcı fotoğrafları telefondan yükler. Gerekirse foto_istek.py ile iste (from foto_istek import istek, liste, klasor_hazirla; klasor_hazirla(r) ile .gitkeep oluşturup gönderilerle aynı commit'te push et). En az 30 dk yükleme süresi bırak. photo/duo slaytlarına MUTLAKA "fallback" ekle.
 - İnternetten fotoğraf İNDİRME, gerçek oyuncu yüzü üretme, arma/logo çizme.
