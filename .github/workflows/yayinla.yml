@@ -1,7 +1,7 @@
 name: Fan Spor yayinla
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch: {}
   push:
     paths: ["kuyruk/**"]
