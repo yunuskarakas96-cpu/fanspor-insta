@@ -1,0 +1,93 @@
+{
+ "id": "derbi_03",
+ "type": "carousel",
+ "slides": [
+  {
+   "template": "breaking",
+   "kicker": "Tartışılan an",
+   "headline": [
+    "55. dakika:",
+    "penaltı mı?"
+   ],
+   "highlight": [
+    "PENALTI",
+    "MI?"
+   ],
+   "body": "Beşiktaş elle oynama itirazında bulundu, hakem Oğuzhan Çakır oyunu devam ettirdi.",
+   "source": "Star, Sporx",
+   "chip": "TARTIŞMA",
+   "bg_prompt": "packed football stadium at night, floodlights, smoke, crowd, wide angle, photojournalism, 35mm film grain, natural light, no logos, no text"
+  },
+  {
+   "template": "breaking",
+   "kicker": "Pozisyon",
+   "headline": [
+    "Orta, Jakobs",
+    "ve itiraz"
+   ],
+   "highlight": [
+    "İTİRAZ"
+   ],
+   "body": "Orkun Kökçü'nün ortasında top Ismail Jakobs'a çarparak yön değiştirdi. Beşiktaşlı oyuncular topun ele temas ettiğini savundu.",
+   "source": "Star, Sporx",
+   "chip": "TARTIŞMA"
+  },
+  {
+   "template": "breaking",
+   "kicker": "Karar",
+   "headline": [
+    "Hakem:",
+    "devam"
+   ],
+   "highlight": [
+    "DEVAM"
+   ],
+   "body": "Oğuzhan Çakır penaltı vermedi, karar sahada değişmedi. Maçın VAR hakemi Alejandro Muniz Ruiz'di.",
+   "source": "Star, Sporx",
+   "chip": "TARTIŞMA"
+  },
+  {
+   "template": "breaking",
+   "kicker": "Sonrası",
+   "headline": [
+    "Gerginlik ve",
+    "iki sarı kart"
+   ],
+   "highlight": [
+    "SARI",
+    "KART"
+   ],
+   "body": "Pozisyonun ardından Orkun Kökçü ile Ismail Jakobs arasında tartışma çıktı, hakem iki oyuncuya da sarı kart gösterdi.",
+   "source": "Star, Sporx",
+   "chip": "TARTIŞMA"
+  },
+  {
+   "template": "breaking",
+   "kicker": "Söz sende",
+   "headline": [
+    "Penaltı mı,",
+    "devam mı?"
+   ],
+   "highlight": [
+    "PENALTI",
+    "DEVAM"
+   ],
+   "body": "Yorumlara PENALTI ya da DEVAM yaz. Bakalım çoğunluk ne diyor.",
+   "source": "",
+   "chip": "ANKET"
+  },
+  {
+   "template": "cta"
+  }
+ ],
+ "caption": "55. dakikadaki pozisyon derbiye damga vurdu 🤔\n\nOrkun Kökçü'nün ortasında top Jakobs'a çarptı, Beşiktaş penaltı istedi, hakem Oğuzhan Çakır devam dedi.\n\nSenin kararın ne? PENALTI mı, DEVAM mı? Yorumlara yaz 👇",
+ "hashtags": [
+  "#beşiktaş",
+  "#galatasaray",
+  "#derbi",
+  "#süperlig",
+  "#BJKvGS",
+  "#futbol",
+  "#hakem"
+ ]
+}

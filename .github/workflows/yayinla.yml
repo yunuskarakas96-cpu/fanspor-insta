@@ -1,0 +1,50 @@
+name: Fan Spor yayinla
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}
+  push:
+    paths: ["kuyruk/**"]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: yayinla
+  cancel-in-progress: false
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q pillow requests
+      - name: Yayinla
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "fanspor-bot"
+          git config user.email "fanspor-bot@users.noreply.github.com"
+          python worker_bulut.py --dongu
+      - name: Istatistik
+        if: always()
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python istatistik.py
+      - name: Durumu kaydet
+        if: always()
+        run: |
+          git config user.name "fanspor-bot"
+          git config user.email "fanspor-bot@users.noreply.github.com"
+          git add -A kuyruk yayinlandi hatali kayit.txt istatistik || true
+          git diff --cached --quiet || (git commit -m "yayin durumu" && git pull --rebase -q && git push -q)

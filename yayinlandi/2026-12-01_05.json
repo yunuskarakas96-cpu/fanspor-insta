@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-01_05",
+ "type": "carousel",
+ "publish_at": "2026-12-01 06:00",
+ "slides": [
+  {
+   "template": "breaking",
+   "kicker": "Günaydın",
+   "headline": [
+    "Premier Lig'de",
+    "hafta sonu karıştı"
+   ],
+   "highlight": [
+    "KARIŞTI"
+   ],
+   "body": "Kaçırdıysan 30 saniyede özet: devler yenişemedi, Old Trafford'da sürpriz.",
+   "source": "Premier Lig",
+   "chip": "PREMIER LİG"
+  },
+  {
+   "template": "matchday",
+   "home": "Arsenal",
+   "away": "Manchester City",
+   "home_colors": [
+    "#DB0007",
+    "#FFFFFF"
+   ],
+   "away_colors": [
+    "#6CABDD",
+    "#1C2C5B"
+   ],
+   "home_abbr": "ARS",
+   "away_abbr": "MCI",
+   "center": "2-2",
+   "chip": "MAÇ SONU",
+   "when": "Devler yenişemedi",
+   "sub": "Pazar akşamı · Emirates",
+   "source": "Premier Lig"
+  },
+  {
+   "template": "breaking",
+   "kicker": "Old Trafford'da şok",
+   "headline": [
+    "Man United 0-4",
+    "Brentford"
+   ],
+   "highlight": [
+    "0-4"
+   ],
+   "body": "Manchester United cumartesi günü kendi sahasında Brentford'a 4 golle kaybetti.",
+   "source": "Premier Lig",
+   "chip": "SÜRPRİZ"
+  },
+  {
+   "template": "breaking",
+   "kicker": "Diğer sonuçlar",
+   "headline": [
+    "Forest 3-2 Chelsea",
+    "Everton 1-1 Liverpool"
+   ],
+   "highlight": [
+    "3-2",
+    "1-1"
+   ],
+   "body": "Chelsea cuma akşamı Nottingham'dan eli boş döndü, Merseyside derbisinde kazanan çıkmadı.",
+   "source": "Premier Lig",
+   "chip": "SONUÇLAR"
+  },
+  {
+   "template": "cta"
+  }
+ ],
+ "caption": "Günaydın ☕\n\nHafta sonu Premier Lig'i kaçıranlara kısa özet: Arsenal-City 2-2, Old Trafford'da 0-4'lük şok 😳\n\nEn çok hangisi şaşırttı? 👇",
+ "hashtags": [
+  "#premierlig",
+  "#arsenal",
+  "#mancity",
+  "#manchesterunited",
+  "#chelsea",
+  "#liverpool",
+  "#futbol"
+ ]
+}

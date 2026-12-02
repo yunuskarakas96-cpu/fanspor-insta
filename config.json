@@ -1,0 +1,38 @@
+{
+  "profile": {
+    "handle": "@fanspor.tr",
+    "name": "Fan Spor",
+    "concept": "Futbol ve spor haberleri: maç sonuçları, puan durumları, derbiler, transferler, Avrupa kupaları, ilginç spor bilgileri",
+    "language": "tr",
+    "tone": "enerjik, kısa, taraftar dili ama tarafsız; doğrulanmış skor ve bilgi, kaynak her zaman",
+    "default_hashtags": [
+      "#futbol",
+      "#süperlig",
+      "#sporhaberleri",
+      "#gündem"
+    ]
+  },
+  "brand": {
+    "bg_top": "#050807",
+    "bg_bottom": "#0B3D2B",
+    "accent": "#B6F542",
+    "text": "#FFFFFF",
+    "muted": "#C7D2CC",
+    "font_bold": "C:/Windows/Fonts/arialbd.ttf",
+    "font_regular": "C:/Windows/Fonts/arial.ttf"
+  },
+  "schedule": {
+    "posts_per_day": 2,
+    "reel_ratio": 0.3
+  },
+  "publish": {
+    "graph_api_version": "v21.0",
+    "media_host": "github",
+    "github_repo": "yunuskarakas96-cpu/fanspor-insta",
+    "github_branch": "main",
+    "api_host": "facebook"
+  },
+  "fal": {
+    "image_model": "fal-ai/flux/schnell"
+  }
+}

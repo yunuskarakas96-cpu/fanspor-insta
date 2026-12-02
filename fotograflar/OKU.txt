@@ -1,0 +1,9 @@
+FOTOĞRAF KLASÖRÜ
+- Buraya kendi çektiğin veya kullanım hakkına sahip olduğun fotoğrafları koy (.jpg/.png/.webp).
+- Alt klasör açabilirsin: oyuncular/, stadyumlar/, maclar/ ...
+- Dosya adına anahtar kelimeler yaz, sistem bunlarla eşleştirir:
+    icardi-galatasaray-gol.jpg
+    besiktas-galatasaray-derbi-2026.jpg
+    rams-park-stadyum-gece.jpg
+- Türkçe karakter kullanabilirsin; büyük/küçük harf fark etmez.
+- Uygun fotoğraf yoksa sistem fal.ai ile telifsiz atmosfer görseli üretir.

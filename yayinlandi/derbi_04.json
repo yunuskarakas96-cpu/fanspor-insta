@@ -1,0 +1,117 @@
+{
+ "id": "derbi_04",
+ "type": "carousel",
+ "slides": [
+  {
+   "template": "breaking",
+   "kicker": "Rakamlarla derbi",
+   "headline": [
+    "1-1'in",
+    "arkasındaki sayılar"
+   ],
+   "highlight": [
+    "SAYILAR"
+   ],
+   "body": "Topla oynama, şut, gol beklentisi: Derbi istatistiklerde de birbirine çok yakın geçti.",
+   "source": "Maç istatistikleri (Haber Gazetesi)",
+   "chip": "İSTATİSTİK"
+  },
+  {
+   "template": "stat",
+   "kicker": "Topla oynama",
+   "big": "51",
+   "unit": "%",
+   "title": [
+    "Topla oynama",
+    "neredeyse eşit"
+   ],
+   "bars": [
+    [
+     "Beşiktaş",
+     51
+    ],
+    [
+     "Galatasaray",
+     49
+    ]
+   ],
+   "source": "Maç istatistikleri (Haber Gazetesi)"
+  },
+  {
+   "template": "stat",
+   "kicker": "Toplam şut",
+   "big": "23",
+   "unit": "şut",
+   "title": [
+    "Şutlarda",
+    "12'ye 11"
+   ],
+   "bars": [
+    [
+     "Beşiktaş",
+     12
+    ],
+    [
+     "Galatasaray",
+     11
+    ]
+   ],
+   "source": "Maç istatistikleri (Haber Gazetesi)"
+  },
+  {
+   "template": "stat",
+   "kicker": "Gol beklentisi",
+   "big": "2.06",
+   "unit": "xG",
+   "title": [
+    "Toplam",
+    "gol beklentisi"
+   ],
+   "bars": [
+    [
+     "Beşiktaş",
+     1.22
+    ],
+    [
+     "Galatasaray",
+     0.84
+    ]
+   ],
+   "source": "Maç istatistikleri (Haber Gazetesi)"
+  },
+  {
+   "template": "stat",
+   "kicker": "Rakip ceza sahası",
+   "big": "44",
+   "unit": "temas",
+   "title": [
+    "Ceza sahasında",
+    "top teması"
+   ],
+   "bars": [
+    [
+     "Beşiktaş",
+     24
+    ],
+    [
+     "Galatasaray",
+     20
+    ]
+   ],
+   "source": "Maç istatistikleri (Haber Gazetesi)"
+  },
+  {
+   "template": "cta"
+  }
+ ],
+ "caption": "1-1'in arkasındaki sayılar 📊\n\nTopla oynama %51'e %49, şutlar 12'ye 11. Derbi rakamlarda da dengede geçti.\n\nSkor maçı yansıttı mı? Yorumlarda tartışalım 👇\nKaydet, arkadaşına gönder 🔖",
+ "hashtags": [
+  "#beşiktaş",
+  "#galatasaray",
+  "#derbi",
+  "#süperlig",
+  "#BJKvGS",
+  "#futbol",
+  "#istatistik"
+ ]
+}

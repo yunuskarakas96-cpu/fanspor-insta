@@ -1,0 +1,95 @@
+{
+ "id": "derbi_01",
+ "type": "carousel",
+ "slides": [
+  {
+   "template": "matchday",
+   "home": "Beşiktaş",
+   "away": "Galatasaray",
+   "home_colors": [
+    "#141414",
+    "#EBEBEB"
+   ],
+   "away_colors": [
+    "#AA141E",
+    "#FABE14"
+   ],
+   "home_abbr": "BJK",
+   "away_abbr": "GS",
+   "center": "1-1",
+   "chip": "MAÇ SONU",
+   "when": "Derbide kazanan yok",
+   "sub": "Barış Alper Yılmaz 17'  ·  Dusan Vlahovic 31'",
+   "source": "Süper Lig 13. hafta"
+  },
+  {
+   "template": "breaking",
+   "kicker": "17. dakika",
+   "headline": [
+    "Geri pas hatası,",
+    "ilk gol"
+   ],
+   "highlight": [
+    "GOL"
+   ],
+   "body": "Savunmadan çıkışta Ndidi'nin geri pasında araya giren Barış Alper Yılmaz, Nübel'i geçerek skoru 0-1 yaptı.",
+   "source": "Maç anlatımı",
+   "chip": "GOL"
+  },
+  {
+   "template": "breaking",
+   "kicker": "31. dakika",
+   "headline": [
+    "Orkun açtı,",
+    "Vlahovic vurdu"
+   ],
+   "highlight": [
+    "VLAHOVIC"
+   ],
+   "body": "Orta sahada kazanılan topta Orkun Kökçü'nün pasıyla buluşan Dusan Vlahovic, ceza sahası içinden skoru 1-1'e getirdi.",
+   "source": "Maç anlatımı",
+   "chip": "GOL"
+  },
+  {
+   "template": "stat",
+   "kicker": "13. hafta sonu",
+   "big": "1",
+   "unit": "puan",
+   "title": [
+    "Zirvede fark",
+    "1'e indi"
+   ],
+   "bars": [
+    [
+     "Galatasaray",
+     32
+    ],
+    [
+     "Trabzonspor",
+     31
+    ],
+    [
+     "Beşiktaş",
+     26
+    ],
+    [
+     "Amedspor",
+     26
+    ]
+   ],
+   "source": "Süper Lig puan durumu"
+  },
+  {
+   "template": "cta"
+  }
+ ],
+ "caption": "Derbide kazanan yok: 1-1 ⚽\n\nDolmabahçe'de Barış Alper Yılmaz'ın golüne Dusan Vlahovic cevap verdi. Zirvede fark 1 puana indi.\n\nSence derbinin adamı kim? Yorumlara yaz 👇\nKaydet, sonra tekrar bak 🔖",
+ "hashtags": [
+  "#beşiktaş",
+  "#galatasaray",
+  "#derbi",
+  "#süperlig",
+  "#BJKvGS",
+  "#futbol"
+ ]
+}

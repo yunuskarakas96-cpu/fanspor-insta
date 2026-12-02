@@ -1,0 +1,102 @@
+{
+ "id": "derbi_02",
+ "type": "reel",
+ "hook": "Derbiyi değiştiren 6 an",
+ "seconds_per_slide": 3.2,
+ "slides": [
+  {
+   "template": "breaking",
+   "kicker": "17. dakika",
+   "headline": [
+    "Hatalı geri pas,",
+    "0-1"
+   ],
+   "highlight": [
+    "0-1"
+   ],
+   "body": "Ndidi'nin geri pasında araya giren Barış Alper Yılmaz golü attı.",
+   "source": "Maç anlatımı",
+   "chip": "1/6",
+   "bg_prompt": "packed football stadium at night, floodlights, smoke, crowd, wide angle, photojournalism, 35mm film grain, natural light, no logos, no text"
+  },
+  {
+   "template": "breaking",
+   "kicker": "18. dakika",
+   "headline": [
+    "Anında cevap,",
+    "Uğurcan kurtardı"
+   ],
+   "highlight": [
+    "UĞURCAN"
+   ],
+   "body": "Ndidi'nin karşı karşıya vuruşunu Uğurcan Çakır çıkardı, Vlahovic'in takibi auta gitti.",
+   "source": "Maç anlatımı",
+   "chip": "2/6"
+  },
+  {
+   "template": "breaking",
+   "kicker": "23. dakika",
+   "headline": [
+    "Nübel'den",
+    "kritik kurtarış"
+   ],
+   "highlight": [
+    "NÜBEL'DEN"
+   ],
+   "body": "Abdülkerim Bardakcı'nın kafa vuruşunda Alexander Nübel gole izin vermedi.",
+   "source": "Maç anlatımı",
+   "chip": "3/6"
+  },
+  {
+   "template": "breaking",
+   "kicker": "31. dakika",
+   "headline": [
+    "Orkun açtı,",
+    "Vlahovic 1-1"
+   ],
+   "highlight": [
+    "1-1"
+   ],
+   "body": "Lemina'nın top kaybının ardından Orkun Kökçü'nün pasında Vlahovic ceza sahasından golü buldu.",
+   "source": "Maç anlatımı",
+   "chip": "4/6"
+  },
+  {
+   "template": "breaking",
+   "kicker": "55. dakika",
+   "headline": [
+    "Penaltı itirazı,",
+    "iki sarı kart"
+   ],
+   "highlight": [
+    "PENALTI"
+   ],
+   "body": "Beşiktaş, Jakobs'un eline temas olduğunu öne sürerek penaltı istedi, hakem devam dedi. Orkun Kökçü ve Jakobs sarı kart gördü.",
+   "source": "Maç anlatımı",
+   "chip": "5/6"
+  },
+  {
+   "template": "breaking",
+   "kicker": "81. dakika",
+   "headline": [
+    "Trossard vurdu,",
+    "Uğurcan çeldi"
+   ],
+   "highlight": [
+    "ÇELDİ"
+   ],
+   "body": "Trossard'ın sert şutunu Uğurcan Çakır kornere çeldi. Derbi 1-1 bitti.",
+   "source": "Maç anlatımı",
+   "chip": "6/6"
+  }
+ ],
+ "caption": "Derbiyi değiştiren 6 an 🎬\n\nHatalı pastan gelen gol, iki kalecinin kurtarışları ve 55. dakikadaki itiraz.\n\nSence maçın kırılma anı hangisiydi? 1'den 6'ya yorumla 👇",
+ "hashtags": [
+  "#beşiktaş",
+  "#galatasaray",
+  "#derbi",
+  "#süperlig",
+  "#BJKvGS",
+  "#futbol"
+ ]
+}

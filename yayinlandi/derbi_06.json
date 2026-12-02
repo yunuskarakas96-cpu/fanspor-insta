@@ -1,0 +1,77 @@
+{
+ "id": "derbi_06",
+ "type": "carousel",
+ "slides": [
+  {
+   "template": "breaking",
+   "kicker": "Perde arkası",
+   "headline": [
+    "İki kale,",
+    "iki duvar"
+   ],
+   "highlight": [
+    "DUVAR"
+   ],
+   "body": "1-1 biten derbide iki kaleci de skoru belirleyen kritik kurtarışlar yaptı.",
+   "source": "Maç anlatımı",
+   "chip": "DERBİ",
+   "bg_prompt": "packed football stadium at night, floodlights, smoke, crowd, wide angle, photojournalism, 35mm film grain, natural light, no logos, no text"
+  },
+  {
+   "template": "breaking",
+   "kicker": "Uğurcan Çakır",
+   "headline": [
+    "18', 51', 81'",
+    "üç kritik an"
+   ],
+   "highlight": [
+    "ÜÇ"
+   ],
+   "body": "Ndidi'nin karşı karşıya vuruşu, Poku'nun şutu ve Trossard'ın sert şutu Uğurcan Çakır'da kaldı.",
+   "source": "Maç anlatımı",
+   "chip": "KALECİ"
+  },
+  {
+   "template": "breaking",
+   "kicker": "Alexander Nübel",
+   "headline": [
+    "23. dakika,",
+    "kafa vuruşu"
+   ],
+   "highlight": [
+    "KAFA"
+   ],
+   "body": "Abdülkerim Bardakcı'nın kafa vuruşunda Alexander Nübel gole izin vermedi ve skoru korudu.",
+   "source": "Maç anlatımı",
+   "chip": "KALECİ"
+  },
+  {
+   "template": "breaking",
+   "kicker": "Söz sende",
+   "headline": [
+    "Derbinin en iyi",
+    "kalecisi kim?"
+   ],
+   "highlight": [
+    "KALECİSİ",
+    "KİM?"
+   ],
+   "body": "Uğurcan mı, Nübel mi? Yorumlara yaz.",
+   "source": "",
+   "chip": "ANKET"
+  },
+  {
+   "template": "cta"
+  }
+ ],
+ "caption": "Derbinin perde arkasında iki kaleci vardı 🧤\n\nUğurcan Çakır 18', 51' ve 81'de, Alexander Nübel 23'te kritik kurtarışlar yaptı.\n\nSence derbinin en iyi kalecisi kim? 👇",
+ "hashtags": [
+  "#beşiktaş",
+  "#galatasaray",
+  "#derbi",
+  "#süperlig",
+  "#BJKvGS",
+  "#futbol",
+  "#kaleci"
+ ]
+}
