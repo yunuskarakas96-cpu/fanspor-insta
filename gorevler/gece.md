@@ -7,6 +7,9 @@ Türkiye saatini `TZ=Europe/Istanbul date` ile öğren. {tarih} = Türkiye tarih
 Sabit sayı YOK: "Gündem neye ihtiyaç duyuyorsa, ne kadarını kaldırıyorsa o kadar." Gecenin önemli gelişmesi yoksa 0 gönderi meşru. Tipik: gece biten Türk takımı / Avrupa maçı sonucu (00:30 civarı), sabah özeti (06:00-09:00) — sadece gerçekten konu varsa.
 Güvenlik sınırı: en fazla 3 gönderi; iki gönderi arası en az 15 dk. Gündüz görevi 10:41'de çalışıyor.
 
+## Haber bulma (ÖNEMLİ)
+WebSearch sonuçları eski kalabiliyor. Her çalışmada mutlaka WebFetch ile şu sayfaları doğrudan aç ve bugünün/dünün haberlerini oradan al: https://www.ntv.com.tr/sporskor , https://www.fotomac.com.tr , https://beinsports.com.tr/haber , https://www.aa.com.tr/tr/spor , https://www.bbc.com/sport/football , https://www.skysports.com/football/news . Maç sonuçları için bu sitelerin sonuç/maç özeti sayfalarını kullan. Haberin tarihini mutlaka kontrol et.
+
 ## İş akışı (ZORUNLU)
 gorevler/icerik-ekibi.md dosyasını oku ve her gönderiyi oradaki yedi rolden sırayla geçir. istatistik/son.json ve ogrenimler.md'yi oku (varsa).
 

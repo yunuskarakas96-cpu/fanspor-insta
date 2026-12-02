@@ -8,6 +8,9 @@ Sabit sayı YOK: "Gündem neye ihtiyaç duyuyorsa, ne kadarını kaldırıyorsa 
 Sabah çalıştığın için akşam maçlarının sonucunu bilemezsin; kritik akşam maçı varsa maç öncesi içerik hazırla. Fotoğraf gereken gönderileri 19:00 sonrasına koy (kullanıcı 15-16'ya kadar çalışıyor). Takipçinin aktif saatleri öğle 12-14 ve akşam 19-23.
 Growth Strategist bulgularını ogrenimler.md'ye ekleyip commit et.
 
+## Haber bulma (ÖNEMLİ)
+WebSearch sonuçları eski kalabiliyor. Her çalışmada mutlaka WebFetch ile şu sayfaları doğrudan aç ve bugünün/dünün haberlerini oradan al: https://www.ntv.com.tr/sporskor , https://www.fotomac.com.tr , https://beinsports.com.tr/haber , https://www.aa.com.tr/tr/spor , https://www.bbc.com/sport/football , https://www.skysports.com/football/news . Maç sonuçları için bu sitelerin sonuç/maç özeti sayfalarını kullan. Haberin tarihini mutlaka kontrol et.
+
 ## İş akışı (ZORUNLU)
 gorevler/icerik-ekibi.md dosyasını oku ve her gönderiyi oradaki yedi rolden sırayla geçir. istatistik/son.json ve ogrenimler.md'yi oku (varsa).
 
