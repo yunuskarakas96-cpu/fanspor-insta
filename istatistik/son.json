@@ -1,8 +1,23 @@
 {
- "alinma": "2026-12-02 00:15",
- "gonderi_sayisi": 14,
+ "alinma": "2026-12-03 08:00",
+ "gonderi_sayisi": 15,
  "eksik": [],
  "gonderiler": [
+  {
+   "id": "17917329162472597",
+   "media_type": "IMAGE",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-03T05:00:10+0000",
+   "permalink": "https://www.instagram.com/p/DgeVAaJjf5C/",
+   "like_count": 0,
+   "comments_count": 0,
+   "ilk_satir": "Arda Güler frikikten attı, Real Madrid Sociedad deplasmanından 4-0'la döndü ⚽🎯",
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
   {
    "id": "18018404567975039",
    "media_type": "VIDEO",
@@ -12,12 +27,12 @@
    "like_count": 1,
    "comments_count": 0,
    "ilk_satir": "Bu derbiyi 2 hata yazdı 😳",
-   "reach": 0,
-   "views": 1,
+   "reach": 105,
+   "views": 118,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 2802
   },
   {
    "id": "18085345532341494",
@@ -28,8 +43,8 @@
    "like_count": 0,
    "comments_count": 0,
    "ilk_satir": "Bu gece kupa gecesi 🏆",
-   "reach": 1,
-   "views": 2,
+   "reach": 2,
+   "views": 5,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -43,8 +58,8 @@
    "like_count": 0,
    "comments_count": 0,
    "ilk_satir": "Osimhen ne zaman dönecek? 🤔",
-   "reach": 1,
-   "views": 2,
+   "reach": 2,
+   "views": 4,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
