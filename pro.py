@@ -119,27 +119,42 @@ def ai_background(prompt):
     full = (prompt + ", cinematic sports photography, dramatic lighting, red and orange tones, "
             "no text, no logos, no recognizable people, no faces")
     import base64, urllib.parse
-    if os.environ.get("FAL_KEY"):
+    def _fal():
         model = CFG.get("fal", {}).get("image_model", "fal-ai/flux/schnell")
         r = requests.post(f"https://fal.run/{model}", headers={"Authorization": f"Key {os.environ['FAL_KEY']}"},
                           json={"prompt": full, "image_size": {"width": 1080, "height": 1350}}, timeout=180)
         r.raise_for_status()
         open(out, "wb").write(requests.get(r.json()["images"][0]["url"], timeout=120).content)
-        return out
-    if os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN"):
+
+    def _cf():
         url = (f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CF_ACCOUNT_ID']}"
                "/ai/run/@cf/black-forest-labs/flux-1-schnell")
         r = requests.post(url, headers={"Authorization": f"Bearer {os.environ['CF_API_TOKEN']}"},
                           json={"prompt": full, "steps": 6}, timeout=180)
         r.raise_for_status()
         open(out, "wb").write(base64.b64decode(r.json()["result"]["image"]))
-        return out
-    q = urllib.parse.quote(full)
-    r = requests.get(f"https://image.pollinations.ai/prompt/{q}?width=1080&height=1350&nologo=true&model=flux",
-                     timeout=180)
-    r.raise_for_status()
-    open(out, "wb").write(r.content)
-    return out
+
+    def _poll():
+        q = urllib.parse.quote(full)
+        r = requests.get(f"https://image.pollinations.ai/prompt/{q}?width=1080&height=1350&nologo=true&model=flux",
+                         timeout=180)
+        r.raise_for_status()
+        open(out, "wb").write(r.content)
+
+    chain = []
+    if os.environ.get("FAL_KEY"): chain.append(("fal.ai", _fal))
+    if os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN"): chain.append(("cloudflare", _cf))
+    chain.append(("pollinations", _poll))
+    errs = []
+    for name, fn in chain:
+        try:
+            fn()
+            print("Arka plan uretildi:", name)
+            return out
+        except Exception as e:
+            print(f"Arka plan kaynagi basarisiz ({name}):", e)
+            errs.append(f"{name}: {e}")
+    raise RuntimeError("; ".join(errs))
 
 
 def hexc(h):
