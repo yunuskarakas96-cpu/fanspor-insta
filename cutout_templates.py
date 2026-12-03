@@ -128,13 +128,22 @@ def render(s, out, find_photo, used):
 
 # ---------------- Premium yerleşimler (referans: ince serif rakamlar, dev başlık, atmosfer) ----------------
 
+def _ai_bg(s, dark=0.55):
+    """slide'da bg_prompt varsa fal.ai arka planini (yoksa None) 1080x1350 olarak dondurur."""
+    if not s.get("bg_prompt"):
+        return None
+    import pro
+    p = pro.ai_background(s["bg_prompt"], raw=True, model=s.get("bg_model"))
+    return grade(cover(Image.open(p).convert("RGB"), W, H), bright=dark, contrast=1.05)
+
+
 def _thin(d, xy, txt, size, fill, anchor="mm", italic=False, wght=400):
     d.text(xy, txt, font=serif(size, wght, italic), fill=fill, anchor=anchor)
 
 
 def skor_dikey(s, pa, pb, out):
     """Maç sonu: solda ince serif dikey skor sütunu (armalar + 'Maç Sonu'), sağda iki oyuncu."""
-    base = photo_bg(pb, blur=28, gray=0.9, bright=0.36, contrast=1.1)
+    base = _ai_bg(s, 0.8) or photo_bg(pb, blur=28, gray=0.9, bright=0.36, contrast=1.1)
     img = vfade(base, 0, 380, INK, 0.55, 0.0)
     img = spot(img, (700, 520), 460, (150, 60, 40), 0.30)
     img = T.vignette(img, 150)
@@ -168,7 +177,7 @@ def skor_dikey(s, pa, pb, out):
 
 def dev_baslik(s, ph, out):
     """'Çöküş.' tarzı: ekran boyu dev serif başlık, altında tam boy oyuncu, spot ışık."""
-    img = photo_bg(ph, blur=26, gray=0.95, bright=0.34, contrast=1.15)
+    img = _ai_bg(s, 0.7) or photo_bg(ph, blur=26, gray=0.95, bright=0.34, contrast=1.15)
     img = spot(img, (W // 2, 820), 520, (200, 200, 205), 0.38)
     img = T.vignette(img, 170)
     t = s.get("title", "")
@@ -190,7 +199,7 @@ def dev_baslik(s, ph, out):
 def portre_halka(s, ph, out):
     """Lacivert atmosfer, iki satır ince serif başlık, oyuncu büyük, arkasında ince vurgu halkası."""
     acc = tuple(s.get("accent", (236, 196, 70)))
-    base = photo_bg(ph, blur=36, gray=0.6, bright=0.45, contrast=1.1, tint=(8, 24, 70), tint_k=0.55)
+    base = _ai_bg(s, 0.75) or photo_bg(ph, blur=36, gray=0.6, bright=0.45, contrast=1.1, tint=(8, 24, 70), tint_k=0.55)
     img = vfade(base, 0, 1350, (4, 10, 34), 0.25, 0.55)
     img = spot(img, (W // 2, 700), 460, (40, 80, 170), 0.35)
     img = T.vignette(img, 160)

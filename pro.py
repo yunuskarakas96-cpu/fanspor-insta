@@ -110,20 +110,23 @@ def find_photo(keywords, used):
     return best
 
 
-def ai_background(prompt):
+def ai_background(prompt, raw=False, model=None):
     """Telifsiz atmosfer görseli üretir. Sıra: fal.ai (FAL_KEY) -> Cloudflare (ücretsiz) -> Pollinations (ücretsiz)."""
     if not prompt:
         return None
     os.makedirs(CACHE, exist_ok=True)
-    out = os.path.join(CACHE, hashlib.md5(prompt.encode()).hexdigest()[:12] + ".jpg")
+    out = os.path.join(CACHE, hashlib.md5((prompt + str(raw) + str(model)).encode()).hexdigest()[:12] + ".jpg")
     if os.path.exists(out):
         return out
-    full = (prompt + ", cinematic sports photography, dramatic lighting, red and orange tones, "
-            "no text, no logos, no recognizable people, no faces")
+    if raw:  # prompt'a ek renk/stil katma; sadece guvenlik ekleri
+        full = prompt + ", no text, no logos, no people, no faces"
+    else:
+        full = (prompt + ", cinematic sports photography, dramatic lighting, red and orange tones, "
+                "no text, no logos, no recognizable people, no faces")
     import base64, urllib.parse
     def _fal():
-        model = CFG.get("fal", {}).get("image_model", "fal-ai/flux/schnell")
-        r = requests.post(f"https://fal.run/{model}", headers={"Authorization": f"Key {os.environ['FAL_KEY']}"},
+        mdl = model or CFG.get("fal", {}).get("image_model", "fal-ai/flux/schnell")
+        r = requests.post(f"https://fal.run/{mdl}", headers={"Authorization": f"Key {os.environ['FAL_KEY']}"},
                           json={"prompt": full, "image_size": {"width": 1080, "height": 1350}}, timeout=180)
         r.raise_for_status()
         open(out, "wb").write(requests.get(r.json()["images"][0]["url"], timeout=120).content)

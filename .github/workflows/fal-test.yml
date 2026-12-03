@@ -1,0 +1,39 @@
+name: Fan Spor fal.ai test
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "fal.ai görsel modeli (boş = config.json'daki; örn. fal-ai/flux/dev)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: fal-test
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: pip install -q pillow requests numpy opencv-python-headless onnxruntime rembg
+      - name: Tasarimlari uret
+        env:
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+          FAL_MODEL: ${{ github.event.inputs.model }}
+        run: |
+          test -n "$FAL_KEY" || { echo "FAL_KEY secret'i yok"; exit 1; }
+          python fal_test.py
+      - name: Sonuclari depoya kaydet
+        run: |
+          git config user.name "fanspor-bot"
+          git config user.email "fanspor-bot@users.noreply.github.com"
+          git add test_ciktilar
+          git commit -m "fal.ai test tasarimlari" || exit 0
+          git pull --rebase -q
+          git push
