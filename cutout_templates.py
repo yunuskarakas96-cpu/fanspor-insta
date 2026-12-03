@@ -149,8 +149,8 @@ def skor_dikey(s, pa, pb, out):
     img = T.vignette(img, 150)
     sc = str(s.get("score", "1 - 1")).replace("–", "-").split("-")
     a, b = sc[0].strip(), sc[1].strip()
-    img = place(img, fit(cut(pa), height=860), 660, bottom=1190, rim=(255, 255, 255), rim_k=0.22)
-    img = place(img, fit(cut(pb), height=800), 930, bottom=1190, rim=(255, 140, 50), rim_k=0.30)
+    img = place(img, fit(cut(pa), height=860), 660, bottom=1190, rim=(255, 255, 255), rim_k=0.12)
+    img = place(img, fit(cut(pb), height=800), 930, bottom=1190, rim=(255, 140, 50), rim_k=0.18)
     # sol sütun için koyu geçiş
     m = Image.new("L", (W, H), 0); dm = ImageDraw.Draw(m)
     for x in range(0, 420):
@@ -188,7 +188,7 @@ def dev_baslik(s, ph, out):
     m = text_mask((W, H), (W // 2, 195), t, serif(size, 500), "mm")
     img = paint(img, m, CREAM, 0.98)
     c = fit(cut(ph), height=1010)
-    img = place(img, c, W // 2, bottom=1320, rim=(255, 255, 255), rim_k=0.30)
+    img = place(img, c, W // 2, bottom=1320, rim=(255, 255, 255), rim_k=0.15)
     img = vfade(img, 1130, 1350, INK, 0.0, 0.97)
     d = ImageDraw.Draw(img, "RGBA")
     if s.get("name"):
@@ -207,7 +207,7 @@ def portre_halka(s, ph, out):
     ImageDraw.Draw(ring).ellipse([W // 2 - 390, 720 - 390, W // 2 + 390, 720 + 390], outline=255, width=4)
     img = paint(img, ring.filter(ImageFilter.GaussianBlur(0.8)), acc, 0.85)
     c = fit(cut(ph), width=1020)
-    img = place(img, c, W // 2, top=380, rim=acc, rim_k=0.35)
+    img = place(img, c, W // 2, top=380, rim=acc, rim_k=0.20)
     img = vfade(img, 1130, 1350, (4, 8, 24), 0.0, 0.95)
     d = ImageDraw.Draw(img, "RGBA")
     t = s.get("title") or [s.get("name", ""), ""]
