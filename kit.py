@@ -28,16 +28,53 @@ def _stem(path):
     return unicodedata.normalize("NFKD", b).encode("ascii", "ignore").decode().lower()
 
 
+MATTE_MODEL = os.environ.get("MATTE_MODEL", "birefnet-general")
+
+
+def matte(im, model=None):
+    """Profesyonel kesim: BiRefNet maske + iç boşlukları doldurma + kenar sertleştirme + renk temizleme (defringe)."""
+    import numpy as np, cv2
+    from rembg import remove, new_session
+    im = im.convert("RGB")
+    m = remove(im, session=new_session(model or MATTE_MODEL), only_mask=True)
+    a = np.asarray(m.convert("L"), dtype=np.float32) / 255.0
+    # ana gövde: en büyük bileşen
+    hard = (a > 0.5).astype("uint8")
+    n, lab, st, _ = cv2.connectedComponentsWithStats(hard, connectivity=8)
+    if n > 1:
+        big = 1 + int(np.argmax(st[1:, cv2.CC_STAT_AREA]))
+        keep = (lab == big).astype("uint8")
+        near = cv2.dilate(keep, np.ones((25, 25), np.uint8))
+        a = a * near
+        hard = keep
+    # iç boşlukları doldur (yüzdeki/formadaki yarı saydam delikler = "hayalet" görünüm)
+    inv = (1 - hard).astype("uint8")
+    ff = inv.copy(); h, w = ff.shape
+    cv2.floodFill(ff, np.zeros((h + 2, w + 2), np.uint8), (0, 0), 2)
+    holes = (ff == 1)
+    core = cv2.erode(np.maximum(hard, holes.astype("uint8")), np.ones((5, 5), np.uint8)).astype(bool)
+    # kenar kontrastı: yarı saydamlığı azalt, saç telleri için yumuşak geçişi koru
+    a = np.clip((a - 0.12) / 0.76, 0, 1)
+    a = a * a * (3 - 2 * a)
+    a[core] = 1.0
+    rgb = np.asarray(im, dtype=np.float64) / 255.0
+    try:
+        from pymatting import estimate_foreground_ml
+        fg = estimate_foreground_ml(rgb, a.astype(np.float64))
+    except Exception as e:
+        print("defringe atlandi:", e); fg = rgb
+    out = np.dstack([np.clip(fg * 255, 0, 255), a * 255]).astype("uint8")
+    return Image.fromarray(out, "RGBA")
+
+
 def cut(photo_path):
-    """Oyuncu kesimi: kesim/<ad>.png varsa onu, yoksa rembg ile fotoğraftan üretir (ve kesim/ içine kaydeder).
+    """Oyuncu kesimi: kesim/<ad>.png varsa onu, yoksa matte() ile fotoğraftan üretir (ve kesim/ içine kaydeder).
     Ana gövdeden kopuk küçük parçaları temizler."""
     import numpy as np, cv2
     f = os.path.join(ROOT, "kesim", _stem(photo_path) + ".png")
     if not os.path.exists(f):
-        from rembg import remove, new_session
         os.makedirs(os.path.dirname(f), exist_ok=True)
-        out = remove(Image.open(photo_path).convert("RGB"), session=new_session("u2net_human_seg"))
-        out.save(f)
+        matte(Image.open(photo_path)).save(f)
     im = Image.open(f).convert("RGBA")
     a = np.array(im.getchannel("A"))
     n, lab, st, _ = cv2.connectedComponentsWithStats((a > 24).astype("uint8"), connectivity=8)

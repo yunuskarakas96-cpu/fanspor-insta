@@ -1,0 +1,37 @@
+name: Fan Spor kesim yenile
+on:
+  push:
+    paths: ["kesim_calistir.txt"]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: kesim
+  cancel-in-progress: false
+jobs:
+  kesim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.u2net
+            ~/.rembg
+          key: rembg-models-v1
+      - name: Kurulum
+        run: pip install -q pillow requests numpy opencv-python-headless onnxruntime rembg pymatting
+      - name: Kesimleri uret
+        run: python kesim_uret.py
+      - name: Depoya kaydet
+        run: |
+          git config user.name "fanspor-bot"
+          git config user.email "fanspor-bot@users.noreply.github.com"
+          git add kesim kesim_eski kesim_karsilastirma.jpg
+          git commit -m "Kesimler BiRefNet ile yenilendi" || exit 0
+          git pull --rebase -q
+          git push
