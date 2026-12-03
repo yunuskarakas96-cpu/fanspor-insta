@@ -175,7 +175,8 @@ def render(slide, out, used):
         try:
             photo = ai_background(slide["bg_prompt"])
         except Exception as e:
-            print("Arka plan üretilemedi, düz arka planla devam:", e)
+            # Tum kaynaklar coktu: duz arka planli kalitesiz gonderi yayinlama (worker 2 kez dener, sonra hatali/ + Issue)
+            raise RuntimeError(f"Arka plan uretilemedi, yayin durduruldu: {e}")
     t = slide["template"]
     if t == "breaking":
         T.breaking(out, slide.get("kicker", "Son dakika"), slide["headline"],
