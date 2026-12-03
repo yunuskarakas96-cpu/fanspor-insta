@@ -124,3 +124,107 @@ def render(s, out, find_photo, used):
         img = {"baslik_arka": baslik_arka, "isim_arka": isim_arka, "portre": portre, "sahne": sahne}[lay](s, ph, out)
     img.save(out, quality=95, subsampling=0)
     return out
+
+
+# ---------------- Premium yerleşimler (referans: ince serif rakamlar, dev başlık, atmosfer) ----------------
+
+def _thin(d, xy, txt, size, fill, anchor="mm", italic=False, wght=400):
+    d.text(xy, txt, font=serif(size, wght, italic), fill=fill, anchor=anchor)
+
+
+def skor_dikey(s, pa, pb, out):
+    """Maç sonu: solda ince serif dikey skor sütunu (armalar + 'Maç Sonu'), sağda iki oyuncu."""
+    base = photo_bg(pb, blur=28, gray=0.9, bright=0.36, contrast=1.1)
+    img = vfade(base, 0, 380, INK, 0.55, 0.0)
+    img = spot(img, (700, 520), 460, (150, 60, 40), 0.30)
+    img = T.vignette(img, 150)
+    sc = str(s.get("score", "1 - 1")).replace("–", "-").split("-")
+    a, b = sc[0].strip(), sc[1].strip()
+    img = place(img, fit(cut(pa), height=860), 660, bottom=1190, rim=(255, 255, 255), rim_k=0.22)
+    img = place(img, fit(cut(pb), height=800), 930, bottom=1190, rim=(255, 140, 50), rim_k=0.30)
+    # sol sütun için koyu geçiş
+    m = Image.new("L", (W, H), 0); dm = ImageDraw.Draw(m)
+    for x in range(0, 420):
+        dm.line([(x, 0), (x, H)], fill=int(205 * (1 - x / 420) ** 1.5))
+    img = Image.composite(Image.new("RGB", (W, H), INK), img, m)
+    img = vfade(img, 980, 1230, INK, 0.0, 1.0)
+    cx = 150
+    for key, cy in (("home_logo", 150), ("away_logo", 1135)):
+        if s.get(key):
+            try: img = logo(img, s[key], cx, cy, 92)
+            except Exception as e: print("logo yok:", e)
+    d = ImageDraw.Draw(img, "RGBA")
+    d.line([(cx, 215), (cx, 270)], fill=CREAM + (120,), width=2)
+    _thin(d, (cx, 470), a, 330, CREAM)
+    d.line([(cx - 38, 655), (cx + 38, 655)], fill=GOLD + (200,), width=2)
+    _thin(d, (cx, 700), s.get("label", "Maç Sonu"), 38, GOLD, italic=True)
+    d.line([(cx - 38, 748), (cx + 38, 748)], fill=GOLD + (200,), width=2)
+    _thin(d, (cx, 920), b, 330, CREAM)
+    d.line([(cx, 1050), (cx, 1085)], fill=CREAM + (120,), width=2)
+    _thin(d, (W // 2, 1255), s.get("title", ""), 76 if len(s.get("title", "")) < 18 else 58, CREAM, italic=True)
+    d.line([(W // 2 - 60, 1326), (W // 2 + 60, 1326)], fill=GOLD + (170,), width=2)
+    return finish(badge(img), grain=12)
+
+
+def dev_baslik(s, ph, out):
+    """'Çöküş.' tarzı: ekran boyu dev serif başlık, altında tam boy oyuncu, spot ışık."""
+    img = photo_bg(ph, blur=26, gray=0.95, bright=0.34, contrast=1.15)
+    img = spot(img, (W // 2, 820), 520, (200, 200, 205), 0.38)
+    img = T.vignette(img, 170)
+    t = s.get("title", "")
+    size = 270 if len(t) <= 8 else (210 if len(t) <= 11 else 160)
+    d0 = ImageDraw.Draw(img)
+    while d0.textlength(t, font=serif(size, 500)) > W - 90 and size > 90:
+        size -= 6
+    m = text_mask((W, H), (W // 2, 195), t, serif(size, 500), "mm")
+    img = paint(img, m, CREAM, 0.98)
+    c = fit(cut(ph), height=1010)
+    img = place(img, c, W // 2, bottom=1320, rim=(255, 255, 255), rim_k=0.30)
+    img = vfade(img, 1130, 1350, INK, 0.0, 0.97)
+    d = ImageDraw.Draw(img, "RGBA")
+    if s.get("name"):
+        d.text((W // 2, 1268), s["name"], font=serif(52, 500, True), fill=GOLD, anchor="mm")
+    return finish(badge(img), grain=13)
+
+
+def portre_halka(s, ph, out):
+    """Lacivert atmosfer, iki satır ince serif başlık, oyuncu büyük, arkasında ince vurgu halkası."""
+    acc = tuple(s.get("accent", (236, 196, 70)))
+    base = photo_bg(ph, blur=36, gray=0.6, bright=0.45, contrast=1.1, tint=(8, 24, 70), tint_k=0.55)
+    img = vfade(base, 0, 1350, (4, 10, 34), 0.25, 0.55)
+    img = spot(img, (W // 2, 700), 460, (40, 80, 170), 0.35)
+    img = T.vignette(img, 160)
+    ring = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(ring).ellipse([W // 2 - 390, 720 - 390, W // 2 + 390, 720 + 390], outline=255, width=4)
+    img = paint(img, ring.filter(ImageFilter.GaussianBlur(0.8)), acc, 0.85)
+    c = fit(cut(ph), width=1020)
+    img = place(img, c, W // 2, top=380, rim=acc, rim_k=0.35)
+    img = vfade(img, 1130, 1350, (4, 8, 24), 0.0, 0.95)
+    d = ImageDraw.Draw(img, "RGBA")
+    t = s.get("title") or [s.get("name", ""), ""]
+    if isinstance(t, str): t = [t, ""]
+    _thin(d, (W // 2, 170), t[0], 104, CREAM, wght=500)
+    if len(t) > 1 and t[1]:
+        _thin(d, (W // 2, 290), t[1], 104, acc, italic=True, wght=500)
+    return finish(badge(img), grain=12)
+
+
+_old_render = render
+
+
+def render(s, out, find_photo, used):
+    lay = s.get("layout", "baslik_arka")
+    if lay in ("skor_dikey", "dev_baslik", "portre_halka"):
+        if lay == "skor_dikey":
+            pa, pb = find_photo(s.get("photo_a"), used), find_photo(s.get("photo_b"), used)
+            if not (pa and pb):
+                raise FileNotFoundError(f"fotoğraf yok: {s.get('photo_a')} / {s.get('photo_b')}")
+            used.update([pa, pb]); img = skor_dikey(s, pa, pb, out)
+        else:
+            ph = find_photo(s.get("photo_keywords"), used)
+            if not ph:
+                raise FileNotFoundError(f"oyuncu fotoğrafı yok: {s.get('photo_keywords')}")
+            used.add(ph); img = (dev_baslik if lay == "dev_baslik" else portre_halka)(s, ph, out)
+        img.save(out, quality=95, subsampling=0)
+        return out
+    return _old_render(s, out, find_photo, used)

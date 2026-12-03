@@ -16,3 +16,8 @@ Kesim otomatik: kesim/<ad>.png varsa kullanilir, yoksa rembg ile uretilir. Fotog
 Kurallar: baslik KISA ve vurucu; bir slaytta tek fikir. Gercek oyuncu yuzu uretme; sadece gercek fotograf kesimi.
 Hikaye (type story) icin ayni slayt otomatik 9:16'ya yerlestirilir. Ornek:
 {"template":"cutout","layout":"isim_arka","photo_keywords":["osimhen","coskulu"],"name":"Victor Osimhen","club":"Galatasaray · Forvet","fallback":{"template":"breaking","kicker":"Son dakika","headline":["..",".."]}}
+
+Yeni yerlesimler (premium):
+| skor_dikey | mac sonu skor karti: solda ince serif dikey skor, sagda iki oyuncu | photo_a, photo_b, home_logo, away_logo, score, label, title |
+| dev_baslik | ekran boyu dev serif baslik + tam boy oyuncu (tam boy kesim sec) | photo_keywords, title (<=11 harf), name |
+| portre_halka | lacivert atmosfer, iki satir baslik, vurgu halkasi | photo_keywords, title ["Satir1","satir2."], accent |
