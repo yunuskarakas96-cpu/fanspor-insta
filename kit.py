@@ -34,6 +34,12 @@ MATTE_MODEL = os.environ.get("MATTE_MODEL", "birefnet-general")
 def matte(im, model=None):
     """Profesyonel kesim: BiRefNet maske + iç boşlukları doldurma + kenar sertleştirme + renk temizleme (defringe)."""
     import numpy as np, cv2
+    try:  # BiRefNet ~6 GB bellek ister; küçük makinede (Claude oturumu) çalıştırma, kesimi GitHub işçisi üretir
+        mem = os.sysconf("SC_PAGE_SIZE") * os.sysconf("SC_PHYS_PAGES") / 2**30
+    except Exception:
+        mem = 99
+    if (model or MATTE_MODEL).startswith("birefnet") and mem < 10 and not os.environ.get("MATTE_FORCE"):
+        raise RuntimeError(f"Kesim bu makinede üretilemez ({mem:.0f} GB bellek); GitHub işçisi üretecek.")
     from rembg import remove, new_session
     im = im.convert("RGB")
     m = remove(im, session=new_session(model or MATTE_MODEL), only_mask=True)
