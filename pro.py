@@ -14,6 +14,8 @@ Post JSON örneği:
     {"template": "matchday", "home": "Beşiktaş", "away": "Galatasaray",
      "home_colors": ["#141414", "#EBEBEB"], "away_colors": ["#AA141E", "#FABE14"],
      "home_abbr": "BJK", "away_abbr": "GS", "when": "...", "sub": "...", "source": "..."},
+    {"template": "cutout", "layout": "baslik_arka|isim_arka|portre|sahne|derbi",   # oyuncu kesimli premium tasarim (bkz. cutout_templates.py)
+     "photo_keywords": ["vlahovic", "sus"], "title": "Sus.", "name": "Dušan Vlahović", "fallback": {...}},
     {"template": "stat", "kicker": "...", "big": "4", "unit": "takım", "title": ["..",".."],
      "bars": [["Takım", 31], ...], "source": "..."}
   ],
@@ -163,6 +165,15 @@ def hexc(h):
 
 
 def render(slide, out, used):
+    if slide.get("template") == "cutout":
+        try:
+            import cutout_templates as CT
+            return CT.render(slide, out, find_photo, used)
+        except FileNotFoundError as e:
+            if slide.get("fallback"):
+                print("Cutout fotoğrafı yok, yedek şablon:", e)
+                return render(slide["fallback"], out, used)
+            raise
     if slide.get("template") in ("photo", "duo") and slide.get("fallback"):
         need = [slide.get("photo_keywords")] if slide["template"] == "photo" else [slide.get("photo_a"), slide.get("photo_b")]
         if not all(find_photo(k, used) for k in need):
