@@ -1,5 +1,7 @@
 name: Fan Spor fal.ai test
 on:
+  push:
+    paths: ["fal_test_calistir.txt"]
   workflow_dispatch:
     inputs:
       model:
