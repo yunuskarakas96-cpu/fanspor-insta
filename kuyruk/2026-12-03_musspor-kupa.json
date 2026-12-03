@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-03_musspor-kupa",
+ "type": "image",
+ "publish_at": "2026-12-03 19:00",
+ "slides": [
+  {
+   "template": "breaking",
+   "kicker": "TÜRKİYE KUPASI",
+   "headline": ["MUŞSPOR", "10 KİŞİYLE TUR"],
+   "highlight": ["10", "KİŞİYLE"],
+   "body": "4. tur · Eyüpspor 1-2 Muşspor · Hamza Kılıç 18' ve 36' · 40'tan sonra 10 kişi",
+   "source": "Ziraat Türkiye Kupası",
+   "chip": "KUPA SÜRPRİZİ",
+   "bg_prompt": "empty football stadium at night under floodlights, green pitch, dramatic atmosphere, no people, no text, no logos"
+  }
+ ],
+ "caption": "2. Lig'den Muşspor, 10 kişiyle Eyüpspor'u eleyip Türkiye Kupası'nda 5. tura çıktı 🏆\n\nHamza Kılıç 18' ve 36'da iki kez buldu, 40'ta kırmızı kart geldi.\nEyüpspor ikinci yarıda farkı bire indirdi ama yetmedi.\n\nKupanın sürprizi bu mu olur, yoksa daha büyüğü gelir mi? 👇",
+ "hashtags": ["#türkiyekupası", "#ziraattürkiyekupası", "#muşspor", "#eyüpspor", "#futbol", "#kupa"]
+}
