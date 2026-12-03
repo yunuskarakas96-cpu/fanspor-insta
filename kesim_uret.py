@@ -7,13 +7,14 @@ from PIL import Image
 import kit
 
 ATLA = {"oku", "mo-salah"}  # mo-salah başka sayfanın hazır tasarımı
+KORU = {"vedatmuriqi"}  # elle düzeltilmiş kesim, yeniden üretme
 os.makedirs("kesim_eski", exist_ok=True)
 rows = []
 for f in sorted(glob.glob("fotograflar/**/*", recursive=True)):
     if not f.lower().endswith((".jpg", ".jpeg", ".png", ".webp")):
         continue
     st = kit._stem(f)
-    if st in ATLA:
+    if st in ATLA or st in KORU:
         continue
     dst = f"kesim/{st}.png"
     old = None

@@ -51,7 +51,14 @@ def matte(im, model=None):
     inv = (1 - hard).astype("uint8")
     ff = inv.copy(); h, w = ff.shape
     cv2.floodFill(ff, np.zeros((h + 2, w + 2), np.uint8), (0, 0), 2)
-    holes = (ff == 1)
+    # sadece küçük ve yarı saydam delikleri doldur (bacak arası gibi gerçek boşluklar değil)
+    holes = np.zeros_like(hard, dtype=bool)
+    hn, hlab, hst, _ = cv2.connectedComponentsWithStats((ff == 1).astype("uint8"), connectivity=4)
+    body = max(1, int(hard.sum()))
+    for i in range(1, hn):
+        reg = hlab == i
+        if hst[i, cv2.CC_STAT_AREA] < 0.03 * body and a[reg].mean() > 0.12:
+            holes |= reg
     core = cv2.erode(np.maximum(hard, holes.astype("uint8")), np.ones((5, 5), np.uint8)).astype(bool)
     # kenar kontrastı: yarı saydamlığı azalt, saç telleri için yumuşak geçişi koru
     a = np.clip((a - 0.12) / 0.76, 0, 1)
