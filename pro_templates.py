@@ -383,3 +383,67 @@ def duo(out, photo_a, photo_b, label_a, label_b, top, center):
     d.rounded_rectangle([44, 40, 116, 112], radius=18, fill=(255, 255, 255, 235))
     d.text((80, 77), "FS", font=anton(46), fill=INK, anchor="mm")
     img.save(out, quality=97, subsampling=0, optimize=True)
+
+
+def _pitch(img, alpha=26):
+    """Koddan çizilmiş, çok silik saha çizgileri (dokuyu verir, AI gerekmez)."""
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    c = (255, 255, 255, alpha)
+    cx, cy = W // 2, int(H * 0.47)
+    d.line([(0, cy), (W, cy)], fill=c, width=4)
+    d.ellipse([cx - 330, cy - 330, cx + 330, cy + 330], outline=c, width=4)
+    d.rectangle([cx - 420, -10, cx + 420, 250], outline=c, width=4)
+    d.rectangle([cx - 420, H - 150, cx + 420, H + 10], outline=c, width=4)
+    base = img.convert("RGBA"); base.alpha_composite(lay)
+    return base.convert("RGB")
+
+
+def hero(out, big_a, big_b=None, label_a="", label_b="", punch="", punch_hl=(), meta="", chip=None,
+         win="b"):
+    """Fotoğrafsız gönderiler için: tek dev odak (skor ya da rakam) + en fazla 3-4 kelimelik vuruş."""
+    img = Image.new("RGB", (W, H), (10, 6, 9))
+    img = glow(img, (W // 2, int(H * 0.44)), 520, (150, 18, 24), 0.85)
+    img = glow(img, (W // 2, int(H * 0.44)), 260, (255, 90, 30), 0.25)
+    img = _pitch(img)
+    img = vignette(img, 150)
+    d = ImageDraw.Draw(img, "RGBA")
+    brand(d, chip=chip)
+
+    cy = int(H * 0.44)
+    if big_b is None:  # tek dev rakam
+        f = ital(640)
+        tw = d.textlength(big_a, font=f)
+        d.text(((W - tw) / 2 + 8, cy + 14), big_a, font=f, fill=(0, 0, 0, 140), anchor="lm")
+        d.text(((W - tw) / 2, cy), big_a, font=f, fill=GOLD, anchor="lm")
+    else:  # skor: A - B, kazanan taraf kırmızı/beyaz parlak, diğeri soluk
+        f = ital(500)
+        col_a = WHITE if win == "a" else (150, 142, 150)
+        col_b = WHITE if win == "b" else (150, 142, 150)
+        gap = 150
+        d.text((W / 2 - gap / 2, cy), big_a, font=f, fill=col_a, anchor="rm")
+        d.text((W / 2 + gap / 2, cy), big_b, font=f, fill=col_b, anchor="lm")
+        d.rounded_rectangle([W / 2 - 34, cy - 12, W / 2 + 34, cy + 12], 8, fill=CORAL)
+        fl = anton(46)
+        wa, wb = d.textlength(big_a, font=f), d.textlength(big_b, font=f)
+        d.text((W / 2 - gap / 2 - wa / 2, cy - 290), U(label_a), font=fl, fill=col_a, anchor="mm")
+        d.text((W / 2 + gap / 2 + wb / 2, cy - 290), U(label_b), font=fl, fill=col_b, anchor="mm")
+
+    # vuruş cümlesi: ortalı, vurgulu kelime altın
+    if punch:
+        fp = anton(118)
+        words = U(punch).split()
+        hl = {U(w) for w in punch_hl}
+        sp = d.textlength(" ", font=fp)
+        total = sum(d.textlength(w, font=fp) for w in words) + sp * (len(words) - 1)
+        x, y = (W - total) / 2, int(H * 0.73)
+        for w in words:
+            d.text((x, y), w, font=fp, fill=GOLD if w in hl else WHITE, anchor="lm")
+            x += d.textlength(w, font=fp) + sp
+    if meta:
+        fm = body(30, 700)
+        d.text((W / 2, int(H * 0.81)), U(meta), font=fm, fill=(200, 190, 196), anchor="mm")
+    d.text((W / 2, H - 70), "@fanspor.tr", font=body(28, 800), fill=(235, 235, 240), anchor="mm")
+    img = grain(img, 14)
+    img.save(out, quality=95, subsampling=0)
+    return out
