@@ -6,31 +6,30 @@
  "slides": [
   {
    "template": "cutout",
-   "layout": "dev_baslik",
+   "layout": "mac_poster",
    "photo_keywords": [
     "yilmaz-odakli"
    ],
-   "title": "42",
-   "name": "Evinde 42 maçtır yenilmiyor",
-   "fallback": {
-    "template": "matchday",
-    "home": "Galatasaray",
-    "away": "Çaykur Rizespor",
-    "home_colors": [
-     "#AA141E",
-     "#FABE14"
+   "top": "Süper Lig · 14. hafta",
+   "big": "42",
+   "big_sub": "maçtır evinde yenilmiyor",
+   "home_logo": "galatasaray",
+   "away_logo": "caykur-rizespor",
+   "time": "20:00",
+   "venue": "RAMS Park · bu akşam",
+   "colors": [
+    [
+     200,
+     22,
+     38
     ],
-    "away_colors": [
-     "#0A5C36",
-     "#1E4FA0"
-    ],
-    "home_abbr": "GS",
-    "away_abbr": "RİZE",
-    "when": "Bu akşam 20:00 · RAMS Park",
-    "sub": "Evinde 42 maçtır yenilmiyor",
-    "source": "Süper Lig 14. hafta",
-    "ghost": "42"
-   }
+    [
+     0,
+     125,
+     70
+    ]
+   ],
+   "cta": "Seri 43 olur mu?"
   }
  ],
  "caption": "Galatasaray - Rizespor bu akşam 20:00'de. Ev sahibi 42 maçtır evinde yenilmiyor. Seri sürer mi? 👇",
@@ -39,5 +38,6 @@
   "#rizespor",
   "#GSvRİZE",
   "#süperlig"
- ]
+ ],
+ "story_native": true
 }

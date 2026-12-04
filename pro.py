@@ -261,7 +261,7 @@ def generate(post_file):
     used, paths = set(), []
     for i, s in enumerate(post.get("slides", [])[:10]):
         paths.append(render(s, os.path.join(out, f"slide_{i + 1:02d}.jpg"), used))
-    if post["type"] == "story":  # 4:5 tasarımı 9:16 hikâye karesine yerleştir
+    if post["type"] == "story" and not post.get("story_native"):  # 4:5 tasarımı 9:16 hikâye karesine yerleştir
         paths = [story_frame(paths[0], os.path.join(out, "story.jpg"), post.get("story_text"))]
     res = {"id": post["id"], "type": post["type"], "images": paths}
     if post["type"] == "reel":

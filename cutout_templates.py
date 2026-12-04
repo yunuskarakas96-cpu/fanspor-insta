@@ -253,11 +253,62 @@ def tribun(s, out, ph=None):
     return finish(badge(img), grain=12)
 
 
+def mac_poster(s, out, ph=None):
+    """Dikey (1080x1920) mac gunu afisi: iki kulup renginde isik, dev serif rakam/baslik, iki arma, saat.
+    Oyuncu kesimi (photo_keywords) varsa dev rakamin onune yerlesir. Alanlar: big ("42"), big_sub, top, home_logo,
+    away_logo, time ("20:00"), venue, colors [[ev],[dep]], cta."""
+    W9, H9 = 1080, 1920
+    ca, cb = (tuple(x) for x in s.get("colors", [(190, 20, 35), (0, 120, 70)]))
+    img = Image.new("RGB", (W9, H9), (7, 7, 10))
+    img = T.glow(img, (120, 520), 760, ca, 0.95)
+    img = T.glow(img, (960, 1100), 760, cb, 0.95)
+    img = T.glow(img, (W9 // 2, 760), 420, (90, 80, 70), 0.35)
+    d = ImageDraw.Draw(img, "RGBA")
+    for i in range(-H9, W9, 38):
+        d.line([(i, 0), (i + H9 * 0.55, H9)], fill=(255, 255, 255, 6), width=10)
+    img = vfade(img, 1250, 1920, INK, 0.0, 0.9)
+    img = vfade(img, 260, 0, INK, 0.0, 0.6)
+    d = ImageDraw.Draw(img, "RGBA")
+    _thin(d, (W9 // 2, 250), " ".join(s.get("top", "").upper()), 30, GOLD, wght=600)
+    big = s.get("big", "")
+    size = 820 if len(big) <= 2 else 520
+    m = text_mask((W9, H9), (W9 // 2, 650), big, serif(size, 500), "mm")
+    if ph:
+        img = paint(img, m, CREAM, 0.95)
+        cc = cut(ph)
+        cc = fit(cc, height=900) if cc.width / cc.height < 0.75 else fit(cc, width=680)
+        img = place(img, cc, W9 // 2, bottom=1190, rim=(255, 255, 255), rim_k=0.18)
+        img = vfade(img, 1040, 1190, INK, 0.0, 0.85)
+        img = outline(img, m, CREAM, width=3, alpha=0.9)
+    else:
+        img = paint(img, m, CREAM, 0.97)
+    d = ImageDraw.Draw(img, "RGBA")
+    if s.get("big_sub"):
+        d.text((W9 // 2, 1240), s["big_sub"], font=serif(66, 500, True), fill=CREAM, anchor="mm")
+    d.line([(W9 // 2 - 70, 1315), (W9 // 2 + 70, 1315)], fill=GOLD + (200,), width=2)
+    if s.get("home_logo"): img = logo(img, s["home_logo"], 250, 1465, 190)
+    if s.get("away_logo"): img = logo(img, s["away_logo"], W9 - 250, 1465, 190)
+    d = ImageDraw.Draw(img, "RGBA")
+    _thin(d, (W9 // 2, 1450), s.get("time", ""), 110, CREAM, wght=500)
+    _thin(d, (W9 // 2, 1540), s.get("venue", "").upper(), 26, GOLD, wght=600)
+    if s.get("cta"):
+        t = T.U(s["cta"]); f = T.anton(54); tw = d.textlength(t, font=f) + 120
+        d.rounded_rectangle([W9 / 2 - tw / 2, 1632, W9 / 2 + tw / 2, 1732], 50, fill=T.CORAL)
+        d.text((W9 / 2, 1682), t, font=f, fill=(255, 255, 255), anchor="mm")
+    img = finish(badge(img, y=110), vig=160, grain=12)
+    return img
+
+
 _old_render = render
 
 
 def render(s, out, find_photo, used):
     lay = s.get("layout", "baslik_arka")
+    if lay == "mac_poster":
+        ph = find_photo(s.get("photo_keywords"), used) if s.get("photo_keywords") else None
+        if ph: used.add(ph)
+        mac_poster(s, out, ph).save(out, quality=95, subsampling=0)
+        return out
     if lay == "tribun":
         ph = find_photo(s.get("photo_keywords"), used) if s.get("photo_keywords") else None
         if ph: used.add(ph)

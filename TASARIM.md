@@ -22,3 +22,9 @@ Yeni yerlesimler (premium):
 | dev_baslik | ekran boyu dev serif baslik + tam boy oyuncu (tam boy kesim sec) | photo_keywords, title (<=11 harf), name |
 | portre_halka | lacivert atmosfer, iki satir baslik, vurgu halkasi | photo_keywords, title ["Satir1","satir2."], accent |
 | tribun | oyuncusuz taraftar/tribun/stadyum haberi; foto varsa o, yoksa bg_prompt (kalabalik serbest) | photo_keywords veya bg_prompt, kicker, title ("15 yıl."), name, colors [[r,g,b],[r,g,b]], bg_x/bg_y (kadraj 0-1), bg_zoom |
+| mac_poster | dikey (1080x1920) mac gunu hikaye afisi; post'a "story_native": true ekle. Dev rakam + iki arma + saat + CTA; oyuncu kesimi varsa rakamin icine yerlesir (B/R tarzi) | big, big_sub, top, home_logo, away_logo, time, venue, colors, cta, photo_keywords (ops.) |
+
+## Kullanici karari (2026-12-04): taraftar odakli gonderiler
+Taraftar/tribun/deplasman/stadyum odakli gonderilerde futbolcu fotografi ISTENMEZ; stadyum veya tribun fotografi yeter.
+foto_istek ile futbolcu yerine "<takim> taraftari / tribun" fotografi iste, "tribun" yerlesimini kullan
+(foto yoksa bg_prompt ile tribun zemini; takim renkleri "colors" ile).
