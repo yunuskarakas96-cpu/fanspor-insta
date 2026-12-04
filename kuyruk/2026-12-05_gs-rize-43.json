@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-05_gs-rize-43",
+ "type": "image",
+ "publish_at": "2026-12-05 01:15",
+ "slides": [
+  {
+   "template": "cutout",
+   "layout": "dev_baslik",
+   "photo_keywords": ["yilmaz"],
+   "title": "43.",
+   "name": "Barış Alper'den 2 gol · GS 3-2 Rize",
+   "fallback": {
+    "template": "cutout",
+    "layout": "tribun",
+    "bg_prompt": "empty football stadium at night, red and yellow floodlight haze, dramatic wide angle, wet pitch reflections",
+    "colors": [[170, 20, 35], [255, 196, 40]],
+    "kicker": "Galatasaray 3-2 Rizespor",
+    "title": "43.",
+    "name": "maçtır evinde yenilmiyor"
+   }
+  }
+ ],
+ "caption": "Seri 43 oldu: Galatasaray, Rizespor'u 3-2 geçti 🔥\n\nBarış Alper Yılmaz ilk yarıda 2 gol attı, Deniz Gül 65'te farkı korudu. Rize iki kez yaklaştı ama yetmedi.\n\nBu seriyi kim bozar? 👇",
+ "hashtags": ["#galatasaray", "#rizespor", "#BarışAlperYılmaz", "#GSvRİZE", "#süperlig", "#futbol"]
+}
