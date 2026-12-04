@@ -110,15 +110,17 @@ def find_photo(keywords, used):
     return best
 
 
-def ai_background(prompt, raw=False, model=None):
+def ai_background(prompt, raw=False, model=None, crowd=False):
     """Telifsiz atmosfer görseli üretir. Sıra: fal.ai (FAL_KEY) -> Cloudflare (ücretsiz) -> Pollinations (ücretsiz)."""
     if not prompt:
         return None
     os.makedirs(CACHE, exist_ok=True)
-    out = os.path.join(CACHE, hashlib.md5((prompt + str(raw) + str(model)).encode()).hexdigest()[:12] + ".jpg")
+    out = os.path.join(CACHE, hashlib.md5((prompt + str(raw) + str(model) + ("crowd" if crowd else "")).encode()).hexdigest()[:12] + ".jpg")
     if os.path.exists(out):
         return out
-    if raw:  # prompt'a ek renk/stil katma; sadece guvenlik ekleri
+    if crowd:  # tribun/taraftar sahnesi: kalabalik serbest, taninabilir yuz/logo/yazi yok
+        full = prompt + ", no text, no readable writing, no logos, no club crests, no recognizable faces"
+    elif raw:  # prompt'a ek renk/stil katma; sadece guvenlik ekleri
         full = prompt + ", no text, no logos, no people, no faces"
     else:
         full = (prompt + ", cinematic sports photography, dramatic lighting, red and orange tones, "

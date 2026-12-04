@@ -14,6 +14,9 @@ POSTS = [
  {"template": "cutout", "layout": "portre_halka", "photo_keywords": ["vedatmuriqi", "coskulu"], "title": ["Vedat Muriqi", "hâlâ gol atıyor."],
   "bg_prompt": "deep navy blue stadium atmosphere with golden yellow light bokeh, floodlights, cinematic, dark, photorealistic"},
 ]
+import json, shutil
+if os.path.exists("fal_test_posts.json"):  # ozel onizleme: verilen slaytlari uret (zemin de kaydedilir)
+    POSTS = json.load(open("fal_test_posts.json", encoding="utf-8"))
 os.makedirs("test_ciktilar", exist_ok=True)
 for i, p in enumerate(POSTS, 1):
     if MODEL:
@@ -21,3 +24,5 @@ for i, p in enumerate(POSTS, 1):
     out = f"test_ciktilar/fal_test_{i}.jpg"
     pro.render(p, out, set())
     print("hazir:", out)
+for f in os.listdir(pro.CACHE) if os.path.isdir(pro.CACHE) else []:
+    shutil.copy(os.path.join(pro.CACHE, f), os.path.join("test_ciktilar", "zemin_" + f))

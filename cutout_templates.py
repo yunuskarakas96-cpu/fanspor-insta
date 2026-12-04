@@ -218,11 +218,41 @@ def portre_halka(s, ph, out):
     return finish(badge(img), grain=12)
 
 
+def tribun(s, out):
+    """Fotografsiz tribun/taraftar karti: yapay zeka stadyum zemini (bg_prompt, kalabalik serbest), iki renk vurgu,
+    dev serif baslik. Alanlar: bg_prompt, title ("15 yıl."), name (alt satir), kicker (ust kucuk satir),
+    colors [[r,g,b],[r,g,b]] (birinci: zemin tonu, ikinci: vurgu)."""
+    import pro
+    c1, c2 = (tuple(x) for x in s.get("colors", [(120, 22, 48), (110, 185, 235)]))
+    p = pro.ai_background(s["bg_prompt"], raw=True, model=s.get("bg_model"), crowd=True)
+    img = grade(cover(Image.open(p).convert("RGB"), W, H, cy=0.4), bright=0.82, contrast=1.06)
+    img = vfade(img, 0, 260, INK, 0.55, 0.0)
+    img = vfade(img, 640, 1350, tuple(int(v * 0.35) for v in c1), 0.0, 0.96)
+    d = ImageDraw.Draw(img, "RGBA")
+    t = s.get("title", "")
+    size = 300 if len(t) <= 7 else 230
+    while d.textlength(t, font=serif(size, 500)) > W - 120 and size > 100:
+        size -= 6
+    if s.get("kicker"):
+        _thin(d, (W // 2, 790), s["kicker"].upper(), 34, c2, wght=600)
+    m = text_mask((W, H), (W // 2, 950), t, serif(size, 500), "mm")
+    img = paint(img, m, CREAM, 0.98)
+    d = ImageDraw.Draw(img, "RGBA")
+    d.rectangle([W // 2 - 90, 1172, W // 2 - 2, 1178], fill=c1 + (255,))
+    d.rectangle([W // 2 + 2, 1172, W // 2 + 90, 1178], fill=c2 + (255,))
+    if s.get("name"):
+        d.text((W // 2, 1248), s["name"], font=serif(54, 500, True), fill=CREAM, anchor="mm")
+    return finish(badge(img), grain=12)
+
+
 _old_render = render
 
 
 def render(s, out, find_photo, used):
     lay = s.get("layout", "baslik_arka")
+    if lay == "tribun":
+        tribun(s, out).save(out, quality=95, subsampling=0)
+        return out
     if lay in ("skor_dikey", "dev_baslik", "portre_halka"):
         if lay == "skor_dikey":
             pa, pb = find_photo(s.get("photo_a"), used), find_photo(s.get("photo_b"), used)

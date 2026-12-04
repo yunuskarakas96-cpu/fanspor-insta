@@ -16,8 +16,6 @@
     "template": "matchday",
     "home": "Galatasaray",
     "away": "Çaykur Rizespor",
-    "home_logo": "-",
-    "away_logo": "-",
     "home_colors": [
      "#AA141E",
      "#FABE14"
