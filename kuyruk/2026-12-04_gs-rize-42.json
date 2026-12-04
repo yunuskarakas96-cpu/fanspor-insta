@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-04_gs-rize-42",
+ "type": "story",
+ "publish_at": "2026-12-04 19:30",
+ "story_text": "Seri 43 olur mu?",
+ "slides": [
+  {
+   "template": "cutout",
+   "layout": "dev_baslik",
+   "photo_keywords": [
+    "yilmaz-odakli"
+   ],
+   "title": "42",
+   "name": "Evinde 42 maçtır yenilmiyor",
+   "fallback": {
+    "template": "matchday",
+    "home": "Galatasaray",
+    "away": "Çaykur Rizespor",
+    "home_logo": "-",
+    "away_logo": "-",
+    "home_colors": [
+     "#AA141E",
+     "#FABE14"
+    ],
+    "away_colors": [
+     "#0A5C36",
+     "#1E4FA0"
+    ],
+    "home_abbr": "GS",
+    "away_abbr": "RİZE",
+    "when": "Bu akşam 20:00 · RAMS Park",
+    "sub": "Evinde 42 maçtır yenilmiyor",
+    "source": "Süper Lig 14. hafta",
+    "ghost": "42"
+   }
+  }
+ ],
+ "caption": "Galatasaray - Rizespor bu akşam 20:00'de. Ev sahibi 42 maçtır evinde yenilmiyor. Seri sürer mi? 👇",
+ "hashtags": [
+  "#galatasaray",
+  "#rizespor",
+  "#GSvRİZE",
+  "#süperlig"
+ ]
+}
