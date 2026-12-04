@@ -17,8 +17,29 @@
    "home_logo": "galatasaray",
    "away_logo": "caykur-rizespor",
    "score": "3-2",
-   "scorers": "Barış Alper 10', 27' (P) · Deniz Gül 65'",
-   "bg_prompt": "empty football stadium at night, deep red floodlight haze, dramatic wide angle, wet pitch reflections, cinematic, photorealistic"
+   "bg_prompt": "empty football stadium at night, deep red floodlight haze, dramatic wide angle, wet pitch reflections, cinematic, photorealistic",
+   "goals": {
+    "home": [
+     [
+      "Barış Alper",
+      "10', 27' (P)"
+     ],
+     [
+      "Deniz Gül",
+      "65'"
+     ]
+    ],
+    "away": [
+     [
+      "Emrecan Bulut",
+      "63'"
+     ],
+     [
+      "Borrelli",
+      "74'"
+     ]
+    ]
+   }
   }
  ],
  "caption": "Seri 43 oldu 🔥\n\nBarış Alper iki attı, Rize sonuna kadar zorladı.\n\nBu seriyi kim bozar? 👇",

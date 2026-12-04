@@ -299,6 +299,16 @@ def mac_poster(s, out, ph=None):
     return img
 
 
+def _inter(size, wght=600):
+    f = ImageFont.truetype(os.path.join(ROOT, "fonts", "Inter.ttf"), size)
+    try:
+        f.set_variation_by_axes([14, wght])
+    except Exception:
+        try: f.set_variation_by_axes([wght])
+        except Exception: pass
+    return f
+
+
 def mac_sonu(s, out, ph=None):
     """Mac sonu posteri (4:5): dev kalin baslik (Anton) oyuncunun ARKASINDA, altta logolu skor bandi ve goller.
     Alanlar: big ["SERİ", "43"], label ("MAÇ SONU · SÜPER LİG"), home_logo, away_logo, score ("3-2"),
@@ -334,20 +344,40 @@ def mac_sonu(s, out, ph=None):
         cc = cut(ph)
         cc = fit(cc, height=940) if cc.width / cc.height < 0.8 else fit(cc, width=820)
         img = place(img, cc, W // 2, bottom=1150, rim=acc, rim_k=0.22)
-    img = vfade(img, 960, 1170, INK, 0.0, 0.97)
+    img = vfade(img, 940, 1110, INK, 0.0, 1.0)
     d = ImageDraw.Draw(img, "RGBA")
     if s.get("label"):
         lab = " ".join(T.U(s["label"]))
         d.text((60, 82), lab, font=T.body(24, 800), fill=acc, anchor="lm")
-    sc = str(s.get("score", "")).replace("-", "–")
-    fsc = T.anton(132)
-    d.text((W // 2, 1208), sc, font=fsc, fill=(255, 255, 255), anchor="mm")
-    sw = d.textlength(sc, font=fsc)
-    if s.get("home_logo"): img = logo(img, s["home_logo"], int(W // 2 - sw / 2 - 110), 1208, 120)
-    if s.get("away_logo"): img = logo(img, s["away_logo"], int(W // 2 + sw / 2 + 110), 1208, 120)
+    # --- skor bandi: ortada skor, iki yanda arma, altta iki sutun golcu ---
+    cx, ys = W // 2, 1168
+    d.line([(60, 1100), (W - 60, 1100)], fill=(255, 255, 255, 40), width=1)
+    sc = str(s.get("score", "")).replace("–", "-").split("-")
+    fsc = T.F("Oswald.ttf", 118, 700)
+    if len(sc) == 2:
+        d.text((cx - 48, ys), sc[0].strip(), font=fsc, fill=(255, 255, 255), anchor="rm")
+        d.text((cx + 48, ys), sc[1].strip(), font=fsc, fill=(255, 255, 255), anchor="lm")
+        d.rectangle([cx - 13, ys - 3, cx + 13, ys + 3], fill=(255, 255, 255, 200))
+    if s.get("home_logo"): img = logo(img, s["home_logo"], cx - 260, ys, 112)
+    if s.get("away_logo"): img = logo(img, s["away_logo"], cx + 260, ys, 112)
     d = ImageDraw.Draw(img, "RGBA")
-    if s.get("scorers"):
-        d.text((W // 2, 1300), s["scorers"], font=T.body(26, 600), fill=(200, 200, 208), anchor="mm")
+    goals = s.get("goals")
+    if goals:
+        fn, fm = _inter(26, 600), _inter(26, 800)
+        d.line([(cx, 1238), (cx, 1318)], fill=(255, 255, 255, 50), width=1)
+        for side, x, anc in (("home", cx - 34, "r"), ("away", cx + 34, "l")):
+            rows = goals.get(side, [])
+            mw = max([d.textlength(m, font=fm) for _, m in rows] or [0])
+            for i, (name, mins) in enumerate(rows):
+                yy = 1256 + i * 40
+                if anc == "r":  # dakika sutunu ortaya yakin, isimler ayni hizada biter
+                    d.text((x, yy), mins, font=fm, fill=acc, anchor="rm")
+                    d.text((x - mw - 18, yy), name, font=fn, fill=(235, 235, 240), anchor="rm")
+                else:
+                    d.text((x, yy), mins, font=fm, fill=acc, anchor="lm")
+                    d.text((x + mw + 18, yy), name, font=fn, fill=(235, 235, 240), anchor="lm")
+    elif s.get("scorers"):
+        d.text((cx, 1290), s["scorers"], font=_inter(26, 600), fill=(200, 200, 208), anchor="mm")
     return finish(badge(img), vig=150, grain=11)
 
 
