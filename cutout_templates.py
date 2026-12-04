@@ -299,11 +299,68 @@ def mac_poster(s, out, ph=None):
     return img
 
 
+def mac_sonu(s, out, ph=None):
+    """Mac sonu posteri (4:5): dev kalin baslik (Anton) oyuncunun ARKASINDA, altta logolu skor bandi ve goller.
+    Alanlar: big ["SERİ", "43"], label ("MAÇ SONU · SÜPER LİG"), home_logo, away_logo, score ("3-2"),
+    scorers ("Barış Alper 10' 27' (P) · Deniz Gül 65'"), accent [r,g,b], tint [r,g,b], photo_keywords (ops.), bg_prompt (ops.)."""
+    acc = tuple(s.get("accent", (255, 196, 40)))
+    tint = tuple(s.get("tint", (150, 14, 28)))
+    if ph:
+        img = photo_bg(ph, blur=28, gray=0.35, bright=0.32, contrast=1.15, tint=tint, tint_k=0.22)
+    else:
+        img = _ai_bg(s, 0.5) or T.vgrad((W, H), (18, 6, 8), INK)
+        img = grade(img, tint=tint, tint_k=0.18)
+    img = T.glow(img, (W // 2, 560), 560, tint, 0.55)
+    img = vfade(img, 0, 220, INK, 0.5, 0.0)
+    d = ImageDraw.Draw(img, "RGBA")
+    big = s.get("big", ["", ""])
+    if ph:  # oyuncu varken tek satir: okunur kalsin, bas yaziya hafifce binsin
+        big = [" ".join(big)]
+    # 1. satir: genis, tam genislik; 2. satir: dev
+    y = 150
+    for i, line in enumerate(big):
+        t = T.U(line)
+        size = 600
+        while d.textlength(t, font=T.anton(size)) > W - 90 and size > 60:
+            size -= 8
+        size = min(size, 230 if i == 0 and len(big) > 1 else (380 if ph else 760))
+        f = T.anton(size)
+        bb = d.textbbox((W // 2, y), t, font=f, anchor="mt")
+        m = text_mask((W, H), (W // 2, y - (bb[1] - y)), t, f, "mt")
+        img = paint(img, m, CREAM if i == 0 else acc, 0.97)
+        d = ImageDraw.Draw(img, "RGBA")
+        y += (bb[3] - bb[1]) + 26
+    if ph:
+        cc = cut(ph)
+        cc = fit(cc, height=940) if cc.width / cc.height < 0.8 else fit(cc, width=820)
+        img = place(img, cc, W // 2, bottom=1150, rim=acc, rim_k=0.22)
+    img = vfade(img, 960, 1170, INK, 0.0, 0.97)
+    d = ImageDraw.Draw(img, "RGBA")
+    if s.get("label"):
+        lab = " ".join(T.U(s["label"]))
+        d.text((60, 82), lab, font=T.body(24, 800), fill=acc, anchor="lm")
+    sc = str(s.get("score", "")).replace("-", "–")
+    fsc = T.anton(132)
+    d.text((W // 2, 1208), sc, font=fsc, fill=(255, 255, 255), anchor="mm")
+    sw = d.textlength(sc, font=fsc)
+    if s.get("home_logo"): img = logo(img, s["home_logo"], int(W // 2 - sw / 2 - 110), 1208, 120)
+    if s.get("away_logo"): img = logo(img, s["away_logo"], int(W // 2 + sw / 2 + 110), 1208, 120)
+    d = ImageDraw.Draw(img, "RGBA")
+    if s.get("scorers"):
+        d.text((W // 2, 1300), s["scorers"], font=T.body(26, 600), fill=(200, 200, 208), anchor="mm")
+    return finish(badge(img), vig=150, grain=11)
+
+
 _old_render = render
 
 
 def render(s, out, find_photo, used):
     lay = s.get("layout", "baslik_arka")
+    if lay == "mac_sonu":
+        ph = find_photo(s.get("photo_keywords"), used) if s.get("photo_keywords") else None
+        if ph: used.add(ph)
+        mac_sonu(s, out, ph).save(out, quality=95, subsampling=0)
+        return out
     if lay == "mac_poster":
         ph = find_photo(s.get("photo_keywords"), used) if s.get("photo_keywords") else None
         if ph: used.add(ph)

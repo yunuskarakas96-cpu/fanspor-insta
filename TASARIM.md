@@ -28,3 +28,10 @@ Yeni yerlesimler (premium):
 Taraftar/tribun/deplasman/stadyum odakli gonderilerde futbolcu fotografi ISTENMEZ; stadyum veya tribun fotografi yeter.
 foto_istek ile futbolcu yerine "<takim> taraftari / tribun" fotografi iste, "tribun" yerlesimini kullan
 (foto yoksa bg_prompt ile tribun zemini; takim renkleri "colors" ile).
+| mac_sonu | MAC SONU posteri (B/R tarzi): dev kalin Anton baslik oyuncunun arkasinda, altta logolu skor bandi + goller. Foto yoksa ayni sablon tipografik calisir (bg_prompt ile zemin) | big ["SERİ","43"], label, home_logo, away_logo, score, scorers, accent, tint, photo_keywords |
+
+## Kullanici karari (2026-12-05): kalite cizgisi
+- Kullanici ince serif/zarif (Playfair) tasarimlari ve duz yazili kartlari begenmiyor. Hedef: profesyonel spor sayfasi
+  (B/R Football, 433) seviyesi: tek guclu odak, dev KALIN baslik (Anton), gercek oyuncu kesimi, logolu skor bandi, cok az yazi.
+- Mac sonu icin once "mac_sonu" yerlesimini kullan.
+- Aciklamalar samimi ve KISA: 1 vurucu satir + en fazla 1 kisa satir + soru. Bulten dili yok.
