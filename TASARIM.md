@@ -21,3 +21,4 @@ Yeni yerlesimler (premium):
 | skor_dikey | mac sonu skor karti: solda ince serif dikey skor, sagda iki oyuncu | photo_a, photo_b, home_logo, away_logo, score, label, title |
 | dev_baslik | ekran boyu dev serif baslik + tam boy oyuncu (tam boy kesim sec) | photo_keywords, title (<=11 harf), name |
 | portre_halka | lacivert atmosfer, iki satir baslik, vurgu halkasi | photo_keywords, title ["Satir1","satir2."], accent |
+| tribun | oyuncusuz taraftar/tribun/stadyum haberi; foto varsa o, yoksa bg_prompt (kalabalik serbest) | photo_keywords veya bg_prompt, kicker, title ("15 yıl."), name, colors [[r,g,b],[r,g,b]], bg_x/bg_y (kadraj 0-1), bg_zoom |

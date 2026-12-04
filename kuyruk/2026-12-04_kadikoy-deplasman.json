@@ -6,7 +6,6 @@
   {
    "template": "cutout",
    "layout": "tribun",
-   "bg_prompt": "wide shot of a packed football stadium away stand at night, thousands of fans waving claret red and sky blue scarves and flags, claret and light blue flare smoke drifting over the stand, bright floodlights, photographed from the pitch, crowd seen from a distance, cinematic, photorealistic, dark moody atmosphere",
    "colors": [
     [
      128,
@@ -21,7 +20,14 @@
    ],
    "kicker": "Fenerbahçe - Trabzonspor · 13 Aralık",
    "title": "15 yıl.",
-   "name": "Kadıköy'de deplasman tribünü açılıyor"
+   "name": "Kadıköy'de deplasman tribünü açılıyor",
+   "photo_keywords": [
+    "trabzonspor",
+    "taraftar",
+    "tribun"
+   ],
+   "bg_x": 0.2,
+   "bg_y": 0.3
   }
  ],
  "caption": "Kadıköy'de 15 yıl sonra deplasman tribünü açılıyor 🏟️\n\nFenerbahçe - Trabzonspor maçında (13 Aralık) iki takımın taraftarı da deplasman tribününde olabilecek. Karar, iki kulübün karşılıklı talebiyle alındı.\n\nBu karar tribünlere ne getirir? 👇",
