@@ -269,10 +269,15 @@ def mac_poster(s, out, ph=None):
     img = vfade(img, 1250, 1920, INK, 0.0, 0.9)
     img = vfade(img, 260, 0, INK, 0.0, 0.6)
     d = ImageDraw.Draw(img, "RGBA")
-    _thin(d, (W9 // 2, 250), " ".join(s.get("top", "").upper()), 30, GOLD, wght=600)
+    bold = bool(s.get("bold"))  # kullanici karari 2026-12-05: kalin Anton tercih ediliyor
+    if bold:
+        d.text((W9 // 2, 215), T.U(s.get("top", "")), font=T.anton(40), fill=GOLD, anchor="mm")
+    else:
+        _thin(d, (W9 // 2, 250), " ".join(s.get("top", "").upper()), 30, GOLD, wght=600)
     big = s.get("big", "")
     size = 820 if len(big) <= 2 else 520
-    m = text_mask((W9, H9), (W9 // 2, 650), big, serif(size, 500), "mm")
+    bigfont = T.anton(int(size * 0.95)) if bold else serif(size, 500)
+    m = text_mask((W9, H9), (W9 // 2, 650), big, bigfont, "mm")
     if ph:
         img = paint(img, m, CREAM, 0.95)
         cc = cut(ph)
@@ -284,13 +289,20 @@ def mac_poster(s, out, ph=None):
         img = paint(img, m, CREAM, 0.97)
     d = ImageDraw.Draw(img, "RGBA")
     if s.get("big_sub"):
-        d.text((W9 // 2, 1240), s["big_sub"], font=serif(66, 500, True), fill=CREAM, anchor="mm")
+        if bold:
+            d.text((W9 // 2, 1235), T.U(s["big_sub"]), font=T.anton(78), fill=CREAM, anchor="mm")
+        else:
+            d.text((W9 // 2, 1240), s["big_sub"], font=serif(66, 500, True), fill=CREAM, anchor="mm")
     d.line([(W9 // 2 - 70, 1315), (W9 // 2 + 70, 1315)], fill=GOLD + (200,), width=2)
     if s.get("home_logo"): img = logo(img, s["home_logo"], 250, 1465, 190)
     if s.get("away_logo"): img = logo(img, s["away_logo"], W9 - 250, 1465, 190)
     d = ImageDraw.Draw(img, "RGBA")
-    _thin(d, (W9 // 2, 1450), s.get("time", ""), 110, CREAM, wght=500)
-    _thin(d, (W9 // 2, 1540), s.get("venue", "").upper(), 26, GOLD, wght=600)
+    if bold:
+        d.text((W9 // 2, 1450), s.get("time", ""), font=T.anton(120), fill=CREAM, anchor="mm")
+        d.text((W9 // 2, 1548), T.U(s.get("venue", "")), font=T.anton(30), fill=GOLD, anchor="mm")
+    else:
+        _thin(d, (W9 // 2, 1450), s.get("time", ""), 110, CREAM, wght=500)
+        _thin(d, (W9 // 2, 1540), s.get("venue", "").upper(), 26, GOLD, wght=600)
     if s.get("cta"):
         t = T.U(s["cta"]); f = T.anton(54); tw = d.textlength(t, font=f) + 120
         d.rounded_rectangle([W9 / 2 - tw / 2, 1632, W9 / 2 + tw / 2, 1732], 50, fill=T.CORAL)

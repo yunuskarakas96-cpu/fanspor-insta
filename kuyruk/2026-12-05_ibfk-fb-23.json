@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-05_ibfk-fb-23",
+ "type": "story",
+ "publish_at": "2026-12-05 17:45",
+ "story_native": true,
+ "story_text": "Kim öne geçer?",
+ "slides": [
+  {
+   "template": "cutout",
+   "layout": "mac_poster",
+   "top": "Süper Lig · 14. hafta",
+   "big": "23",
+   "big_sub": "puan. İkisinde de.",
+   "home_logo": "basaksehir",
+   "away_logo": "fenerbahce",
+   "time": "19:00",
+   "venue": "Fatih Terim · bu akşam",
+   "colors": [
+    [
+     235,
+     95,
+     20
+    ],
+    [
+     20,
+     50,
+     140
+    ]
+   ],
+   "cta": "Kim öne geçer?",
+   "fallback": {
+    "template": "breaking",
+    "kicker": "Maç günü",
+    "headline": [
+     "23 = 23",
+     "Kim öne geçer?"
+    ],
+    "body": "Başakşehir - Fenerbahçe · 19:00"
+   },
+   "bold": true
+  }
+ ],
+ "caption": "Başakşehir - Fenerbahçe bu akşam 19:00'da. İki takım da 23 puanda, kazanan öne geçiyor. Skor tahminin? 👇",
+ "hashtags": [
+  "#başakşehir",
+  "#fenerbahçe",
+  "#İBFKvFB",
+  "#süperlig"
+ ]
+}

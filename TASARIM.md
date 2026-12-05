@@ -35,3 +35,4 @@ foto_istek ile futbolcu yerine "<takim> taraftari / tribun" fotografi iste, "tri
   (B/R Football, 433) seviyesi: tek guclu odak, dev KALIN baslik (Anton), gercek oyuncu kesimi, logolu skor bandi, cok az yazi.
 - Mac sonu icin once "mac_sonu" yerlesimini kullan.
 - Aciklamalar samimi ve KISA: 1 vurucu satir + en fazla 1 kisa satir + soru. Bulten dili yok.
+- mac_poster icin "bold": true kullan (dev rakam, saat, ust/alt yazilar Anton). Ince serif varsayilan eski gorunumdur.
