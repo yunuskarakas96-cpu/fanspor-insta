@@ -1,8 +1,23 @@
 {
- "alinma": "2026-12-04 19:31",
- "gonderi_sayisi": 18,
+ "alinma": "2026-12-05 17:46",
+ "gonderi_sayisi": 19,
  "eksik": [],
  "gonderiler": [
+  {
+   "id": "18172676086475852",
+   "media_type": "IMAGE",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-04T22:15:21+0000",
+   "permalink": "https://www.instagram.com/p/DgiwRBUmlk1/",
+   "like_count": 0,
+   "comments_count": 0,
+   "ilk_satir": "Seri 43 oldu 🔥",
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
   {
    "id": "18376620379240759",
    "media_type": "IMAGE",
@@ -12,8 +27,8 @@
    "like_count": 0,
    "comments_count": 0,
    "ilk_satir": "Kadıköy'de 15 yıl sonra deplasman tribünü açılıyor 🏟️",
-   "reach": 0,
-   "views": 0,
+   "reach": 1,
+   "views": 1,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -27,8 +42,8 @@
    "like_count": 0,
    "comments_count": 0,
    "ilk_satir": "Alma ronaldonun âhını, çıkar aheste aheste ⭐️",
-   "reach": 0,
-   "views": 0,
+   "reach": 1,
+   "views": 1,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
