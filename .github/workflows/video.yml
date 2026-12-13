@@ -1,0 +1,55 @@
+name: Fan Spor video
+on:
+  workflow_dispatch:
+    inputs:
+      proje:
+        description: "video/projeler altındaki proje adı (boş: videosu olmayan hepsi)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths: ["video/projeler/**/senaryo.json"]
+permissions:
+  contents: write
+concurrency:
+  group: video
+  cancel-in-progress: false
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q pillow requests numpy opencv-python-headless
+      - name: Uret
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          PROJE: ${{ github.event.inputs.proje }}
+        run: |
+          set -e
+          if [ -n "$PROJE" ]; then LISTE="video/projeler/$PROJE"; else LISTE=$(ls -d video/projeler/*/); fi
+          for p in $LISTE; do
+            p=${p%/}
+            [ -f "$p/senaryo.json" ] || continue
+            if [ -z "$PROJE" ] && [ -f "$p/video.mp4" ]; then continue; fi
+            echo "=== $p ==="
+            python video/gorsel.py "$p"
+            [ -f "$p/ses.mp3" ] || python video/tts.py "$p"
+            python video/render.py "$p"
+          done
+      - name: Kaydet
+        if: always()
+        run: |
+          git config user.name "fanspor-bot"
+          git config user.email "fanspor-bot@users.noreply.github.com"
+          git add video/projeler || true
+          git diff --cached --quiet || (git commit -m "video uretildi" && git pull --rebase -q && git push -q)
