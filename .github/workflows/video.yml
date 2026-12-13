@@ -43,6 +43,12 @@ jobs:
             if [ -z "$PROJE" ] && [ -f "$p/video.mp4" ]; then continue; fi
             echo "=== $p ==="
             TARZ=$(python -c "import json,sys;print(json.load(open(sys.argv[1]+'/senaryo.json')).get('tarz',''))" "$p")
+            if [ "$TARZ" = "klip" ]; then
+              python video/klip.py "$p"
+              python video/muzik.py "$p"
+              python video/klip_kurgu.py "$p"
+              continue
+            fi
             [ -f "$p/ses.mp3" ] || python video/tts.py "$p"
             if [ "$TARZ" = "foto" ]; then
               python video/muzik.py "$p"

@@ -47,7 +47,11 @@ def muzik(proje):
     yol = os.path.join(proje, "muzik.mp3")
     if not m or os.path.exists(yol):
         return
-    ms = int((sure(os.path.join(proje, "ses.mp3")) + 3) * 1000)
+    ses = os.path.join(proje, "ses.mp3")
+    if os.path.exists(ses):
+        ms = int((sure(ses) + 3) * 1000)
+    else:  # sesiz klip videosu: kliplerin toplam süresi
+        ms = int((sum(k.get("sure", 5) for k in sen.get("klipler", [])) + sen.get("son_sure", 0) + 2) * 1000)
     ms = max(10000, min(ms, 300000))
     for url, body in ((f"{API}/music", {"prompt": m["prompt"], "music_length_ms": ms}),
                       (f"{API}/music/compose", {"prompt": m["prompt"], "music_length_ms": ms})):

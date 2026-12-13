@@ -1,0 +1,91 @@
+{
+  "tarz": "klip",
+  "baslik": "Kadıköy'den 3 puan + 1 kasa hamsi 🐟 | Fenerbahçe 3-1 Trabzonspor",
+  "aciklama": "Trabzonspor 9 maçlık seriyle geldi, 1-0 öne geçti... 7 dakikada 3 gol. Fenerbahçe 3-1 Trabzonspor.\n\nBu video yapay zekâ ile üretilmiştir; gerçek kişileri göstermez.\n\n#fenerbahçe #trabzonspor #süperlig",
+  "etiketler": [
+    "fenerbahçe",
+    "trabzonspor",
+    "3-1",
+    "derbi",
+    "hamsi",
+    "süper lig"
+  ],
+  "muzik": {
+    "prompt": "playful mocking trap beat with turkish black sea kemenche melody, bouncy, comedic, energetic, no vocals",
+    "ses": 0.8
+  },
+  "klipler": [
+    {
+      "prompt": "Vertical handheld phone video inside a rainy Black Sea fish market in Turkey in winter, stalls overflowing with fresh silver anchovies on crushed ice, handwritten price tags, wet pavement, overcast daylight, realistic, documentary style, no faces in focus",
+      "sure": 4.0,
+      "bas": 0.4,
+      "yazilar": [
+        {
+          "t": 0,
+          "ust": "TRABZONSPOR KADIKÖY'E GELDİ",
+          "alt": "9 MAÇLIK SERİYLE",
+          "vurus": true
+        }
+      ]
+    },
+    {
+      "prompt": "Vertical close-up handheld video of a fishmonger's hands in rubber gloves scooping fresh anchovies onto an old metal scale at a Turkish fish stall, ice, rain dripping from the awning, realistic, only hands visible",
+      "sure": 4.0,
+      "bas": 0.4,
+      "yazilar": [
+        {
+          "t": 0,
+          "ust": "10. DAKİKA",
+          "alt": "1-0 ÖNDELER",
+          "vurus": true
+        },
+        {
+          "t": 2.0,
+          "ust": "FENER PENALTI BİLE KAÇIRDI",
+          "alt": "BU İŞ BİTTİ"
+        }
+      ]
+    },
+    {
+      "prompt": "Vertical handheld video following a man wearing a vertical yellow and navy blue striped football shirt, seen strictly from behind, his face is never visible, walking confidently into a busy rainy fish market, stalls of anchovies on both sides, realistic, cinematic, camera behind him",
+      "sure": 4.5,
+      "bas": 0.3,
+      "yazilar": [
+        {
+          "t": 0,
+          "ust": "44' · 46' · 51'",
+          "alt": "3 GOL",
+          "vurus": true
+        },
+        {
+          "t": 2.2,
+          "ust": "SADECE",
+          "alt": "7 DAKİKADA",
+          "vurus": true
+        }
+      ]
+    },
+    {
+      "prompt": "Vertical handheld video of a man wearing a vertical yellow and navy blue striped football shirt, seen strictly from behind, his face is never visible, walking away down a rainy street holding a plastic bag full of fresh anchovies, swinging the bag happily, realistic, cinematic, camera behind him",
+      "sure": 4.5,
+      "bas": 0.3,
+      "yazilar": [
+        {
+          "t": 0,
+          "ust": "KADIKÖY'DEN 3 PUAN",
+          "alt": "+ 1 KASA HAMSİ",
+          "vurus": true
+        }
+      ]
+    }
+  ],
+  "son": {
+    "sure": 2.8,
+    "ust": "FENERBAHÇE - TRABZONSPOR",
+    "alt": "3-1",
+    "alt2": "SON 6 LİG MAÇI: 6 GALİBİYET"
+  },
+  "yayin": {
+    "youtube": "2026-12-13 21:45"
+  }
+}
