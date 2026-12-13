@@ -29,3 +29,4 @@ Traceback (most recent call last):
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v21.0/17875879263695493
 
+2026-12-13 18:47:44 | YAYINLANDI 2026-12-13_istanbul_2005.json -> 18065406797547120
