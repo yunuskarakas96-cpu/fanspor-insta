@@ -139,7 +139,30 @@ def arka_yazi(im, k, u):
             yazi(dr, (W / 2, 1010), k["ilerleme_alt"], font(ANTON, 96), TURUNCU + (int(255 * ease_out((u - 0.4) / 0.4)),))
 
 
+_LOGO = None
+
+
+def logo():
+    """Marka logosu: sol alt köşe, küçük (video/marka/logo.png)."""
+    global _LOGO
+    if _LOGO is None:
+        yol = os.path.join(KOK, "video", "marka", "logo.png")
+        if os.path.exists(yol):
+            lg = Image.open(yol).convert("RGBA")
+            h = 120
+            lg = lg.resize((int(lg.width * h / lg.height), h), Image.LANCZOS)
+            a = lg.getchannel("A").point(lambda v: int(v * 0.9))
+            lg.putalpha(a)
+            _LOGO = lg
+        else:
+            _LOGO = False
+    return _LOGO
+
+
 def on_yazi(im, k, u, plan, t):
+    lg = logo()
+    if lg:
+        im.alpha_composite(lg, (40, H - lg.height - 40))
     dr = ImageDraw.Draw(im, "RGBA")
     dr.ellipse((60, 92, 84, 116), fill=TURUNCU)
     yazi(dr, (98, 86), "FAN SPOR", font(ANTON, 40), BEYAZ, merkez=False)
@@ -212,7 +235,7 @@ def kare(t, plan, hazir, gren):
     f = np.asarray(im).copy()
     if kh["kes"] is not None:
         kesim_bas(f, kh, u, L)
-    im = Image.fromarray(f)
+    im = Image.fromarray(f).convert("RGBA")
     on_yazi(im, k, u, plan, t)
     f = np.asarray(im.convert("RGB")).copy()
     if i > 0 and u < 0.14:  # flaş geçiş
