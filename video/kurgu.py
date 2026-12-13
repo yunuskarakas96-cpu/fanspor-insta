@@ -241,7 +241,7 @@ def miks(proje, plan, cikti):
     n = int((sure + 1) * SR)
     eq = ("highpass=f=90,equalizer=f=300:t=q:w=1.2:g=-5,equalizer=f=150:t=q:w=1:g=-1.5,"
           "equalizer=f=3500:t=q:w=1.0:g=5,treble=g=4:f=8000,acompressor=threshold=-18dB:ratio=3:attack=10:release=120,"
-          "loudnorm=I=-16:TP=-2")
+          "dynaudnorm=f=100:g=5:p=0.9:m=8,loudnorm=I=-16:TP=-2")  # dynaudnorm: cümle sonunda kısılan kelimeleri yükseltir
     vtmp = os.path.join(proje, "_v.wav")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(proje, "ses.mp3"), "-af", eq, "-ar", str(SR),
                     "-ac", "1", vtmp], check=True)
@@ -317,7 +317,8 @@ def miks(proje, plan, cikti):
             i, j = int(w["s"] * SR), int(w["e"] * SR)
             if j - i < win:
                 continue
-            akt = rms[i:j] > 0.01  # kelimenin gerçekten konuşulan kısmı (sondaki sessizlik değil)
+            # kelimenin gerçekten konuşulan kısmı: sondaki sönümleme/nefes değil, kelimenin kendi tepesine yakın bölüm
+            akt = rms[i:j] > max(0.01, 0.3 * rms[i:j].max())
             if akt.sum() < win:
                 continue
             vr = np.sqrt(np.mean(v[i:j][akt] ** 2)) + 1e-9
