@@ -42,14 +42,20 @@ jobs:
             [ -f "$p/senaryo.json" ] || continue
             if [ -z "$PROJE" ] && [ -f "$p/video.mp4" ]; then continue; fi
             echo "=== $p ==="
-            python video/gorsel.py "$p"
+            TARZ=$(python -c "import json,sys;print(json.load(open(sys.argv[1]+'/senaryo.json')).get('tarz',''))" "$p")
             [ -f "$p/ses.mp3" ] || python video/tts.py "$p"
-            python video/render.py "$p"
+            if [ "$TARZ" = "foto" ]; then
+              python video/muzik.py "$p"
+              python video/kurgu.py "$p"
+            else
+              python video/gorsel.py "$p"
+              python video/render.py "$p"
+            fi
           done
       - name: Kaydet
         if: always()
         run: |
           git config user.name "fanspor-bot"
           git config user.email "fanspor-bot@users.noreply.github.com"
-          git add video/projeler || true
+          git add video/projeler video/sfx || true
           git diff --cached --quiet || (git commit -m "video uretildi" && git pull --rebase -q && git push -q)
