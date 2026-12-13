@@ -1,0 +1,33 @@
+name: Fan Spor YouTube
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+jobs:
+  yukle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Yukle
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python video/youtube.py
+      - name: Kaydet
+        if: always()
+        run: |
+          git config user.name "fanspor-bot"
+          git config user.email "fanspor-bot@users.noreply.github.com"
+          git add video/projeler/*/youtube.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "youtube yuklendi" && git pull --rebase -q && git push -q)

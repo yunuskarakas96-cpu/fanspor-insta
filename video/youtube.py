@@ -1,0 +1,71 @@
+"""Zamanı gelen videoları YouTube'a (Shorts) yükler.
+
+Senaryoda: "yayin": {"youtube": "2026-12-14 19:00"}  (Türkiye saati)
+Yüklenince projeye youtube.json yazılır (video kimliği), tekrar yüklenmez.
+Gerekli ortam değişkenleri: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+"""
+import glob, json, os, sys
+from datetime import datetime, timedelta, timezone
+import requests
+
+TR = timezone(timedelta(hours=3))
+
+
+def erisim_anahtari():
+    r = requests.post("https://oauth2.googleapis.com/token", data={
+        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+        "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=60)
+    r.raise_for_status()
+    return r.json()["access_token"]
+
+
+def yukle(proje, tok):
+    sen = json.load(open(os.path.join(proje, "senaryo.json"), encoding="utf-8"))
+    video = os.path.join(proje, "video.mp4")
+    baslik = sen.get("baslik", "")[:95]
+    if "#shorts" not in baslik.lower():
+        baslik = (baslik[:86] + " #shorts").strip()
+    meta = {
+        "snippet": {"title": baslik, "description": sen.get("aciklama", ""),
+                    "tags": sen.get("etiketler", []), "categoryId": "17", "defaultLanguage": "tr",
+                    "defaultAudioLanguage": "tr"},
+        "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
+                   "containsSyntheticMedia": True},
+    }
+    boy = os.path.getsize(video)
+    r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+                      headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
+                               "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(boy)},
+                      data=json.dumps(meta), timeout=60)
+    r.raise_for_status()
+    r2 = requests.put(r.headers["Location"], headers={"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"},
+                      data=open(video, "rb"), timeout=1800)
+    r2.raise_for_status()
+    d = r2.json()
+    json.dump({"id": d["id"], "durum": d.get("status", {}), "zaman": datetime.now(TR).strftime("%Y-%m-%d %H:%M")},
+              open(os.path.join(proje, "youtube.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("YouTube'a yüklendi:", proje, "->", d["id"], d.get("status", {}).get("privacyStatus"))
+
+
+def main():
+    if not all(os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")):
+        print("YouTube anahtarları tanımlı değil, atlanıyor.")
+        return
+    simdi = datetime.now(TR).replace(tzinfo=None)
+    tok = None
+    for sf in sorted(glob.glob("video/projeler/*/senaryo.json")):
+        proje = os.path.dirname(sf)
+        sen = json.load(open(sf, encoding="utf-8"))
+        zaman = (sen.get("yayin") or {}).get("youtube")
+        if not zaman or os.path.exists(os.path.join(proje, "youtube.json")):
+            continue
+        if not os.path.exists(os.path.join(proje, "video.mp4")):
+            continue
+        if datetime.strptime(zaman, "%Y-%m-%d %H:%M") > simdi:
+            continue
+        tok = tok or erisim_anahtari()
+        yukle(proje, tok)
+
+
+if __name__ == "__main__":
+    main()
