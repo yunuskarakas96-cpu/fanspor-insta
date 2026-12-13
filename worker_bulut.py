@@ -101,6 +101,9 @@ def siradaki():
 def dongu(sure_dk=335):
     """GitHub zamanlayıcısı saatlerce gecikebiliyor. Bu yüzden kuyrukta yakın zamanlı gönderi varsa
     iş akışı kapanmaz: saati gelene kadar bekler, dakikasında yayınlar. Gönderi kalmayınca çıkar."""
+    if not os.environ.get("FANSPOR_IG_TOKEN"):
+        print("FANSPOR_IG_TOKEN yok: @fanspor.tr bağlanana kadar paylaşım bekletiliyor (kuyruk korunuyor).")
+        return
     bitis = time.time() + sure_dk * 60
     while time.time() < bitis:
         senkron()
