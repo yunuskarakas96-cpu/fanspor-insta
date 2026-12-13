@@ -10,7 +10,7 @@
     {"kelime": "2005", "prompt": "aerial view of a huge modern football stadium at night on the edge of a city, all floodlights on, deep blue dusk sky, long exposure"},
     {"kelime": "Elli", "prompt": "football player seen from behind jumping to head the ball in front of goal, red kit, floodlights, motion blur, crowd bokeh"},
     {"kelime": "Uzatmalarda", "prompt": "goalkeeper silhouette diving full stretch to save a shot, night match, floodlights, mist, dramatic backlight"},
-    {"kelime": "Penaltılardan", "prompt": "football resting on the penalty spot, goal net blurred in background, night stadium, low angle, shallow depth of field"},
+    {"kelime": "Penaltılardan", "prompt": "plain white football with simple black panels resting on the penalty spot, goal net blurred in background, night stadium, low angle, shallow depth of field"},
     {"kelime": "gece,", "prompt": "red fireworks and confetti over a football stadium at night, celebration, smoke, wide shot"}
   ],
   "hook": {"bitis": "kaldırdı.", "satirlar": ["3-0 GERİDEN", "KUPAYA"]},

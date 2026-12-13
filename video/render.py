@@ -77,7 +77,7 @@ def arka_plan_hazirla(filigran):
     hz = cv2.GaussianBlur(hz, (0, 0), 18)
     hz = cv2.resize(hz, (W, H))
     rng = np.random.default_rng(1)
-    gren = [cv2.resize(rng.integers(0, 18, (H // 3, W // 3), dtype=np.uint8), (W, H)) for _ in range(6)]
+    gren = [cv2.resize(rng.integers(0, 10, (H // 3, W // 3), dtype=np.uint8), (W, H)) for _ in range(6)]
     return bg, hz, gren
 
 
@@ -431,7 +431,7 @@ def main(proje, onizleme=None):
     cikti = os.path.join(proje, "video.mp4")
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                           "-r", str(FPS), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "veryfast",
-                          "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
+                          "-crf", "22", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
                           "-movflags", "+faststart", cikti], stdin=subprocess.PIPE)
     n = int(plan["sure"] * FPS)
     for i in range(n):
