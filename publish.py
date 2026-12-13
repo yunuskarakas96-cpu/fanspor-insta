@@ -109,15 +109,26 @@ def publish_carousel(m):
 
 
 def publish_reel(m):
-    # Reels dosyası doğrudan yüklenir (herkese açık URL gerekmez)
-    cid = api("POST", f"{IG}/media", media_type="REELS", upload_type="resumable",
-              caption=m["caption"], share_to_feed="true")["id"]
+    # 1. yol: dosyayı doğrudan yükle (herkese açık URL gerekmez)
     video = m["video"]
-    size = os.path.getsize(video)
-    r = requests.post(f"https://rupload.facebook.com/ig-api-upload/{P['graph_api_version']}/{cid}",
-                      headers={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(size)},
-                      data=open(video, "rb"), timeout=600)
-    r.raise_for_status()
+    try:
+        cid = api("POST", f"{IG}/media", media_type="REELS", upload_type="resumable",
+                  caption=m["caption"], share_to_feed="true")["id"]
+        size = os.path.getsize(video)
+        r = requests.post(f"https://rupload.facebook.com/ig-api-upload/{P['graph_api_version']}/{cid}",
+                          headers={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(size)},
+                          data=open(video, "rb"), timeout=600)
+        if not r.ok:
+            raise RuntimeError(f"Doğrudan yükleme olmadı: {r.status_code} {r.text[:500]}")
+        return publish_container(cid)
+    except Exception as e:
+        print("Reels doğrudan yükleme başarısız, herkese açık URL ile deneniyor:", e)
+    # 2. yol: depodaki dosyanın herkese açık adresi (depo herkese açık)
+    repo = os.environ.get("GITHUB_REPOSITORY") or P["github_repo"]
+    rel = os.path.relpath(video, ROOT).replace(os.sep, "/")
+    url = f"https://raw.githubusercontent.com/{repo}/{P.get('github_branch', 'main')}/{rel}"
+    cid = api("POST", f"{IG}/media", media_type="REELS", video_url=url,
+              caption=m["caption"], share_to_feed="true")["id"]
     return publish_container(cid)
 
 
