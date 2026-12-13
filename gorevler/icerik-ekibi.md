@@ -14,7 +14,7 @@ Her çalışmanın başında depodaki `ogrenimler.md` ve `istatistik/` klasörü
 
 ## Değişmez kurallar (her rol için)
 - Türk takımlarına karşı tamamen tarafsız: övme ("lider" gibi şişirme yok), eleştirme, küçümseme yok. Tartışmalı hakem kararında hüküm verme, takipçiye sor.
-- Rakip hesapların (YouTube @glarain, @zpor @spor @skysports @433 @fabriziorom @brfootball @espnfc @sporx @mackolik) gündemi sadece konu sinyalidir; görsel ya da metin ASLA kopyalanmaz.
+- Rakip hesapların (@zpor @spor @skysports @433 @fabriziorom @brfootball @espnfc @sporx @mackolik) gündemi sadece konu sinyalidir; görsel ya da metin ASLA kopyalanmaz.
 - İnternetten oyuncu/maç fotoğrafı indirilmez; yalnızca depodaki fotograflar/ kullanılır. Gerçek oyuncu yüzü yapay zekâyla üretilmez. Kulüp logosu çizilmez; sadece logolar/ klasöründeki dosyalar kullanılır.
 - Ton: kurumsal değil, samimi taraftar dili. Kısa, esprili, vurucu.
 
@@ -44,14 +44,11 @@ Toplam puanı 20 ve üzeri olan her konu bir gönderi adayıdır. 14 altı konuy
 
 - Çıktı: seçilen konular, her biri için neden şimdi, format, saat ve puan tablosu; ayrıca "bugün X gönderi çünkü …" gerekçesi (raporda tek satır).
 
-### Ana video formatı: Oyuncu hikâyesi (glr futbol tarzı)
-YouTube Shorts, Reels ve TikTok'ta aynı video. Videoların çoğu bu formatta olur. Örnek kanal: youtube.com/@glarain (son Short'ları ortalama ~245 bin izlenme). Bu kanalın sadece formatı örnek alınır; başlık ve metin kopyalanmaz. O oyuncuyu kendisi yeni işlediyse farklı bir açıdan anlatılır.
-- Konu: tek oyuncu, tek hikâye. En iyi giden temalar düşüş, kriz, "olacaktı ama…", ters köşe transfer ve ego. Türk bağlantısı olan hikâyeler öncelikli (Arda Güler, Kenan Yıldız, Süper Lig kulüpleri, Türk takımına gol atan oyuncu). Örnekte en çok izlenen video "Arda Yüzünden Madrid'den Gitti Nico Paz" (1,5 milyon).
-- Başlık kalıbı: 2-4 kelimelik sert yargı + oyuncu adı + #futbol #football #shorts. Örnek kalıplar: "Egosu Sonu Oldu X", "Kimsenin İstemediği Adam X", "Her Gittiği Takımı Yaktı X", "Yeni Y Olacaktı Ama X".
-- Süre 45-60 sn. İlk cümle doğrudan çatışmayı verir; selamlama yok. Sonra kronolojik anlatım gelir: somut tarih, bonservis ve maç sayısı gibi rakamlarla, her biri doğrulanmış olarak. Yorum çekmek için sona tartışmalı ama yanlış olmayan bir yargı cümlesi konur.
-- Görüntü: kullanıcının gönderdiği oyuncu ve maç fotoğrafları, yavaş yakınlaşma ve kaymayla. Konu seçilince fotoğraflar foto_istek ile kullanıcıdan istenir. İnternetten maç görüntüsü ya da fotoğraf indirilmez.
-- Ekran: cümle cümle altyazı akar; beyaz, kalın, siyah konturlu, ortanın biraz altında. Sol üstte Fan Spor logosu, sağ üstte oyuncunun kulüp logosu durur (sadece logolar/ klasöründen).
-- Ses: seslendirme her zaman net ve önde. Müzik ya da atmosfer sesi çok düşük kalır.
+### Görüntü karışımı (her video)
+Videolar sadece fotoğraftan oluşmaz. Fotoğraflar ve kısa video klipleri (2-4 sn) karışık kullanılır. Gol, hareket ve tribün anları klip olarak, durağan anlar fotoğraf olarak verilir. Klipler, fotoğraflar gibi kullanıcıdan istenir (foto_istek); internetten indirilmez. Klip gelmezse video yalnızca fotoğraflarla yapılır.
+
+### Ek format: Oyuncu hikâyesi (ara sıra)
+Fan Spor'un kendi konsepti ana içerik olmaya devam eder. Bu format ona ek olarak ara sıra yapılır. Tek oyuncunun hikâyesi anlatılır (düşüş, "olacaktı ama…", ters köşe transfer gibi). Türk bağlantısı olanlar önceliklidir. Başlıkta 2-4 kelimelik yargı ve oyuncu adı yer alır, süre 45-60 sn'dir. Fikir YouTube @glarain'deki türden içeriklerden alındı, ama o kanal örnek alınmaz ve kopyalanmaz.
 
 ## 2. Fact Checker (doğrulama)
 Amaç: Yanlış tek bir bilgi bile yayına çıkmasın.
