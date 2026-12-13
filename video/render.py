@@ -378,7 +378,7 @@ def sfx_uret(plan, sr=44100):
             nz = rng.standard_normal(L).astype(np.float32)
             env = np.sin(np.linspace(0, math.pi, L)) ** 2
             k = np.linspace(0.02, 0.25, L)  # basit süpürme: hareketli ortalama
-            sig = np.convolve(nz, np.ones(9) / 9, "same") * env * 0.10
+            sig = np.convolve(np.convolve(nz, np.ones(60) / 60, "same"), np.ones(30) / 30, "same") * env * 0.25
             ekle(sig * (0.5 + k), t - 0.25)
         elif tur in ("gol", "vurus"):
             L = int(0.9 * sr)
@@ -386,15 +386,6 @@ def sfx_uret(plan, sr=44100):
             boom = np.sin(2 * math.pi * 52 * tt) * np.exp(-tt * 5) * 0.35
             klik = rng.standard_normal(L).astype(np.float32) * np.exp(-tt * 60) * 0.12
             ekle((boom + klik).astype(np.float32), t)
-    # tribün ambiyansı
-    nz = rng.standard_normal(n).astype(np.float32)
-    b = np.convolve(nz, np.ones(30) / 30, "same") - np.convolve(nz, np.ones(300) / 300, "same")
-    tt = np.arange(n) / sr
-    env = 0.025 + 0.008 * np.sin(tt * 0.5)
-    for tur, t in plan["sfx"]:
-        if tur == "gol":
-            env = env + 0.07 * np.exp(-np.clip(tt - t, 0, None) * 0.9) * (tt >= t)
-    out += b * env * 3
     return out, sr
 
 
