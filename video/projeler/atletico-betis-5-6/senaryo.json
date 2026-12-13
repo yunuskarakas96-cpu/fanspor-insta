@@ -1,0 +1,126 @@
+{
+  "tarz": "foto",
+  "baslik": "Simeone 15 yılda ilk kez 6 gol yedi | Atletico 5-6 Betis",
+  "aciklama": "Atletico Madrid 5-6 Real Betis. 11 gol, 10 farklı golcü ve 99. dakikada gelen galibiyet golü. La Liga tarihinin en çılgın maçlarından biri.\n\nSence sezonun maçı mı? Yorumlara yaz.\n\n#laliga #atleticomadrid #betis",
+  "etiketler": [
+    "atletico madrid",
+    "betis",
+    "la liga",
+    "simeone",
+    "5-6",
+    "futbol"
+  ],
+  "metin": "Simeone on beş yılda hiç altı gol yememişti. Bu geceye kadar. {Atletiko|Atletico} Madrid beş, Betis altı. Evet, bu gerçek bir lig maçı. {Atletiko|Atletico} otuz birinci dakikada iki sıfır öndeydi. İkinci yarının ilk on dakikasında Betis üç gol attı. İki dört. {Atletiko|Atletico} pes etmedi. On dört dakikada üç gol. Beş dört. Hem de tekrarlanan bir penaltıyla. Bitti sanıyorlardı. Seksen altıncı dakika: beş beş. Ve doksan dokuzuncu dakika. Abde. Beş altı. On bir gol, on farklı golcü. İspanya liginde bir ilk. Sence bu sezonun maçı mı? Yorumlara yaz.",
+  "muzik": {
+    "prompt": "tense cinematic hybrid trap, rising suspense, heavy drums, stadium energy, no vocals",
+    "ses": 0.22
+  },
+  "kareler": [
+    {
+      "kelime": "Simeone",
+      "foto": "simeone.jpg",
+      "kesim": true,
+      "hook": [
+        "15 YILDA İLK",
+        "6 GOL"
+      ]
+    },
+    {
+      "kelime": "Bu",
+      "foto": "betis_grup.jpg",
+      "skor": [
+        5,
+        6
+      ],
+      "etiket": "LA LIGA · 6 ARALIK 2026"
+    },
+    {
+      "kelime": "Evet,",
+      "foto": "stadyum.jpg",
+      "odak_x": 0.5,
+      "etiket": "METROPOLITANO"
+    },
+    {
+      "kelime": "Atletico",
+      "foto": "stadyum.jpg",
+      "sadece_zemin": true,
+      "skor": [
+        2,
+        0
+      ],
+      "dakika": "31'"
+    },
+    {
+      "kelime": "İkinci",
+      "foto": "betis_grup.jpg",
+      "sadece_zemin": true,
+      "skor": [
+        2,
+        4
+      ],
+      "dakika": "46' - 55'",
+      "etiket": "BETIS 9 DAKİKADA 3 GOL"
+    },
+    {
+      "kelime": "Atletico",
+      "foto": "simeone.jpg",
+      "kesim": true,
+      "skor": [
+        5,
+        4
+      ],
+      "dakika": "64' - 78'"
+    },
+    {
+      "kelime": "Hem",
+      "foto": "stadyum.jpg",
+      "etiket": "PENALTI TEKRARLANDI"
+    },
+    {
+      "kelime": "Seksen",
+      "foto": "stadyum.jpg",
+      "sadece_zemin": true,
+      "skor": [
+        5,
+        5
+      ],
+      "dakika": "86'"
+    },
+    {
+      "kelime": "Ve",
+      "foto": "abde.jpg",
+      "etiket": "90+9'"
+    },
+    {
+      "kelime": "Abde.",
+      "foto": "abde.jpg",
+      "kesim": true,
+      "skor": [
+        5,
+        6
+      ],
+      "dakika": "90+9'"
+    },
+    {
+      "kelime": "On",
+      "foto": "stadyum.jpg",
+      "sadece_zemin": true,
+      "sayac": 11,
+      "sayac_alt": "GOL · 10 FARKLI GOLCÜ"
+    },
+    {
+      "kelime": "İspanya",
+      "foto": "betis_grup.jpg",
+      "etiket": "LA LIGA TARİHİNDE İLK"
+    },
+    {
+      "kelime": "Sence",
+      "foto": "betis_grup.jpg",
+      "sadece_zemin": true,
+      "son": [
+        "5-6",
+        "SEZONUN MAÇI MI?"
+      ]
+    }
+  ]
+}

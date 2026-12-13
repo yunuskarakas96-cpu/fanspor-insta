@@ -115,6 +115,17 @@ def arka_yazi(im, k, u):
         boy = 380 if hedef < 1000 else 360
         a = min(1.0, u / 0.15)
         yazi(dr, (W / 2, 470), str(deger), font(ANTON, boy), TURUNCU + (int(250 * a),))
+    if k.get("skor"):
+        a_, b_ = k["skor"]
+        g = ease_back(u / 0.35)
+        al = int(255 * min(1.0, u / 0.15))
+        f = font(ANTON, 330 * (0.75 + 0.25 * min(g, 1.15)))
+        yazi(dr, (W / 2 - 230, 470), str(a_), f, (BEYAZ if a_ < b_ else TURUNCU) + (al,))
+        yazi(dr, (W / 2, 470), "-", f, (255, 255, 255, int(al * 0.6)))
+        yazi(dr, (W / 2 + 230, 470), str(b_), f, (TURUNCU if b_ > a_ else BEYAZ) + (al,))
+        fk = font(OSWALD, 52)
+        yazi(dr, (W / 2 - 230, 690), "ATLETICO", fk, (255, 255, 255, int(al * 0.85)))
+        yazi(dr, (W / 2 + 230, 690), "BETIS", fk, (255, 255, 255, int(al * 0.85)))
     if k.get("ilerleme"):
         n, top = k["ilerleme"]
         a = ease_out(u / 0.5)
@@ -150,6 +161,13 @@ def on_yazi(im, k, u, plan, t):
             w = yazi_genislik(dr, alt, f)
             dr.rounded_rectangle((W / 2 - w / 2 - 22, 668, W / 2 + w / 2 + 22, 742), 14, fill=(0, 0, 0, int(170 * a)))
             yazi(dr, (W / 2, 705), alt, f, BEYAZ + (int(255 * a),))
+    if k.get("dakika") and k.get("skor"):
+        a = ease_out(u / 0.25)
+        f = font(ANTON, 58)
+        w = yazi_genislik(dr, k["dakika"], f)
+        y = 300 if not k.get("etiket") else 800
+        dr.rounded_rectangle((W / 2 - w / 2 - 26, y - 40, W / 2 + w / 2 + 26, y + 40), 16, fill=TURUNCU + (int(235 * a),))
+        yazi(dr, (W / 2, y), k["dakika"], f, (0, 0, 0, int(255 * a)))
     if k.get("son"):
         a = ease_out(u / 0.5)
         yazi(dr, (W / 2, 330), k["son"][0], font(ANTON, 170), TURUNCU + (int(255 * a),), kontur=5,
@@ -247,6 +265,8 @@ def miks(proje, plan, cikti):
         if k.get("sayac") is not None and not k.get("sayac_sabit"):
             koy("tik", k["t"] + 0.05, 0.22)
             koy("vurus", k["t"] + 0.75, 0.50)
+        if k.get("skor"):
+            koy("vurus", k["t"] + 0.08, 0.5)
         if k.get("hook") or k.get("ilerleme"):
             koy("vurus", k["t"] + 0.1, 0.55)
         if k.get("sayac") == 989 or k.get("son"):
