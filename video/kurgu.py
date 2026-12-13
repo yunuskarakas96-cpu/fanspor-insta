@@ -143,7 +143,7 @@ _LOGO = None
 
 
 def logo():
-    """Marka logosu: sol alt köşe, küçük (video/marka/logo.png)."""
+    """Marka logosu: sol üst köşe, küçük (video/marka/logo.png)."""
     global _LOGO
     if _LOGO is None:
         yol = os.path.join(KOK, "video", "marka", "logo.png")
@@ -162,10 +162,8 @@ def logo():
 def on_yazi(im, k, u, plan, t):
     lg = logo()
     if lg:
-        im.alpha_composite(lg, (40, H - lg.height - 40))
+        im.alpha_composite(lg, (48, 56))
     dr = ImageDraw.Draw(im, "RGBA")
-    dr.ellipse((60, 92, 84, 116), fill=TURUNCU)
-    yazi(dr, (98, 86), "FAN SPOR", font(ANTON, 40), BEYAZ, merkez=False)
     if k.get("etiket"):
         a = ease_out(u / 0.3)
         f = font(ANTON, 60)
