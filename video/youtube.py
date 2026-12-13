@@ -51,6 +51,10 @@ def main():
     if not all(os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")):
         print("YouTube anahtarları tanımlı değil, atlanıyor.")
         return
+    if os.environ.get("YT_TEST") == "1":
+        erisim_anahtari()
+        print("YouTube bağlantısı ÇALIŞIYOR (erişim anahtarı alındı).")
+        return
     simdi = datetime.now(TR).replace(tzinfo=None)
     tok = None
     for sf in sorted(glob.glob("video/projeler/*/senaryo.json")):
