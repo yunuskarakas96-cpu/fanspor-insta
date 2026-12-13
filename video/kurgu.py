@@ -107,7 +107,11 @@ def arka_yazi(im, k, u):
     if k.get("hook"):
         a = ease_back(u / 0.35)
         s1, s2 = k["hook"]
-        yazi(dr, (W / 2, 250), s1, font(ANTON, 150 * (0.7 + 0.3 * min(a, 1.2))), BEYAZ + (int(235 * min(1, a)),))
+        b1 = 150 * (0.7 + 0.3 * min(a, 1.2))
+        gw = yazi_genislik(dr, s1, font(ANTON, 150))
+        if gw > W - 120:  # sığmayan kanca satırını küçült
+            b1 *= (W - 120) / gw
+        yazi(dr, (W / 2, 250), s1, font(ANTON, b1), BEYAZ + (int(235 * min(1, a)),))
         yazi(dr, (W / 2, 470), s2, font(ANTON, 300 * (0.7 + 0.3 * min(a, 1.2))), TURUNCU + (int(255 * min(1, a)),))
     if k.get("sayac") is not None:
         hedef = k["sayac"]
@@ -124,8 +128,9 @@ def arka_yazi(im, k, u):
         yazi(dr, (W / 2, 470), "-", f, (255, 255, 255, int(al * 0.6)))
         yazi(dr, (W / 2 + 230, 470), str(b_), f, (TURUNCU if b_ > a_ else BEYAZ) + (al,))
         fk = font(OSWALD, 52)
-        yazi(dr, (W / 2 - 230, 690), "ATLETICO", fk, (255, 255, 255, int(al * 0.85)))
-        yazi(dr, (W / 2 + 230, 690), "BETIS", fk, (255, 255, 255, int(al * 0.85)))
+        ta, tb = k.get("takimlar") or ["ATLETICO", "BETIS"]
+        yazi(dr, (W / 2 - 230, 690), ta, fk, (255, 255, 255, int(al * 0.85)))
+        yazi(dr, (W / 2 + 230, 690), tb, fk, (255, 255, 255, int(al * 0.85)))
     if k.get("ilerleme"):
         n, top = k["ilerleme"]
         a = ease_out(u / 0.5)

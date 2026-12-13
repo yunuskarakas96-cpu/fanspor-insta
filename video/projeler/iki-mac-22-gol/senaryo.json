@@ -1,0 +1,172 @@
+{
+  "tarz": "foto",
+  "baslik": "Bir hafta, iki maç, 22 gol | Atletico 5-6 Betis & Groningen 6-5 Feyenoord",
+  "aciklama": "Bir haftada iki maç, ikisi de 6-5 bitti: Atletico Madrid 5-6 Betis ve Groningen 6-5 Feyenoord. Toplam 22 gol.\n\nSence hangisi daha çılgındı? Yorumlara yaz.\n\n#laliga #eredivisie #feyenoord",
+  "etiketler": [
+    "atletico madrid",
+    "betis",
+    "groningen",
+    "feyenoord",
+    "6-5",
+    "22 gol",
+    "futbol"
+  ],
+  "metin": "Bir hafta. İki maç. Yirmi iki gol. Önce Madrid. {Atletiko|Atletico} iki sıfır öndeydi. Betis altı gol attı ve maçı doksan artı dokuzuncu dakikada altı beş kazandı. Simeone on beş yılda ilk kez altı gol yedi. Bir hafta sonra Hollanda. Groningen, otuz bir dakikada {Feyenord'a|Feyenoord'a} üç sıfır öndeydi. {Feyenord|Feyenoord} devreye üç iki girdi, kırk yedinci dakikada üç üç yaptı. Sonra Groningen üç gol daha attı. Altı üç. {Feyenord|Feyenoord} son dakikalarda iki gol buldu ama yetmedi. Altı beş. Bu yenilgiyle {Feyenord'un|Feyenoord'un} galibiyetsiz serisi on bir maça çıktı. Kulüp rekoru. Kaptan Valente oyundan alınırken hocasının elini sıkmadı. İki maç, aynı skor, yirmi iki gol. Sence hangisi daha çılgındı? Yorumlara yaz.",
+  "muzik": {
+    "prompt": "tense cinematic hybrid trap, rising suspense, heavy drums, stadium energy, no vocals",
+    "ses": 0.22
+  },
+  "kareler": [
+    {
+      "kelime": "Bir",
+      "foto": "ondrejka.jpg",
+      "kesim": true,
+      "hook": [
+        "BİR HAFTA · İKİ MAÇ",
+        "22 GOL"
+      ]
+    },
+    {
+      "kelime": "Önce",
+      "foto": "stadyum.jpg",
+      "etiket": "6 ARALIK · MADRİD"
+    },
+    {
+      "kelime": "Atletico",
+      "foto": "simeone.jpg",
+      "kesim": true,
+      "skor": [
+        2,
+        0
+      ],
+      "dakika": "31'"
+    },
+    {
+      "kelime": "Betis",
+      "foto": "betis_grup.jpg",
+      "skor": [
+        5,
+        6
+      ],
+      "dakika": "90+9'"
+    },
+    {
+      "kelime": "Simeone",
+      "foto": "simeone.jpg",
+      "sadece_zemin": true,
+      "sayac": 6,
+      "sayac_alt": "GOL · 15 YILDA İLK"
+    },
+    {
+      "kelime": "Bir",
+      "foto": "gro_ikili.jpg",
+      "etiket": "13 ARALIK · GRONINGEN"
+    },
+    {
+      "kelime": "Groningen,",
+      "foto": "ondrejka.jpg",
+      "kesim": true,
+      "skor": [
+        3,
+        0
+      ],
+      "dakika": "31'",
+      "takimlar": [
+        "GRONINGEN",
+        "FEYENOORD"
+      ]
+    },
+    {
+      "kelime": "Feyenoord",
+      "foto": "mucadele.jpg",
+      "sadece_zemin": true,
+      "skor": [
+        3,
+        2
+      ],
+      "dakika": "45+2'",
+      "takimlar": [
+        "GRONINGEN",
+        "FEYENOORD"
+      ]
+    },
+    {
+      "kelime": "kırk",
+      "foto": "mucadele.jpg",
+      "skor": [
+        3,
+        3
+      ],
+      "dakika": "47'",
+      "takimlar": [
+        "GRONINGEN",
+        "FEYENOORD"
+      ]
+    },
+    {
+      "kelime": "Sonra",
+      "foto": "gro_ikili.jpg",
+      "sadece_zemin": true,
+      "skor": [
+        6,
+        3
+      ],
+      "dakika": "58' - 87'",
+      "takimlar": [
+        "GRONINGEN",
+        "FEYENOORD"
+      ]
+    },
+    {
+      "kelime": "Feyenoord",
+      "foto": "fey_uzgun.jpg",
+      "etiket": "90' · 90+4'"
+    },
+    {
+      "kelime": "Altı",
+      "foto": "fey_uzgun.jpg",
+      "sadece_zemin": true,
+      "skor": [
+        6,
+        5
+      ],
+      "dakika": "90+4'",
+      "takimlar": [
+        "GRONINGEN",
+        "FEYENOORD"
+      ]
+    },
+    {
+      "kelime": "Bu",
+      "foto": "fey_kaptan.jpg",
+      "kesim": true,
+      "sayac": 11,
+      "sayac_alt": "MAÇ GALİBİYETSİZ · KULÜP REKORU"
+    },
+    {
+      "kelime": "Kaptan",
+      "foto": "gvb2.jpg",
+      "odak_x": 0.25,
+      "etiket": "KAPTAN EL SIKMADI"
+    },
+    {
+      "kelime": "İki",
+      "foto": "stadyum.jpg",
+      "sadece_zemin": true,
+      "sayac": 22,
+      "sayac_alt": "GOL · 2 MAÇ · AYNI SKOR"
+    },
+    {
+      "kelime": "Sence",
+      "foto": "gro_ikili.jpg",
+      "sadece_zemin": true,
+      "son": [
+        "22 GOL",
+        "HANGİSİ DAHA ÇILGIN?"
+      ]
+    }
+  ],
+  "yayin": {
+    "youtube": "2026-12-13 21:00"
+  }
+}
