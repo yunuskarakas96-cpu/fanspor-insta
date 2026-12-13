@@ -8,6 +8,10 @@ on:
         description: "Sadece bağlantıyı test et (1)"
         required: false
         default: ""
+      sil:
+        description: "Silinecek YouTube video kimliği"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -29,6 +33,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_TEST: ${{ github.event.inputs.test }}
+          YT_SIL: ${{ github.event.inputs.sil }}
         run: python video/youtube.py
       - name: Kaydet
         if: always()

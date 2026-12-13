@@ -47,7 +47,17 @@ def yukle(proje, tok):
     print("YouTube'a yüklendi:", proje, "->", d["id"], d.get("status", {}).get("privacyStatus"))
 
 
+def sil(vid, tok):
+    r = requests.delete("https://www.googleapis.com/youtube/v3/videos", params={"id": vid},
+                        headers={"Authorization": f"Bearer {tok}"}, timeout=60)
+    print("silme", vid, r.status_code, r.text[:300])
+    r.raise_for_status()
+
+
 def main():
+    if os.environ.get("YT_SIL"):
+        sil(os.environ["YT_SIL"], erisim_anahtari())
+        return
     if not all(os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")):
         print("YouTube anahtarları tanımlı değil, atlanıyor.")
         return
