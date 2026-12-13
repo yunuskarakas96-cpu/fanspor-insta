@@ -214,49 +214,118 @@ def oku(yol):
 
 
 def miks(proje, plan, cikti):
-    n = int((plan["sure"] + 1) * SR)
-    buf = np.zeros(n, np.float32)
+    """Ses önceliği kalıcı kural: müzik + efektler (taraftar dahil) sesin ALTINDA kalır.
+    1) Yatak (müzik+efekt) 1-4 kHz bandında oyulur -> sesin anlaşılırlık bandı boş kalır.
+    2) Ses konuşurken yatak otomatik kısılır (ducking), konuşma bitince yavaşça geri gelir.
+    3) Kontrol: her kelimede ses, yataktan en az 14 dB yüksek olmalı; değilse yatak kısılıp tekrar denenir.
+    """
+    sure = plan["sure"]
+    n = int((sure + 1) * SR)
+    eq = ("highpass=f=90,equalizer=f=300:t=q:w=1.2:g=-5,equalizer=f=150:t=q:w=1:g=-1.5,"
+          "equalizer=f=3500:t=q:w=1.0:g=5,treble=g=4:f=8000,acompressor=threshold=-18dB:ratio=3:attack=10:release=120,"
+          "loudnorm=I=-16:TP=-2")
+    vtmp = os.path.join(proje, "_v.wav")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(proje, "ses.mp3"), "-af", eq, "-ar", str(SR),
+                    "-ac", "1", vtmp], check=True)
+    v = np.zeros(n, np.float32)
+    vv = oku(vtmp); v[:min(n, len(vv))] = vv[:n]
+    os.remove(vtmp)
+
+    bed = np.zeros(n, np.float32)  # önce efektler
     sfx = {a: oku(os.path.join(KOK, "video", "sfx", a + ".mp3")) for a in ("whoosh", "vurus", "tribun", "tik")}
 
     def koy(ad, t, kazanc):
-        s = sfx.get(ad)
-        if s is None:
+        x = sfx.get(ad)
+        if x is None:
             return
-        i = int(max(0, t) * SR)
-        j = min(n, i + len(s))
-        buf[i:j] += s[: j - i] * kazanc
+        i = int(max(0, t) * SR); j = min(n, i + len(x))
+        bed[i:j] += x[: j - i] * kazanc
 
     for i, k in enumerate(plan["kareler"]):
         if i > 0:
-            koy("whoosh", k["t"] - 0.18, 0.45)
+            koy("whoosh", k["t"] - 0.18, 0.40)
         if k.get("sayac") is not None and not k.get("sayac_sabit"):
-            koy("tik", k["t"] + 0.05, 0.25)
-            koy("vurus", k["t"] + 0.75, 0.55)
+            koy("tik", k["t"] + 0.05, 0.22)
+            koy("vurus", k["t"] + 0.75, 0.50)
         if k.get("hook") or k.get("ilerleme"):
-            koy("vurus", k["t"] + 0.1, 0.6)
+            koy("vurus", k["t"] + 0.1, 0.55)
         if k.get("sayac") == 989 or k.get("son"):
-            koy("tribun", k["t"], 0.35)
-    sfx_yol = os.path.join(proje, "_sfx.wav")
+            koy("tribun", k["t"], 0.30)
+    efekt = bed.copy()
+    bed = np.zeros(n, np.float32)
+    m = oku(os.path.join(proje, "muzik.mp3"))
+    if m is not None:
+        mses = plan["sen"].get("muzik", {}).get("ses", 0.22)
+        L = min(n, len(m))
+        f = np.ones(L, np.float32)
+        fl = int(1.5 * SR); e = min(L, int(sure * SR))
+        f[max(0, e - fl):e] = np.linspace(1, 0, e - max(0, e - fl)); f[e:] = 0
+        bed[:L] += m[:L] * mses * 1.6 * f
+    # 1) yatakta konuşma bandını oy
+    def oy(x):
+        btmp, btmp2 = os.path.join(proje, "_b.wav"), os.path.join(proje, "_b2.wav")
+        yaz_wav(btmp, x)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", btmp, "-af",
+                        "equalizer=f=2000:t=q:w=0.8:g=-7,equalizer=f=1000:t=q:w=1:g=-3", "-ar", str(SR), "-ac", "1",
+                        btmp2], check=True)
+        y = np.zeros(n, np.float32); bb = oku(btmp2); y[:min(n, len(bb))] = bb[:n]
+        os.remove(btmp); os.remove(btmp2)
+        return y
+    bed, efekt = oy(bed), oy(efekt)
+
+    # 2) ducking: konuşma zarfı (kelime zamanlarından + gerçek ses seviyesinden)
+    win = int(0.02 * SR)
+    rms = np.sqrt(np.convolve(v * v, np.ones(win) / win, "same"))
+    konus = (rms > 0.01).astype(np.float32)
+    for w in plan["kelime"]:
+        konus[max(0, int((w["s"] - 0.06) * SR)):int(w["e"] * SR)] = 1.0
+    konus = np.maximum(konus, np.concatenate([konus[int(0.06 * SR):], np.zeros(int(0.06 * SR), np.float32)]))
+    # atak 30 ms, bırakma 400 ms
+    zarf = np.zeros(n, np.float32); g = 0.0
+    ka, kr = 1 - math.exp(-1 / (0.03 * SR)), 1 - math.exp(-1 / (0.4 * SR))
+    adim = 64
+    for i in range(0, n, adim):
+        h = konus[i:i + adim].max()
+        g += (h - g) * (1 - (1 - (ka if h > g else kr)) ** adim)
+        zarf[i:i + adim] = g
+
+    def olc(kis_db):
+        kis, kis_e = 10 ** (kis_db / 20), 10 ** ((kis_db - 12) / 20)  # efektler konuşmada müzikten 12 dB daha fazla kısılır
+        bed_d = bed * (1 - zarf * (1 - kis)) + efekt * (1 - zarf * (1 - kis_e))
+        en_kotu = 99.0
+        for w in plan["kelime"]:
+            i, j = int(w["s"] * SR), int(w["e"] * SR)
+            if j - i < win:
+                continue
+            akt = rms[i:j] > 0.01  # kelimenin gerçekten konuşulan kısmı (sondaki sessizlik değil)
+            if akt.sum() < win:
+                continue
+            vr = np.sqrt(np.mean(v[i:j][akt] ** 2)) + 1e-9
+            br = np.sqrt(np.mean(bed_d[i:j][akt] ** 2)) + 1e-9
+            en_kotu = min(en_kotu, 20 * math.log10(vr / br))
+        return bed_d, en_kotu
+
+    kis_db = -12.0
+    bed_d, fark = olc(kis_db)
+    while fark < 14 and kis_db > -24:
+        kis_db -= 3
+        bed_d, fark = olc(kis_db)
+    print(f"ses kontrol: yatak konuşmada {kis_db:.0f} dB kısıldı, en kötü kelimede ses yataktan {fark:.1f} dB yüksek")
+    if fark < 14:
+        raise SystemExit("SES KONTROLÜ GEÇMEDİ: arka plan sesi bastırıyor")
+    mix = v + bed_d
+    mtmp = os.path.join(proje, "_m.wav")
+    yaz_wav(mtmp, mix[:int(sure * SR)])
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mtmp, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+                    "-ar", str(SR), "-ac", "2", cikti], check=True)
+    os.remove(mtmp)
+
+
+def yaz_wav(yol, x):
     import wave
-    with wave.open(sfx_yol, "wb") as w:
+    with wave.open(yol, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
-        w.writeframes((np.clip(buf, -1, 1) * 32767).astype(np.int16).tobytes())
-    eq = ("highpass=f=90,equalizer=f=300:t=q:w=1.2:g=-5,equalizer=f=150:t=q:w=1:g=-1.5,"
-          "equalizer=f=3500:t=q:w=1.0:g=5,treble=g=4:f=8000,acompressor=threshold=-18dB:ratio=3:attack=10:release=120")
-    muz = os.path.join(proje, "muzik.mp3")
-    mses = plan["sen"].get("muzik", {}).get("ses", 0.22)
-    girdi = ["-i", os.path.join(proje, "ses.mp3"), "-i", sfx_yol]
-    if os.path.exists(muz):
-        girdi += ["-i", muz]
-        fc = (f"[0:a]{eq},asplit=2[v][vk];[2:a]volume={mses},afade=t=out:st={plan['sure'] - 1.5:.2f}:d=1.5[m];"
-              f"[m][vk]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=300[md];"
-              f"[v][1:a][md]amix=inputs=3:duration=longest:normalize=0,")
-    else:
-        fc = f"[0:a]{eq}[v];[v][1:a]amix=inputs=2:duration=longest:normalize=0,"
-    fc += f"atrim=0:{plan['sure']:.2f},loudnorm=I=-14:TP=-1.5:LRA=9"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", *girdi, "-filter_complex", fc, "-ar", str(SR), "-ac", "2", cikti],
-                   check=True)
-    os.remove(sfx_yol)
+        w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
 
 
 # ---------------- ana ----------------
@@ -269,7 +338,7 @@ def kur(proje):
         t = 0.0 if i == 0 else Z.bul(k["kelime"], sonra=son) - 0.08
         son = t + 0.1
         ks.append(dict(k, t=max(0.0, t)))
-    return {"sen": sen, "kareler": ks, "parca": altyazi_parcalari(kel), "sure": kel[-1]["e"] + 1.6}
+    return {"sen": sen, "kelime": kel, "kareler": ks, "parca": altyazi_parcalari(kel), "sure": kel[-1]["e"] + 1.6}
 
 
 def main(proje, onizleme=None):
