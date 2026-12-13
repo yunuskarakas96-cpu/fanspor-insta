@@ -1,34 +1,100 @@
 {
-  "baslik": "Devre arasında 3-0 geriden kupaya: İstanbul 2005",
-  "aciklama": "2005 Şampiyonlar Ligi finali. Milan devre arasında 3-0 öndeydi. Liverpool 6 dakikada 3 gol attı, Dudek penaltılarda Şevçenko'yu durdurdu. Futbol tarihinin en büyük geri dönüşlerinden biri İstanbul'da yazıldı.",
-  "etiketler": ["futbol", "şampiyonlarligi", "liverpool", "milan", "istanbul2005"],
+  "baslik": "Milan finalde 3-0 öndeydi. Yine de kaybetti. | İstanbul 2005",
+  "aciklama": "Milan finalde 3-0 öndeydi. Yine de kaybetti.\n\n2005 Şampiyonlar Ligi finali, İstanbul. Liverpool devre arasında 3-0 gerideydi, 6 dakikada 3 gol attı ve kupayı penaltılarla kaldırdı.\n\nSence futbol tarihinin en büyük geri dönüşü bu mu? Yorumlara yaz.\n\n#futbol #şampiyonlarligi #liverpool",
+  "etiketler": [
+    "futbol",
+    "şampiyonlarligi",
+    "liverpool",
+    "milan",
+    "istanbul2005"
+  ],
   "kicker": "ŞAMPİYONLAR LİGİ FİNALİ · 2005",
   "filigran": "2005",
-  "metin": "Devre arasında üç sıfır gerideydiler. Ve kupayı onlar kaldırdı. 2005 Şampiyonlar Ligi finali. İstanbul, Atatürk Olimpiyat Stadı. Milan, ilk yarıda Liverpool'u üç sıfır dağıtıyor. Elli dördüncü dakikada {Cerrard'ın|Gerrard'ın} kafa golü geliyor. İki dakika sonra {Şmitser|Šmicer} atıyor. Altmışıncı dakikada Alonso, kurtarılan penaltıyı dönüşte ağlara gönderiyor. Altı dakikada skor üç üç! Uzatmalarda Dudek, {Şevçenko'nun|Shevchenko'nun} iki şutunu art arda çıkarıyor. Penaltılardan önce {Karager,|Carragher,} kalecisine bir şey söylüyor: {Grobelar|Grobbelaar} gibi yap, onları çıldırt. Dudek kale çizgisinde dans ediyor. Son penaltıyı {Şevçenko|Shevchenko} kullanıyor... ve Dudek kurtarıyor! O gece, futbol tarihinin en büyük geri dönüşlerinden biri İstanbul'da yazıldı.",
+  "metin": "Milan finalde üç sıfır öndeydi. Yine de kaybetti. 2005 Şampiyonlar Ligi finali. İstanbul, Atatürk Olimpiyat Stadı. Milan, ilk yarıda Liverpool'u üç sıfır dağıtıyor. Elli dördüncü dakikada {Cerrard'ın|Gerrard'ın} kafa golü geliyor. İki dakika sonra {Şmitser|Šmicer} atıyor. Altmışıncı dakikada Alonso, kurtarılan penaltıyı dönüşte ağlara gönderiyor. Altı dakikada skor üç üç! Uzatmalarda Dudek, {Şevçenko'nun|Shevchenko'nun} iki şutunu art arda çıkarıyor. Penaltılardan önce {Karager,|Carragher,} kalecisine bir şey söylüyor: {Grobelar|Grobbelaar} gibi yap, onları çıldırt. Dudek kale çizgisinde dans ediyor. Son penaltıyı {Şevçenko|Shevchenko} kullanıyor... ve Dudek kurtarıyor! O gece, futbol tarihinin en büyük geri dönüşlerinden biri İstanbul'da yazıldı.",
   "sahneler": [
-    {"kelime": "Devre", "prompt": "packed football stadium at night seen from the pitch, red flares and red smoke in the stands, thousands of fans as dark silhouettes, floodlights glare"},
-    {"kelime": "2005", "prompt": "aerial view of a huge modern football stadium at night on the edge of a city, all floodlights on, deep blue dusk sky, long exposure"},
-    {"kelime": "Elli", "prompt": "football player seen from behind jumping to head the ball in front of goal, red kit, floodlights, motion blur, crowd bokeh"},
-    {"kelime": "Uzatmalarda", "prompt": "goalkeeper silhouette diving full stretch to save a shot, night match, floodlights, mist, dramatic backlight"},
-    {"kelime": "Penaltılardan", "prompt": "plain white football with simple black panels resting on the penalty spot, goal net blurred in background, night stadium, low angle, shallow depth of field"},
-    {"kelime": "gece,", "prompt": "red fireworks and confetti over a football stadium at night, celebration, smoke, wide shot"}
+    {
+      "kelime": "Milan",
+      "prompt": "packed football stadium at night seen from the pitch, red flares and red smoke in the stands, thousands of fans as dark silhouettes, floodlights glare"
+    },
+    {
+      "kelime": "2005",
+      "prompt": "aerial view of a huge modern football stadium at night on the edge of a city, all floodlights on, deep blue dusk sky, long exposure"
+    },
+    {
+      "kelime": "Elli",
+      "prompt": "football player seen from behind jumping to head the ball in front of goal, red kit, floodlights, motion blur, crowd bokeh"
+    },
+    {
+      "kelime": "Uzatmalarda",
+      "prompt": "goalkeeper silhouette diving full stretch to save a shot, night match, floodlights, mist, dramatic backlight"
+    },
+    {
+      "kelime": "Penaltılardan",
+      "prompt": "plain white football with simple black panels resting on the penalty spot, goal net blurred in background, night stadium, low angle, shallow depth of field"
+    },
+    {
+      "kelime": "gece,",
+      "prompt": "red fireworks and confetti over a football stadium at night, celebration, smoke, wide shot"
+    }
   ],
-  "hook": {"bitis": "kaldırdı.", "satirlar": ["3-0 GERİDEN", "KUPAYA"]},
+  "hook": {
+    "bitis": "kaybetti.",
+    "satirlar": [
+      "3-0 ÖNDEYDİ",
+      "KAYBETTİ"
+    ]
+  },
   "skor": {
     "ev": "MILAN",
     "dep": "LIVERPOOL",
     "baslangic": "dağıtıyor.",
-    "ilk": [3, 0],
+    "ilk": [
+      3,
+      0
+    ],
     "guncellemeler": [
-      {"kelime": "kafa", "skor": [3, 1], "dk": "54'"},
-      {"kelime": "atıyor.", "skor": [3, 2], "dk": "56'"},
-      {"kelime": "ağlara", "skor": [3, 3], "dk": "60'"}
+      {
+        "kelime": "kafa",
+        "skor": [
+          3,
+          1
+        ],
+        "dk": "54'"
+      },
+      {
+        "kelime": "atıyor.",
+        "skor": [
+          3,
+          2
+        ],
+        "dk": "56'"
+      },
+      {
+        "kelime": "ağlara",
+        "skor": [
+          3,
+          3
+        ],
+        "dk": "60'"
+      }
     ],
     "bitis": "yazıldı."
   },
   "olaylar": [
-    {"kelime": "çıkarıyor.", "metin": "117' · ÇİFTE KURTARIŞ"},
-    {"kelime": "kurtarıyor!", "metin": "PENALTILAR: 2-3 · LIVERPOOL ŞAMPİYON"}
+    {
+      "kelime": "çıkarıyor.",
+      "metin": "117' · ÇİFTE KURTARIŞ"
+    },
+    {
+      "kelime": "kurtarıyor!",
+      "metin": "PENALTILAR: 2-3 · LIVERPOOL ŞAMPİYON"
+    }
   ],
-  "son": {"kelime": "gece,", "satirlar": ["İSTANBUL", "25 MAYIS 2005"]}
+  "son": {
+    "kelime": "gece,",
+    "satirlar": [
+      "İSTANBUL",
+      "25 MAYIS 2005"
+    ]
+  }
 }
