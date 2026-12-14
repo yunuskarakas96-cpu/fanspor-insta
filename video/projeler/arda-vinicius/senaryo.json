@@ -1,0 +1,19 @@
+{
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Arda Güler, Vinicius'u geçti | İlk 3 sezon karşılaştırması",
+  "aciklama": "Arda Güler, Vinicius'u geçti. Kimse fark etmedi.\n\nİkisi de Real Madrid'e 18 yaşında geldi. İlk 3 sezonun sonunda Arda 18 gol ve 25 asist yaptı, Vinicius 14 gol ve 16 asist. Üstelik Arda bunu daha az maçta yaptı.\n\nVinicius 4. sezonunda patlamıştı. Arda şu an 4. sezonunda.\n\nSence Arda, Vinicius'un yolundan gidebilir mi? Yorumlara yaz.\n\n#ardagüler #realmadrid #vinicius",
+  "etiketler": [
+    "arda güler",
+    "vinicius",
+    "real madrid",
+    "karşılaştırma",
+    "futbol"
+  ],
+  "metin": "Arda Güler, {Vinisius|Vinicius}'u geçti. Ve kimse fark etmedi. Herkes Arda'yı Ronaldo'yla, {Mbape'yle|Mbappé'yle} kıyaslıyor. Ama adil kıyas {Vinisius|Vinicius}. Çünkü ikisi de Real Madrid'e on sekiz yaşında geldi. İlk üç sezonun sonunda {Vinisius|Vinicius}: on dört gol, on altı asist. Arda: on sekiz gol, yirmi beş asist. Üstelik daha az maçta. {Vinisius|Vinicius} dört maçta bir gole katkı verdi. Arda neredeyse her iki buçuk maçta bir. Peki {Vinisius|Vinicius} ne zaman patladı? Dördüncü sezonunda. Yirmi iki gol, on altı asist. Ve Arda şu an tam olarak dördüncü sezonunda. Sence Arda, {Vinisius'un|Vinicius'un} yolundan gidebilir mi? Yorumlara yaz.",
+  "muzik": {
+    "prompt": "epic rising cinematic hybrid trap, confident, building tension, no vocals",
+    "ses": 0.22
+  },
+  "kaynak": "Arda: therealchamps.com sezon tablosu (2023/24 6G-0A 12 maç; 24/25 6G-11A 49; 25/26 6G-14A 51). Vinicius: flashscore (18/19 3G-9A 31; 19/20 5G-3A 38; 20/21 6G-4A 49; 21/22 22G-16A 52)"
+}
