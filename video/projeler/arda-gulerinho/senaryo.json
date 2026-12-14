@@ -28,7 +28,6 @@
     {
       "kelime": "Ve",
       "foto": "arda_2032.jpg",
-      "kesim": true,
       "etiket": "DÜNYA YILDIZI DERDİK"
     },
     {
@@ -47,14 +46,16 @@
       "foto": "vini_tanitim.jpg",
       "sadece_zemin": true,
       "sayac": 14,
-      "sayac_alt": "GOL"
+      "sayac_alt": "GOL",
+      "etiket": "VINICIUS · İLK 3 SEZON"
     },
     {
       "kelime": "altı",
       "foto": "vini_tanitim.jpg",
       "sadece_zemin": true,
       "sayac": 16,
-      "sayac_alt": "ASİST"
+      "sayac_alt": "ASİST",
+      "etiket": "VINICIUS · İLK 3 SEZON"
     },
     {
       "kelime": "Arda'nın",
@@ -66,14 +67,16 @@
       "foto": "arda_tanitim.jpg",
       "sadece_zemin": true,
       "sayac": 18,
-      "sayac_alt": "GOL"
+      "sayac_alt": "GOL",
+      "etiket": "ARDA · İLK 3 SEZON"
     },
     {
       "kelime": "yirmi",
       "foto": "arda_tanitim.jpg",
       "sadece_zemin": true,
       "sayac": 25,
-      "sayac_alt": "ASİST"
+      "sayac_alt": "ASİST",
+      "etiket": "ARDA · İLK 3 SEZON"
     },
     {
       "kelime": "Üstelik",
@@ -96,7 +99,6 @@
     {
       "kelime": "Arda",
       "foto": "arda_2032.jpg",
-      "kesim": true,
       "etiket": "ARDA ŞU AN 4. SEZONUNDA"
     },
     {
