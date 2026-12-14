@@ -104,6 +104,8 @@ def video_zemin(kh, u):
 
 
 def kare_hazirla(proje, k):
+    if k.get("grafik"):
+        return {"grafik": True, "kes": None}
     if k.get("video"):
         return {"video": KlipOkuyucu(os.path.join(proje, "klip", k["video"]), k.get("bas", 0.0)), "kes": None,
                 "keskin": True}
@@ -318,10 +320,14 @@ def kare(t, plan, hazir, gren):
     u = t - k["t"]
     L = (ks[i + 1]["t"] if i + 1 < len(ks) else plan["sure"]) - k["t"]
     kh = hazir[i]
-    f = video_zemin(kh, u) if kh.get("video") else zemin_kare(kh, u, L)
-    im = Image.fromarray(f)
-    arka_yazi(im, k, u)
-    f = np.asarray(im).copy()
+    if kh.get("grafik"):
+        import grafik
+        f = grafik.ciz(k, u)
+    else:
+        f = video_zemin(kh, u) if kh.get("video") else zemin_kare(kh, u, L)
+        im = Image.fromarray(f)
+        arka_yazi(im, k, u)
+        f = np.asarray(im).copy()
     if kh["kes"] is not None:
         kesim_bas(f, kh, u, L)
     im = Image.fromarray(f).convert("RGBA")
@@ -378,6 +384,10 @@ def miks(proje, plan, cikti):
             koy("vurus", k["t"] + 0.75, 0.50)
         if k.get("skor"):
             koy("vurus", k["t"] + 0.08, 0.5)
+        if k.get("grafik"):
+            import grafik
+            koy("tik", k["t"] + 0.15, 0.22)
+            koy("vurus", k["t"] + grafik.bitis_zamani(k["grafik"]) - 0.05, 0.55)
         if k.get("hook") or k.get("ilerleme"):
             koy("vurus", k["t"] + 0.1, 0.55)
         if k.get("sayac") == 989 or k.get("son"):

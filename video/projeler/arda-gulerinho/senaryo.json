@@ -43,17 +43,27 @@
     },
     {
       "kelime": "on",
-      "foto": "vini_tanitim.jpg",
-      "sadece_zemin": true,
-      "sayac": 14,
-      "sayac_alt": "VINICIUS · GOL"
+      "grafik": {
+        "tip": "halka",
+        "deger": 14,
+        "max": 25,
+        "kicker": "İLK 3 SEZON",
+        "baslik": "VINICIUS",
+        "alt_baslik": "GOL",
+        "etiket": "118 MAÇ"
+      }
     },
     {
       "kelime": "altı",
-      "foto": "vini_tanitim.jpg",
-      "sadece_zemin": true,
-      "sayac": 16,
-      "sayac_alt": "VINICIUS · ASİST"
+      "grafik": {
+        "tip": "halka",
+        "deger": 16,
+        "max": 25,
+        "kicker": "İLK 3 SEZON",
+        "baslik": "VINICIUS",
+        "alt_baslik": "ASİST",
+        "etiket": "TOPLAM 30 KATKI"
+      }
     },
     {
       "kelime": "Arda'nın",
@@ -62,23 +72,48 @@
     },
     {
       "kelime": "on",
-      "foto": "arda_tanitim.jpg",
-      "sadece_zemin": true,
-      "sayac": 18,
-      "sayac_alt": "ARDA · GOL"
+      "grafik": {
+        "tip": "halka",
+        "deger": 18,
+        "max": 25,
+        "kicker": "İLK 3 SEZON",
+        "baslik": "ARDA GÜLER",
+        "alt_baslik": "GOL",
+        "etiket": "112 MAÇ"
+      }
     },
     {
       "kelime": "yirmi",
-      "foto": "arda_tanitim.jpg",
-      "sadece_zemin": true,
-      "sayac": 25,
-      "sayac_alt": "ARDA · ASİST"
+      "grafik": {
+        "tip": "halka",
+        "deger": 25,
+        "max": 25,
+        "kicker": "İLK 3 SEZON",
+        "baslik": "ARDA GÜLER",
+        "alt_baslik": "ASİST",
+        "etiket": "TOPLAM 43 KATKI"
+      }
     },
     {
       "kelime": "Üstelik",
-      "foto": "arda_sevinc.jpg",
-      "kesim": true,
-      "etiket": "112 MAÇ · VINICIUS 118"
+      "grafik": {
+        "tip": "kiyas",
+        "kicker": "İLK 3 SEZON",
+        "baslik": "GOL + ASİST",
+        "satirlar": [
+          {
+            "ad": "VINICIUS",
+            "deger": 30,
+            "not": "118 MAÇ"
+          },
+          {
+            "ad": "ARDA",
+            "deger": 43,
+            "not": "112 MAÇ"
+          }
+        ],
+        "rozet": "+13 ARDA"
+      }
     },
     {
       "kelime": "yıllarda",
