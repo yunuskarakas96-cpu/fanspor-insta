@@ -17,6 +17,8 @@ def erisim_anahtari():
         "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
         "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=60)
     r.raise_for_status()
+    if os.environ.get("YT_TEST") == "1":
+        print("Verilen izinler:", r.json().get("scope"))
     return r.json()["access_token"]
 
 
@@ -84,8 +86,13 @@ def main():
         print("YouTube anahtarları tanımlı değil, atlanıyor.")
         return
     if os.environ.get("YT_TEST") == "1":
-        erisim_anahtari()
+        tok = erisim_anahtari()
         print("YouTube bağlantısı ÇALIŞIYOR (erişim anahtarı alındı).")
+        k = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "snippet,statistics", "mine": "true"},
+                         headers={"Authorization": f"Bearer {tok}"}, timeout=30).json()
+        for c in k.get("items", []):
+            print("Kanal:", c["snippet"]["title"], "| abone:", c["statistics"].get("subscriberCount"),
+                  "| video:", c["statistics"].get("videoCount"), "| izlenme:", c["statistics"].get("viewCount"))
         return
     simdi = datetime.now(TR).replace(tzinfo=None)
     tok = None
