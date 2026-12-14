@@ -1,5 +1,5 @@
 """Fotoğraf tabanlı hızlı kurgu (B/R tarzı): oyuncu kesimi + bulanık derinlik zemini,
-arkada dev sayaçlar, flaş geçişler, müzik ve efektler.
+arkada dev sayaçlar, zoom geçişler, müzik ve efektler.
 
 python video/kurgu.py video/projeler/<proje> [--onizleme 1,5,9]
 Gerekenler: senaryo.json ("tarz": "foto", "kareler"), ses.mp3, zamanlama.json, foto/ klasörü.
@@ -176,13 +176,13 @@ def arka_yazi(im, k, u):
         s1, s2 = k["hook"]
         b1 = 150 * (0.7 + 0.3 * min(a, 1.2))
         gw = yazi_genislik(dr, s1, font(ANTON, 150))
-        if gw > W - 120:  # sığmayan kanca satırını küçült
-            b1 *= (W - 120) / gw
+        if gw > W - 240:  # sığmayan kanca satırını küçült
+            b1 *= (W - 240) / gw
         yazi(dr, (W / 2, 250), s1, font(ANTON, b1), BEYAZ + (int(235 * min(1, a)),))
         b2 = 300 * (0.7 + 0.3 * min(a, 1.2))
         gw2 = yazi_genislik(dr, s2, font(ANTON, 300))
-        if gw2 > W - 100:
-            b2 *= (W - 100) / gw2
+        if gw2 > W - 240:
+            b2 *= (W - 240) / gw2
         yazi(dr, (W / 2, 470), s2, font(ANTON, b2), TURUNCU + (int(255 * min(1, a)),))
     if k.get("sayac") is not None:
         hedef = k["sayac"]
@@ -238,7 +238,7 @@ def logo():
 def on_yazi(im, k, u, plan, t):
     lg = logo()
     if lg:
-        im.alpha_composite(lg, (48, 56))
+        im.alpha_composite(lg, (120, 56))
     dr = ImageDraw.Draw(im, "RGBA")
     if k.get("etiket"):
         a = ease_out(u / 0.3)
@@ -280,7 +280,7 @@ def on_yazi(im, k, u, plan, t):
             bos = yazi_genislik(dr, " ", f)
             gen = [yazi_genislik(dr, x, f, 7) for x in kel]
             sat = [list(range(len(kel)))]
-            if sum(gen) + bos * (len(kel) - 1) > W - 140:
+            if sum(gen) + bos * (len(kel) - 1) > W - 240:
                 y2 = max(1, len(kel) // 2)
                 sat = [list(range(y2)), list(range(y2, len(kel)))]
             for si, idx in enumerate(sat):
@@ -295,6 +295,21 @@ def on_yazi(im, k, u, plan, t):
             break
     dr.rectangle((0, H - 8, int(W * t / plan["sure"]), H), fill=TURUNCU)
 
+
+
+def gecis(f, u, sure=0.16):
+    """Sahne geçişi: zoom vuruşu + hareket bulanıklığı. Parlaklık DEĞİŞMEZ.
+    (Beyaz flaş kullanılmaz: iPhone'un 'Yanıp Sönen Işıkları Azalt' özelliği ve YouTube oynatıcıları
+    flaşı yakalayınca ekranı kısa süre karartıyor; ayrıca ışığa duyarlı izleyiciler için risk.)"""
+    if u >= sure:
+        return f
+    a = 1 - u / sure
+    z = 1.0 + 0.10 * a * a
+    M = np.float32([[z, 0, (1 - z) * f.shape[1] / 2], [0, z, (1 - z) * f.shape[0] / 2]])
+    f = cv2.warpAffine(f, M, (f.shape[1], f.shape[0]), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    k = int(2 + 40 * a) | 1
+    kern = np.zeros((k, 1), np.float32); kern[:, 0] = 1.0 / k
+    return cv2.filter2D(f, -1, kern)
 
 def kare(t, plan, hazir, gren):
     ks = plan["kareler"]
@@ -312,9 +327,8 @@ def kare(t, plan, hazir, gren):
     im = Image.fromarray(f).convert("RGBA")
     on_yazi(im, k, u, plan, t)
     f = np.asarray(im.convert("RGB")).copy()
-    if i > 0 and u < 0.14:  # flaş geçiş
-        a = 1 - u / 0.14
-        f = cv2.addWeighted(f, 1 - 0.75 * a, np.full_like(f, 255), 0.75 * a, 0)
+    if i > 0:
+        f = gecis(f, u)
     g = gren[int(t * 15) % len(gren)]
     return cv2.add(f, cv2.merge([g, g, g]))
 

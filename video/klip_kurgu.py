@@ -15,7 +15,7 @@ from PIL import Image, ImageDraw
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from render import W, H, FPS, KOK, ANTON, OSWALD, TURUNCU, BEYAZ, font, ease_out, ease_back, yazi, yazi_genislik
-from kurgu import logo, oku, yaz_wav, SR
+from kurgu import logo, oku, yaz_wav, SR, gecis
 
 
 def kareler(yol, bas, sure):
@@ -55,8 +55,8 @@ def yazi_bas(im, y, u):
         boy = 150 * (0.8 + 0.2 * min(g, 1.15))
         f = font(ANTON, boy)
         gw = yazi_genislik(dr, y["alt"], f, 7)
-        if gw > W - 100:
-            f = font(ANTON, boy * (W - 100) / gw)
+        if gw > W - 240:
+            f = font(ANTON, boy * (W - 240) / gw)
         renk = TURUNCU if y.get("renk", "turuncu") == "turuncu" else BEYAZ
         yazi(dr, (W / 2, 600), y["alt"], f, renk + (int(255 * a),), kontur=7, kontur_renk=(0, 0, 0, int(230 * a)))
 
@@ -64,9 +64,9 @@ def yazi_bas(im, y, u):
 def ust_bilgi(im, t, sure):
     lg = logo()
     if lg:
-        im.alpha_composite(lg, (48, 56))
+        im.alpha_composite(lg, (120, 56))
     dr = ImageDraw.Draw(im, "RGBA")
-    yazi(dr, (48 + (lg.width if lg else 0) + 16, 112), "YAPAY ZEKÂ İLE ÜRETİLDİ", font(OSWALD, 26),
+    yazi(dr, (120 + (lg.width if lg else 0) + 16, 112), "YAPAY ZEKÂ İLE ÜRETİLDİ", font(OSWALD, 26),
          (255, 255, 255, 150), merkez=False)
     dr.rectangle((0, H - 8, int(W * t / sure), H), fill=TURUNCU)
 
@@ -139,9 +139,8 @@ def main(proje, onizleme=None):
             if z > 1.0:
                 f = cv2.warpAffine(f, np.float32([[z, 0, (1 - z) * W / 2], [0, z, (1 - z) * H / 2]]), (W, H))
             f = (f.astype(np.float32) * gol).astype(np.uint8)
-            if p["i"] > 0 and u < 0.12:
-                a = 1 - u / 0.12
-                f = cv2.addWeighted(f, 1 - 0.7 * a, np.full_like(f, 255), 0.7 * a, 0)
+            if p["i"] > 0:
+                f = gecis(f, u)
             im = Image.fromarray(f).convert("RGBA")
             akt = [y for y in yz if y["t"] <= u]
             if akt:
