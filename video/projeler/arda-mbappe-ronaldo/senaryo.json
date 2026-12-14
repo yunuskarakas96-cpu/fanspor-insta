@@ -1,0 +1,19 @@
+{
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Arda Güler, Mbappé'den fazla asist yaptı | Ronaldo'dan hızlı gol",
+  "aciklama": "Mbappé geldiğinden beri Arda Güler ondan daha fazla asist yaptı.\n\nÜç sezonda Mbappé 20 asist, Arda 36 asist. İlk sezonunda Arda 73 dakikada bir gol attı, Ronaldo ilk sezonunda 89 dakikada bir.\n\nAbartı mı, gerçek mi? Yorumlara yaz.\n\n#ardagüler #realmadrid #mbappe",
+  "etiketler": [
+    "arda güler",
+    "mbappe",
+    "ronaldo",
+    "real madrid",
+    "asist"
+  ],
+  "metin": "{Mbape|Mbappé} Real Madrid'e geldiğinden beri, Arda Güler ondan daha fazla asist yaptı. Neredeyse iki katı. Üç sezon. {Mbape|Mbappé}: yirmi asist. Arda: otuz altı asist. Dünyanın en pahalı yıldızı gol atıyor. Ama o golleri hazırlayan çoğu zaman Arda. Ve bu sadece asist değil. Real Madrid'deki ilk sezonunda Arda, her yetmiş üç dakikada bir gol attı. Ronaldo ilk sezonunda seksen dokuz dakikada bir atmıştı. Yani kâğıt üstünde Arda, ilk sezonunda Ronaldo'dan daha hızlı gol attı. Abartı mı, gerçek mi? Yorumlara yaz.",
+  "muzik": {
+    "prompt": "epic rising cinematic hybrid trap, confident, building tension, no vocals",
+    "ses": 0.22
+  },
+  "kaynak": "Arda asist 24/25 11, 25/26 14 (therealchamps), 26/27 11 (therealchamps, Aralık). Mbappé asist 24/25 5 (planetfootball), 25/26 6, 26/27 9 (vavel). Arda 23/24 6 gol 440 dk; Ronaldo 09/10 89 dk/gol (planetfootball, messivsronaldo)"
+}
