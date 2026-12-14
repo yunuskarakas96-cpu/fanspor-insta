@@ -9,6 +9,7 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 TR = timezone(timedelta(hours=3))
+KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def erisim_anahtari():
@@ -47,6 +48,25 @@ def yukle(proje, tok):
     json.dump({"id": d["id"], "durum": d.get("status", {}), "zaman": datetime.now(TR).strftime("%Y-%m-%d %H:%M")},
               open(os.path.join(proje, "youtube.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("YouTube'a yüklendi:", proje, "->", d["id"], d.get("status", {}).get("privacyStatus"))
+    instagram_kuyruk(proje, sen)
+
+
+def instagram_kuyruk(proje, sen):
+    """Aynı videoyu @fanspor.tr Reels kuyruğuna ekler (worker_bulut.py yayınlar)."""
+    import re, shutil
+    if sen.get("instagram") is False:
+        return
+    ad = datetime.now(TR).strftime("%Y-%m-%d") + "_" + os.path.basename(proje.rstrip("/"))
+    os.makedirs(os.path.join(KOK, "hazir_video"), exist_ok=True)
+    os.makedirs(os.path.join(KOK, "kuyruk"), exist_ok=True)
+    shutil.copy(os.path.join(proje, "video.mp4"), os.path.join(KOK, "hazir_video", ad + ".mp4"))
+    metin = sen.get("aciklama", sen.get("baslik", ""))
+    etiketler = re.findall(r"#\w+", metin)[:3]
+    metin = re.sub(r"\s*#\w+", "", metin).strip()
+    json.dump({"id": ad, "type": "reel", "video_file": f"hazir_video/{ad}.mp4", "caption": metin,
+               "hashtags": etiketler, "publish_at": datetime.now(TR).strftime("%Y-%m-%d %H:%M")},
+              open(os.path.join(KOK, "kuyruk", ad + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("Instagram kuyruğuna eklendi:", ad)
 
 
 def sil(vid, tok):
