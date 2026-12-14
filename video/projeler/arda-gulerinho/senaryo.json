@@ -46,16 +46,14 @@
       "foto": "vini_tanitim.jpg",
       "sadece_zemin": true,
       "sayac": 14,
-      "sayac_alt": "GOL",
-      "etiket": "VINICIUS · İLK 3 SEZON"
+      "sayac_alt": "VINICIUS · GOL"
     },
     {
       "kelime": "altı",
       "foto": "vini_tanitim.jpg",
       "sadece_zemin": true,
       "sayac": 16,
-      "sayac_alt": "ASİST",
-      "etiket": "VINICIUS · İLK 3 SEZON"
+      "sayac_alt": "VINICIUS · ASİST"
     },
     {
       "kelime": "Arda'nın",
@@ -67,16 +65,14 @@
       "foto": "arda_tanitim.jpg",
       "sadece_zemin": true,
       "sayac": 18,
-      "sayac_alt": "GOL",
-      "etiket": "ARDA · İLK 3 SEZON"
+      "sayac_alt": "ARDA · GOL"
     },
     {
       "kelime": "yirmi",
       "foto": "arda_tanitim.jpg",
       "sadece_zemin": true,
       "sayac": 25,
-      "sayac_alt": "ASİST",
-      "etiket": "ARDA · İLK 3 SEZON"
+      "sayac_alt": "ARDA · ASİST"
     },
     {
       "kelime": "Üstelik",
