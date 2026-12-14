@@ -38,18 +38,19 @@ def load_env():
 load_env()
 IG = os.environ.get("IG_USER_ID")
 TOKEN = os.environ.get("IG_ACCESS_TOKEN")
-# @fanspor.tr: Instagram girişiyle alınan anahtar (FANSPOR_IG_TOKEN) varsa onu kullan.
-# Hesap kimliği anahtardan bulunur; anahtar hangi hesabınsa paylaşım oraya gider.
+# @fanspor.tr: Meta uygulaması "Fan Spor" (Birleşik Giriş, süresiz anahtar) -> FANSPOR_IG_TOKEN.
+# Bu anahtar graph.facebook.com üzerinden, @fanspor.tr'nin Instagram işletme kimliğiyle çalışır.
+FANSPOR_IG_ID = "17841422380045876"
 if os.environ.get("FANSPOR_IG_TOKEN"):
     TOKEN = os.environ["FANSPOR_IG_TOKEN"]
-    HOST = "graph.instagram.com"
+    HOST = "graph.facebook.com"
     GRAPH = f"https://{HOST}/{P['graph_api_version']}"
-    _me = requests.get(f"{GRAPH}/me", params={"fields": "user_id,username", "access_token": TOKEN}, timeout=30).json()
-    if not _me.get("user_id"):
-        raise SystemExit(f"FANSPOR_IG_TOKEN geçersiz: {_me}")
-    IG = str(_me["user_id"])
+    _me = requests.get(f"{GRAPH}/{FANSPOR_IG_ID}", params={"fields": "username", "access_token": TOKEN},
+                       timeout=30).json()
+    if _me.get("username") != "fanspor.tr":  # yanlış hesaba paylaşımı kesin olarak engelle
+        raise SystemExit(f"FANSPOR_IG_TOKEN @fanspor.tr'ye ait değil: {_me}")
+    IG = FANSPOR_IG_ID
     print("Instagram hesabı:", _me.get("username"))
-
 
 def api(method, path, **params):
     params["access_token"] = TOKEN
