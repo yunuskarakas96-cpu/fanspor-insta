@@ -13,6 +13,7 @@ PROMPTLAR = [
     "subtle stadium crowd bokeh, elegant, minimal, high-end sports channel branding, no text",
 ]
 NEG = "text, letters, words, logo, watermark, people faces, players, signage, low quality"
+os.makedirs("video/marka/banner", exist_ok=True)
 h = {"Authorization": "Key " + os.environ["FAL_KEY"]}
 for i, p in enumerate(PROMPTLAR):
     r = requests.post(f"https://fal.run/{MODEL}", headers=h, timeout=300,
