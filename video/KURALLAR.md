@@ -6,3 +6,4 @@
 - Görüntü karışımı: Her video fotoğraf ve kısa video kliplerinin (2-4 sn) karışımıdır. Hareketli anlar klip, durağan anlar fotoğraf olarak kullanılır. Klipler kullanıcıdan istenir; gelmezse yalnızca fotoğraf kullanılır.
 - Beyaz flaş geçiş YOK: iPhone/YouTube flaşta ekranı karartıyor. Geçiş = zoom vuruşu + hareket bulanıklığı (parlaklık sabit).
 - Shorts telefonda kenarları ~100 px kırpar: yazılar en fazla 840 px genişlikte, logo x=120.
+- YouTube yönetim izni var (başlık/açıklama düzenleme, gizleme, oynatma listesi). VİDEO SİLMEDEN ÖNCE KULLANICIYA MUTLAKA SORULUR; otomatik silme yok, gerekirse önce gizliye alınır.
