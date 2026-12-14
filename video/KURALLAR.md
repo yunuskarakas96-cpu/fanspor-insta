@@ -7,3 +7,10 @@
 - Beyaz flaş geçiş YOK: iPhone/YouTube flaşta ekranı karartıyor. Geçiş = zoom vuruşu + hareket bulanıklığı (parlaklık sabit).
 - Shorts telefonda kenarları ~100 px kırpar: yazılar en fazla 840 px genişlikte, logo x=120.
 - YouTube yönetim izni var (başlık/açıklama düzenleme, gizleme, oynatma listesi). VİDEO SİLMEDEN ÖNCE KULLANICIYA MUTLAKA SORULUR; otomatik silme yok, gerekirse önce gizliye alınır.
+
+## İstatistik sahneleri (14 Aralık 2026, kullanıcı onayladı)
+- Rakam/istatistik anlatılan her sahnede fotoğraf + düz sayaç KULLANILMAZ; `grafik` sahnesi kullanılır (video/grafik.py).
+- `{"tip": "halka"}`: koyu dokulu zemin, neon turuncu-sarı dolan halka, ortada parlayan sayı, üstte kicker + başlık (oyuncu) + alt başlık (GOL/ASİST), altta sarı bilgi etiketi (ör. "112 MAÇ", "TOPLAM 43 KATKI"). Kıyaslanan oyuncularda aynı `max` kullanılır ki halkalar adil ölçeklensin.
+- `{"tip": "kiyas"}`: iki oyuncu yan yana yarışan çubuklar, kazanan turuncu parlak, sonunda sarı rozet (ör. "+13 ARDA").
+- Sayaç dönerken tık sesi, dolunca vuruş sesi + parlama otomatik.
+- Fotoğraflar giriş, hikâye ve kapanış sahnelerinde kalır. Referans tarz: pip.simule (Okan Buruk reels).
