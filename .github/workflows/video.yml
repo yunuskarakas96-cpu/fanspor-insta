@@ -58,6 +58,7 @@ jobs:
             if [ "$TARZ" = "foto" ]; then
               python video/muzik.py "$p"
               python video/kurgu.py "$p"
+              if python -c "import json,sys;sys.exit(0 if json.load(open(sys.argv[1]+'/senaryo.json')).get('kapak') else 1)" "$p"; then python video/kapak.py "$p"; fi
             else
               python video/gorsel.py "$p"
               python video/render.py "$p"

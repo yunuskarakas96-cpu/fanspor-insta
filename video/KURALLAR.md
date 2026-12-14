@@ -14,3 +14,8 @@
 - `{"tip": "kiyas"}`: iki oyuncu yan yana yarışan çubuklar, kazanan turuncu parlak, sonunda sarı rozet (ör. "+13 ARDA").
 - Sayaç dönerken tık sesi, dolunca vuruş sesi + parlama otomatik.
 - Fotoğraflar giriş, hikâye ve kapanış sahnelerinde kalır. Referans tarz: pip.simule (Okan Buruk reels).
+
+## Kapak (15 Aralık 2026)
+- Her videoya `kapak` tanımı yazılır; video/kapak.py 1080x1920 kapak.jpg üretir (render sonrası otomatik).
+- Kural: tek büyük yüz (temiz portre kesimi, grafik/yazılı fotoğraf değil), en fazla 3-4 kelime dev yazı (üst beyaz + büyük turuncu), tek sarı rakam rozeti + kısa alt yazı. Yazılar ortada.
+- YouTube: video işlendikten sonra thumbnails.set ile konur (saatlik iş tekrar dener). Instagram: Reels cover_url olarak gider.

@@ -120,12 +120,20 @@ def publish_carousel(m):
     return publish_container(cid)
 
 
+def _kapak(m):
+    """Reels kapağı: depodaki kapak dosyasının herkese açık adresi (depo herkese açık)."""
+    if not m.get("cover_file"):
+        return {}
+    repo = os.environ.get("GITHUB_REPOSITORY") or P["github_repo"]
+    return {"cover_url": f"https://raw.githubusercontent.com/{repo}/{P.get('github_branch', 'main')}/{m['cover_file']}"}
+
+
 def publish_reel(m):
     # 1. yol: dosyayı doğrudan yükle (herkese açık URL gerekmez)
     video = m["video"]
     try:
         cid = api("POST", f"{IG}/media", media_type="REELS", upload_type="resumable",
-                  caption=m["caption"], share_to_feed="true")["id"]
+                  caption=m["caption"], share_to_feed="true", **_kapak(m))["id"]
         size = os.path.getsize(video)
         r = requests.post(f"https://rupload.facebook.com/ig-api-upload/{P['graph_api_version']}/{cid}",
                           headers={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(size)},
@@ -140,7 +148,7 @@ def publish_reel(m):
     rel = os.path.relpath(video, ROOT).replace(os.sep, "/")
     url = f"https://raw.githubusercontent.com/{repo}/{P.get('github_branch', 'main')}/{rel}"
     cid = api("POST", f"{IG}/media", media_type="REELS", video_url=url,
-              caption=m["caption"], share_to_feed="true")["id"]
+              caption=m["caption"], share_to_feed="true", **_kapak(m))["id"]
     return publish_container(cid)
 
 

@@ -151,5 +151,13 @@
   "yayin": {
     "youtube": "2026-12-14 23:00"
   },
-  "instagram": false
+  "instagram": false,
+  "kapak": {
+    "foto": "arda_portre.jpg",
+    "ust": "ARDA",
+    "buyuk": "GÜLERİNHO?",
+    "rozet": "43 > 30",
+    "rozet_alt": "VINICIUS'TAN İYİ",
+    "boy": 0.66
+  }
 }

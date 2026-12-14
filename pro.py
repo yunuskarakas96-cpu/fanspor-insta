@@ -256,6 +256,8 @@ def generate(post_file):
     if post.get("video_file"):  # önceden hazırlanmış video (örn. Remotion ile üretilmiş, sesli reels)
         res = {"id": post["id"], "type": "reel", "images": [], "video": os.path.join(ROOT, post["video_file"]),
                "caption": build_caption(post)}
+        if post.get("cover_file"):
+            res["cover_file"] = post["cover_file"]
         json.dump(res, open(os.path.join(out, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         return res
     used, paths = set(), []

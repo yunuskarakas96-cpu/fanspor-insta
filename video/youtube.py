@@ -62,13 +62,55 @@ def instagram_kuyruk(proje, sen):
     os.makedirs(os.path.join(KOK, "hazir_video"), exist_ok=True)
     os.makedirs(os.path.join(KOK, "kuyruk"), exist_ok=True)
     shutil.copy(os.path.join(proje, "video.mp4"), os.path.join(KOK, "hazir_video", ad + ".mp4"))
+    kapak = None
+    if os.path.exists(os.path.join(proje, "kapak.jpg")):
+        shutil.copy(os.path.join(proje, "kapak.jpg"), os.path.join(KOK, "hazir_video", ad + "_kapak.jpg"))
+        kapak = f"hazir_video/{ad}_kapak.jpg"
     metin = sen.get("aciklama", sen.get("baslik", ""))
     etiketler = re.findall(r"#\w+", metin)[:3]
     metin = re.sub(r"\s*#\w+", "", metin).strip()
     json.dump({"id": ad, "type": "reel", "video_file": f"hazir_video/{ad}.mp4", "caption": metin,
-               "hashtags": etiketler, "publish_at": datetime.now(TR).strftime("%Y-%m-%d %H:%M")},
+               "hashtags": etiketler, "publish_at": datetime.now(TR).strftime("%Y-%m-%d %H:%M"),
+               **({"cover_file": kapak} if kapak else {})},
               open(os.path.join(KOK, "kuyruk", ad + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("Instagram kuyruğuna eklendi:", ad)
+
+
+def kapak_ayarla(proje, tok):
+    """Kapak (kapak.jpg) YouTube'a henüz konmadıysa koyar. Video işlenmeden konursa tutmayabilir: sonraki saatte tekrar dener."""
+    yj = os.path.join(proje, "youtube.json")
+    kj = os.path.join(proje, "kapak.jpg")
+    if not (os.path.exists(yj) and os.path.exists(kj)):
+        return
+    y = json.load(open(yj, encoding="utf-8"))
+    if y.get("kapak") == os.path.getmtime(kj) or y.get("kapak_tamam"):
+        return
+    v = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "processingDetails", "id": y["id"]},
+                     headers={"Authorization": f"Bearer {tok}"}, timeout=30).json()
+    it = v.get("items") or []
+    if not it:
+        return
+    durum = it[0].get("processingDetails", {}).get("processingStatus")
+    if durum and durum != "succeeded":
+        print("kapak bekliyor (video işleniyor):", proje)
+        return
+    from PIL import Image
+    im = Image.open(kj).convert("RGB")
+    tmp = kj + ".yt.jpg"
+    q = 90
+    while True:
+        im.save(tmp, quality=q)
+        if os.path.getsize(tmp) < 1900000 or q < 50:
+            break
+        q -= 10
+    r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", params={"videoId": y["id"]},
+                      headers={"Authorization": f"Bearer {tok}", "Content-Type": "image/jpeg"},
+                      data=open(tmp, "rb"), timeout=120)
+    os.remove(tmp)
+    print("kapak", y["id"], r.status_code, r.text[:300])
+    if r.ok:
+        y["kapak_tamam"] = True
+        json.dump(y, open(yj, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 def sil(vid, tok):
@@ -100,7 +142,15 @@ def main():
         proje = os.path.dirname(sf)
         sen = json.load(open(sf, encoding="utf-8"))
         zaman = (sen.get("yayin") or {}).get("youtube")
-        if not zaman or os.path.exists(os.path.join(proje, "youtube.json")):
+        if os.path.exists(os.path.join(proje, "youtube.json")):
+            if os.path.exists(os.path.join(proje, "kapak.jpg")):
+                tok = tok or erisim_anahtari()
+                try:
+                    kapak_ayarla(proje, tok)
+                except Exception as e:
+                    print("kapak hatası:", proje, e)
+            continue
+        if not zaman:
             continue
         if not os.path.exists(os.path.join(proje, "video.mp4")):
             continue
