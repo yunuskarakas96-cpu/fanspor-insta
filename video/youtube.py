@@ -37,6 +37,8 @@ def yukle(proje, tok):
                       headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
                                "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(boy)},
                       data=json.dumps(meta), timeout=60)
+    if not r.ok:
+        print("YouTube hatası:", r.status_code, r.text[:800])
     r.raise_for_status()
     r2 = requests.put(r.headers["Location"], headers={"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"},
                       data=open(video, "rb"), timeout=1800)
