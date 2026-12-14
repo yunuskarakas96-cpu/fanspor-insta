@@ -39,7 +39,63 @@ def cover(im, w, h, ox=0.5):
     return im.crop((x, y, x + w, y + h))
 
 
+class KlipOkuyucu:
+    """Bir video klibini sırayla kare kare okur (sesi kullanılmaz). Geri sarınca yeniden açar."""
+
+    def __init__(self, yol, bas):
+        self.yol, self.bas = yol, bas
+        r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                            "-of", "csv=p=0", yol], capture_output=True, text=True).stdout.strip().split(",")
+        sw, sh = int(r[0]), int(r[1])
+        self.w = W
+        self.h = int(round(sh * W / sw / 2) * 2)
+        self.p, self.i, self.son = None, -1, None
+
+    def _ac(self):
+        if self.p:
+            self.p.kill()
+        self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{self.bas:.2f}", "-i", self.yol, "-an",
+                                   "-vf", f"fps={FPS},scale={self.w}:{self.h}", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                                   "-"], stdout=subprocess.PIPE)
+        self.i = -1
+
+    def kare(self, u):
+        hedef = int(u * FPS)
+        if self.p is None or hedef < self.i:
+            self._ac()
+        while self.i < hedef:
+            b = self.p.stdout.read(self.w * self.h * 3)
+            if len(b) < self.w * self.h * 3:
+                break  # klip bitti: son kare donar
+            self.son = np.frombuffer(b, np.uint8).reshape(self.h, self.w, 3)
+            self.i += 1
+        return self.son
+
+
+def video_zemin(kh, u):
+    """Video karesi: arkada bulanık kopya, ortada klibin kendisi (tam genişlik)."""
+    v = kh["video"].kare(u)
+    if v is None:
+        return np.zeros((H, W, 3), np.uint8)
+    s = 1.0 + 0.05 * max(0.0, 1 - u / 0.25)
+    kucuk = cv2.resize(v, (W // 6, max(2, int(v.shape[0] * W / v.shape[1] / 6))))
+    bg = cv2.resize(cv2.GaussianBlur(kucuk, (0, 0), 5), (W, int(H)), interpolation=cv2.INTER_LINEAR)
+    bg = (bg.astype(np.float32) * 0.45).astype(np.uint8)
+    z = max(1.0, 1000 / v.shape[0]) * s  # yatay klipler: en az 1000 px yükseklik, yanlar kırpılır
+    fg = cv2.resize(v, (int(W * z), int(v.shape[0] * z)))
+    fh, fw = fg.shape[:2]
+    x0 = (fw - W) // 2
+    fg = fg[:, x0:x0 + W]
+    y = 900 - fh // 2
+    y0, y1 = max(0, y), min(H, y + fh)
+    bg[y0:y1] = fg[y0 - y:y1 - y]
+    return bg
+
+
 def kare_hazirla(proje, k):
+    if k.get("video"):
+        return {"video": KlipOkuyucu(os.path.join(proje, "klip", k["video"]), k.get("bas", 0.0)), "kes": None,
+                "keskin": True}
     foto = Image.open(os.path.join(proje, "foto", k["foto"])).convert("RGB")
     BW, BH = int(W * 1.16), int(H * 1.16)
     zemin = cover(foto, BW, BH, k.get("odak_x", 0.5))
@@ -112,7 +168,11 @@ def arka_yazi(im, k, u):
         if gw > W - 120:  # sığmayan kanca satırını küçült
             b1 *= (W - 120) / gw
         yazi(dr, (W / 2, 250), s1, font(ANTON, b1), BEYAZ + (int(235 * min(1, a)),))
-        yazi(dr, (W / 2, 470), s2, font(ANTON, 300 * (0.7 + 0.3 * min(a, 1.2))), TURUNCU + (int(255 * min(1, a)),))
+        b2 = 300 * (0.7 + 0.3 * min(a, 1.2))
+        gw2 = yazi_genislik(dr, s2, font(ANTON, 300))
+        if gw2 > W - 100:
+            b2 *= (W - 100) / gw2
+        yazi(dr, (W / 2, 470), s2, font(ANTON, b2), TURUNCU + (int(255 * min(1, a)),))
     if k.get("sayac") is not None:
         hedef = k["sayac"]
         deger = hedef if k.get("sayac_sabit") else int(round(hedef * ease_out(u / 0.8)))
@@ -232,7 +292,7 @@ def kare(t, plan, hazir, gren):
     u = t - k["t"]
     L = (ks[i + 1]["t"] if i + 1 < len(ks) else plan["sure"]) - k["t"]
     kh = hazir[i]
-    f = zemin_kare(kh, u, L)
+    f = video_zemin(kh, u) if kh.get("video") else zemin_kare(kh, u, L)
     im = Image.fromarray(f)
     arka_yazi(im, k, u)
     f = np.asarray(im).copy()
