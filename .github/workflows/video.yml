@@ -40,6 +40,7 @@ jobs:
           for p in $LISTE; do
             p=${p%/}
             [ -f "$p/senaryo.json" ] || continue
+            if python -c "import json,sys;sys.exit(0 if str(json.load(open(sys.argv[1]+'/senaryo.json')).get('durum','')).startswith('taslak') else 1)" "$p"; then echo "taslak, atlandı: $p"; continue; fi
             if [ -z "$PROJE" ] && [ -f "$p/video.mp4" ]; then continue; fi
             echo "=== $p ==="
             TARZ=$(python -c "import json,sys;print(json.load(open(sys.argv[1]+'/senaryo.json')).get('tarz',''))" "$p")
