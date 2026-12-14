@@ -26,7 +26,11 @@ jobs:
       - name: Kurulum
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          pip install -q pillow requests numpy opencv-python-headless
+          pip install -q pillow requests numpy opencv-python-headless onnxruntime rembg pymatting
+      - uses: actions/cache@v4
+        with:
+          path: ~/.u2net
+          key: rembg-video-v1
       - name: Uret
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
