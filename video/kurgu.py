@@ -47,6 +47,17 @@ class KlipOkuyucu:
         r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                             "-of", "csv=p=0", yol], capture_output=True, text=True).stdout.strip().split(",")
         sw, sh = int(r[0]), int(r[1])
+        # siyah kenar (letterbox) varsa kırp: aksi halde sahne geçişlerinde ekran kararıyor
+        cd = subprocess.run(["ffmpeg", "-v", "info", "-ss", f"{bas:.2f}", "-i", yol, "-t", "3", "-vf",
+                             "cropdetect=24:2:0", "-f", "null", "-"], capture_output=True, text=True).stderr
+        import re
+        cr = re.findall(r"crop=(\d+):(\d+):(\d+):(\d+)", cd)
+        self.kirp = ""
+        if cr:
+            cw, ch, cx, cy = map(int, max(set(cr), key=cr.count))
+            if (cw < sw - 8 or ch < sh - 8) and cw > sw * 0.6 and ch > sh * 0.6:
+                self.kirp = f"crop={cw}:{ch}:{cx}:{cy},"
+                sw, sh = cw, ch
         self.w = W
         self.h = int(round(sh * W / sw / 2) * 2)
         self.p, self.i, self.son = None, -1, None
@@ -55,7 +66,7 @@ class KlipOkuyucu:
         if self.p:
             self.p.kill()
         self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{self.bas:.2f}", "-i", self.yol, "-an",
-                                   "-vf", f"fps={FPS},scale={self.w}:{self.h}", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                                   "-vf", f"{self.kirp}fps={FPS},scale={self.w}:{self.h}", "-f", "rawvideo", "-pix_fmt", "rgb24",
                                    "-"], stdout=subprocess.PIPE)
         self.i = -1
 
@@ -80,8 +91,8 @@ def video_zemin(kh, u):
     s = 1.0 + 0.05 * max(0.0, 1 - u / 0.25)
     kucuk = cv2.resize(v, (W // 6, max(2, int(v.shape[0] * W / v.shape[1] / 6))))
     bg = cv2.resize(cv2.GaussianBlur(kucuk, (0, 0), 5), (W, int(H)), interpolation=cv2.INTER_LINEAR)
-    bg = (bg.astype(np.float32) * 0.45).astype(np.uint8)
-    z = max(1.0, 1000 / v.shape[0]) * s  # yatay klipler: en az 1000 px yükseklik, yanlar kırpılır
+    bg = (bg.astype(np.float32) * 0.6).astype(np.uint8)
+    z = max(1.0, 1150 / v.shape[0]) * s  # yatay klipler: en az 1000 px yükseklik, yanlar kırpılır
     fg = cv2.resize(v, (int(W * z), int(v.shape[0] * z)))
     fh, fw = fg.shape[:2]
     x0 = (fw - W) // 2
