@@ -1,6 +1,5 @@
 {
   "tarz": "foto",
-  "durum": "taslak - fotoğraf bekleniyor",
   "baslik": "Ya Arda Güler'in adı Gülerinho olsaydı? | Arda vs Vinicius ilk 3 sezon",
   "aciklama": "Ya Arda Güler'in adı Arda Gülerinho olsaydı?\n\nİlk 3 sezon: Vinicius 14 gol 16 asist, Arda 18 gol 25 asist. Hem de daha az maçta. Vinicius 4. sezonunda patladı, Arda şu an 4. sezonunda.\n\nSence Arda hak ettiği değeri görüyor mu? Yorumlara yaz.\n\n#ardagüler #realmadrid #vinicius",
   "etiketler": [
@@ -15,5 +14,110 @@
     "prompt": "epic rising cinematic hybrid trap, confident, building tension, no vocals",
     "ses": 0.22
   },
-  "kaynak": "Arda: therealchamps.com (23/24 12m 6G 0A; 24/25 49m 6G 11A; 25/26 51m 6G 14A). Vinicius: flashscore (18/19 31m 3G 9A; 19/20 38m 5G 3A; 20/21 49m 6G 4A; 21/22 52m 22G 16A)"
+  "kaynak": "Arda: therealchamps.com (23/24 12m 6G 0A; 24/25 49m 6G 11A; 25/26 51m 6G 14A). Vinicius: flashscore (18/19 31m 3G 9A; 19/20 38m 5G 3A; 20/21 49m 6G 4A; 21/22 52m 22G 16A)",
+  "kareler": [
+    {
+      "kelime": "Arda",
+      "foto": "arda_portre.jpg",
+      "kesim": true,
+      "hook": [
+        "ARDA GÜLERİNHO",
+        "OLSAYDI?"
+      ]
+    },
+    {
+      "kelime": "Ve",
+      "foto": "arda_2032.jpg",
+      "kesim": true,
+      "etiket": "DÜNYA YILDIZI DERDİK"
+    },
+    {
+      "kelime": "Çünkü",
+      "foto": "birlikte.jpg",
+      "kesim": true,
+      "etiket": "ARDA vs VINICIUS"
+    },
+    {
+      "kelime": "Vinicius'un",
+      "foto": "vini_tanitim.jpg",
+      "kesim": true,
+      "etiket": "VINICIUS · İLK 3 SEZON"
+    },
+    {
+      "kelime": "on",
+      "foto": "vini_tanitim.jpg",
+      "sadece_zemin": true,
+      "sayac": 14,
+      "sayac_alt": "GOL"
+    },
+    {
+      "kelime": "altı",
+      "foto": "vini_tanitim.jpg",
+      "sadece_zemin": true,
+      "sayac": 16,
+      "sayac_alt": "ASİST"
+    },
+    {
+      "kelime": "Arda'nın",
+      "foto": "arda_tanitim.jpg",
+      "kesim": true,
+      "etiket": "ARDA · İLK 3 SEZON"
+    },
+    {
+      "kelime": "on",
+      "foto": "arda_tanitim.jpg",
+      "sadece_zemin": true,
+      "sayac": 18,
+      "sayac_alt": "GOL"
+    },
+    {
+      "kelime": "yirmi",
+      "foto": "arda_tanitim.jpg",
+      "sadece_zemin": true,
+      "sayac": 25,
+      "sayac_alt": "ASİST"
+    },
+    {
+      "kelime": "Üstelik",
+      "foto": "arda_sevinc.jpg",
+      "kesim": true,
+      "etiket": "112 MAÇ · VINICIUS 118"
+    },
+    {
+      "kelime": "yıllarda",
+      "foto": "vini_sevinc.jpg",
+      "kesim": true,
+      "etiket": "GELECEĞİN YILDIZI"
+    },
+    {
+      "kelime": "Dördüncü",
+      "foto": "vini_sevinc.jpg",
+      "kesim": true,
+      "etiket": "4. SEZON: 22 GOL · 16 ASİST"
+    },
+    {
+      "kelime": "Arda",
+      "foto": "arda_2032.jpg",
+      "kesim": true,
+      "etiket": "ARDA ŞU AN 4. SEZONUNDA"
+    },
+    {
+      "kelime": "Fark",
+      "foto": "birlikte.jpg",
+      "kesim": true,
+      "etiket": "BELKİ SADECE İSİM"
+    },
+    {
+      "kelime": "Sence",
+      "foto": "arda_portre.jpg",
+      "sadece_zemin": true,
+      "son": [
+        "GÜLERİNHO",
+        "DEĞERİ BİLİNİYOR MU?"
+      ]
+    }
+  ],
+  "yayin": {
+    "youtube": "2026-12-14 23:00"
+  }
 }
