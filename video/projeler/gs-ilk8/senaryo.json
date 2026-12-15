@@ -1,6 +1,5 @@
 {
   "tarz": "foto",
-  "durum": "taslak - fotoğraf bekleniyor",
   "baslik": "Galatasaray ilk 8'e girer mi? Paris'te bir gece | Şampiyonlar Ligi",
   "metin": "Galatasaray, Şampiyonlar Ligi'nde ilk sekize sadece bir puan uzakta. Ama önünde iki final var. Altı maçta on puan, on ikinci sıra. İlk rakip Feyenoord. Ve Feyenoord tam bir çöküşte. Son on bir maçtır kazanamıyor. Geçen hafta Groningen'e altı-beş yenildi. Şampiyonlar Ligi'nde sondan üçüncü. Bu maç kazanılmak zorunda. Asıl sınav Paris. PSG, Fransa'da lider ve bu sezon Avrupa'da hiç yenilmedi. Ama yaralı. {Kvaratshelya|Kvaratskhelia} ve {Due|Doué} çapraz bağdan uzun süre yok, Nuno Mendes de sakat. Üstelik son iki Avrupa maçında kazanamadılar. Hesap basit: iki galibiyet, on altı puan. Neden on altı? Geçen sezonun son gecesine bak. Real Madrid Lizbon'da Benfica'ya dört-iki yenildi. On beş puanda kaldı, dokuzuncu oldu. Sporting'in sadece bir puan gerisinde. Avrupa'nın en büyüğü bile tek bir puan yüzünden play-off oynamak zorunda kaldı. Paris'te tek bir gece. Galatasaray tarih yazabilir mi? Yorumlara yaz.",
   "aciklama": "Galatasaray ilk 8'e sadece 1 puan uzakta.\n\n6 maçta 10 puan, 12. sıra. Önce evde 11 maçtır kazanamayan Feyenoord, sonra Paris'te sakatlarla boğuşan PSG. İki galibiyet = 16 puan. Geçen sezon Real Madrid 15 puanla ilk 8'in dışında kalmıştı.\n\nGalatasaray Paris'ten puanla döner mi? Yorumlara yaz.\n\n#galatasaray #şampiyonlarligi #psg",
@@ -15,5 +14,140 @@
     "prompt": "epic cinematic tension build, stadium anthem feel, hybrid trap, no vocals",
     "ses": 0.22
   },
-  "kaynak": "Milli Gazete (GS 6m 10p 12-12, 12.), UEFA tablo MD6 (Feyenoord 34.), Sporx (Groningen 6-5, 11 maç galibiyetsiz), fubo/bsinews (Kvara+Doué ÇB, Mendes sakat), fotmob (PSG son sonuçlar, Ligue 1 lider 35p), Bleacher Report (2025-26 Real Madrid 15p, Sporting 16p)"
+  "kaynak": "Milli Gazete (GS 6m 10p 12-12, 12.), UEFA tablo MD6 (Feyenoord 34.), Sporx (Groningen 6-5, 11 maç galibiyetsiz), fubo/bsinews (Kvara+Doué ÇB, Mendes sakat), fotmob (PSG son sonuçlar, Ligue 1 lider 35p), Bleacher Report (2025-26 Real Madrid 15p, Sporting 16p)",
+  "kareler": [
+    {
+      "kelime": "Galatasaray",
+      "video": "gol.mov",
+      "bas": 2.4,
+      "hook": [
+        "İLK 8'E",
+        "1 PUAN"
+      ]
+    },
+    {
+      "kelime": "Ama",
+      "video": "gol.mov",
+      "bas": 8.6,
+      "etiket": "ÖNÜNDE İKİ FİNAL"
+    },
+    {
+      "kelime": "Altı",
+      "grafik": {
+        "tip": "halka",
+        "deger": 10,
+        "max": 16,
+        "kicker": "ŞAMPİYONLAR LİGİ",
+        "baslik": "GALATASARAY",
+        "alt_baslik": "PUAN",
+        "etiket": "12. SIRA"
+      }
+    },
+    {
+      "kelime": "İlk",
+      "foto": "feyenoord.jpg",
+      "etiket": "1. FİNAL · FEYENOORD"
+    },
+    {
+      "kelime": "Son",
+      "grafik": {
+        "tip": "halka",
+        "deger": 11,
+        "max": 11,
+        "kicker": "FEYENOORD",
+        "baslik": "ÇÖKÜŞTE",
+        "alt_baslik": "MAÇTIR GALİBİYET YOK",
+        "etiket": "SON: GRONINGEN 6-5"
+      }
+    },
+    {
+      "kelime": "sondan",
+      "foto": "feyenoord.jpg",
+      "odak_x": 0.35,
+      "etiket": "ŞAMPİYONLAR LİGİ'NDE 34."
+    },
+    {
+      "kelime": "Asıl",
+      "foto": "parc.jpg",
+      "etiket": "2. FİNAL · PARİS"
+    },
+    {
+      "kelime": "yaralı",
+      "foto": "psg_sakat.jpg",
+      "etiket": "KVARA VE DOUÉ: ÇAPRAZ BAĞ"
+    },
+    {
+      "kelime": "Üstelik",
+      "foto": "parc.jpg",
+      "odak_x": 0.7,
+      "etiket": "SON 2 AVRUPA MAÇI: GALİBİYET YOK"
+    },
+    {
+      "kelime": "Hesap",
+      "grafik": {
+        "tip": "halka",
+        "deger": 16,
+        "max": 16,
+        "kicker": "TEK YOL",
+        "baslik": "GALATASARAY",
+        "alt_baslik": "PUAN",
+        "etiket": "İKİ GALİBİYET"
+      }
+    },
+    {
+      "kelime": "Real",
+      "foto": "real.jpg",
+      "etiket": "BENFICA 4-2 REAL MADRID"
+    },
+    {
+      "kelime": "On",
+      "grafik": {
+        "tip": "kiyas",
+        "kicker": "2025-26 · SON HAFTA",
+        "baslik": "İLK 8 BARAJI",
+        "satirlar": [
+          {
+            "ad": "SPORTING",
+            "deger": 16,
+            "not": "8. · İLK 8"
+          },
+          {
+            "ad": "REAL MADRID",
+            "deger": 15,
+            "not": "9. · PLAY-OFF"
+          }
+        ],
+        "rozet": "TEK PUAN"
+      }
+    },
+    {
+      "kelime": "Avrupa'nın",
+      "foto": "real.jpg",
+      "odak_x": 0.3,
+      "etiket": "TEK PUAN, PLAY-OFF"
+    },
+    {
+      "kelime": "Paris'te",
+      "foto": "okan.jpg",
+      "etiket": "PARİS'TE TEK GECE"
+    },
+    {
+      "kelime": "Galatasaray",
+      "foto": "tifo.jpg",
+      "son": [
+        "GALATASARAY",
+        "TARİH YAZAR MI?"
+      ]
+    }
+  ],
+  "kapak": {
+    "foto": "okan.jpg",
+    "ust": "GALATASARAY",
+    "buyuk": "İLK 8?",
+    "rozet": "10 → 16",
+    "rozet_alt": "PARİS'TE TEK GECE"
+  },
+  "yayin": {
+    "youtube": "2026-12-15 23:45"
+  }
 }
