@@ -132,6 +132,27 @@ def main():
         print("YouTube bağlantısı ÇALIŞIYOR (erişim anahtarı alındı).")
         k = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "snippet,statistics", "mine": "true"},
                          headers={"Authorization": f"Bearer {tok}"}, timeout=30).json()
+        # video bazında performans
+        up = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "contentDetails", "mine": "true"},
+                          headers={"Authorization": f"Bearer {tok}"}, timeout=30).json()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        pl = requests.get("https://www.googleapis.com/youtube/v3/playlistItems", params={"part": "contentDetails", "playlistId": up, "maxResults": 50},
+                          headers={"Authorization": f"Bearer {tok}"}, timeout=30).json()
+        ids = ",".join(i["contentDetails"]["videoId"] for i in pl.get("items", []))
+        vs = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "snippet,statistics", "id": ids},
+                          headers={"Authorization": f"Bearer {tok}"}, timeout=30).json()
+        for v in vs.get("items", []):
+            st = v["statistics"]
+            print("VIDEO", v["id"], v["snippet"]["publishedAt"][:16], "| izlenme", st.get("viewCount"), "| beğeni", st.get("likeCount"),
+                  "| yorum", st.get("commentCount"), "|", v["snippet"]["title"][:70])
+        try:
+            a = requests.get("https://youtubeanalytics.googleapis.com/v2/reports", params={
+                "ids": "channel==MINE", "startDate": "2026-12-01", "endDate": datetime.now(TR).strftime("%Y-%m-%d"),
+                "metrics": "views,averageViewPercentage,averageViewDuration,subscribersGained", "dimensions": "video",
+                "sort": "-views", "maxResults": 25}, headers={"Authorization": f"Bearer {tok}"}, timeout=30).json()
+            for r in a.get("rows", []):
+                print("ANALIZ", r)
+        except Exception as e:
+            print("analiz hatası", e)
         for c in k.get("items", []):
             print("Kanal:", c["snippet"]["title"], "| abone:", c["statistics"].get("subscriberCount"),
                   "| video:", c["statistics"].get("videoCount"), "| izlenme:", c["statistics"].get("viewCount"))
