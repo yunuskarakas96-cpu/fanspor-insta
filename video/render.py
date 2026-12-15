@@ -396,8 +396,8 @@ def miks(proje, plan, cikti_wav):
     with wave.open(sfx_yol, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
         w.writeframes((np.clip(sfx, -1, 1) * 32767).astype(np.int16).tobytes())
-    ses_eq = ("highpass=f=90,equalizer=f=300:t=q:w=1.2:g=-5,equalizer=f=150:t=q:w=1:g=-1.5,"
-              "equalizer=f=3500:t=q:w=1.0:g=5,treble=g=4:f=8000,acompressor=threshold=-18dB:ratio=3:attack=10:release=120")
+    ses_eq = ("highpass=f=110,equalizer=f=200:t=q:w=1:g=-3,equalizer=f=3000:t=q:w=1.2:g=1.5,"
+              "acompressor=threshold=-20dB:ratio=2:attack=20:release=200,aecho=0.85:0.6:28|47:0.14|0.08")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(proje, "ses.mp3"), "-i", sfx_yol,
                     "-filter_complex",
                     f"[0:a]{ses_eq},adelay=0|0,apad[v];[1:a]volume=0.9[s];[v][s]amix=inputs=2:duration=longest:normalize=0,"

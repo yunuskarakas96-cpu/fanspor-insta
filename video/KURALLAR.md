@@ -19,3 +19,7 @@
 - Her videoya `kapak` tanımı yazılır; video/kapak.py 1080x1920 kapak.jpg üretir (render sonrası otomatik).
 - Kural: tek büyük yüz (temiz portre kesimi, grafik/yazılı fotoğraf değil), en fazla 3-4 kelime dev yazı (üst beyaz + büyük turuncu), tek sarı rakam rozeti + kısa alt yazı. Yazılar ortada.
 - YouTube: video işlendikten sonra thumbnails.set ile konur (saatlik iş tekrar dener). Instagram: Reels cover_url olarak gider.
+
+## Ses ayarı (16 Aralık 2026)
+- Seslendirme "Doğal" ayarla işlenir: yumuşak EQ, hafif sıkıştırma, çok hafif oda havası. Eski sert ayar (yüksek tiz ve netlik, ağır sıkıştırma) "mikrofonun dibinde" gibi duyuluyordu, kullanılmaz.
+- Taraftar/müzik altında sesin her kelimede en az 14 dB önde olma kontrolü aynen geçerli.

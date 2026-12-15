@@ -356,9 +356,10 @@ def miks(proje, plan, cikti):
     """
     sure = plan["sure"]
     n = int((sure + 1) * SR)
-    eq = ("highpass=f=90,equalizer=f=300:t=q:w=1.2:g=-5,equalizer=f=150:t=q:w=1:g=-1.5,"
-          "equalizer=f=3500:t=q:w=1.0:g=5,treble=g=4:f=8000,acompressor=threshold=-18dB:ratio=3:attack=10:release=120,"
-          "dynaudnorm=f=100:g=5:p=0.9:m=8,loudnorm=I=-16:TP=-2")  # dynaudnorm: cümle sonunda kısılan kelimeleri yükseltir
+    # "Doğal" ses ayarı (16 Aralık 2026, kullanıcı seçti): yumuşak EQ, hafif sıkıştırma, çok hafif oda havası
+    eq = ("highpass=f=110,equalizer=f=200:t=q:w=1:g=-3,equalizer=f=3000:t=q:w=1.2:g=1.5,"
+          "acompressor=threshold=-20dB:ratio=2:attack=20:release=200,dynaudnorm=f=250:g=15:p=0.9:m=3,"
+          "aecho=0.85:0.6:28|47:0.14|0.08,loudnorm=I=-16:TP=-2")  # dynaudnorm: cümle sonunda kısılan kelimeleri yükseltir
     vtmp = os.path.join(proje, "_v.wav")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(proje, "ses.mp3"), "-af", eq, "-ar", str(SR),
                     "-ac", "1", vtmp], check=True)
