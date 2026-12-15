@@ -74,7 +74,8 @@
     {
       "kelime": "yaralı",
       "foto": "psg_sakat.jpg",
-      "etiket": "KVARA VE DOUÉ: ÇAPRAZ BAĞ"
+      "etiket": "KVARA VE DOUÉ: ÇAPRAZ BAĞ",
+      "odak_x": 0.22
     },
     {
       "kelime": "Üstelik",
@@ -97,7 +98,8 @@
     {
       "kelime": "Real",
       "foto": "real.jpg",
-      "etiket": "BENFICA 4-2 REAL MADRID"
+      "etiket": "BENFICA 4-2 REAL MADRID",
+      "odak_x": 0.1
     },
     {
       "kelime": "On",
@@ -123,7 +125,7 @@
     {
       "kelime": "Avrupa'nın",
       "foto": "real.jpg",
-      "odak_x": 0.3,
+      "odak_x": 0.88,
       "etiket": "TEK PUAN, PLAY-OFF"
     },
     {
@@ -141,11 +143,12 @@
     }
   ],
   "kapak": {
-    "foto": "okan.jpg",
+    "foto": "okan_kapak.jpg",
     "ust": "GALATASARAY",
     "buyuk": "İLK 8?",
     "rozet": "10 → 16",
-    "rozet_alt": "PARİS'TE TEK GECE"
+    "rozet_alt": "PARİS'TE TEK GECE",
+    "boy": 0.62
   },
   "yayin": {
     "youtube": "2026-12-15 23:45"
