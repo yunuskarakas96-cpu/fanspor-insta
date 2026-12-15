@@ -73,9 +73,8 @@
     },
     {
       "kelime": "yaralı",
-      "foto": "psg_sakat.jpg",
-      "etiket": "KVARA VE DOUÉ: ÇAPRAZ BAĞ",
-      "odak_x": 0.22
+      "foto": "psg_sakat_k.jpg",
+      "etiket": "KVARA VE DOUÉ: ÇAPRAZ BAĞ"
     },
     {
       "kelime": "Üstelik",
@@ -97,9 +96,8 @@
     },
     {
       "kelime": "Real",
-      "foto": "real.jpg",
-      "etiket": "BENFICA 4-2 REAL MADRID",
-      "odak_x": 0.1
+      "foto": "real_sol.jpg",
+      "etiket": "BENFICA 4-2 REAL MADRID"
     },
     {
       "kelime": "On",
@@ -124,8 +122,7 @@
     },
     {
       "kelime": "Avrupa'nın",
-      "foto": "real.jpg",
-      "odak_x": 0.88,
+      "foto": "real_sag.jpg",
       "etiket": "TEK PUAN, PLAY-OFF"
     },
     {
