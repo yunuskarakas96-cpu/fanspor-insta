@@ -166,7 +166,9 @@ def kiyas(k, u):
     mx = max(r["deger"] for r in sat)
     kazanan = max(range(len(sat)), key=lambda i: sat[i]["deger"])
     x0, x1 = 140, W - 140
-    ys = [760 + i * 300 for i in range(len(sat))]
+    n = len(sat)
+    bas, ara = (760, 300) if n <= 2 else (620, min(260, 700 // (n - 1)))
+    ys = [bas + i * ara for i in range(n)]
     s, c = _yuzey()
     ps = []
     for i, r in enumerate(sat):
@@ -203,7 +205,7 @@ def kiyas(k, u):
             renk = (20, 20, 20) if i == kazanan else (20, 20, 20)
             if w > 160:
                 dr.text((x0 + w - 24, y + 37), sayi, font=font(ANTON, 60), fill=renk + (255,), anchor="rm")
-        if k.get("rozet") and u > bitis - 0.05:
+        if k.get("rozet") and u > bitis - 0.05 and len(sat) <= 3:
             a = ease_back((u - bitis + 0.05) / 0.35)
             fr = font(ANTON, int(110 * min(1.15, a)))
             y = ys[-1] + 230

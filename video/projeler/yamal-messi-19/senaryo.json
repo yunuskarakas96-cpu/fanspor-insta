@@ -1,0 +1,19 @@
+{
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Messi + Ronaldo'yu topla, Yamal yine önde | 19 yaşında kim daha iyiydi?",
+  "metin": "{Mesi|Messi} ile Ronaldo'nun on dokuz yaşındaki rakamlarını topla. Lamine Yamal ikisini birden geçiyor. On dokuzuncu doğum gününde {Mesi|Messi}: on bir gol, altı asist. Ronaldo: sadece altı gol. Lamine Yamal: elli altı gol, altmış dört asist. Tam yüz yirmi gole katkı. {Mesi|Messi}, Barcelona'da ellinci golüne yirmi bir yaşında ulaştı. Yamal on dokuz yaşında. Neredeyse iki yıl önce. Ama unutma: {Mesi|Messi} o yaştan sonra sekiz Altın Top kazandı. Sence Yamal, {Mesi|Messi}'yi geçebilir mi? Yorumlara yaz.",
+  "aciklama": "Messi ile Ronaldo'nun 19 yaşındaki rakamlarını topla. Lamine Yamal ikisini birden geçiyor.\n\n19. doğum gününde Messi 11 gol 6 asist, Ronaldo 6 gol. Yamal: 56 gol, 64 asist. Barcelona'da 50. golüne de Messi'den neredeyse 2 yıl önce ulaştı.\n\nSence Yamal, Messi'yi geçebilir mi? Yorumlara yaz.\n\n#yamal #messi #barcelona",
+  "etiketler": [
+    "lamine yamal",
+    "messi",
+    "ronaldo",
+    "19 yaş",
+    "barcelona"
+  ],
+  "muzik": {
+    "prompt": "epic cinematic hybrid trap, confident, building, no vocals",
+    "ses": 0.22
+  },
+  "kaynak": "Planet Football 19 yaş karşılaştırması (Yamal 182 maç 56G 64A; Messi 43 maç 11G 6A; Ronaldo 55 maç 6G); World Soccer Talk (50. gol: Yamal 19y49g, Messi 21y120g)"
+}
