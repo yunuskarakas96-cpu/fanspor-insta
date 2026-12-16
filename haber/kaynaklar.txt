@@ -1,0 +1,128 @@
+# ad | tür | rss adresi
+BBC Sport Football | gazete/site | https://feeds.bbci.co.uk/sport/football/rss.xml
+Sky Sports Football | tv | https://www.skysports.com/rss/12040
+ESPN FC | tv | https://www.espn.com/espn/rss/soccer/news
+The Guardian Football | gazete | https://www.theguardian.com/football/rss
+The Independent Football | gazete | https://www.independent.co.uk/sport/football/rss
+Daily Mail Football | gazete | https://www.dailymail.co.uk/sport/football/index.rss
+The Telegraph Football | gazete | https://www.telegraph.co.uk/football/rss.xml
+Mirror Football | gazete | https://www.mirror.co.uk/sport/football/?service=rss
+The Sun Football | gazete | https://www.thesun.co.uk/sport/football/feed/
+Evening Standard Football | gazete | https://www.standard.co.uk/sport/football/rss
+Football365 | site | https://www.football365.com/feed
+FourFourTwo | dergi | https://www.fourfourtwo.com/feeds.xml
+90min | site | https://www.90min.com/posts.rss
+Goal | site | https://www.goal.com/feeds/en/news
+Football Italia | site | https://football-italia.net/feed/
+Football London | site | https://www.football.london/?service=rss
+Manchester Evening News Football | gazete | https://www.manchestereveningnews.co.uk/sport/football/?service=rss
+Liverpool Echo Football | gazete | https://www.liverpoolecho.co.uk/sport/football/?service=rss
+talkSPORT | radyo/tv | https://talksport.com/football/feed/
+CBS Sports Soccer | tv | https://www.cbssports.com/rss/headlines/soccer/
+Fox Sports Soccer | tv | https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30&tags=fs/soccer
+Yahoo Sports Soccer | site | https://sports.yahoo.com/soccer/rss/
+NBC Sports Soccer | tv | https://www.nbcsports.com/soccer/rss
+The Athletic Football | gazete | https://www.nytimes.com/athletic/rss/football/
+Reuters Sports | ajans | https://www.reutersagency.com/feed/?best-topics=sports&post_type=best
+AP Soccer | ajans | https://apnews.com/hub/soccer?format=rss
+Marca | gazete | https://e00-marca.uecdn.es/rss/futbol/primera-division.xml
+Marca Real Madrid | gazete | https://e00-marca.uecdn.es/rss/futbol/real-madrid.xml
+Marca Barcelona | gazete | https://e00-marca.uecdn.es/rss/futbol/barcelona.xml
+AS | gazete | https://as.com/rss/futbol/portada.xml
+AS Real Madrid | gazete | https://as.com/rss/futbol/real_madrid.xml
+Mundo Deportivo | gazete | https://www.mundodeportivo.com/rss/futbol
+Sport.es | gazete | https://www.sport.es/es/rss/futbol/rss.xml
+Relevo | site | https://www.relevo.com/rss/futbol.xml
+El País Deportes | gazete | https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/deportes/portada
+Estadio Deportivo | gazete | https://www.estadiodeportivo.com/rss/
+Defensa Central | site | https://www.defensacentral.com/rss/
+Gazzetta dello Sport | gazete | https://www.gazzetta.it/rss/calcio.xml
+Corriere dello Sport | gazete | https://www.corrieredellosport.it/rss/calcio
+Tuttosport | gazete | https://www.tuttosport.com/rss/calcio
+Sky Sport Italia | tv | https://sport.sky.it/rss/calcio.xml
+Calciomercato.com | site | https://www.calciomercato.com/feed
+Football Italia News | site | https://football-italia.net/category/news/feed/
+L'Équipe Football | gazete | https://dwh.lequipe.fr/api/edito/rss?path=/Football/
+RMC Sport Football | tv | https://rmcsport.bfmtv.com/rss/football/
+Foot Mercato | site | https://www.footmercato.net/flux-rss
+Le Parisien Sport | gazete | https://feeds.leparisien.fr/leparisien/rss/sports
+So Foot | dergi | https://www.sofoot.com/rss.xml
+Kicker | dergi | https://newsfeed.kicker.de/news/fussball
+Sport1 | tv | https://www.sport1.de/news.rss
+Sportschau | tv | https://www.sportschau.de/fussball/index~rss2.xml
+Bild Fußball | gazete | https://www.bild.de/feed/sport-fussball.xml
+Transfermarkt DE | site | https://www.transfermarkt.de/rss/news
+Spox | site | https://www.spox.com/pub/rss/sp-fussball.xml
+Record | gazete | https://www.record.pt/rss
+A Bola | gazete | https://www.abola.pt/rss
+O Jogo | gazete | https://www.ojogo.pt/rss
+Maisfutebol | site | https://maisfutebol.iol.pt/rss
+Globo Esporte Futebol | tv | https://ge.globo.com/rss/ge/futebol/
+UOL Esporte | site | https://rss.uol.com.br/feed/esporte.xml
+Lance! | gazete | https://www.lance.com.br/rss
+Olé | gazete | https://www.ole.com.ar/rss/ultimas-noticias/
+TyC Sports | tv | https://www.tycsports.com/rss.xml
+ESPN Deportes | tv | https://espndeportes.espn.com/rss/futbol/news
+Voetbal International | dergi | https://www.vi.nl/rss
+NOS Voetbal | tv | https://feeds.nos.nl/nossportvoetbal
+De Telegraaf Sport | gazete | https://www.telegraaf.nl/rss/sport/voetbal
+HLN Voetbal | gazete | https://www.hln.be/sport/voetbal/rss.xml
+Sport.pl | site | https://www.sport.pl/pilka/0,0.html?xml=rss
+UEFA | kurum | https://www.uefa.com/rssfeed/news/rss.xml
+FIFA | kurum | https://www.fifa.com/rss
+OneFootball | site | https://onefootball.com/en/rss
+Bleacher Report World Football | site | https://bleacherreport.com/articles/feed?tag_id=10
+Squawka | site | https://www.squawka.com/en/feed/
+Opta Analyst | site | https://theanalyst.com/feed
+Planet Football | site | https://www.planetfootball.com/feed
+GiveMeSport Football | site | https://www.givemesport.com/football/feed/
+SI Soccer | dergi | https://www.si.com/soccer/.rss/full/
+World Soccer Talk | site | https://worldsoccertalk.com/feed/
+Get Football News France | site | https://www.getfootballnewsfrance.com/feed/
+Get Spanish Football News | site | https://www.getfootballnewsspain.com/feed/
+Get Italian Football News | site | https://www.getitalianfootballnews.com/feed/
+Get German Football News | site | https://www.getgermanfootballnews.com/feed/
+Barca Universal | site | https://barcauniversal.com/feed/
+Managing Madrid | site | https://www.managingmadrid.com/rss/index.xml
+Al Jazeera Sport | tv | https://www.aljazeera.com/xml/rss/all.xml
+Fanatik | gazete | https://www.fanatik.com.tr/rss/futbol
+Fotomaç | gazete | https://www.fotomac.com.tr/rss/futbol.xml
+Sabah Spor | gazete | https://www.sabah.com.tr/rss/spor.xml
+Hürriyet Spor | gazete | https://www.hurriyet.com.tr/rss/spor
+Milliyet Spor | gazete | https://www.milliyet.com.tr/rss/rssnew/sporrss.xml
+Sözcü Spor | gazete | https://www.sozcu.com.tr/feeds-rss-category-spor
+Habertürk Spor | tv | https://www.haberturk.com/rss/spor.xml
+NTV Spor | tv | https://www.ntvspor.net/rss
+TRT Spor | tv | https://www.trtspor.com.tr/rss/anasayfa.rss
+A Spor | tv | https://www.aspor.com.tr/rss/anasayfa.xml
+beIN Sports TR | tv | https://beinsports.com.tr/rss/futbol
+Sporx | site | https://www.sporx.com/_xml/rss.php
+Ajansspor | site | https://ajansspor.com/rss
+Fotospor | site | https://www.fotospor.com/rss
+TRT Haber Spor | tv | https://www.trthaber.com/spor_articles.rss
+CNN Türk Spor | tv | https://www.cnnturk.com/feed/rss/spor/news
+Anadolu Ajansı Spor | ajans | https://www.aa.com.tr/tr/rss/default?cat=spor
+DHA Spor | ajans | https://www.dha.com.tr/rss/spor
+İHA Spor | ajans | https://www.iha.com.tr/rss/spor
+Takvim Spor | gazete | https://www.takvim.com.tr/rss/spor.xml
+Star Spor | gazete | https://www.star.com.tr/rss/spor.xml
+Türkiye Gazetesi Spor | gazete | https://www.turkiyegazetesi.com.tr/rss/spor.xml
+Yeni Şafak Spor | gazete | https://www.yenisafak.com/rss?xml=spor
+Karar Spor | gazete | https://www.karar.com/rss/spor
+Mackolik | site | https://www.mackolik.com/rss/haberler
+Goal Türkiye | site | https://www.goal.com/feeds/tr/news
+Fanatik Galatasaray | gazete | https://www.fanatik.com.tr/rss/galatasaray
+Fanatik Fenerbahçe | gazete | https://www.fanatik.com.tr/rss/fenerbahce
+Fanatik Beşiktaş | gazete | https://www.fanatik.com.tr/rss/besiktas
+Google News Futbol TR | toplayıcı | https://news.google.com/rss/search?q=futbol+when:1d&hl=tr&gl=TR&ceid=TR:tr
+Google News Football EN | toplayıcı | https://news.google.com/rss/search?q=football+soccer+when:1d&hl=en-GB&gl=GB&ceid=GB:en
+Google News Fabrizio Romano | sosyal | https://news.google.com/rss/search?q=%22Fabrizio+Romano%22+when:1d&hl=en-GB&gl=GB&ceid=GB:en
+Google News David Ornstein | sosyal | https://news.google.com/rss/search?q=%22David+Ornstein%22+when:1d&hl=en-GB&gl=GB&ceid=GB:en
+Google News Viral Football | sosyal | https://news.google.com/rss/search?q=football+viral+video+when:1d&hl=en-GB&gl=GB&ceid=GB:en
+Reddit r/soccer | sosyal | https://www.reddit.com/r/soccer/top/.rss?t=day
+Reddit r/football | sosyal | https://www.reddit.com/r/football/top/.rss?t=day
+Reddit r/superlig | sosyal | https://www.reddit.com/r/superlig/top/.rss?t=day
+Reddit r/Galatasaray | sosyal | https://www.reddit.com/r/galatasaray/top/.rss?t=day
+Reddit r/fenerbahce | sosyal | https://www.reddit.com/r/fenerbahce/top/.rss?t=day
+Reddit r/realmadrid | sosyal | https://www.reddit.com/r/realmadrid/top/.rss?t=day
+Reddit r/Barca | sosyal | https://www.reddit.com/r/Barca/top/.rss?t=day
