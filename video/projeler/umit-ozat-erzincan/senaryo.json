@@ -1,7 +1,7 @@
 {
   "baslik": "\"Hiçbir başarınız yok\" dediler: Ümit Özat'ın cevabı ve Fenerbahçe maçı",
   "tarz": "foto",
-  "durum": "hazır",
+  "durum": "yayında",
   "metin": "\"Hiçbir başarınız yok.\" Bunu bir Fenerbahçe efsanesinin yüzüne söylediler. Ümit Özat, beş yıl aradan sonra teknik direktörlüğe döndü. Yeni takımı 2. Lig'den Erzincanspor, sözleşmesi bir buçuk yıllık. Ama daha imza töreninde bir gazeteci söz aldı: \"Altı kulüp çalıştırdınız, araştırmamıza göre hiçbir başarınız yok.\" Özat'ın cevabı tek cümle oldu: \"Öyle mi? Doğru araştırmamışsınız.\" Asıl ilginç kısım şu: Özat'ın Erzincanspor'la ikinci maçı, yirmi iki Aralık'ta Türkiye Kupası'nda Fenerbahçe'ye karşı. Yani kaptanlığını yaptığı, üç şampiyonluk yaşadığı kulübün karşısına bu kez rakip olarak çıkacak. Sence Ümit Özat, Fenerbahçe'ye çelme takabilir mi? Yorumlara yaz.",
   "kanca": "\"Hiçbir başarınız yok.\" Bunu bir Fenerbahçe efsanesinin yüzüne söylediler.",
   "kanca_puan": 79.4,
@@ -118,5 +118,8 @@
     "ses": 0.22
   },
   "kaynak": "NTV Spor, Sözcü, Haberler.com, Habertürk, TRT Spor, Haber7 (16 Aralık 2026)",
-  "duzenleme_notu": "ozat-imza: Chobani paneli kaldırıldı, yerine özgün basın odası zemini (elle çizildi, yapay zekâ yok). ozat-kenar: kullanıcı isteğiyle orijinal haliyle kullanıldı."
+  "duzenleme_notu": "ozat-imza: Chobani paneli kaldırıldı, yerine özgün basın odası zemini (elle çizildi, yapay zekâ yok). ozat-kenar: kullanıcı isteğiyle orijinal haliyle kullanıldı.",
+  "yayin": {
+    "youtube": "2026-12-16 23:05"
+  }
 }
