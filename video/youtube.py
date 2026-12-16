@@ -121,7 +121,19 @@ def sil(vid, tok):
     r.raise_for_status()
 
 
+def gizle(vid, tok):
+    r = requests.put("https://www.googleapis.com/youtube/v3/videos", params={"part": "status"},
+                     headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"},
+                     data=json.dumps({"id": vid, "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False}}),
+                     timeout=60)
+    print("gizleme", vid, r.status_code, r.text[:300])
+    r.raise_for_status()
+
+
 def main():
+    if os.environ.get("YT_GIZLE"):
+        gizle(os.environ["YT_GIZLE"], erisim_anahtari())
+        return
     if os.environ.get("YT_SIL"):
         sil(os.environ["YT_SIL"], erisim_anahtari())
         return

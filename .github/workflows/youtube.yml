@@ -12,6 +12,10 @@ on:
         description: "Silinecek YouTube video kimliği"
         required: false
         default: ""
+      gizle:
+        description: "Gizliye alınacak YouTube video kimliği"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -34,6 +38,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_TEST: ${{ github.event.inputs.test }}
           YT_SIL: ${{ github.event.inputs.sil }}
+          YT_GIZLE: ${{ github.event.inputs.gizle }}
         run: python video/youtube.py
       - name: Kaydet
         if: always()
