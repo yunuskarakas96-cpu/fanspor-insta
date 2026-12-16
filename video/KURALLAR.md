@@ -27,3 +27,6 @@
 ## Yapay zekâ görselleri (16 Aralık 2026)
 - Videoların üstüne "görsel yapay zekâ ile üretildi" yazısı KONMAZ (kullanıcı kalıcı olarak kaldırttı).
 - AI görselli videolarda YouTube'un resmi "değiştirilmiş/sentetik içerik" bayrağı (containsSyntheticMedia) otomatik açılır; görseller gerçek kişileri canlandırmaz (yüzsüz, arkadan, nesne/mekân).
+
+## Grafik renkleri (16 Aralık 2026)
+- İstatistik grafikleri (halka, kıyas çubukları) turuncu değil "yayın paleti": koyu lacivert zemin, kobalt→buz mavisi gradyan, beyaz rakam, buz mavisi etiket kutusu. Kaybeden çubuk gri-mavi.

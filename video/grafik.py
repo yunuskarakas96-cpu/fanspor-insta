@@ -16,20 +16,25 @@ import cairocffi as cairo
 from PIL import Image, ImageDraw
 from render import W, H, ANTON, OSWALD, TURUNCU, BEYAZ, font, ease_out, ease_back, yazi, yazi_genislik
 
-SARI = (255, 196, 40)
+# Yayın paleti (16 Aralık 2026): koyu lacivert zemin, buz mavisi vurgu, beyaz rakam
+SARI = (64, 214, 255)          # vurgu (kicker, alt başlık, etiket kutusu) - buz mavisi
+PARLAMA = (40, 150, 255)       # rakam parlaması
+ZEMIN_RENK = (8, 12, 22)
+G1 = (0.10, 0.42, 1.00)        # gradyan başı (kobalt)
+G2 = (0.30, 0.88, 1.00)        # gradyan sonu (buz mavisi)
 DOLUM = 0.8  # sn
 
 
 def _zemin():
     """Koyu dokulu zemin: dikey şeritler + vinyet + yatay tarama çizgisi. Bir kez çizilir."""
-    z = np.full((H, W, 3), (13, 14, 17), np.float32)
+    z = np.full((H, W, 3), ZEMIN_RENK, np.float32)
     for x in range(0, W, 120):  # hafif dikey şeritler
         z[:, x:x + 60] += 5
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     v = 1 - 0.55 * np.clip(np.hypot((xx - W / 2) / (W * 0.75), (yy - H * 0.45) / (H * 0.6)), 0, 1) ** 2
     z *= v[..., None]
     # merkezde sıcak ışık
-    z += (np.exp(-(((xx - W / 2) / 520) ** 2 + ((yy - 820) / 520) ** 2)) * 22)[..., None] * np.array([1.0, 0.55, 0.2])
+    z += (np.exp(-(((xx - W / 2) / 520) ** 2 + ((yy - 820) / 520) ** 2)) * 22)[..., None] * np.array([0.25, 0.55, 1.0])
     return np.clip(z, 0, 255).astype(np.uint8)
 
 
@@ -83,7 +88,7 @@ def _ust(dr, k, u):
         tw = yazi_genislik(dr, k["kicker"], f)
         x = W / 2 - (tw + 40) / 2
         dr.rectangle((x, y - 13, x + 26, y + 13), fill=SARI + (int(255 * a),))
-        dr.rectangle((x + 7, y - 6, x + 19, y + 6), fill=(13, 14, 17, int(255 * a)))
+        dr.rectangle((x + 7, y - 6, x + 19, y + 6), fill=ZEMIN_RENK + (int(255 * a),))
         yazi(dr, (x + 40 + tw / 2, y), k["kicker"], f, SARI + (int(255 * a),))
     if k.get("baslik"):
         f = font(ANTON, 150)
@@ -119,8 +124,8 @@ def halka(k, u):
     bas = -math.pi / 2
     if oran > 0.002:
         g = cairo.LinearGradient(cx - R, cy + R, cx + R, cy - R)
-        g.add_color_stop_rgb(0, 1.0, 0.36, 0.05)
-        g.add_color_stop_rgb(1, 1.0, 0.80, 0.18)
+        g.add_color_stop_rgb(0, *G1)
+        g.add_color_stop_rgb(1, *G2)
         c.set_source(g)
         c.arc(cx, cy, R, bas, bas + 2 * math.pi * oran); c.stroke()
         # uçtaki nokta
@@ -142,7 +147,7 @@ def halka(k, u):
         gl = katman.resize((W // 4, H // 4)).filter(__import__("PIL.ImageFilter", fromlist=["x"]).GaussianBlur(6))
         gl = gl.resize(im.size)
         arr = np.asarray(gl).astype(np.float32)
-        arr[..., :3] = np.array(TURUNCU, np.float32)
+        arr[..., :3] = np.array(PARLAMA, np.float32)
         arr[..., 3] *= 0.9 + 0.6 * vurus
         im.alpha_composite(Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)))
         im.alpha_composite(katman)
@@ -153,7 +158,7 @@ def halka(k, u):
             y = cy + R + 90 + 30 * (1 - a)
             dr.rounded_rectangle((W / 2 - w / 2 - 28, y - 44, W / 2 + w / 2 + 28, y + 44), 12,
                                  fill=SARI + (int(255 * min(1, a)),))
-            yazi(dr, (W / 2, y), k["etiket"], fe, (15, 15, 15, int(255 * min(1, a))))
+            yazi(dr, (W / 2, y), k["etiket"], fe, ZEMIN_RENK + (int(255 * min(1, a)),))
     return _metin(f, k, u, [yazilar])
 
 
@@ -181,10 +186,10 @@ def kiyas(k, u):
         if w > 1:
             if i == kazanan:
                 g = cairo.LinearGradient(x0, 0, x1, 0)
-                g.add_color_stop_rgb(0, 1.0, 0.36, 0.05); g.add_color_stop_rgb(1, 1.0, 0.80, 0.18)
+                g.add_color_stop_rgb(0, *G1); g.add_color_stop_rgb(1, *G2)
                 c.set_source(g)
             else:
-                c.set_source_rgba(0.75, 0.77, 0.82, 1)
+                c.set_source_rgba(0.42, 0.47, 0.56, 1)
             c.rectangle(x0, y, w, 70); c.fill()
     rgb, al = _np(s)
     bitis = 0.1 + 0.1 * (len(sat) - 1) + DOLUM
@@ -212,7 +217,7 @@ def kiyas(k, u):
             w = yazi_genislik(dr, k["rozet"], fr)
             dr.rounded_rectangle((W / 2 - w / 2 - 36, y - 70, W / 2 + w / 2 + 36, y + 70), 18,
                                  fill=SARI + (int(255 * min(1, a)),))
-            yazi(dr, (W / 2, y), k["rozet"], fr, (15, 15, 15, int(255 * min(1, a))))
+            yazi(dr, (W / 2, y), k["rozet"], fr, ZEMIN_RENK + (int(255 * min(1, a)),))
     return _metin(f, k, u, [yazilar])
 
 
