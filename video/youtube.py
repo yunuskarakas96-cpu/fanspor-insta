@@ -32,8 +32,8 @@ def yukle(proje, tok):
         "snippet": {"title": baslik, "description": sen.get("aciklama", ""),
                     "tags": sen.get("etiketler", []), "categoryId": "17", "defaultLanguage": "tr",
                     "defaultAudioLanguage": "tr"},
-        "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
-                   "containsSyntheticMedia": True},
+        "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, 
+                   "containsSyntheticMedia": bool(sen.get("ai_fotolar") or sen.get("tarz") == "klip")},
     }
     boy = os.path.getsize(video)
     r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",

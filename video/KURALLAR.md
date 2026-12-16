@@ -23,3 +23,7 @@
 ## Ses ayarı (16 Aralık 2026)
 - Seslendirme "Doğal" ayarla işlenir: yumuşak EQ, hafif sıkıştırma, çok hafif oda havası. Eski sert ayar (yüksek tiz ve netlik, ağır sıkıştırma) "mikrofonun dibinde" gibi duyuluyordu, kullanılmaz.
 - Taraftar/müzik altında sesin her kelimede en az 14 dB önde olma kontrolü aynen geçerli.
+
+## Yapay zekâ görselleri (16 Aralık 2026)
+- Videoların üstüne "görsel yapay zekâ ile üretildi" yazısı KONMAZ (kullanıcı kalıcı olarak kaldırttı).
+- AI görselli videolarda YouTube'un resmi "değiştirilmiş/sentetik içerik" bayrağı (containsSyntheticMedia) otomatik açılır; görseller gerçek kişileri canlandırmaz (yüzsüz, arkadan, nesne/mekân).

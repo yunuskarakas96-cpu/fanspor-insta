@@ -245,9 +245,6 @@ def on_yazi(im, k, u, plan, t):
     if lg:
         im.alpha_composite(lg, (120, 56))
     dr = ImageDraw.Draw(im, "RGBA")
-    if k.get("foto") in AI_DOSYALAR:
-        yazi(dr, (120 + (lg.width if lg else 0) + 16, 112), "GÖRSEL YAPAY ZEKÂ İLE ÜRETİLDİ", font(OSWALD, 24),
-             (255, 255, 255, 150), merkez=False)
     if k.get("etiket"):
         a = ease_out(u / 0.3)
         f = font(ANTON, 60)
