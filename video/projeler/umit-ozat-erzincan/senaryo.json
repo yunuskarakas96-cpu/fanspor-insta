@@ -38,21 +38,42 @@
     {
       "kelime": "Erzincanspor",
       "foto": "ozat-imza.jpg",
+      "odak_x": 0.3,
       "etiket": "ERZİNCANSPOR · 1,5 YIL"
     },
     {
       "kelime": "gazeteci",
       "foto": "ozat-studyo.jpg",
+      "odak_x": 0.6,
+      "etiket": "İMZA TÖRENİNDE GAZETECİ"
+    },
+    {
+      "kelime": "araştırmamıza",
+      "foto": "ozat-kulube.jpg",
       "etiket": "\"6 KULÜP, HİÇBİR BAŞARI\""
     },
     {
       "kelime": "Öyle",
       "foto": "ozat-studyo.jpg",
+      "odak_x": 0.6,
       "etiket": "\"DOĞRU ARAŞTIRMAMIŞSINIZ\""
+    },
+    {
+      "kelime": "Asıl",
+      "foto": "ozat-kenar.jpg",
+      "odak_x": 0.37,
+      "etiket": "ASIL OLAY"
+    },
+    {
+      "kelime": "ikinci",
+      "foto": "ozat-imza.jpg",
+      "odak_x": 0.3,
+      "etiket": "2. MAÇ: FENERBAHÇE"
     },
     {
       "kelime": "Fenerbahçe'ye",
       "foto": "ozat-fb-kaptan.jpg",
+      "odak_x": 0.55,
       "etiket": "22 ARALIK · TÜRKİYE KUPASI"
     },
     {
@@ -68,8 +89,14 @@
       }
     },
     {
+      "kelime": "rakip",
+      "foto": "ozat-kulube.jpg",
+      "etiket": "ŞİMDİ RAKİP"
+    },
+    {
       "kelime": "Sence",
       "foto": "ozat-kenar.jpg",
+      "odak_x": 0.37,
       "son": [
         "ÇELME",
         "TAKAR MI?"
