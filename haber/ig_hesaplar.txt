@@ -1,3 +1,25 @@
-# Türk futbol sosyal medya sayfaları (Instagram kullanıcı adı)
+# Türk futbol sosyal medya hesapları (Instagram kullanıcı adı).
+# Kullanıcı adları Business Discovery ilk çalıştığında otomatik doğrulanır; bulunamayanlar raporda "bulunamadı" görünür ve düzeltilir.
+# Futbol medya sayfaları
 zpor
 spor
+beinsportsturkiye
+aspor
+ntvspor
+trtspor
+fanatik
+fotomac
+sporx
+ajansspor
+futbolarena
+goalturkiye
+transfermarkt.tr
+# Kulüpler ve milli takım
+galatasaray
+fenerbahce
+besiktas
+trabzonspor
+millitakimlar
+# Oyuncular (en büyük Türk futbol hesapları)
+ardaguler
+kenanyildiz
