@@ -1,0 +1,41 @@
+name: Fan Spor foto düzenle
+on:
+  workflow_dispatch:
+    inputs:
+      proje:
+        description: "proje klasörü (örn. video/projeler/umit-ozat-erzincan)"
+        required: true
+      yeniden:
+        description: "var olan çıktıları da yeniden üret (evet/hayır)"
+        required: false
+        default: "hayır"
+permissions:
+  contents: write
+concurrency:
+  group: foto-duzenle
+  cancel-in-progress: false
+jobs:
+  duzenle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: pip install -q pillow requests numpy onnxruntime rembg
+      - name: Düzenle
+        env:
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+        run: |
+          test -n "$FAL_KEY" || { echo "FAL_KEY secret'i yok"; exit 1; }
+          if [ "${{ github.event.inputs.yeniden }}" = "evet" ]; then python video/foto_duzenle.py "${{ github.event.inputs.proje }}" --yeniden; else python video/foto_duzenle.py "${{ github.event.inputs.proje }}"; fi
+      - name: Kaydet
+        run: |
+          git config user.name "fanspor-bot"
+          git config user.email "fanspor-bot@users.noreply.github.com"
+          git add "${{ github.event.inputs.proje }}"
+          git commit -m "foto düzenleme: ${{ github.event.inputs.proje }}" || exit 0
+          git pull --rebase -q
+          git push
