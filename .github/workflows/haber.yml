@@ -14,6 +14,9 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -q requests
       - run: python haber/topla.py
+      - run: python haber/ig_takip.py || true
+        env:
+          FANSPOR_IG_TOKEN: ${{ secrets.FANSPOR_IG_TOKEN }}
       - run: |
           git config user.name "fanspor-bot"; git config user.email "bot@fanspor"
           git add haber/ham
