@@ -1,7 +1,7 @@
 {
   "baslik": "\"Hiçbir başarınız yok\" dediler: Ümit Özat'ın cevabı ve Fenerbahçe maçı",
   "tarz": "foto",
-  "durum": "taslak - fotoğraflar düzenleniyor",
+  "durum": "fotoğraflar hazır - video bekliyor",
   "metin": "\"Hiçbir başarınız yok.\" Bunu bir Fenerbahçe efsanesinin yüzüne söylediler. Ümit Özat, beş yıl aradan sonra teknik direktörlüğe döndü. Yeni takımı 2. Lig'den Erzincanspor, sözleşmesi bir buçuk yıllık. Ama daha imza töreninde bir gazeteci söz aldı: \"Altı kulüp çalıştırdınız, araştırmamıza göre hiçbir başarınız yok.\" Özat'ın cevabı tek cümle oldu: \"Öyle mi? Doğru araştırmamışsınız.\" Asıl ilginç kısım şu: Özat'ın Erzincanspor'la ikinci maçı, yirmi iki Aralık'ta Türkiye Kupası'nda Fenerbahçe'ye karşı. Yani kaptanlığını yaptığı, üç şampiyonluk yaşadığı kulübün karşısına bu kez rakip olarak çıkacak. Sence Ümit Özat, Fenerbahçe'ye çelme takabilir mi? Yorumlara yaz.",
   "kanca": "\"Hiçbir başarınız yok.\" Bunu bir Fenerbahçe efsanesinin yüzüne söylediler.",
   "kanca_puan": 79.4,
@@ -17,7 +17,7 @@
   "kareler": [
     {
       "kelime": "Bunu",
-      "foto": "ozat-portre.jpg",
+      "foto": "ozat-kulube.jpg",
       "hook": [
         "\"HİÇBİR",
         "BAŞARINIZ YOK\""
@@ -42,12 +42,12 @@
     },
     {
       "kelime": "gazeteci",
-      "foto": "basin-toplantisi.jpg",
+      "foto": "ozat-studyo.jpg",
       "etiket": "\"6 KULÜP, HİÇBİR BAŞARI\""
     },
     {
       "kelime": "Öyle",
-      "foto": "ozat-portre.jpg",
+      "foto": "ozat-studyo.jpg",
       "etiket": "\"DOĞRU ARAŞTIRMAMIŞSINIZ\""
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "kelime": "Sence",
-      "foto": "ozat-kulube.jpg",
+      "foto": "ozat-kenar.jpg",
       "son": [
         "ÇELME",
         "TAKAR MI?"
@@ -77,18 +77,14 @@
     }
   ],
   "kapak": {
-    "foto": "ozat-portre.jpg",
+    "foto": "ozat-kulube.jpg",
     "ust": "HİÇBİR",
     "alt": "BAŞARIN YOK",
     "rozet": "22.12",
     "rozet_alt": "FENERBAHÇE'YE KARŞI"
   },
   "fotograf_istegi": [
-    "ozat-studyo.jpg: portre/kapak + basın toplantısı (kullanıcı gönderdi)",
-    "ozat-imza.jpg: imza anı, zemin yenilendi",
-    "ozat-kulube.jpg: kulübede düşünceli",
-    "ozat-fb-kaptan.jpg: Fenerbahçe kaptanı",
-    "ozat-kenar.jpg: kenar çizgisinde, genişletildi"
+    "tamam: kullanıcı 5 fotoğraf gönderdi (klip yok)"
   ],
   "muzik": {
     "prompt": "tense dramatic sports documentary beat, deep bass, punchy drums, rising strings, no vocals",
@@ -127,5 +123,6 @@
         0.25
       ]
     }
-  ]
+  ],
+  "duzenleme_notu": "ozat-imza: Chobani paneli kaldırıldı, yerine özgün lacivert-ahşap basın odası zemini (elle üretildi, yapay zekâ yok). ozat-kenar: arkadaki kişi bulanıklaştırıldı, kenarlar bulanık zeminle genişletildi. fal.ai bakiyesi bitince AI yüz değişimi yapılamadı."
 }
