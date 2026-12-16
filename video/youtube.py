@@ -32,7 +32,7 @@ def yukle(proje, tok):
         "snippet": {"title": baslik, "description": sen.get("aciklama", ""),
                     "tags": sen.get("etiketler", []), "categoryId": "17", "defaultLanguage": "tr",
                     "defaultAudioLanguage": "tr"},
-        "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, 
+        "status": {"privacyStatus": sen.get("gizlilik", "public"), "selfDeclaredMadeForKids": False, 
                    "containsSyntheticMedia": bool(sen.get("ai_fotolar") or sen.get("tarz") == "klip")},
     }
     boy = os.path.getsize(video)
@@ -50,7 +50,8 @@ def yukle(proje, tok):
     json.dump({"id": d["id"], "durum": d.get("status", {}), "zaman": datetime.now(TR).strftime("%Y-%m-%d %H:%M")},
               open(os.path.join(proje, "youtube.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("YouTube'a yüklendi:", proje, "->", d["id"], d.get("status", {}).get("privacyStatus"))
-    instagram_kuyruk(proje, sen)
+    if sen.get("gizlilik", "public") == "public":
+        instagram_kuyruk(proje, sen)
 
 
 def instagram_kuyruk(proje, sen):
