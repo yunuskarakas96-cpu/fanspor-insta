@@ -337,7 +337,7 @@ const Ilerleme: React.FC = () => {
   return <div style={{ position: "absolute", left: 0, bottom: 0, height: 10, width: `${(f / TOPLAM) * 100}%`, background: `linear-gradient(90deg, ${MAVI}, ${BUZ})` }} />;
 };
 
-export const FanSporV2: React.FC = () => (
+export const FanSporV2: React.FC<{ sesYok?: boolean }> = ({ sesYok }) => (
   <AbsoluteFill style={{ backgroundColor: ZEMIN }}>
     <Kamera>
       {SAHNELER.map((S, i) => (
@@ -349,13 +349,13 @@ export const FanSporV2: React.FC = () => (
     <Altyazi />
     <Img src={staticFile("logo.png")} style={{ position: "absolute", top: 60, left: 60, width: 120 }} />
     <Ilerleme />
-    <Audio src={staticFile("ses.mp3")} />
-    <Audio src={staticFile("muzik.mp3")} volume={(x) => interpolate(x, [0, 15, TOPLAM - 30, TOPLAM], [0, 0.13, 0.13, 0], { extrapolateRight: "clamp" })} />
-    <Sequence from={0} durationInFrames={fr(2)}><Audio src={staticFile("tribun.mp3")} volume={0.35} /></Sequence>
+    {!sesYok && <Audio src={staticFile("ses_dogal.wav")} />}
+    <Audio src={staticFile("muzik.mp3")} volume={(x) => interpolate(x, [0, 15, TOPLAM - 30, TOPLAM], [0, 0.07, 0.07, 0], { extrapolateRight: "clamp" })} />
+    <Sequence from={0} durationInFrames={fr(2)}><Audio src={staticFile("tribun.mp3")} volume={0.06} /></Sequence>
     {KES.slice(1, -1).map((k, i) => (
-      <Sequence key={`w${i}`} from={Math.max(0, fr(k) - 4)} durationInFrames={fr(1)}><Audio src={staticFile("whoosh.mp3")} volume={0.28} /></Sequence>))}
+      <Sequence key={`w${i}`} from={Math.max(0, fr(k) - 4)} durationInFrames={fr(1)}><Audio src={staticFile("whoosh.mp3")} volume={0.07} /></Sequence>))}
     {VURUS.map((v, i) => (
-      <Sequence key={`v${i}`} from={fr(v)} durationInFrames={fr(1.2)}><Audio src={staticFile("vurus.mp3")} volume={0.45} /></Sequence>))}
+      <Sequence key={`v${i}`} from={Math.max(0, fr(v - 0.12))} durationInFrames={fr(0.6)}><Audio src={staticFile("vurus.mp3")} volume={(x) => interpolate(x, [0, 8, 18], [0.05, 0.05, 0], { extrapolateRight: "clamp" })} /></Sequence>))}
   </AbsoluteFill>
 );
 
