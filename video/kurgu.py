@@ -237,11 +237,17 @@ def logo():
     return _LOGO
 
 
+AI_DOSYALAR = set()
+
+
 def on_yazi(im, k, u, plan, t):
     lg = logo()
     if lg:
         im.alpha_composite(lg, (120, 56))
     dr = ImageDraw.Draw(im, "RGBA")
+    if k.get("foto") in AI_DOSYALAR:
+        yazi(dr, (120 + (lg.width if lg else 0) + 16, 112), "GÖRSEL YAPAY ZEKÂ İLE ÜRETİLDİ", font(OSWALD, 24),
+             (255, 255, 255, 150), merkez=False)
     if k.get("etiket"):
         a = ease_out(u / 0.3)
         f = font(ANTON, 60)
@@ -474,6 +480,7 @@ def yaz_wav(yol, x):
 # ---------------- ana ----------------
 def kur(proje):
     sen = json.load(open(os.path.join(proje, "senaryo.json"), encoding="utf-8"))
+    AI_DOSYALAR.update((sen.get("ai_fotolar") or {}).keys())
     kel = json.load(open(os.path.join(proje, "zamanlama.json"), encoding="utf-8"))["kelimeler"]
     Z = Zaman(kel)
     ks, son = [], 0.0

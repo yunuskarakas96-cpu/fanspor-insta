@@ -54,6 +54,7 @@ jobs:
               python video/klip_kurgu.py "$p"
               continue
             fi
+            python video/ai_foto.py "$p"
             [ -f "$p/ses.mp3" ] || python video/tts.py "$p"
             if [ "$TARZ" = "foto" ]; then
               python video/muzik.py "$p"
