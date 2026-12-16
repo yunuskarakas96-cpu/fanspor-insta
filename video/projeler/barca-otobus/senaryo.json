@@ -1,6 +1,5 @@
 {
   "tarz": "foto",
-  "durum": "taslak - fotoğraf bekleniyor",
   "baslik": "Barcelona otobüsünü taşladılar, Adeyemi'nin cevabı olay oldu | Zaragoza 0-3 Barcelona",
   "metin": "Barcelona otobüsünü taşladılar. Ama asıl konuşulması gereken, {Adeyemi|Adeyemi}'nin maçtan sonra paylaştığı fotoğraf. Kral Kupası maçı öncesi Barcelona otobüsü Zaragoza'da stada yaklaşırken taraftarlar taş, şişe ve kutu fırlattı. Polis eskortuna rağmen en az iki cam paramparça oldu. Neyse ki kimse yaralanmadı. Sonra maç başladı. Barcelona on kişi kaldı ama Zaragoza'yı üç-sıfır yendi. Gabriel Jesus iki gol attı. Ve {Adeyemi|Adeyemi}, otobüsün kırık camının fotoğrafını paylaştı. Altına tek cümle yazdı: Sıradaki tura. Bu otobüs ilk kez taşlanmıyor. Bin dokuz yüz kırk üçte Madrid'de de taşlanmıştı. O gün Barcelona on bir-bir kaybetmişti. Bu kez cevap farklıydı. Sence bu taraftarlara ne ceza verilmeli? Yorumlara yaz.",
   "aciklama": "Otobüsün camlarını taşla kırdılar. Barcelona sahada cevap verdi.\n\nKral Kupası maçı öncesi Zaragoza taraftarları Barcelona otobüsüne taş, şişe ve kutu attı, en az iki cam kırıldı. Barcelona 10 kişi kalmasına rağmen 3-0 kazandı, Adeyemi kırık camın fotoğrafını \"Sıradaki tura\" notuyla paylaştı.\n\nSence bu taraftarlara ne ceza verilmeli? Yorumlara yaz.\n\n#barcelona #zaragoza #kralkupası",
@@ -12,8 +11,74 @@
     "adeyemi"
   ],
   "muzik": {
-    "prompt": "dark tense cinematic build then triumphant drop, hybrid trap, no vocals",
+    "prompt": "dark tense cinematic news beat, hybrid trap, punchy drums, no vocals",
     "ses": 0.22
   },
-  "kaynak": "ESPN, Yahoo/GOAL, Inquisitr, Archyde, World Today Journal (15 Aralık 2026); 1943: Wikipedia Real Madrid v Barcelona 1943 Copa"
+  "kaynak": "ESPN, Yahoo/GOAL, Inquisitr, Archyde, World Today Journal (15 Aralık 2026); 1943: Wikipedia Real Madrid v Barcelona 1943 Copa",
+  "ai_fotolar": {
+    "otobus.jpg": "team coach bus at night with shattered side window, broken glass shards on the road, police lights reflecting, crowd blurred in background, view from outside",
+    "taraftar.jpg": "angry football ultras crowd at night throwing objects, seen from behind, smoke and flares, motion blur",
+    "cam.jpg": "close-up of a cracked and shattered bus window from inside, stadium floodlights visible through the cracks, night",
+    "zafer.jpg": "football players celebrating a goal seen from behind, night stadium, blue and dark red kits without logos, motion",
+    "tarih.jpg": "black and white 1940s vintage photo style, old football stadium crowd, grainy film, historical atmosphere",
+    "stadyum.jpg": "empty football stadium at night after a match, floodlights, light rain, moody"
+  },
+  "kareler": [
+    {
+      "kelime": "Barcelona",
+      "foto": "otobus.jpg",
+      "hook": [
+        "OTOBÜSÜ",
+        "TAŞLADILAR"
+      ]
+    },
+    {
+      "kelime": "Kral",
+      "foto": "taraftar.jpg",
+      "etiket": "ZARAGOZA TARAFTARI"
+    },
+    {
+      "kelime": "Polis",
+      "foto": "cam.jpg",
+      "etiket": "EN AZ 2 CAM KIRILDI"
+    },
+    {
+      "kelime": "Sonra",
+      "grafik": {
+        "tip": "halka",
+        "deger": 3,
+        "max": 3,
+        "kicker": "KRAL KUPASI",
+        "baslik": "BARCELONA",
+        "alt_baslik": "GOL",
+        "etiket": "ZARAGOZA 0-3 BARCELONA"
+      }
+    },
+    {
+      "kelime": "otobüsün",
+      "foto": "cam.jpg",
+      "etiket": "ADEYEMI: 'SIRADAKİ TURA'"
+    },
+    {
+      "kelime": "Bu",
+      "foto": "tarih.jpg",
+      "etiket": "1943: MADRİD'DE DE TAŞLANDI"
+    },
+    {
+      "kelime": "cevap",
+      "foto": "zafer.jpg",
+      "etiket": "BU KEZ CEVAP SAHADA"
+    },
+    {
+      "kelime": "Sence",
+      "foto": "stadyum.jpg",
+      "son": [
+        "NE CEZA",
+        "VERİLMELİ?"
+      ]
+    }
+  ],
+  "yayin": {
+    "youtube": "2026-12-16 20:00"
+  }
 }

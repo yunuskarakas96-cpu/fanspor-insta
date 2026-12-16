@@ -1,0 +1,74 @@
+{
+  "baslik": "Dört büyüklerin dördü de PFDK'da! 11 kulüp sevk edildi",
+  "metin": "Dört büyüklerin dördü de aynı hafta disipline sevk edildi. Türkiye Futbol Federasyonu, Süper Lig'den on bir kulübü {Pe Fe De Ka|PFDK}'ya gönderdi. Galatasaray, Fenerbahçe, Beşiktaş ve Trabzonspor listede. Sebep hepsinde aynı: çirkin ve sportmenlikten uzak tezahürat. Fenerbahçe ile Trabzonspor maçında iki takım hem tezahürat hem de saha olayları yüzünden sevk edildi. Beşiktaş ve Gaziantep de aynı nedenle. Listede Çorum FK, Amedspor, Erzurumspor, Eyüpspor, Göztepe ve Konyaspor da var. Sence bu cezalar tribünleri durdurur mu? Yorumlara yaz.",
+  "aciklama": "Dört büyüklerin dördü de aynı hafta PFDK'da.\n\nTFF, Süper Lig'den 11 kulübü PFDK'ya sevk etti: Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor, Çorum FK, Amedspor, Erzurumspor, Eyüpspor, Göztepe, Konyaspor ve Gaziantep FK.\n\nSence bu cezalar tribünleri durdurur mu? Yorumlara yaz.\n\n#pfdk #süperlig #tff",
+  "etiketler": [
+    "pfdk",
+    "tff",
+    "süper lig",
+    "galatasaray",
+    "fenerbahçe",
+    "beşiktaş",
+    "trabzonspor"
+  ],
+  "kaynak": "Ajansspor, A Spor, Sözcü, CNN Türk (16 Aralık 2026)",
+  "ai_fotolar": {
+    "tokmak.jpg": "judge's wooden gavel resting on a football on a dark wooden desk, dramatic light",
+    "tribun.jpg": "packed football stands at night with flares and smoke, ultras seen from behind, no logos, intense",
+    "saha.jpg": "football pitch at night with objects thrown onto the grass near the touchline, stewards in high-vis seen from behind",
+    "liste.jpg": "official disciplinary document list on a desk, stamp, close-up, text unreadable, dramatic light"
+  },
+  "kareler": [
+    {
+      "kelime": "Dört",
+      "foto": "tokmak.jpg",
+      "hook": [
+        "11 KULÜP",
+        "PFDK'DA"
+      ]
+    },
+    {
+      "kelime": "Türkiye",
+      "grafik": {
+        "tip": "halka",
+        "deger": 11,
+        "max": 18,
+        "kicker": "SÜPER LİG",
+        "baslik": "PFDK",
+        "alt_baslik": "KULÜP SEVK EDİLDİ",
+        "etiket": "4 BÜYÜKLER DAHİL"
+      }
+    },
+    {
+      "kelime": "Sebep",
+      "foto": "tribun.jpg",
+      "etiket": "ÇİRKİN TEZAHÜRAT"
+    },
+    {
+      "kelime": "Fenerbahçe",
+      "foto": "saha.jpg",
+      "etiket": "FB - TS: TEZAHÜRAT + SAHA OLAYLARI"
+    },
+    {
+      "kelime": "Listede",
+      "foto": "liste.jpg",
+      "etiket": "7 KULÜP DAHA"
+    },
+    {
+      "kelime": "Sence",
+      "foto": "tribun.jpg",
+      "son": [
+        "TRİBÜNLER",
+        "DURUR MU?"
+      ]
+    }
+  ],
+  "tarz": "foto",
+  "muzik": {
+    "prompt": "dark tense cinematic news beat, hybrid trap, punchy drums, no vocals",
+    "ses": 0.22
+  },
+  "yayin": {
+    "youtube": "2026-12-17 10:00"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "baslik": "3 asist yaptı, hakeme 'gözlük' işareti yapıp kırmızı gördü | Cancelo",
+  "metin": "Üç asist yaptı, sonra hakeme gözlük işareti yaptı ve kırmızı kart gördü. {Kanselo|Cancelo}'nun Zaragoza gecesi, sezonun en tuhaf gecelerinden biri. Barcelona, Kral Kupası'nda Zaragoza'yı üç-sıfır yendi. Üç golün üçünde de {Kanselo|Cancelo}'nun pası vardı. Ama maç bitmeden hakeme dönüp parmaklarıyla gözlük yaptı. Yani: sana gözlük lazım. Hakem kırmızı kartı çıkardı. İyi haber şu: Hakem raporu yumuşak yazıldı, cezası hafif olabilir. Sence bu kırmızı kart doğru muydu? Yorumlara yaz.",
+  "aciklama": "3 asist yaptı, sonra hakeme gözlük işareti yaptı ve kırmızı kart gördü.\n\nBarcelona, Kral Kupası'nda Zaragoza'yı 3-0 yendi; üç golün asisti Cancelo'dan. Hakem raporu yumuşak yazıldığı için cezasının hafif olması bekleniyor.\n\nSence bu kırmızı kart doğru muydu? Yorumlara yaz.\n\n#cancelo #barcelona #kırmızıkart",
+  "etiketler": [
+    "cancelo",
+    "barcelona",
+    "zaragoza",
+    "kırmızı kart",
+    "kral kupası"
+  ],
+  "kaynak": "Daily Mail, The Sun (3 asist, gözlük işareti, kırmızı), Maisfutebol (hakem raporu, hafif ceza), Inquisitr/ESPN (3-0)",
+  "ai_fotolar": {
+    "kirmizi.jpg": "referee raising a red card in a night stadium, shot from behind and low angle, face not visible, dramatic floodlights",
+    "gozluk.jpg": "close-up of a footballer's hands making a glasses gesture with fingers, blurred stadium background, face cropped out",
+    "rapor.jpg": "referee match report notebook and pen on a table in a dressing room, warm light, close-up",
+    "stadyum.jpg": "empty football stadium at night, floodlights, mist, dramatic"
+  },
+  "kareler": [
+    {
+      "kelime": "Üç",
+      "foto": "kirmizi.jpg",
+      "hook": [
+        "3 ASİST",
+        "+ KIRMIZI"
+      ]
+    },
+    {
+      "kelime": "Barcelona,",
+      "grafik": {
+        "tip": "halka",
+        "deger": 3,
+        "max": 3,
+        "kicker": "ZARAGOZA 0-3 BARCELONA",
+        "baslik": "CANCELO",
+        "alt_baslik": "ASİST",
+        "etiket": "3 GOLÜN 3'Ü"
+      }
+    },
+    {
+      "kelime": "Ama",
+      "foto": "gozluk.jpg",
+      "etiket": "'SANA GÖZLÜK LAZIM'"
+    },
+    {
+      "kelime": "Hakem",
+      "foto": "kirmizi.jpg",
+      "etiket": "DİREKT KIRMIZI KART"
+    },
+    {
+      "kelime": "İyi",
+      "foto": "rapor.jpg",
+      "etiket": "HAKEM RAPORU YUMUŞAK"
+    },
+    {
+      "kelime": "Sence",
+      "foto": "stadyum.jpg",
+      "son": [
+        "DOĞRU MU?",
+        "KIRMIZI KART"
+      ]
+    }
+  ],
+  "tarz": "foto",
+  "muzik": {
+    "prompt": "dark tense cinematic news beat, hybrid trap, punchy drums, no vocals",
+    "ses": 0.22
+  },
+  "yayin": {
+    "youtube": "2026-12-16 21:00"
+  }
+}

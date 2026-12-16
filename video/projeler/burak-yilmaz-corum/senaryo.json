@@ -1,0 +1,71 @@
+{
+  "baslik": "9 maç, 9 puan: Burak Yılmaz dönemi bitti | Çorum FK",
+  "metin": "Burak Yılmaz, Çorum'da sadece dokuz maç dayanabildi. Süper Lig ekibi Çorum FK, teknik direktör Burak Yılmaz ile yollarını ayırdı. Dokuz lig maçında dokuz puan. Maç başına sadece bir puan. Ve ayrılık tek başına olmadı: Ardından genel koordinatör ve sportif direktör de kulüpten ayrıldı. Burak Yılmaz sosyal medyadan bir veda mesajı yayınladı. Bir dönem Türk futbolunun en golcü isimlerinden biriydi. Teknik direktörlükte ise işler hâlâ istediği gibi gitmiyor. Sence Burak Yılmaz'ın bir sonraki durağı neresi olmalı? Yorumlara yaz.",
+  "aciklama": "9 maç, 9 puan. Burak Yılmaz dönemi Çorum FK'da sona erdi.\n\nÇorum FK teknik direktör Burak Yılmaz ile yollarını ayırdı; ardından genel koordinatör ve sportif direktör de kulüpten ayrıldı.\n\nSence Burak Yılmaz'ın bir sonraki durağı neresi olmalı? Yorumlara yaz.\n\n#burakyılmaz #çorumfk #süperlig",
+  "etiketler": [
+    "burak yılmaz",
+    "çorum fk",
+    "süper lig",
+    "teknik direktör"
+  ],
+  "kaynak": "Yeni Şafak, Sabah (9 maçta 9 puan, 2 veda daha), Ajansspor (veda mesajı)",
+  "ai_fotolar": {
+    "hoca.jpg": "football head coach seen from behind standing alone on the touchline at night, arms crossed, empty stadium, rain",
+    "ofis.jpg": "empty football club office with a desk and an empty chair, club scarf on the chair without logo, dim light",
+    "telefon.jpg": "hand holding a smartphone showing a long farewell message, blurred football stadium background",
+    "golcu.jpg": "football striker celebrating a goal seen from behind with arms wide, packed stadium, vintage 2010s feel"
+  },
+  "kareler": [
+    {
+      "kelime": "Burak",
+      "foto": "hoca.jpg",
+      "hook": [
+        "9 MAÇ",
+        "9 PUAN"
+      ]
+    },
+    {
+      "kelime": "Dokuz",
+      "grafik": {
+        "tip": "halka",
+        "deger": 9,
+        "max": 27,
+        "kicker": "ÇORUM FK",
+        "baslik": "BURAK YILMAZ",
+        "alt_baslik": "PUAN",
+        "etiket": "9 MAÇTA"
+      }
+    },
+    {
+      "kelime": "Ve",
+      "foto": "ofis.jpg",
+      "etiket": "2 VEDA DAHA"
+    },
+    {
+      "kelime": "sosyal",
+      "foto": "telefon.jpg",
+      "etiket": "VEDA MESAJI"
+    },
+    {
+      "kelime": "Bir",
+      "foto": "golcu.jpg",
+      "etiket": "BİR DÖNEMİN GOLCÜSÜ"
+    },
+    {
+      "kelime": "Sence",
+      "foto": "hoca.jpg",
+      "son": [
+        "SIRADAKİ",
+        "DURAK?"
+      ]
+    }
+  ],
+  "tarz": "foto",
+  "muzik": {
+    "prompt": "dark tense cinematic news beat, hybrid trap, punchy drums, no vocals",
+    "ses": 0.22
+  },
+  "yayin": {
+    "youtube": "2026-12-16 22:00"
+  }
+}

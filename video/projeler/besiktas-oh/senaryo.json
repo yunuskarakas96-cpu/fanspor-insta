@@ -1,0 +1,71 @@
+{
+  "baslik": "Yedekten gelip ligi sallıyor: Hyeon-gyu Oh | Beşiktaş",
+  "metin": "Beşiktaş'ın en tehlikeli silahı ilk on birde başlamıyor. {Hyon Gyu O|Hyeon-gyu Oh}, bu sezon Süper Lig'de oyuna sonradan girdiği on maçta beş gol attı. Yani yedek kulübesinden gelip her iki maçta bir gol. Bu rakamla ligin nöbetçi golcüler sıralamasında zirvede. Yirmi beş yaşındaki Güney Koreli santrfor, Beşiktaş taraftarının yeni gözdesi. Sence artık ilk on birde başlamalı mı? Yorumlara yaz.",
+  "aciklama": "Beşiktaş'ın en tehlikeli silahı ilk 11'de başlamıyor.\n\nHyeon-gyu Oh bu sezon Süper Lig'de sonradan girdiği 10 maçta 5 gol attı ve nöbetçi golcüler sıralamasında zirvede.\n\nSence artık ilk 11'de başlamalı mı? Yorumlara yaz.\n\n#beşiktaş #hyeongyuoh #süperlig",
+  "etiketler": [
+    "beşiktaş",
+    "hyeon-gyu oh",
+    "süper lig",
+    "golcü"
+  ],
+  "kaynak": "Star, Sözcü, Akşam (16 Aralık 2026)",
+  "ai_fotolar": {
+    "kulube.jpg": "football substitute bench at night with one player in a black training bib seen from behind, stadium lights, no logos",
+    "giris.jpg": "football player running onto the pitch from the sideline seen from behind, black and white kit without logos, night stadium",
+    "gol.jpg": "ball hitting the back of the net in a night stadium, motion blur, crowd celebrating in background, no logos",
+    "tribun.jpg": "football fans in black and white celebrating in the stands at night, seen from behind, confetti, no logos"
+  },
+  "kareler": [
+    {
+      "kelime": "Beşiktaş'ın",
+      "foto": "kulube.jpg",
+      "hook": [
+        "YEDEKTEN",
+        "5 GOL"
+      ]
+    },
+    {
+      "kelime": "sezon",
+      "grafik": {
+        "tip": "halka",
+        "deger": 5,
+        "max": 10,
+        "kicker": "BEŞİKTAŞ",
+        "baslik": "HYEON-GYU OH",
+        "alt_baslik": "GOL",
+        "etiket": "SONRADAN GİRDİĞİ 10 MAÇTA"
+      }
+    },
+    {
+      "kelime": "Yani",
+      "foto": "giris.jpg",
+      "etiket": "2 MAÇTA 1 GOL"
+    },
+    {
+      "kelime": "rakamla",
+      "foto": "gol.jpg",
+      "etiket": "NÖBETÇİ GOLCÜLERDE ZİRVE"
+    },
+    {
+      "kelime": "Yirmi",
+      "foto": "tribun.jpg",
+      "etiket": "TARAFTARIN YENİ GÖZDESİ"
+    },
+    {
+      "kelime": "Sence",
+      "foto": "kulube.jpg",
+      "son": [
+        "İLK 11'E",
+        "HAZIR MI?"
+      ]
+    }
+  ],
+  "tarz": "foto",
+  "muzik": {
+    "prompt": "dark tense cinematic news beat, hybrid trap, punchy drums, no vocals",
+    "ses": 0.22
+  },
+  "yayin": {
+    "youtube": "2026-12-17 14:00"
+  }
+}

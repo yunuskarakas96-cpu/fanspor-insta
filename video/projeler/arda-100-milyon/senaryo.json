@@ -1,0 +1,76 @@
+{
+  "baslik": "Türk futbolunda bir ilk: Arda Güler 100 milyon euro!",
+  "metin": "Türk futbol tarihinde ilk kez bir oyuncunun değeri yüz milyon euroya ulaştı. Arda Güler. Transfermarkt'ın son güncellemesinde Arda'nın değerine on milyon euro eklendi. Doksandan yüze. Bunu daha önce hiçbir Türk futbolcu başaramadı. Peki aynı güncellemede ne oldu? Arda yerine tercih edildiği için sık sık eleştirilen Yan {Diyomande|Diomande}'nin değeri tek seferde otuz milyon arttı: yüz yirmi milyon. Sence Arda'nın gerçek değeri kaç? Yorumlara yaz.",
+  "aciklama": "Türk futbol tarihinde bir ilk: Arda Güler 100 milyon euro.\n\nTransfermarkt'ın son güncellemesinde Arda'nın değeri 90'dan 100 milyon euroya çıktı. Aynı güncellemede Yan Diomande'nin değeri 30 milyon artışla 120 milyona yükseldi.\n\nSence Arda'nın gerçek değeri kaç? Yorumlara yaz.\n\n#ardagüler #realmadrid #transfermarkt",
+  "etiketler": [
+    "arda güler",
+    "piyasa değeri",
+    "transfermarkt",
+    "real madrid",
+    "100 milyon"
+  ],
+  "kaynak": "Milli Gazete (Transfermarkt LaLiga güncellemesi: Arda 90→100M, ilk Türk; Diomande +30M → 120M)",
+  "ai_fotolar": {
+    "para.jpg": "glowing stack of euro banknotes on a football pitch at night with a football next to it, dramatic light",
+    "stadyum.jpg": "huge modern white football stadium at night lit up, aerial view, no logos, cinematic"
+  },
+  "kareler": [
+    {
+      "kelime": "Türk",
+      "foto": "para.jpg",
+      "hook": [
+        "100 MİLYON €",
+        "İLK TÜRK"
+      ]
+    },
+    {
+      "kelime": "Transfermarkt'ın",
+      "grafik": {
+        "tip": "halka",
+        "deger": 100,
+        "max": 120,
+        "kicker": "TRANSFERMARKT",
+        "baslik": "ARDA GÜLER",
+        "alt_baslik": "MİLYON €",
+        "etiket": "+10 MİLYON"
+      }
+    },
+    {
+      "kelime": "Peki",
+      "grafik": {
+        "tip": "kiyas",
+        "kicker": "AYNI GÜNCELLEME",
+        "baslik": "PİYASA DEĞERİ",
+        "satirlar": [
+          {
+            "ad": "DIOMANDE",
+            "deger": 120,
+            "not": "+30 M€"
+          },
+          {
+            "ad": "ARDA",
+            "deger": 100,
+            "not": "+10 M€"
+          }
+        ],
+        "rozet": "+30 MİLYON"
+      }
+    },
+    {
+      "kelime": "Sence",
+      "foto": "stadyum.jpg",
+      "son": [
+        "ARDA",
+        "KAÇ EDER?"
+      ]
+    }
+  ],
+  "tarz": "foto",
+  "muzik": {
+    "prompt": "dark tense cinematic news beat, hybrid trap, punchy drums, no vocals",
+    "ses": 0.22
+  },
+  "yayin": {
+    "youtube": "2026-12-17 16:00"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "baslik": "'Savaştan yoruldu, hayali İspanya' | Arda Turan Shakhtar'dan ayrılıyor mu?",
+  "metin": "Arda Turan Ukrayna'dan ayrılıyor mu? Ukraynalı gazeteci Igor {Siganik|Tsyganik}'e göre Arda Turan ve Türk ekibi savaştan yoruldu. Gazeteci, kalıp kalmayacaklarına karar vermeleri gerektiğini ve bunun sadece Arda için geçerli olmadığını yazdı. Ve bir iddia daha: Arda Turan'ın en büyük hayali İspanya'da çalışmak. Sözleşmesi sezon sonunda bitiyor. Takım ligde, maç eksiğiyle liderin yedi puan gerisinde. Sence Arda Turan'ın İspanya hayali gerçek olur mu? Yorumlara yaz.",
+  "aciklama": "'Savaştan yoruldu, en büyük hayali İspanya.'\n\nUkraynalı gazeteci Igor Tsyganik'e göre Arda Turan ve Türk ekibi Ukrayna'da kalıp kalmamaya karar vermeli. Shakhtar ile sözleşmesi sezon sonunda bitiyor; takım maç eksiğiyle liderin 7 puan gerisinde.\n\nSence Arda Turan'ın İspanya hayali gerçek olur mu? Yorumlara yaz.\n\n#ardaturan #shakhtar #futbol",
+  "etiketler": [
+    "arda turan",
+    "shakhtar donetsk",
+    "ukrayna",
+    "ispanya",
+    "teknik direktör"
+  ],
+  "kaynak": "Hürriyet, CNN Türk, Yeni Şafak, Ajansspor (16 Aralık 2026; iddia: Igor Tsyganik, Sport)",
+  "ai_fotolar": {
+    "kar.jpg": "football head coach seen from behind standing alone in a snowy empty stadium in Eastern Europe, cold grey light",
+    "gazete.jpg": "folded sports newspaper on a cafe table in Kyiv winter, steam from coffee, text unreadable",
+    "ispanya.jpg": "sunny Spanish football stadium in golden hour light, palm trees outside, empty stands, no logos"
+  },
+  "kareler": [
+    {
+      "kelime": "Arda",
+      "foto": "kar.jpg",
+      "hook": [
+        "SAVAŞTAN",
+        "YORULDU?"
+      ]
+    },
+    {
+      "kelime": "Gazeteci,",
+      "foto": "gazete.jpg",
+      "etiket": "İDDİA: IGOR TSYGANIK"
+    },
+    {
+      "kelime": "Ve",
+      "foto": "ispanya.jpg",
+      "etiket": "HAYALİ: İSPANYA"
+    },
+    {
+      "kelime": "Sözleşmesi",
+      "grafik": {
+        "tip": "halka",
+        "deger": 7,
+        "max": 7,
+        "kicker": "UKRAYNA LİGİ",
+        "baslik": "SHAKHTAR",
+        "alt_baslik": "PUAN GERİDE",
+        "etiket": "SÖZLEŞME SEZON SONU BİTİYOR"
+      }
+    },
+    {
+      "kelime": "Sence",
+      "foto": "ispanya.jpg",
+      "son": [
+        "İSPANYA",
+        "HAYALİ?"
+      ]
+    }
+  ],
+  "tarz": "foto",
+  "muzik": {
+    "prompt": "dark tense cinematic news beat, hybrid trap, punchy drums, no vocals",
+    "ses": 0.22
+  },
+  "yayin": {
+    "youtube": "2026-12-17 18:00"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "baslik": "Fenerbahçe stadında büyü mü var? Kulüpten sert yalanlama",
+  "metin": "Fenerbahçe stadında büyü mü var? Kulüp bu iddiaya resmi açıklamayla cevap verdi. İddiayı spor yorumcusu Serdar Ali Çelikler ortaya attı: stadyumda büyü olduğu söylentisi. Fenerbahçe'nin cevabı sert oldu. Açıklamada iddiaların tamamen asılsız ve gerçek dışı olduğu vurgulandı. Futbolda batıl inançlar yeni değil. Ama bir kulübün büyü iddiasını resmi açıklamayla yalanlaması, Türk futbolunda pek görülmeyen bir an. Sen bu iddiaya ne diyorsun? Yorumlara yaz.",
+  "aciklama": "Fenerbahçe stadında büyü mü var?\n\nSpor yorumcusu Serdar Ali Çelikler'in ortaya attığı 'stadyumda büyü' söylentisine Fenerbahçe resmi açıklamayla cevap verdi: Tamamen asılsız ve gerçek dışı.\n\nSen bu iddiaya ne diyorsun? Yorumlara yaz.\n\n#fenerbahçe #süperlig #futbol",
+  "etiketler": [
+    "fenerbahçe",
+    "büyü",
+    "serdar ali çelikler",
+    "süper lig"
+  ],
+  "kaynak": "CNN Türk Spor (16 Aralık 2026, Fenerbahçe açıklaması)",
+  "ai_fotolar": {
+    "gece.jpg": "eerie empty football stadium at night covered in thick fog, single floodlight, mysterious atmosphere, no logos",
+    "mikrofon.jpg": "TV sports studio desk with microphones, dramatic studio lights, no people visible",
+    "aciklama.jpg": "official statement paper on a dark desk with a fountain pen, dramatic side light, text unreadable",
+    "tilsim.jpg": "old mysterious talisman objects lying on stadium grass at night, close-up, shallow depth of field",
+    "tribun.jpg": "football stadium stands at night with yellow and navy smoke, fans seen from behind, flags without logos"
+  },
+  "kareler": [
+    {
+      "kelime": "Fenerbahçe",
+      "foto": "gece.jpg",
+      "hook": [
+        "STADYUMDA",
+        "BÜYÜ MÜ?"
+      ]
+    },
+    {
+      "kelime": "İddiayı",
+      "foto": "mikrofon.jpg",
+      "etiket": "İDDİA: SERDAR ALİ ÇELİKLER"
+    },
+    {
+      "kelime": "cevabı",
+      "foto": "aciklama.jpg",
+      "etiket": "'TAMAMEN ASILSIZ'"
+    },
+    {
+      "kelime": "Futbolda",
+      "foto": "tilsim.jpg",
+      "etiket": "FUTBOL VE BATIL İNANÇ"
+    },
+    {
+      "kelime": "Ama",
+      "foto": "tribun.jpg",
+      "etiket": "RESMİ YALANLAMA"
+    },
+    {
+      "kelime": "Sen",
+      "foto": "gece.jpg",
+      "son": [
+        "SEN NE",
+        "DİYORSUN?"
+      ]
+    }
+  ],
+  "tarz": "foto",
+  "muzik": {
+    "prompt": "dark tense cinematic news beat, hybrid trap, punchy drums, no vocals",
+    "ses": 0.22
+  },
+  "yayin": {
+    "youtube": "2026-12-16 23:00"
+  }
+}

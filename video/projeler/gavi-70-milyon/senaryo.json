@@ -1,0 +1,75 @@
+{
+  "baslik": "Gavi'nin değeri 70 milyon euro eridi | Barcelona",
+  "metin": "{Gavi|Gavi}'nin değeri iki yılda yetmiş milyon euro eridi. İki bin yirmi dörtte doksan milyon euroydu. Transfermarkt'ın on beş Aralık güncellemesinde: yirmi milyon. Yüzde yetmiş sekiz kayıp. Her şey Kasım iki bin yirmi üçte, İspanya formasıyla yaşadığı çapraz bağ ve menisküs sakatlığıyla başladı. Bu sezon sadece beş yüz dört dakika oynadı. Artık ilk on birin garanti ismi değil. Ve henüz yirmi iki yaşında. Sence Gavi eski günlerine döner mi? Yorumlara yaz.",
+  "aciklama": "Gavi'nin değeri iki yılda 70 milyon euro eridi.\n\n2024'te 90 milyon euro olan değeri Transfermarkt'ın 15 Aralık güncellemesinde 20 milyona indi (%78). Çapraz bağ ve menisküs sakatlığı sonrası bu sezon sadece 504 dakika oynadı.\n\nSence Gavi eski günlerine döner mi? Yorumlara yaz.\n\n#gavi #barcelona #transfermarkt",
+  "etiketler": [
+    "gavi",
+    "barcelona",
+    "piyasa değeri",
+    "transfermarkt",
+    "sakatlık"
+  ],
+  "kaynak": "Barca Universal (Transfermarkt 15 Aralık: 90M→20M, %77.8, 504 dk, 22 yaş, Kasım 2023 ÇB+menisküs)",
+  "ai_fotolar": {
+    "orta.jpg": "young midfielder in a dark red and blue kit without logos seen from behind walking alone on a night pitch, head down",
+    "diz.jpg": "footballer holding his knee lying on the grass in pain, close-up on the knee, face not visible, night stadium",
+    "kulube.jpg": "football substitute bench at night with a young player in a training bib seen from behind, stadium lights"
+  },
+  "kareler": [
+    {
+      "kelime": "Gavi'nin",
+      "foto": "orta.jpg",
+      "hook": [
+        "-70 MİLYON €",
+        "GAVİ"
+      ]
+    },
+    {
+      "kelime": "Transfermarkt'ın",
+      "grafik": {
+        "tip": "kiyas",
+        "kicker": "TRANSFERMARKT",
+        "baslik": "PİYASA DEĞERİ (M€)",
+        "satirlar": [
+          {
+            "ad": "2024",
+            "deger": 90,
+            "not": "ZİRVE"
+          },
+          {
+            "ad": "ŞİMDİ",
+            "deger": 20,
+            "not": "15 ARALIK"
+          }
+        ],
+        "rozet": "-%78"
+      }
+    },
+    {
+      "kelime": "Her",
+      "foto": "diz.jpg",
+      "etiket": "ÇAPRAZ BAĞ + MENİSKÜS"
+    },
+    {
+      "kelime": "Bu",
+      "foto": "kulube.jpg",
+      "etiket": "BU SEZON SADECE 504 DAKİKA"
+    },
+    {
+      "kelime": "Sence",
+      "foto": "orta.jpg",
+      "son": [
+        "ESKİ GAVİ",
+        "DÖNER Mİ?"
+      ]
+    }
+  ],
+  "tarz": "foto",
+  "muzik": {
+    "prompt": "dark tense cinematic news beat, hybrid trap, punchy drums, no vocals",
+    "ses": 0.22
+  },
+  "yayin": {
+    "youtube": "2026-12-17 20:00"
+  }
+}
