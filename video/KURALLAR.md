@@ -30,3 +30,14 @@
 
 ## Grafik renkleri (16 Aralık 2026)
 - İstatistik grafikleri (halka, kıyas çubukları) turuncu değil "yayın paleti": koyu lacivert zemin, kobalt→buz mavisi gradyan, beyaz rakam, buz mavisi etiket kutusu. Kaybeden çubuk gri-mavi.
+
+## Remotion kurgu stili (16 Aralık 2026, kullanıcı onayladı: "bu videodaki ayarları kayıtlı kıl")
+Referans: video/remotion/src/V2.tsx (deneme 3, YouTube 6hM-h9w9JRM). Yeni videolar bu stille üretilir.
+- Hızlı kurgu: ~2 sn'de bir sahne değişir (28 sn'lik video ≈ 14 sahne). Kesimler kelime zamanlarına oturur.
+- Her sahne girişi: 6 karede 1.12→1 ölçek + bulanıktan netleşme. Beyaz flaş yok.
+- Kamera: vuruş anlarında %7.5 zoom darbesi + hafif sarsıntı, hızla söner.
+- Oyuncu fotoğrafları rembg ile kesilir, bulanık stadyum önüne konur, mavi parlama gölgesi; sağdan/soldan/alttan yaylanarak girer. Eleştiri/olumsuz sahnede gri ton.
+- Sahne türleri: dev yazı çakma (büyükten oturur), sayaç, halka, transfer/piyasa kartı (eski değerin üstü çizilir), damga ("BAŞARAMADI"), dev soru işareti, oyuncu kartı, kıyas çubukları, kapanışta kameraya işaret eden oyuncu + "YORUMLARA YAZ" rozeti.
+- Altyazı: Anton 84 px, 3 kelimelik sayfalar, söylenen kelime buz mavisi kutuda (#40D6FF), alttan 300 px.
+- Renkler: zemin #080C16, kobalt #2896FF, buz mavisi #40D6FF, gri #6B778F. Logo sol üst 120 px, altta mavi ilerleme çubuğu.
+- Ses karışımı: seslendirme Doğal zincirden geçer (loudnorm -16). Müzik 0.07, whoosh 0.07 (her kesimden 4 kare önce), vuruş 0.05 (kelimeden 0.12 sn önce, 0.6 sn, sönümlü), tribün girişte 0.06. Konuşmada ses yataktan ortalama ~19 dB önde.
