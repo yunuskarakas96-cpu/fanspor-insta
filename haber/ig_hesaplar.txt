@@ -23,3 +23,27 @@ millitakimlar
 # Oyuncular (en büyük Türk futbol hesapları)
 ardaguler
 kenanyildiz
+# --- Ek 20 hesap ---
+# Medya ve kurumlar
+hurriyetspor
+sabahspor
+sozcuspor
+haberturkspor
+exxenspor
+superlig
+tff_org
+# Kulüpler
+basaksehirfk
+samsunspor
+amedsk
+# Oyuncular ve futbol figürleri
+m10
+hakancalhanoglu
+ferdikadioglu
+ugurcancakir
+merihdemiral
+barisalperyilmaz
+keremakturkoglu
+orkunkokcu
+cengizunder
+ardaturan
