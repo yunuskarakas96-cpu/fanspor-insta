@@ -39,7 +39,7 @@ jobs:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           PROJE: ${{ github.event.inputs.proje }}
         run: |
-          set -e
+          HATA=0
           if [ -n "$PROJE" ]; then LISTE="video/projeler/$PROJE"; else LISTE=$(ls -d video/projeler/*/); fi
           for p in $LISTE; do
             p=${p%/}
@@ -47,24 +47,9 @@ jobs:
             if python -c "import json,sys;sys.exit(0 if str(json.load(open(sys.argv[1]+'/senaryo.json')).get('durum','')).startswith('taslak') else 1)" "$p"; then echo "taslak, atlandı: $p"; continue; fi
             if [ -z "$PROJE" ] && [ -f "$p/video.mp4" ]; then continue; fi
             echo "=== $p ==="
-            TARZ=$(python -c "import json,sys;print(json.load(open(sys.argv[1]+'/senaryo.json')).get('tarz',''))" "$p")
-            if [ "$TARZ" = "klip" ]; then
-              python video/klip.py "$p"
-              python video/muzik.py "$p"
-              python video/klip_kurgu.py "$p"
-              continue
-            fi
-            python video/ai_foto.py "$p"
-            [ -f "$p/ses.mp3" ] || python video/tts.py "$p"
-            if [ "$TARZ" = "foto" ]; then
-              python video/muzik.py "$p"
-              python video/kurgu.py "$p"
-              if python -c "import json,sys;sys.exit(0 if json.load(open(sys.argv[1]+'/senaryo.json')).get('kapak') else 1)" "$p"; then python video/kapak.py "$p"; fi
-            else
-              python video/gorsel.py "$p"
-              python video/render.py "$p"
-            fi
+            bash video/isle.sh "$p" || { echo "HATA: $p"; HATA=1; }
           done
+          exit $HATA
       - name: Kaydet
         if: always()
         run: |
