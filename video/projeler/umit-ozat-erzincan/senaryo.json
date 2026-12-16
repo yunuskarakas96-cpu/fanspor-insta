@@ -1,7 +1,7 @@
 {
   "baslik": "\"Hiçbir başarınız yok\" dediler: Ümit Özat'ın cevabı ve Fenerbahçe maçı",
   "tarz": "foto",
-  "durum": "fotoğraflar hazır - video bekliyor",
+  "durum": "hazır",
   "metin": "\"Hiçbir başarınız yok.\" Bunu bir Fenerbahçe efsanesinin yüzüne söylediler. Ümit Özat, beş yıl aradan sonra teknik direktörlüğe döndü. Yeni takımı 2. Lig'den Erzincanspor, sözleşmesi bir buçuk yıllık. Ama daha imza töreninde bir gazeteci söz aldı: \"Altı kulüp çalıştırdınız, araştırmamıza göre hiçbir başarınız yok.\" Özat'ın cevabı tek cümle oldu: \"Öyle mi? Doğru araştırmamışsınız.\" Asıl ilginç kısım şu: Özat'ın Erzincanspor'la ikinci maçı, yirmi iki Aralık'ta Türkiye Kupası'nda Fenerbahçe'ye karşı. Yani kaptanlığını yaptığı, üç şampiyonluk yaşadığı kulübün karşısına bu kez rakip olarak çıkacak. Sence Ümit Özat, Fenerbahçe'ye çelme takabilir mi? Yorumlara yaz.",
   "kanca": "\"Hiçbir başarınız yok.\" Bunu bir Fenerbahçe efsanesinin yüzüne söylediler.",
   "kanca_puan": 79.4,
@@ -79,9 +79,9 @@
   "kapak": {
     "foto": "ozat-kulube.jpg",
     "ust": "HİÇBİR",
-    "alt": "BAŞARIN YOK",
     "rozet": "22.12",
-    "rozet_alt": "FENERBAHÇE'YE KARŞI"
+    "rozet_alt": "FENERBAHÇE'YE KARŞI",
+    "buyuk": "BAŞARIN YOK?"
   },
   "fotograf_istegi": [
     "tamam: kullanıcı 5 fotoğraf gönderdi (klip yok)"
@@ -91,38 +91,5 @@
     "ses": 0.22
   },
   "kaynak": "NTV Spor, Sözcü, Haberler.com, Habertürk, TRT Spor, Haber7 (16 Aralık 2026)",
-  "foto_duzenle": [
-    {
-      "girdi": "ham/ozat-imza-ham.jpg",
-      "cikti": "foto/ozat-imza.jpg",
-      "prompt": "modern football club press conference room, dark navy blue acoustic wall panels with thin vertical wood slats, warm soft ceiling spotlights, slightly out of focus background, realistic press photo, no text, no logos, no letters",
-      "maske": {
-        "tip": "arka_plan",
-        "alt_sinir": 0.76
-      }
-    },
-    {
-      "girdi": "ham/ozat-kenar-ham.jpg",
-      "cikti": "foto/ozat-kenar.jpg",
-      "prompt": "football stadium sideline at night, blurred crowd in the stands, behind him an elderly assistant coach with white hair and a short white beard wearing a dark navy jacket, out of focus, realistic sports press photo, no text, no logos",
-      "maske": {
-        "tip": "kutu",
-        "kutular": [
-          [
-            0.725,
-            0.27,
-            0.905,
-            0.55
-          ]
-        ]
-      },
-      "genislet": [
-        0.1,
-        0.25,
-        0.1,
-        0.25
-      ]
-    }
-  ],
-  "duzenleme_notu": "ozat-imza: Chobani paneli kaldırıldı, yerine özgün lacivert-ahşap basın odası zemini (elle üretildi, yapay zekâ yok). ozat-kenar: arkadaki kişi bulanıklaştırıldı, kenarlar bulanık zeminle genişletildi. fal.ai bakiyesi bitince AI yüz değişimi yapılamadı."
+  "duzenleme_notu": "ozat-imza: Chobani paneli kaldırıldı, yerine özgün basın odası zemini (elle çizildi, yapay zekâ yok). ozat-kenar: kullanıcı isteğiyle orijinal haliyle kullanıldı."
 }
