@@ -175,3 +175,19 @@ Kontraspor | site | https://news.google.com/rss/search?q=site%3Akontraspor.com+w
 Futbolarena | site | https://news.google.com/rss/search?q=site%3Afutbolarena.com+when%3A1d&hl=en-GB&gl=GB&ceid=GB:en
 Sporx (google) | site | https://news.google.com/rss/search?q=site%3Asporx.com+when%3A1d&hl=en-GB&gl=GB&ceid=GB:en
 Bein Sports Haber | tv | https://news.google.com/rss/search?q=beIN+SPORTS+futbol+haber+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Galatasaray resmi | kulüp | https://news.google.com/rss/search?q=site%3Agalatasaray.org+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Fenerbahçe resmi | kulüp | https://news.google.com/rss/search?q=site%3Afenerbahce.org+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Beşiktaş resmi | kulüp | https://news.google.com/rss/search?q=site%3Abjk.com.tr+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Trabzonspor resmi | kulüp | https://news.google.com/rss/search?q=site%3Atrabzonspor.org.tr+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+TFF | kurum | https://news.google.com/rss/search?q=site%3Atff.org+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Galatasaray haberleri | kulüp | https://news.google.com/rss/search?q=Galatasaray+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Fenerbahçe haberleri | kulüp | https://news.google.com/rss/search?q=Fenerbah%C3%A7e+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Beşiktaş haberleri | kulüp | https://news.google.com/rss/search?q=Be%C5%9Fikta%C5%9F+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Trabzonspor haberleri | kulüp | https://news.google.com/rss/search?q=Trabzonspor+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Milli Takım | kurum | https://news.google.com/rss/search?q=A+Milli+Tak%C4%B1m+futbol+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Arda Güler | oyuncu | https://news.google.com/rss/search?q=Arda+G%C3%BCler+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Kenan Yıldız | oyuncu | https://news.google.com/rss/search?q=Kenan+Y%C4%B1ld%C4%B1z+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Hakan Çalhanoğlu | oyuncu | https://news.google.com/rss/search?q=Hakan+%C3%87alhano%C4%9Flu+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Ferdi Kadıoğlu | oyuncu | https://news.google.com/rss/search?q=Ferdi+Kad%C4%B1o%C4%9Flu+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Süper Lig | lig | https://news.google.com/rss/search?q=S%C3%BCper+Lig+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
+Hakem tartışması TR | olay | https://news.google.com/rss/search?q=hakem+VAR+tart%C4%B1%C5%9Fma+S%C3%BCper+Lig+when%3A1d&hl=tr&gl=TR&ceid=TR:tr
