@@ -1,0 +1,68 @@
+{
+  "baslik": "McTominay'ın ilk kırmızı kartı: ağzı kanlar içinde oyundan atıldı",
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "metin": "{Mek Tominey|McTominay}'ın kariyerindeki ilk kırmızı kartı, ağzı kanlar içinde geldi. Gördün mü? Dün gece İtalya Kupası'nda Napoli, {Fiorentina|Fiorentina}'yı ağırladı. Fiorentina yirmi dördüncü dakikada öne geçti, Napoli yetmiş ikinci dakikada eşitledi. Sonra doksan artı altıncı dakika geldi. Ceza sahasında McTominay ile Fiorentina savunmacısı {Viyeri|Viery} kafa kafaya girdi, ardından güreşe tutuştular. Takım arkadaşları ikisini zor ayırdı. Hakem ikisine de direkt kırmızı kart gösterdi. McTominay sahadan ağzı kanayarak çıktı. Ama hikâye burada bitmedi. Maç penaltılara gitti, Fiorentina beş-dört kazandı ve Napoli kupaya veda etti. Üstelik maç öncesi kadrolar okunurken {Allegri|Allegri} ıslıklanmıştı. Sence bu kırmızı kart haklı mı, yoksa McTominay kendini mi savundu? Yorumlara yaz.",
+  "kanca": "McTominay'ın kariyerindeki ilk kırmızı kartı, ağzı kanlar içinde geldi. Gördün mü?",
+  "kanca_puan": 80.0,
+  "kanca_en": "McTominay's first red card came with a bloody mouth. You saw it?",
+  "aciklama": "McTominay'ın kariyerindeki ilk kırmızı kartı ağzı kanlar içinde geldi.\n\nİtalya Kupası son 16 turunda Napoli ile Fiorentina 1-1 berabere kaldı. 90+6'da McTominay ile Fiorentina savunmacısı Viery ceza sahasında kafa kafaya girip güreşe tutuştu, hakem ikisine de direkt kırmızı gösterdi. Penaltılarda Fiorentina 5-4 kazandı, Napoli elendi. Allegri maç öncesi kadrolar okunurken ıslıklanmıştı.\n\nSence bu kırmızı haklı mı, yoksa McTominay kendini mi savundu? Yorumlara yaz.\n\n#mctominay #napoli #italyakupası",
+  "etiketler": [
+    "mctominay",
+    "napoli",
+    "fiorentina",
+    "italya kupası",
+    "kırmızı kart",
+    "allegri",
+    "kavga"
+  ],
+  "grafik_onerisi": [
+    {
+      "kelime": "ilk",
+      "grafik": {
+        "tip": "halka",
+        "deger": 1,
+        "max": 1,
+        "kicker": "KARİYERİNDE İLK",
+        "baslik": "McTOMINAY",
+        "alt_baslik": "KIRMIZI KART",
+        "etiket": "90+6'"
+      }
+    },
+    {
+      "kelime": "beş-dört",
+      "grafik": {
+        "tip": "kiyas",
+        "sol": {
+          "ad": "FIORENTINA",
+          "deger": 5
+        },
+        "sag": {
+          "ad": "NAPOLI",
+          "deger": 4
+        },
+        "baslik": "PENALTILAR",
+        "rozet": "NAPOLI ELENDİ"
+      }
+    }
+  ],
+  "kapak_onerisi": {
+    "ust": "İLK KIRMIZI",
+    "buyuk": "KAN!",
+    "rozet": "90+6'",
+    "rozet_alt": "NAPOLI ELENDİ"
+  },
+  "fotograf_istegi": [
+    "McTominay ağzı kanlı, Napoli formasıyla yakın plan (kapak için temiz yüz)",
+    "McTominay ile Viery'nin kafa kafaya / güreş anı (2-4 sn klip olursa daha iyi)",
+    "Hakem Manganiello'nun kırmızı kart gösterdiği an",
+    "İki takımın oyuncularının arbedesi, ayırma anı (klip olabilir)",
+    "Fiorentina'nın penaltı sonrası sevinci (De Gea olursa iyi)",
+    "Allegri kenarda üzgün/sinirli"
+  ],
+  "muzik": {
+    "prompt": "tense aggressive sports documentary beat, heavy drums, distorted bass hits, rising tension, no vocals",
+    "ses": 0.22
+  },
+  "kaynak": "Daily Mail, L'Équipe, ESPN, The Scotsman, Football Italia, Goal, Hürriyet, Kicker (16-17 Aralık 2026; son.json'da 20 kaynak)"
+}
