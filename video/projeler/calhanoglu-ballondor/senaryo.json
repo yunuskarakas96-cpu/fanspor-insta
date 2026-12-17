@@ -1,0 +1,54 @@
+{
+  "baslik": "Hakan Çalhanoğlu: Arda Ballon d'Or'a çok yakın, Kenan da kazanabilir",
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "metin": "Türkiye'nin ilk {Balon Dor|Ballon d'Or}'u mu? Hakan Çalhanoğlu iki isim verdi, ikisini de tanıyorsun. Milli takım kaptanı {Kompleks|Complex}'e konuştu ve açık açık söyledi: \"Arda Güler böyle devam ederse {Balon Dor|Ballon d'Or}'u kazanmaya çok yakın. O bizim elmasımız.\" Hakan'ın ikinci ismi ise {Yuventus|Juventus}'ta sakatlığı geride bırakan Kenan Yıldız. \"İkisinin de bu ödülü kazanmasını çok istiyorum\" dedi. Rakamlar da Hakan'ı haklı çıkarıyor. Arda'nın piyasa değeri yüz yirmi milyon euroya çıktı, dünyanın en değerli onuncu futbolcusu oldu. Bu seviyeye çıkan ilk Türk oyuncu. Üstelik ikisi de daha yirmi bir yaşında. Peki sence ilk Türk {Balon Dor|Ballon d'Or} sahibi kim olur: Arda mı, Kenan mı? Yorumlara yaz.",
+  "kanca": "Türkiye'nin ilk Ballon d'Or'u mu? Hakan Çalhanoğlu iki isim verdi, ikisini de tanıyorsun.",
+  "kanca_puan": 81.6,
+  "kanca_en": "Turkey's first Ballon d'Or? Hakan Calhanoglu named two players, and you know both.",
+  "aciklama": "Hakan Çalhanoğlu'ndan Arda ve Kenan için Ballon d'Or sözleri.\n\nMilli takım kaptanı Complex'e konuştu: \"Arda Güler böyle devam ederse Ballon d'Or'u kazanmaya çok yakın. O bizim elmasımız.\" Sakatlığı atlatan Kenan Yıldız için de \"İkisinin de kazanmasını çok istiyorum\" dedi. Arda'nın piyasa değeri 120 milyon euroya çıktı, dünyanın en değerli 10. futbolcusu. İkisi de 21 yaşında.\n\nİlk Türk Ballon d'Or sahibi kim olur: Arda mı, Kenan mı? Yorumlara yaz.\n\n#ardagüler #kenanyıldız #hakançalhanoğlu",
+  "etiketler": [
+    "hakan çalhanoğlu",
+    "arda güler",
+    "kenan yıldız",
+    "ballon d'or",
+    "altın top",
+    "real madrid",
+    "juventus",
+    "milli takım"
+  ],
+  "grafik_onerisi": [
+    {
+      "kelime": "yüz yirmi milyon",
+      "grafik": {
+        "tip": "halka",
+        "deger": 120,
+        "max": 200,
+        "kicker": "PİYASA DEĞERİ (MİLYON €)",
+        "baslik": "ARDA GÜLER",
+        "alt_baslik": "MİLYON EURO",
+        "etiket": "DÜNYADA 10. SIRA"
+      }
+    }
+  ],
+  "kapak_onerisi": {
+    "ust": "İLK TÜRK",
+    "buyuk": "BALLON D'OR?",
+    "rozet": "120M€",
+    "rozet_alt": "ARDA DÜNYADA 10."
+  },
+  "fotograf_istegi": [
+    "Hakan Çalhanoğlu milli takım formalı net yüz portresi (kapak/giriş)",
+    "Arda Güler Real Madrid formalı gol sevinci (yakın plan)",
+    "Kenan Yıldız Juventus formalı, sakatlık dönüşü maçından sevinç veya portre",
+    "Ballon d'Or kupası (töreninden kupa yakın plan)",
+    "Arda ile Kenan milli takımda yan yana / sarılırken",
+    "Klip (2-4 sn): Arda'nın bir Real Madrid golü veya Kenan'ın dripling anı"
+  ],
+  "not": "Sözler Complex röportajından, AA aktarımı (17 Aralık 2026). Hakan 'kazanacak' demedi: 'böyle devam ederse kazanmaya çok yakın' ve 'kazanmasını çok istiyorum' dedi; metin bu çizgide. 120 milyon euro ve 10. sıra Transfermarkt güncellemesi (15 Aralık).",
+  "muzik": {
+    "prompt": "uplifting epic cinematic sports beat, proud brass, building drums, hopeful strings, no vocals",
+    "ses": 0.22
+  },
+  "kaynak": "AA, A Spor, Sözcü, Ajansspor, Yeni Şafak, Fanatik, Habertürk, Karar (17 Aralık 2026; son.json'da 18 kaynak); piyasa değeri: Türkgün, Aydınlık (15 Aralık). https://www.aspor.com.tr/futbol/2026/12/17/hakan-calhanoglu-arda-ve-kenanin-ballon-doru-kazanmasini-istiyorum"
+}
