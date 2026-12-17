@@ -1,0 +1,56 @@
+{
+  "baslik": "Fenerbahçe'de tokat iddiası: Guendouzi, Kerem'e devre arasında vurdu mu?",
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "metin": "Devre arasında tek bir tokat. Fenerbahçe'nin hiç görmediğin gizli kavgası. Gazeteci Haluk Yürekli canlı yayında iddia etti: {Liyon|Lyon}'la İstanbul'da oynanan ilk maçın devre arasında, soyunma odasında {Gendüzi|Guendouzi}, Kerem Aktürkoğlu'na tokat attı. Yürekli'ye göre ortalık karıştı, Kerem karşılık verdi, takım arkadaşları ve görevliler araya girdi, olay büyümeden kapatıldı. Yürekli orada olmadığını, ama olayı birden fazla kaynaktan doğruladığını söylüyor. Fenerbahçe'den şu ana kadar açıklama yok. Zamanlama da dikkat çekici. Kerem'e Suudi ekibi {Neom|NEOM} talip, Fenerbahçe'nin yirmi milyon euro civarındaki teklifleri değerlendirebileceği yazılıyor. Kerem ise gitmek istemiyor. Sence bu iddia doğru mu? Kerem bu devre arasında Fenerbahçe'den ayrılmalı mı? Yorumlara yaz.",
+  "kanca": "Devre arasında tek bir tokat. Fenerbahçe'nin hiç görmediğin gizli kavgası.",
+  "kanca_puan": 83.0,
+  "kanca_en": "One slap at halftime. The secret Fenerbahce fight you never saw.",
+  "kanca_en_dosya": "video/projeler/kerem-guendouzi-tokat/kanca_en.txt",
+  "aciklama": "Fenerbahçe soyunma odasında tokat iddiası.\n\nGazeteci Haluk Yürekli, Lyon'la İstanbul'daki ilk maçın devre arasında Guendouzi'nin Kerem Aktürkoğlu'na tokat attığını, araya girilip olayın büyütülmediğini iddia etti. Yürekli olayı birden fazla kaynaktan doğruladığını söylüyor; Fenerbahçe'den henüz açıklama yok.\n\nBu iddia doğru mu, Kerem devre arasında ayrılmalı mı? Yorumlara yaz.\n\n#fenerbahçe #keremaktürkoğlu #guendouzi",
+  "etiketler": [
+    "fenerbahçe",
+    "kerem aktürkoğlu",
+    "guendouzi",
+    "tokat",
+    "soyunma odası",
+    "haluk yürekli",
+    "lyon",
+    "neom",
+    "süper lig"
+  ],
+  "grafik_onerisi": [
+    {
+      "kelime": "yirmi milyon euro",
+      "grafik": {
+        "tip": "halka",
+        "deger": 20,
+        "max": 30,
+        "kicker": "NEOM İLGİSİ (İDDİA)",
+        "baslik": "KEREM AKTÜRKOĞLU",
+        "alt_baslik": "MİLYON EURO",
+        "etiket": "KEREM GİTMEK İSTEMİYOR"
+      }
+    }
+  ],
+  "kapak_onerisi": {
+    "ust": "SOYUNMA ODASINDA",
+    "buyuk": "TOKAT?",
+    "rozet": "İDDİA",
+    "rozet_alt": "GUENDOUZI - KEREM"
+  },
+  "fotograf_istegi": [
+    "Kerem Aktürkoğlu Fenerbahçe formalı net yüz portresi (kapak, mümkünse ciddi/gergin ifade)",
+    "Guendouzi Fenerbahçe formalı yakın plan (sert/öfkeli ifade)",
+    "Fenerbahçe-Lyon (İstanbul) maçından Kerem ve Guendouzi aynı karede veya devre arası soyunma odasına giriş",
+    "Haluk Yürekli portre (TV programından)",
+    "Fenerbahçe soyunma odası / tünel fotoğrafı",
+    "Klip (2-4 sn): Kerem ile Guendouzi'nin sahada tartıştığı ya da gerginlik yaşadığı bir an (varsa)"
+  ],
+  "not": "Tamamen iddia: tek kaynak Haluk Yürekli (canlı yayın, 17 Aralık akşamı); Yürekli olay anında orada olmadığını söylüyor. Metin 'iddia etti' çizgisinde; 'vurdu' kesin bilgi gibi yazılmamalı. Maç tarihi tek kaynakta (Evrensel: 18 Ağustos) geçtiği için metne konmadı. Fenerbahçe yalanlarsa yayın öncesi metne eklenmeli. NEOM/20 milyon bilgisi A Spor ve 8 kaynak (17 Aralık 16:00 bülteni).",
+  "muzik": {
+    "prompt": "tense dark cinematic suspense beat, low pulsing synth, ticking percussion, dramatic hits, no vocals",
+    "ses": 0.22
+  },
+  "kaynak": "Yeni Şafak, TGRT Haber, Süper Haber, Evrensel, Haber Global, Memurlar.net, 12punto, ABC Gazetesi (17 Aralık 2026). https://www.tgrthaber.com/spor/fenerbahcede-tokat-krizi-guendouzi-ile-kerem-akturkoglu-birbirine-girdi-gundem-yarata-3377829 ; NEOM: https://www.aspor.com.tr/fenerbahce/2026/12/17/kerem-akturkoglu-fenerbahceden-ayrilacak-mi-verdigi-karar-belli-oldu"
+}
