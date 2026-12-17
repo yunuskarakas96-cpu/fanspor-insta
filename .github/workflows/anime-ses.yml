@@ -1,0 +1,37 @@
+name: Fan Spor anime ses
+on:
+  workflow_dispatch:
+    inputs:
+      proje:
+        description: "video/projeler altındaki proje klasörü"
+        required: true
+  push:
+    paths:
+      - "video/projeler/*/ses_plan.json"
+permissions:
+  contents: write
+concurrency:
+  group: anime-ses
+  cancel-in-progress: false
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Ses uret
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          P="${{ github.event.inputs.proje }}"
+          if [ -z "$P" ]; then for f in video/projeler/*/ses_plan.json; do d=$(dirname $f); [ -d "$d/ses" ] && [ -n "$(ls $d/ses 2>/dev/null)" ] || python video/anime_ses.py "$d"; done; else python video/anime_ses.py "video/projeler/$P"; fi
+      - name: Kaydet
+        run: |
+          git config user.name "fanspor-bot"
+          git config user.email "fanspor-bot@users.noreply.github.com"
+          git add video/projeler/*/ses
+          git diff --cached --quiet || (git commit -m "anime ses uretildi" && git pull --rebase -q && git push -q)

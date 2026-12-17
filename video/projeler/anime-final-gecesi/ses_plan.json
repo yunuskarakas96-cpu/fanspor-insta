@@ -1,0 +1,124 @@
+{
+ "replikler": [
+  {
+   "id": "n1",
+   "ses": "Brian",
+   "metin": "[dramatic, low voice] Final gecesi. Son dakika... Skor eşit.",
+   "duz": "Final gecesi. Son dakika... Skor eşit."
+  },
+  {
+   "id": "n2",
+   "ses": "Brian",
+   "metin": "[tense] Yüz bin kişi... nefesini tuttu.",
+   "duz": "Yüz bin kişi... nefesini tuttu."
+  },
+  {
+   "id": "c1",
+   "ses": "George",
+   "metin": "[serious, firm] Şimdi göster onlara... kim olduğunu.",
+   "duz": "Şimdi göster onlara... kim olduğunu."
+  },
+  {
+   "id": "p1",
+   "ses": "Liam",
+   "metin": "[shouting, determined] Bu top... BENİM!",
+   "duz": "Bu top... BENİM!"
+  },
+  {
+   "id": "d1",
+   "ses": "Callum",
+   "metin": "[shocked, whispering] İmkânsız...",
+   "duz": "İmkânsız..."
+  },
+  {
+   "id": "n3",
+   "ses": "Brian",
+   "metin": "[mysterious] Ama bu hikâye... daha yeni başlıyor.",
+   "duz": "Ama bu hikâye... daha yeni başlıyor."
+  },
+  {
+   "id": "p2",
+   "ses": "Callum",
+   "metin": "[menacing, deep] Beni... kimse durduramaz.",
+   "duz": "Beni... kimse durduramaz."
+  },
+  {
+   "id": "m1",
+   "ses": "Daniel",
+   "metin": "[laughs, confident] İşte futbol bu, çocuklar!",
+   "duz": "İşte futbol bu, çocuklar!"
+  },
+  {
+   "id": "n4",
+   "ses": "Brian",
+   "metin": "[dramatic] Sence bu maçı kim kazandı? Yorumlara yaz.",
+   "duz": "Sence bu maçı kim kazandı? Yorumlara yaz."
+  }
+ ],
+ "efektler": [
+  {
+   "id": "crowd",
+   "prompt": "huge night football stadium crowd ambience, tense murmur building up, distant drums",
+   "sure": 10
+  },
+  {
+   "id": "roar",
+   "prompt": "massive stadium crowd erupting into a goal celebration roar",
+   "sure": 5
+  },
+  {
+   "id": "gasp",
+   "prompt": "stadium crowd gasping in shock, sudden silence",
+   "sure": 2.5
+  },
+  {
+   "id": "kick",
+   "prompt": "anime style super power football kick impact, explosive whoosh and sparkle shine",
+   "sure": 2
+  },
+  {
+   "id": "bike",
+   "prompt": "slow motion deep cinematic whoosh, time slowing down, airy",
+   "sure": 3
+  },
+  {
+   "id": "heart",
+   "prompt": "slow deep heartbeat thump, slow motion tension",
+   "sure": 4
+  },
+  {
+   "id": "net",
+   "prompt": "football smashing into goal net, rope net rattling",
+   "sure": 1.5
+  },
+  {
+   "id": "shine",
+   "prompt": "anime eye sparkle shine glint sound effect",
+   "sure": 1
+  },
+  {
+   "id": "metal",
+   "prompt": "sci-fi robotic transformation, metal plates shifting, servo motors and mechanical clank, glitch",
+   "sure": 3
+  },
+  {
+   "id": "whistle",
+   "prompt": "referee whistle long blow in a stadium",
+   "sure": 2
+  },
+  {
+   "id": "rise",
+   "prompt": "cinematic riser whoosh building tension into impact",
+   "sure": 3
+  },
+  {
+   "id": "hit",
+   "prompt": "deep cinematic trailer boom impact with sub bass",
+   "sure": 2
+  }
+ ],
+ "muzik": {
+  "prompt": "Epic 1990s Japanese sports anime opening style instrumental, energetic orchestral rock, driving drums, heroic electric guitar riff and brass, building to a triumphant climax, cinematic, no vocals",
+  "ms": 36000
+ }
+}
