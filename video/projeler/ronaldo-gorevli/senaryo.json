@@ -1,0 +1,70 @@
+{
+  "baslik": "Ronaldo bir çocuğa \"kısa ve şişman\" dedi: 1000 gole 9 kala zorbalık suçlaması",
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "metin": "Ronaldo, bin gole dokuz kala bir çocuğa \"kısa ve şişman\" dedi. Bunu beklemiyordun. {El Nasr|Al Nassr}, {El Feyha|Al Fayha}'yı ağırlıyordu. Maç öncesi Ronaldo, stadyumda çalışan genç bir görevlinin önünde durdu, gülümsedi ve İngilizce \"kısa ve şişman\" dedi. Görüntüler sosyal medyada hızla yayıldı. Sonra çocuk kendi videosunu çekti: \"Ronaldo bana zorbalık yaptı. Onun hayranıyım, ondan bunu hiç beklemezdim.\" Ailesine destek olmak için stadyumda çalıştığını söyledi. Aynı akşam Ronaldo iki gol attı, Al Nassr dört-iki kazandı. Ronaldo dokuz yüz doksan bir gole ulaştı, bine sadece dokuz kaldı. Ne Ronaldo'dan ne de kulübünden bir açıklama geldi. Bazı taraftarlar bunun şaka olduğunu söylüyor, bazıları özür bekliyor. Sence Ronaldo özür dilemeli mi? Yorumlara yaz.",
+  "kanca": "Ronaldo, bin gole dokuz kala bir çocuğa \"kısa ve şişman\" dedi. Bunu beklemiyordun.",
+  "kanca_puan": 73.0,
+  "kanca_en": "Ronaldo, 9 goals from 1,000, called a boy \"short and fat\". You didn't expect that.",
+  "aciklama": "Ronaldo, 1000 gole 9 kala bir çocuğa \"kısa ve şişman\" dedi.\n\nAl Nassr-Al Fayha maçı öncesi Ronaldo'nun stadyumda çalışan genç bir görevliye İngilizce \"short and fat\" dediği görüntüler yayıldı. Çocuk kendi videosunda \"Bana zorbalık yaptı, hayranıyım, bunu ondan hiç beklemezdim\" dedi. Aynı akşam Ronaldo 2 gol attı, Al Nassr 4-2 kazandı, Ronaldo 991'e ulaştı. Ronaldo ve kulüpten açıklama yok.\n\nSence Ronaldo özür dilemeli mi? Yorumlara yaz.\n\n#ronaldo #alnassr #cristianoronaldo",
+  "etiketler": [
+    "ronaldo",
+    "cristiano ronaldo",
+    "al nassr",
+    "al fayha",
+    "991 gol",
+    "1000 gol",
+    "zorbalık",
+    "görevli"
+  ],
+  "grafik_onerisi": [
+    {
+      "kelime": "dokuz yüz doksan bir",
+      "grafik": {
+        "tip": "halka",
+        "deger": 991,
+        "max": 1000,
+        "kicker": "KARİYER GOLÜ",
+        "baslik": "RONALDO",
+        "alt_baslik": "GOL",
+        "etiket": "1000'E 9 KALDI"
+      }
+    },
+    {
+      "kelime": "dört-iki",
+      "grafik": {
+        "tip": "kiyas",
+        "sol": {
+          "ad": "AL NASSR",
+          "deger": 4
+        },
+        "sag": {
+          "ad": "AL FAYHA",
+          "deger": 2
+        },
+        "baslik": "MAÇ SONUCU",
+        "rozet": "RONALDO 2 GOL"
+      }
+    }
+  ],
+  "kapak_onerisi": {
+    "ust": "RONALDO",
+    "buyuk": "ÖZÜR?",
+    "rozet": "991",
+    "rozet_alt": "AYNI AKŞAM 2 GOL"
+  },
+  "fotograf_istegi": [
+    "Ronaldo Al Nassr formalı yakın portre (kapak için temiz yüz)",
+    "Klip (2-4 sn): Ronaldo'nun görevlinin önünde durduğu viral an — çocuğun yüzü bulanık/kırpık olmalı",
+    "Ronaldo'nun Al Fayha maçındaki kafa golü veya gol sevinci",
+    "Ronaldo 'Siu' sevinci (Al Nassr)",
+    "Ronaldo ciddi/düşünceli ifade, Al Nassr (kapanış sahnesi için)",
+    "Al Nassr stadı / tribün genel plan (ara sahne)"
+  ],
+  "not": "Görevli çocuğun adı ve yüzü videoda kullanılmaz (reşit olmayabilir). Dil 'görüntülerde duyuluyor / çocuk iddia etti' çizgisinde kalır; bazı taraftarların şaka dediği de söylenir.",
+  "muzik": {
+    "prompt": "tense dramatic sports news beat, low piano stabs, deep drums, rising strings, no vocals",
+    "ses": 0.22
+  },
+  "kaynak": "Goal (en/tr), Sözcü, Sportskeeda, GiveMeSport, Gulf News, Times Now, Indiatimes, Free Press Journal, Mirror (16-17 Aralık 2026; son.json'da 8 kaynak). https://www.goal.com/en-us/news/young-fan-slams-cristiano-ronaldo-short-and-fat-comment-al-fayha/bltabb0aec68323dd74"
+}
