@@ -1,0 +1,68 @@
+{
+  "baslik": "Hakemin bahis hesabı eski futbolcunun adına: Hakemler dosyasında 6 gözaltı",
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "metin": "Bir hakemin hesaplarından yüz otuz beş milyon lira geçti. Kimin adına bahis oynadığına inanmayacaksın. Hakemler dosyasında bugün yeni operasyon yapıldı. Tutuklu hakem Yasin Kol'un telefonundan çıkan veriler incelendi ve altı kişi gözaltına alındı. Aralarında eski futbolcular Okan ve Orhan Terzi ile eski hakem Mustafa Kamil Abitoğlu var. İddiaya göre Kol, adı çıkmasın diye Orhan Terzi adına kayıtlı yasal bir bahis hesabını kullandı. MASAK raporuna göre Kol'un hesaplarında beş bin dokuz yüz yetmiş sekiz işlem var, toplam yüz otuz beş milyon lira. Basına yansıyan bilgiye göre savcılığın özel incelediği sekiz maçtan biri Fenerbahçe-Beşiktaş derbisi. Kol suçlamaları reddediyor, soruşturma sürüyor ve gözaltındakiler hakkında henüz karar yok. Sence şüpheli maçlar yeniden incelenmeli mi? Yorumlara yaz.",
+  "kanca": "Bir hakemin hesaplarından yüz otuz beş milyon lira geçti. Kimin adına bahis oynadığına inanmayacaksın.",
+  "kanca_puan": 73.0,
+  "kanca_en": "135 million lira through a referee's accounts. You won't believe whose name he bet under.",
+  "kanca_en_dosya": "video/projeler/hakem-bahis-hesap/kanca_en.txt",
+  "aciklama": "Hakemler dosyasında yeni dalga: 6 gözaltı.\n\nTutuklu hakem Yasin Kol'un dijital materyalleri üzerine yapılan incelemede eski futbolcular Okan ve Orhan Terzi, eski hakem Mustafa Kamil Abitoğlu dahil 6 kişi gözaltına alındı. İddiaya göre Kol, Orhan Terzi adına kayıtlı bir bahis hesabını kullandı. MASAK raporunda 5.978 işlem, 135 milyon TL. Basına göre incelenen 8 maçtan biri Fenerbahçe-Beşiktaş derbisi. Soruşturma sürüyor, kimse hakkında karar yok.\n\nSence şüpheli maçlar yeniden incelenmeli mi? Yorumlara yaz.\n\n#hakem #süperlig #bahis",
+  "etiketler": [
+    "hakemler dosyası",
+    "yasin kol",
+    "okan terzi",
+    "orhan terzi",
+    "mustafa kamil abitoğlu",
+    "yasa dışı bahis",
+    "mhk soruşturması",
+    "fenerbahçe beşiktaş",
+    "süper lig"
+  ],
+  "grafik_onerisi": [
+    {
+      "kelime": "yüz otuz beş milyon",
+      "grafik": {
+        "tip": "halka",
+        "deger": 135,
+        "max": 135,
+        "kicker": "MASAK RAPORU",
+        "baslik": "YASİN KOL",
+        "alt_baslik": "MİLYON TL",
+        "etiket": "5.978 İŞLEM"
+      }
+    },
+    {
+      "kelime": "sekiz maçtan",
+      "grafik": {
+        "tip": "halka",
+        "deger": 1,
+        "max": 8,
+        "kicker": "ÖZEL İNCELEME",
+        "baslik": "8 MAÇ",
+        "alt_baslik": "DERBİ",
+        "etiket": "FB-BJK DERBİSİ İDDİASI"
+      }
+    }
+  ],
+  "kapak_onerisi": {
+    "ust": "HAKEMİN",
+    "buyuk": "GİZLİ HESABI",
+    "rozet": "135 MİLYON TL",
+    "rozet_alt": "MASAK RAPORU"
+  },
+  "fotograf_istegi": [
+    "Yasin Kol maç yönetirken net yüz (kapak için temiz portre)",
+    "Okan Terzi ve Orhan Terzi futbolculuk dönemi fotoğrafı",
+    "Mustafa Kamil Abitoğlu hakemlik döneminden portre",
+    "Fenerbahçe-Beşiktaş derbisinden Yasin Kol'un sahada olduğu kare (varsa)",
+    "Çağlayan Adliyesi / İstanbul Emniyeti dış cephe",
+    "Klip (2-4 sn): hakem düdük/kart anı ya da gözaltı haberinden TV görüntüsü"
+  ],
+  "not": "6 gözaltı ve isimler: Yeni Şafak, Habertürk, Sözcü, Fotospor, A Spor, Takvim, NTV, BirGün, Karar (18 Aralık 2026). Orhan Terzi adına hesap iddiası: Sözcü, Takvim ('gölge hesap'), Karar ('gizli hesap'). 135 milyon TL / 5.978 işlem MASAK raporu: NTV, Evrensel, Cumhuriyet (5 Ekim 2026). Fenerbahçe-Beşiktaş derbisinin 8 maç içinde olduğu: Sözcü ve Yaşam Gazetesi (iddia, metinde 'basına yansıyan'). Müstehcen görüntü/şantaj detayı bilerek kullanılmadı. Masumiyet karinesi: 'karar yok' ile kapanıyor. Yasin Kol Ekim 2026'da tutuklandı, suçlamaları reddediyor.",
+  "muzik": {
+    "prompt": "dark tense investigative news bed, low pulsing synth, ticking clock percussion, ominous strings, no vocals",
+    "ses": 0.22
+  },
+  "kaynak": "Sözcü, Habertürk, Yeni Şafak, NTV, Takvim, Fotospor, A Spor, Evrensel (18 Aralık / 5 Ekim 2026). https://sozcu.com.tr/son-dakika-veya-mhk-sorusturmasinda-yeni-gelisme-uc-eski-futbolcu-ve-uc-eski-hakem-gozaltinda-p390658 ; https://www.yenisafak.com/spor/mhk-sorusturmasinda-sicak-gelisme-flas-gozaltilar-var-4883873 ; https://www.ntv.com.tr/turkiye/yasin-kol-hakkindaki-masak-raporu-ortaya-cikti-1744904"
+}
