@@ -1,0 +1,54 @@
+{
+  "baslik": "TFF'de bahis depremi: Milli Takım'dan sorumlu yönetici gözaltında",
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "metin": "Milli Takım'dan sorumlu yönetici bugün gözaltına alındı. Sebebine inanmayacaksın. Türkiye Futbol Federasyonu yönetim kurulu üyesi Tahir Ediz Kıray, yasa dışı bahis soruşturmasında bu sabah İstanbul'da gözaltına alındı. {Masak|MASAK} raporlarına göre bazı para transferleri, futboldaki bahis yasası kapsamında değerlendirildi. Basında konuşulan rakam yedi yüz milyon lira. Kıray, federasyonda A Milli Takım'ın sorumlusuydu. Geçen yıl hakemler ve futbolcular bahis yüzünden disipline sevk edilmişti. Şimdi soruşturma federasyonun kendi yönetimine ulaştı. Federasyondan henüz açıklama yok, soruşturma sürüyor ve Kıray hakkında verilmiş bir karar yok. Sence bahis temizliği federasyonun içinden mi başlamalı? Yorumlara yaz.",
+  "kanca": "Milli Takım'dan sorumlu yönetici bugün gözaltına alındı. Sebebine inanmayacaksın.",
+  "kanca_puan": 62.4,
+  "kanca_en": "The man running Turkey's national team was detained today. You won't believe why.",
+  "kanca_en_dosya": "video/projeler/tff-kiray-bahis/kanca_en.txt",
+  "aciklama": "TFF'de bahis soruşturması yönetime ulaştı.\n\nA Milli Takım'dan sorumlu TFF yönetim kurulu üyesi Tahir Ediz Kıray, İstanbul'daki yasa dışı bahis soruşturmasında gözaltına alındı. MASAK raporlarına göre bazı para transferleri bahis kanunu kapsamında değerlendirildi; basında 700 milyon TL'lik para trafiği iddiası var. Soruşturma sürüyor, TFF'den henüz açıklama yok.\n\nSence bahis temizliği federasyonun içinden mi başlamalı? Yorumlara yaz.\n\n#tff #millitakım #süperlig",
+  "etiketler": [
+    "tff",
+    "tahir ediz kıray",
+    "yasa dışı bahis",
+    "a milli takım",
+    "masak",
+    "türk futbolu",
+    "süper lig"
+  ],
+  "grafik_onerisi": [
+    {
+      "kelime": "yedi yüz milyon",
+      "grafik": {
+        "tip": "halka",
+        "deger": 700,
+        "max": 700,
+        "kicker": "BAHİS SORUŞTURMASI",
+        "baslik": "İDDİA EDİLEN",
+        "alt_baslik": "MİLYON TL",
+        "etiket": "PARA TRAFİĞİ İDDİASI"
+      }
+    }
+  ],
+  "kapak_onerisi": {
+    "ust": "TFF'DE",
+    "buyuk": "BAHİS DEPREMİ",
+    "rozet": "700 MİLYON TL",
+    "rozet_alt": "İDDİA"
+  },
+  "fotograf_istegi": [
+    "Tahir Ediz Kıray net yüz portresi (TFF etkinliği/basın toplantısı; kapak için)",
+    "TFF genel merkezi ya da Riva tesisleri dış cephe, logo görünür",
+    "Kıray'ın A Milli Takım kafilesinde/Montella ile birlikte olduğu bir kare (varsa)",
+    "TFF Başkanı İbrahim Hacıosmanoğlu basın toplantısında (bahis açıklaması dönemi)",
+    "A Milli Takım marş anında sıralı takım fotoğrafı",
+    "Klip (2-4 sn): Çağlayan Adliyesi/emniyet önü ya da gözaltı haberinden TV görüntüsü"
+  ],
+  "not": "Gözaltı, Başsavcılık Yasa Dışı Bahis ve Spor Suçları Bürosu, MASAK 4 ve 17 Aralık raporları, 7258 sayılı kanun: AA, Hürriyet, NTV, Euronews, Yeni Şafak (18 Aralık 2026). 700 milyon TL rakamı basın iddiası (Hürriyet başlık, A Haber, Gaste24); dayanağı resmi olarak açıklanmadı, metinde 'basında konuşulan' denildi. Masumiyet karinesi: metin 'karar yok' ile kapanıyor, suçlu ifadesi yok. Geçen yılki hakem/futbolcu PFDK sevkleri Kasım 2025.",
+  "muzik": {
+    "prompt": "dark tense investigative news bed, low pulsing synth, ticking percussion, ominous strings, no vocals",
+    "ses": 0.22
+  },
+  "kaynak": "AA, Hürriyet, NTV, Euronews, Yeni Şafak, Ajansspor, CNN Türk, A Spor (18 Aralık 2026). https://www.aa.com.tr/tr/gundem/istanbulda-yasa-disi-bahis-sorusturmasinda-futbol-federasyonu-yonetim-kurulu-uyesi-gozaltina-alindi/4163325 ; https://www.hurriyet.com.tr/gundem/futbolda-700-milyonluk-bahis-iddiasi-tff-yoneticisi-tahir-ediz-kiray-gozaltina-alindi-43418182 ; https://tr.euronews.com/2026/12/18/yasa-disi-bahis-operasyonu-tff-yoneticisi-tahir-ediz-kiray-gozaltina-alindi"
+}
