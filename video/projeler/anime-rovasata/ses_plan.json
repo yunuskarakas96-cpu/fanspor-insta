@@ -1,0 +1,163 @@
+{
+ "replikler": [
+  {
+   "id": "a1",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "middle_aged",
+    "use_cases": "narrative_story",
+    "sira": 0
+   },
+   "metin": "[tense] 残り時間わずか…青が攻める！",
+   "duz": "残り時間わずか…青が攻める！"
+  },
+  {
+   "id": "a2",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "middle_aged",
+    "use_cases": "narrative_story",
+    "sira": 0
+   },
+   "metin": "[excited] 10番、サイドを駆け上がる！",
+   "duz": "10番、サイドを駆け上がる！"
+  },
+  {
+   "id": "a3",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "middle_aged",
+    "use_cases": "narrative_story",
+    "sira": 0
+   },
+   "metin": "[shouting] クロス！",
+   "duz": "クロス！"
+  },
+  {
+   "id": "a4",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "middle_aged",
+    "use_cases": "narrative_story",
+    "sira": 0
+   },
+   "metin": "[awed whisper] まさか…オーバーヘッド！？",
+   "duz": "まさか…オーバーヘッド！？"
+  },
+  {
+   "id": "ren",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "young",
+    "use_cases": "characters_animation",
+    "sira": 0
+   },
+   "metin": "[shouting] いけぇぇぇ！",
+   "duz": "いけぇぇぇ！"
+  },
+  {
+   "id": "a5",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "middle_aged",
+    "use_cases": "narrative_story",
+    "sira": 0
+   },
+   "metin": "[shouting, ecstatic] ゴォォォォル！！",
+   "duz": "ゴォォォォル！！"
+  },
+  {
+   "id": "a6",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "middle_aged",
+    "use_cases": "narrative_story",
+    "sira": 0
+   },
+   "metin": "[excited] 7番レン！奇跡のオーバーヘッドだ！",
+   "duz": "7番レン！奇跡のオーバーヘッドだ！"
+  }
+ ],
+ "efektler": [
+  {
+   "id": "crowd",
+   "prompt": "large night football stadium crowd ambience, tense murmur, distant chanting",
+   "sure": 10
+  },
+  {
+   "id": "pass",
+   "prompt": "football ball being passed on grass, crisp foot kick thud",
+   "sure": 1
+  },
+  {
+   "id": "run",
+   "prompt": "football player sprinting on grass, studs and fast footsteps, breathing",
+   "sure": 3
+  },
+  {
+   "id": "cross",
+   "prompt": "powerful football cross kick, thump followed by ball whooshing through the air",
+   "sure": 2
+  },
+  {
+   "id": "spin",
+   "prompt": "ball spinning through the air in slow motion, airy whistling whoosh",
+   "sure": 3
+  },
+  {
+   "id": "heart",
+   "prompt": "slow deep heartbeat thump, slow motion tension",
+   "sure": 4
+  },
+  {
+   "id": "slowmo",
+   "prompt": "cinematic time slowing down effect, deep reverse whoosh, muffled stadium",
+   "sure": 3
+  },
+  {
+   "id": "impact",
+   "prompt": "anime style super kick impact on a football, explosive bass boom and shockwave",
+   "sure": 2
+  },
+  {
+   "id": "fly",
+   "prompt": "football flying extremely fast past the camera, sharp whoosh with doppler",
+   "sure": 1.5
+  },
+  {
+   "id": "net",
+   "prompt": "football smashing into goal net, rope net rattling hard",
+   "sure": 1.5
+  },
+  {
+   "id": "roar",
+   "prompt": "massive stadium crowd erupting into a goal celebration roar",
+   "sure": 6
+  }
+ ],
+ "muzik": {
+  "prompt": "1990s Japanese sports anime soundtrack instrumental, starts tense with pulsing synth bass and ticking drums, builds with rising strings, short silence break, then explodes into triumphant heroic rock with electric guitar and brass, cinematic, no vocals",
+  "ms": 33000
+ }
+}
