@@ -227,8 +227,8 @@ def frame_at(T, fi):
         if a <= T <= b:
             al = min(1, (T - a) / 0.12, (b - T) / 0.12)
             paste_rgba(f, im, 540, 1400 + 260, al)
-    if T > 34.0:
-        p = ease(min(1, (T - 34.0) / 0.3), "out"); paste_scaled(f, END, 540, 560, 0.7 + 0.3 * p, 0, p)
+    if T > 34.45:
+        p = ease(min(1, (T - 34.45) / 0.3), "out"); paste_scaled(f, END, 540, 1600, 0.7 + 0.3 * p, 0, p)
     if LOGO is not None: paste_rgba(f, LOGO, 165, 130, 1.0)
     return f
 
