@@ -43,3 +43,4 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ru
 2026-12-17 00:20:36 | YAYINLANDI 2026-12-16_atletico-betis-5-6.json -> 18157921225530361
 2026-12-17 01:24:14 | YAYINLANDI 2026-12-17_ronaldo-siu-990.json -> 18119979227464853
 2026-12-17 01:41:45 | YAYINLANDI 2026-12-17_ronaldo-siu-990-v2.json -> 18108721043642502
+2026-12-18 08:00:12 | YAYINLANDI 2026-12-18_anime-final-gecesi.json -> 17981392265935799
