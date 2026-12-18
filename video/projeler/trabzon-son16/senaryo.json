@@ -1,0 +1,67 @@
+{
+  "baslik": "Trabzonspor yenildi ama 12 sezonluk hasreti bitirdi: Konferans Ligi'nde doğrudan son 16",
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "metin": "Trabzonspor'un yenildiğini gördün. Ama on iki yıllık hasreti bitirdiğini görmedin. Belgrad'da Kızılyıldız'a iki-bir yenildi. {Folkareli|Folcarelli} kırk üçüncü dakikada öne geçirdi, Kızılyıldız ikinci yarıda iki golle maçı çevirdi. Doksanıncı dakikada {Tomas Rays|Thomas Reis} kırmızı kart gördü. Ama hesap tuttu. Fırtına lig aşamasını on iki puanla yedinci sırada bitirdi ve doğrudan son on altıya kaldı. Kızılyıldız ise play-off oynayacak. Trabzonspor Avrupa'da grubunu en son iki bin on dört - on beş sezonunda geçmişti. Tam on iki sezon sonra ilk kez. Reis bile \"Kutlamak için doğru zaman değil\" dedi. Kura yirmi altı Şubat'ta, maçlar Mart'ta. Sence Trabzonspor bu sezon Konferans Ligi'nde nereye kadar gider? Yorumlara yaz.",
+  "kanca": "Trabzonspor'un yenildiğini gördün. Ama on iki yıllık hasreti bitirdiğini görmedin.",
+  "kanca_puan": 83.0,
+  "kanca_en": "You saw Trabzonspor lose. You didn't see they ended a 12-year wait.",
+  "kanca_en_dosya": "video/projeler/trabzon-son16/kanca_en.txt",
+  "aciklama": "Yenildi ama tarih yazdı.\n\nTrabzonspor, Belgrad'da Kızılyıldız'a 2-1 kaybetti, Thomas Reis 90'da kırmızı gördü. Ama Fırtına lig aşamasını 12 puanla 7. sırada bitirip Konferans Ligi'nde doğrudan son 16'ya kaldı. Avrupa'da 2014-15'ten beri ilk kez. Kura 26 Şubat'ta.\n\nSence Trabzonspor bu sezon nereye kadar gider? Yorumlara yaz.\n\n#trabzonspor #konferansligi #thomasreis",
+  "etiketler": [
+    "trabzonspor",
+    "kızılyıldız",
+    "konferans ligi",
+    "son 16",
+    "thomas reis",
+    "folcarelli",
+    "uefa",
+    "ülke puanı"
+  ],
+  "grafik_onerisi": [
+    {
+      "kelime": "on iki puanla",
+      "grafik": {
+        "tip": "halka",
+        "deger": 12,
+        "max": 18,
+        "kicker": "KONFERANS LİGİ LİG AŞAMASI",
+        "baslik": "TRABZONSPOR",
+        "alt_baslik": "PUAN",
+        "etiket": "7. SIRA · DOĞRUDAN SON 16"
+      }
+    },
+    {
+      "kelime": "on iki sezon",
+      "grafik": {
+        "tip": "halka",
+        "deger": 12,
+        "max": 12,
+        "kicker": "AVRUPA'DA GRUP GEÇMEK",
+        "baslik": "TRABZONSPOR",
+        "alt_baslik": "SEZON SONRA",
+        "etiket": "SON: 2014-15"
+      }
+    }
+  ],
+  "kapak_onerisi": {
+    "ust": "YENİLDİ AMA",
+    "buyuk": "SON 16",
+    "rozet": "12",
+    "rozet_alt": "SEZON SONRA İLK"
+  },
+  "fotograf_istegi": [
+    "Thomas Reis Trabzonspor kulübesinde net yüz portresi (kapak; kırmızı kart anı/itiraz ederken olursa daha iyi)",
+    "Folcarelli gol sevinci (Kızılyıldız maçı, 43')",
+    "Kızılyıldız'ın geri dönüş golü sevinci (Dieng ya da Handel), Belgrad tribünü arkada",
+    "Trabzonsporlu oyuncuların maç sonu deplasman tribününü selamlaması",
+    "Rajko Mitić Stadı (Marakana) genel görünüm, gece",
+    "Klip (2-4 sn): Reis'e kırmızı kart gösterilen an ya da Folcarelli'nin golü"
+  ],
+  "not": "Skor ve dakikalar: Cumhuriyet, Hürriyet, Sabah, NTV (Folcarelli 43, Dieng 64, Handel 85; Reis kırmızı 90). 12 puan/7. sıra: Takvim, Cumhuriyet, Habertürk. '12 sezon sonra ilk' Ajansspor'un çıkarımı (son grup geçiş 2014-15 Avrupa Ligi); 2022-23'te Avrupa Ligi grubundan 3. olarak Konferans Ligi play-off'una inmişti, bu yüzden metinde 'grubunu geçmek' dendi. Kura 26 Şubat 2027, son 16 maçları 11-18 Mart 2027 (Cumhuriyet).",
+  "muzik": {
+    "prompt": "epic uplifting stadium anthem build, driving drums, rising strings, crowd chant texture, triumphant but tense, no vocals",
+    "ses": 0.22
+  },
+  "kaynak": "Cumhuriyet, Hürriyet, Sabah, Star, A Spor, Ajansspor, Habertürk, NTV, TRT, AA (17-18 Aralık 2026). https://www.cumhuriyet.com.tr/spor/trabzonspor-son-16-biletini-kapti-kizilyildiz-2-1-trabzonspor-2565832 ; https://ajansspor.com/haber/trabzonspordan-avrupada-12-sezon-sonra-bir-ilk-740993 ; https://www.star.com.tr/spor/thomas-reistan-hakem-tepkisi-sert-bir-sey-soylemedim-haber-2060709/"
+}
