@@ -242,9 +242,11 @@ if __name__ == "__main__":
         cv2.imwrite("/tmp/sheet.jpg", np.vstack([np.hstack(ims[i:i + 8]) for i in range(0, len(ims), 8)]), [cv2.IMWRITE_JPEG_QUALITY, 82])
     else:
         out = sys.argv[2]; n = int(TOTAL * FPS)
+        f0 = int(sys.argv[3]) if len(sys.argv) > 3 else 0; f1 = int(sys.argv[4]) if len(sys.argv) > 4 else n
+        cv2.setNumThreads(2)
         enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                                "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
-        for fi in range(n):
+                                "-c:v", "libx264", "-preset", "medium", "-crf", "15", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+        for fi in range(f0, min(f1, n)):
             enc.stdin.write(frame_at(fi / FPS, fi).tobytes())
             if fi % 60 == 0: print("frame", fi, n, flush=True)
         enc.stdin.close(); enc.wait(); print("RENDER DONE", flush=True)
