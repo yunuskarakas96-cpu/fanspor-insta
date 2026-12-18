@@ -21,10 +21,12 @@ def wf(s):
       "10": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["8", 0], "text": NEG}},
       "11": {"class_type": "VAELoader", "inputs": {"vae_name": "wan_2.1_vae.safetensors"}},
       "12": {"class_type": "LoadImage", "inputs": {"image": s["a"]}},
-      "13": {"class_type": "LoadImage", "inputs": {"image": s["b"]}},
-      "14": {"class_type": "WanFirstLastFrameToVideo", "inputs": {"positive": ["9", 0], "negative": ["10", 0], "vae": ["11", 0],
+      "14": ({"class_type": "WanFirstLastFrameToVideo", "inputs": {"positive": ["9", 0], "negative": ["10", 0], "vae": ["11", 0],
              "start_image": ["12", 0], "end_image": ["13", 0], "width": s.get("w", 720), "height": s.get("h", 1280),
-             "length": s.get("frames", 81), "batch_size": 1}},
+             "length": s.get("frames", 81), "batch_size": 1}} if s.get("b") else
+             {"class_type": "WanImageToVideo", "inputs": {"positive": ["9", 0], "negative": ["10", 0], "vae": ["11", 0],
+             "start_image": ["12", 0], "width": s.get("w", 720), "height": s.get("h", 1280),
+             "length": s.get("frames", 81), "batch_size": 1}}),
       "15": {"class_type": "KSamplerAdvanced", "inputs": {"model": ["5", 0], "add_noise": "enable", "noise_seed": s["seed"], "steps": st, "cfg": 3.5,
              "sampler_name": "euler", "scheduler": "simple", "positive": ["14", 0], "negative": ["14", 1], "latent_image": ["14", 2],
              "start_at_step": 0, "end_at_step": k1, "return_with_leftover_noise": "enable"}},
@@ -40,6 +42,8 @@ def wf(s):
       "20": {"class_type": "VHS_VideoCombine", "inputs": {"images": ["19", 0], "frame_rate": 32, "loop_count": 0, "filename_prefix": "flf/" + s["name"],
              "format": "video/h264-mp4", "pix_fmt": "yuv420p", "crf": 12, "save_metadata": False, "pingpong": False, "save_output": True}},
     }
+    if s.get("b"):
+        W["13"] = {"class_type": "LoadImage", "inputs": {"image": s["b"]}}
     return W
 
 shots = json.load(open(sys.argv[1]))
