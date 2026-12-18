@@ -10,5 +10,5 @@ for i in $(seq 0 $((P-1))); do
   echo "file '/tmp/part_$i.mp4'" >> /tmp/parts.txt
 done
 wait
-ffmpeg -v error -y -f concat -safe 0 -i /tmp/parts.txt -c copy /ComfyUI/output/mcout/silent.mp4
+ffmpeg -v error -y -f concat -safe 0 -i /tmp/parts.txt -c:v libx264 -preset slow -b:v 15M -maxrate 20M -bufsize 30M -pix_fmt yuv420p -movflags +faststart /ComfyUI/output/mcout/silent.mp4
 echo "ALL RENDERED"

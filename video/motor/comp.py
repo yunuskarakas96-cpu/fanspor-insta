@@ -195,7 +195,7 @@ def s19(t, d):
 def s20(t, d):
     return render_cam("p19", t / d, C((0.5, 0.48, 1.05), (0.5, 0.4, 1.25), dolly=0.2))
 def s21(t, d):
-    f = render_cam(P20, t / d, C((0.5, 0.44, 1.25), (0.5, 0.38, 1.4), "out", par=(0, 90), dolly=0.15))
+    f = render_cam(P20, t / d, C((0.5, 0.47, 1.06), (0.5, 0.455, 1.12), "out", par=(0, 70), dolly=0.12))
     conf2.draw(f, t + 2)
     return f
 
