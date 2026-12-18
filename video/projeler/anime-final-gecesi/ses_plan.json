@@ -53,6 +53,130 @@
    "ses": "Brian",
    "metin": "[dramatic] Sence bu maçı kim kazandı? Yorumlara yaz.",
    "duz": "Sence bu maçı kim kazandı? Yorumlara yaz."
+  },
+  {
+   "id": "n1_ja",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "middle_aged",
+    "use_cases": "narrative_story",
+    "sira": 0
+   },
+   "metin": "[dramatic] 決勝の夜。残り一分…同点だ。",
+   "duz": "決勝の夜。残り一分…同点だ。"
+  },
+  {
+   "id": "n2_ja",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "middle_aged",
+    "use_cases": "narrative_story",
+    "sira": 0
+   },
+   "metin": "[tense] 十万人が…息をのんだ。",
+   "duz": "十万人が…息をのんだ。"
+  },
+  {
+   "id": "c1_ja",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "old",
+    "sira": 0
+   },
+   "metin": "[serious] 今こそ見せてやれ…お前が何者かを。",
+   "duz": "今こそ見せてやれ…お前が何者かを。"
+  },
+  {
+   "id": "p1_ja",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "young",
+    "use_cases": "characters_animation",
+    "sira": 0
+   },
+   "metin": "[shouting] このボールは…俺のものだ！",
+   "duz": "このボールは…俺のものだ！"
+  },
+  {
+   "id": "d1_ja",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "young",
+    "use_cases": "characters_animation",
+    "sira": 1
+   },
+   "metin": "[shocked, whispering] ありえない…",
+   "duz": "ありえない…"
+  },
+  {
+   "id": "n3_ja",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "middle_aged",
+    "use_cases": "narrative_story",
+    "sira": 0
+   },
+   "metin": "[mysterious] だが、この物語は…まだ始まったばかりだ。",
+   "duz": "だが、この物語は…まだ始まったばかりだ。"
+  },
+  {
+   "id": "p2_ja",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "middle_aged",
+    "use_cases": "characters_animation",
+    "sira": 0
+   },
+   "metin": "[menacing, deep] 俺を…止められる者はいない。",
+   "duz": "俺を…止められる者はいない。"
+  },
+  {
+   "id": "m1_ja",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "middle_aged",
+    "sira": 2
+   },
+   "metin": "[laughs] これがサッカーだ、お前たち！",
+   "duz": "これがサッカーだ、お前たち！"
+  },
+  {
+   "id": "n4_ja",
+   "ses": "Brian",
+   "dil": "ja",
+   "ara": {
+    "language": "ja",
+    "gender": "male",
+    "age": "middle_aged",
+    "use_cases": "narrative_story",
+    "sira": 0
+   },
+   "metin": "[dramatic] この試合、勝ったのは誰だと思う？",
+   "duz": "この試合、勝ったのは誰だと思う？"
   }
  ],
  "efektler": [
