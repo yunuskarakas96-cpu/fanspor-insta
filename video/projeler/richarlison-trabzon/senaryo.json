@@ -1,0 +1,36 @@
+{
+  "baslik": "Tottenham 60 milyon sterline almıştı: Richarlison Trabzonspor'a geliyor | Salah ile aynı takımda",
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "metin": "Altmış milyon sterlin. {Riçarlison|Richarlison}'un nereye gittiğine inanmayacaksın. Tottenham onu iki bin yirmi iki yazında Everton'dan bu parayla aldı. Bu, kulüp rekoruydu. Birkaç ay sonra Katar'da Sırbistan'a attığı makas golü, Dünya Kupası'nın en güzel golü seçildi. Bir yıl önce de Tokyo Olimpiyatları'nda beş golle gol kralı olmuş, altın madalyayı almıştı. Şimdi Trabzonspor, Brezilyalı golcüyle prensip anlaşmasına vardı. Tottenham eylülde yirmi milyon sterlinlik teklifi bile reddetmişti, pazarlık hâlâ sürüyor. Yazışmalar biterse {Riçarlison|Richarlison} bu hafta Trabzon'a davet edilecek ve {Muhammed Salah|Mohamed Salah} ile aynı formayı giyecek. Sence Salah ve {Riçarlison|Richarlison}, Trabzonspor'u şampiyon yapar mı? Yorumlara yaz.",
+  "kanca": "Altmış milyon sterlin. Richarlison'un nereye gittiğine inanmayacaksın.",
+  "kanca_puan": 83.0,
+  "kanca_en": "60 million pounds. You won't believe where Richarlison is going next.",
+  "kanca_en_dosya": "video/projeler/richarlison-trabzon/kanca_en.txt",
+  "aciklama": "Tottenham onu 60 milyon sterline almıştı. Şimdi Trabzon yolunda.\n\nTrabzonspor, Richarlison ile prensip anlaşmasına vardı. Bonservis pazarlığı sürüyor; Tottenham eylülde 15 ve 20 milyon sterlinlik teklifleri reddetmişti. 2022 Dünya Kupası'nın en güzel golü ve Tokyo 2020'de 5 golle olimpiyat gol krallığı onun. Anlaşma biterse Mohamed Salah ile aynı takımda oynayacak.\n\nSalah ve Richarlison, Trabzonspor'u şampiyon yapar mı? Yorumlara yaz.\n\n#trabzonspor #richarlison #süperlig",
+  "etiketler": ["richarlison", "trabzonspor", "richarlison trabzonspor", "tottenham", "mohamed salah", "salah trabzonspor", "transfer", "süper lig", "dünya kupası en güzel gol", "ara transfer"],
+  "fotograf_istegi": [
+    "Richarlison Tottenham formalı portre (temiz yüz, kapak için)",
+    "Richarlison 2022 Dünya Kupası Sırbistan maçı makas golü (klip olursa 2-4 sn)",
+    "Richarlison Tokyo 2020 altın madalyayla",
+    "Richarlison Everton'dan Tottenham'a imza / tanıtım fotoğrafı (2022)",
+    "Mohamed Salah Trabzonspor formalı (sevinç veya portre)",
+    "Papara Park (Trabzonspor stadı) gece tribün genel plan"
+  ],
+  "not": "Prensip anlaşması: Ajansspor, A Spor, Sporx, Takvim, NTV Spor, Sabah (20 Aralık 2026, 13 kaynak). 'Yazışmalar tamamlanırsa hafta içinde Türkiye'ye davet edilecek': Sporx, Takvim. Tottenham'ın eylülde 15 ve 20 milyon sterlinlik teklifleri reddetmesi: beIN Sports (2-3 Eylül 2026, Romano kaynaklı). 60 milyon sterlin, kulüp rekoru (2022): Sky Sports, CBS Sports. Dünya Kupası 2022 turnuvanın golü: FIFA oylaması (Eurosport, Gulf Times). Tokyo 2020: 5 golle gol kralı, altın madalya (Olympics.com, Everton). Salah Trabzonspor'da (The National, Eylül 2026; bugün Kocaelispor maçında oynayabilir: A Spor, Sözcü). 'Transfer bitti' DEĞİL, prensip anlaşması: Tottenham onayı gelmeden 'imzaladı' denmez. Ajansspor'un '110 milyon euro' başlığı kullanılmadı. Kaynak verdiğinde rakam: ekranda '£60M'.",
+  "muzik": {"prompt": "big transfer reveal, energetic cinematic hip-hop beat, rising synth stabs, stadium crowd swell, confident and triumphant, no vocals", "ses": 0.22},
+  "kaynak": "Sporx, Ajansspor, A Spor, Takvim (20 Aralık 2026); beIN Sports (Eylül 2026); Sky Sports (2022). https://www.sporx.com/futbol/superlig/trabzonspor/trabzonspor-richarlison-ile-anlasti-SXHBQ1187378SXQ ; https://www.aspor.com.tr/trabzonspor/2026/12/20/trabzonspor-ve-richarlison-prensip-anlasmasina-vardi-tottenham ; https://beinsports.com.tr/haber/trabzonsporda-richarlison-gelismesi-anlasmaya-varildi ; https://www.skysports.com/football/news/11095/12643134/tottenham-complete-163-60m-richarlison-deal-from-everton",
+  "kareler": [
+    {"kelime": "Altmış", "foto": "richarlison-portre.jpg", "hook": ["£60 MİLYON", "NEREYE GİDİYOR?"]},
+    {"kelime": "Tottenham", "foto": "richarlison-imza.jpg", "etiket": "2022 · EVERTON → TOTTENHAM"},
+    {"kelime": "kulüp", "foto": "richarlison-imza.jpg", "etiket": "KULÜP REKORU"},
+    {"kelime": "Katar'da", "foto": "richarlison-makas.jpg", "etiket": "DÜNYA KUPASI'NIN EN GÜZEL GOLÜ"},
+    {"kelime": "Tokyo", "grafik": {"tip": "halka", "deger": 5, "max": 5, "kicker": "TOKYO 2020", "baslik": "RICHARLISON", "alt_baslik": "GOL", "etiket": "GOL KRALI · ALTIN MADALYA"}},
+    {"kelime": "Şimdi", "foto": "richarlison-portre.jpg", "hook": ["TRABZONSPOR", "PRENSİP ANLAŞMASI"]},
+    {"kelime": "eylülde", "grafik": {"tip": "kiyas", "kicker": "MİLYON STERLİN", "baslik": "TOTTENHAM'IN FİYATI", "satirlar": [{"ad": "TOTTENHAM ÖDEDİ", "deger": 60, "not": "2022"}, {"ad": "TS TEKLİFİ (RED)", "deger": 20, "not": "EYLÜL 2026"}], "rozet": "PAZARLIK SÜRÜYOR"}},
+    {"kelime": "davet", "foto": "papara-park.jpg", "etiket": "BU HAFTA TRABZON'A DAVET"},
+    {"kelime": "Salah", "foto": "salah-trabzonspor.jpg", "etiket": "MOHAMED SALAH İLE AYNI TAKIMDA"},
+    {"kelime": "Sence", "foto": "richarlison-portre.jpg", "son": ["ŞAMPİYON YAPAR MI?", "YORUMLARA YAZ"]}
+  ],
+  "kapak": {"foto": "richarlison-portre.jpg", "ust": "TRABZON'A", "buyuk": "DÜNYA YILDIZI", "rozet": "£60M", "rozet_alt": "PRENSİP ANLAŞMASI"}
+}
