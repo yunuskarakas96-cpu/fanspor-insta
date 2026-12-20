@@ -1,0 +1,145 @@
+{
+  "baslik": "Bir hoca, iki takımla Galatasaray'ı iki kez durdurdu | Uğur Uçar tarihe geçti",
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "metin": "Bir hoca, iki farklı takımla Galatasaray'ı iki kez durdurdu. Buna inanmayacaksın. Adı Uğur Uçar. Sezonun ilk haftasında Çorum FK'nın başında RAMS Park'a geldi ve iki-iki berabere kaldı. Sonra Alanyaspor'a geçti. Dün akşam yine RAMS Park. {Torreyra|Torreira} onuncu dakikada attı, Galatasaray bir-sıfır önde. Ama seksen dokuzuncu dakikada kornerden gelen topu {İvan Sedrik|Ivan Cedric} ağlara gönderdi: bir-bir. {Opta|Opta}'ya göre Uğur Uçar, Süper Lig tarihinde bir sezonda Galatasaray deplasmanında iki farklı takımla puan alan ilk teknik direktör. Galatasaray otuz dokuz puanla hâlâ lider, ikinci Trabzonspor'la fark beş puan. Okan Buruk ise maçtan sonra \"kaybetmiş kadar üzgünüz\" dedi. Sence bu puan kaybında suç kimde? Yorumlara yaz.",
+  "kanca": "Bir hoca, iki farklı takımla Galatasaray'ı iki kez durdurdu. Buna inanmayacaksın.",
+  "kanca_puan": 79.4,
+  "kanca_en": "One coach stopped Galatasaray twice with two teams. You won't believe this.",
+  "kanca_en_dosya": "video/projeler/ugur-ucar-gs-iki-takim/kanca_en.txt",
+  "aciklama": "Bir hoca, iki farklı takımla Galatasaray'ı iki kez durdurdu.\n\nUğur Uçar sezonun ilk haftasında Çorum FK ile RAMS Park'ta 2-2 berabere kaldı. Alanyaspor'a geçti ve dün yine RAMS Park'tan puanla döndü: Torreira 10'da attı, Ivan Cedric 89'da eşitledi, 1-1. Opta'ya göre Uçar, Süper Lig tarihinde bir sezonda Galatasaray deplasmanında iki farklı takımla puan alan ilk teknik direktör. Galatasaray 39 puanla lider, Trabzonspor 34.\n\nSence bu puan kaybında suç kimde? Yorumlara yaz.\n\n#galatasaray #süperlig #uğuruçar",
+  "etiketler": [
+    "uğur uçar",
+    "galatasaray",
+    "alanyaspor",
+    "galatasaray alanyaspor",
+    "ivan cedric",
+    "torreira",
+    "okan buruk",
+    "çorum fk",
+    "süper lig",
+    "rams park"
+  ],
+  "fotograf_istegi": [
+    "Uğur Uçar portre (Alanyaspor eşofmanı/montu, temiz yüz, kapak için)",
+    "Uğur Uçar Çorum FK kenarında (sezon başı Galatasaray maçı, 2-2)",
+    "Ivan Cedric Galatasaray maçında 89. dakika gol sevinci (klip olursa 2-4 sn)",
+    "Torreira Alanyaspor maçında 10. dakika gol sevinci",
+    "Okan Buruk maç sonu üzgün / kenarda ellerini başına koyarken",
+    "Galatasaray oyuncuları 1-1 sonrası yıkılmış, RAMS Park genel plan"
+  ],
+  "not": "1-1, Torreira 10', Cedric 89' kornerden: NTV, Ajansspor, Sabah, TRT Spor (19 Aralık 2026). Opta 'ilk' istatistiği: NTV Spor galerisi, Karar, tv100, Haber 7, Fanatik. Çorum FK ile 2-2 sezonun ilk maçında: NTV Spor ve NTV sporskor (tarih verilmedi, metinde 'sezonun ilk haftası'). Puan: GZT tablosu GS 39, TS 34 (TS'nin maç fazlası/eksiği kontrol edilmedi; metinde sadece 'fark beş'). Buruk sözü: Mackolik 'Maçı kaybetmiş kadar üzülerek ayrılıyoruz', Fanatik 'kaybetmiş kadar üzgünüz'. Gol ofsayt değil (eski hakemler, Haberhergün/tv100). Gazeteciler Cedric golünü 89 ve 90 olarak verdi; çoğunluk 89.",
+  "muzik": {
+    "prompt": "tense dramatic stadium build-up, pulsing drums, rising strings, late-goal shock hit, crowd ambience, no vocals",
+    "ses": 0.22
+  },
+  "kaynak": "NTV Spor, Ajansspor, Karar, Sabah, TRT Spor, Mackolik, GZT (19 Aralık 2026). https://www.ntvspor.net/futbol/galeri-ugur-ucar-super-lig-tarihinde-bir-ilki-basardi-essiz-istatistik-435092 ; https://ajansspor.com/haber/galatasaray-1-1-alanyaspor-mac-sonucu-or-ivan-cedric-89da-atti-741259 ; https://ntv.com.tr/sporskor/osimhensiz-galatasaray-alanya-karsisinda-11de-surpriz-1756227 ; https://www.karar.com/spor-haberleri/ugur-ucar-super-lig-tarihine-gecti-2091368",
+  "kareler": [
+    {
+      "kelime": "Bir",
+      "foto": "ucar-portre.jpg",
+      "hook": [
+        "İKİ TAKIM",
+        "İKİ ÇELME"
+      ]
+    },
+    {
+      "kelime": "Adı",
+      "foto": "ucar-portre.jpg",
+      "etiket": "UĞUR UÇAR"
+    },
+    {
+      "kelime": "Sezonun",
+      "foto": "ucar-corum.jpg",
+      "etiket": "1. HAFTA · ÇORUM FK"
+    },
+    {
+      "kelime": "iki-iki",
+      "grafik": {
+        "tip": "halka",
+        "deger": 2,
+        "max": 2,
+        "kicker": "1. HAFTA · RAMS PARK",
+        "baslik": "ÇORUM FK",
+        "alt_baslik": "GALATASARAY 2-2",
+        "etiket": "İLK ÇELME"
+      }
+    },
+    {
+      "kelime": "Alanyaspor'a",
+      "foto": "ucar-portre.jpg",
+      "etiket": "YENİ TAKIM: ALANYASPOR"
+    },
+    {
+      "kelime": "onuncu",
+      "foto": "torreira.jpg",
+      "etiket": "TORREIRA 10'"
+    },
+    {
+      "kelime": "seksen",
+      "foto": "cedric.jpg",
+      "etiket": "IVAN CEDRIC 89'"
+    },
+    {
+      "kelime": "bir-bir",
+      "foto": "gs-yikik.jpg",
+      "hook": [
+        "89'DA",
+        "YIKILDI"
+      ]
+    },
+    {
+      "kelime": "Opta'ya",
+      "grafik": {
+        "tip": "halka",
+        "deger": 2,
+        "max": 2,
+        "kicker": "SÜPER LİG TARİHİNDE İLK",
+        "baslik": "UĞUR UÇAR",
+        "alt_baslik": "FARKLI TAKIMLA PUAN",
+        "etiket": "ÇORUM 2-2 · ALANYA 1-1"
+      }
+    },
+    {
+      "kelime": "otuz",
+      "grafik": {
+        "tip": "kiyas",
+        "kicker": "16. HAFTA SONU",
+        "baslik": "PUAN DURUMU",
+        "satirlar": [
+          {
+            "ad": "GALATASARAY",
+            "deger": 39,
+            "not": "LİDER"
+          },
+          {
+            "ad": "TRABZONSPOR",
+            "deger": 34,
+            "not": "2."
+          }
+        ],
+        "rozet": "FARK 5"
+      }
+    },
+    {
+      "kelime": "Okan",
+      "foto": "buruk.jpg",
+      "etiket": "\"KAYBETMİŞ KADAR ÜZGÜNÜZ\""
+    },
+    {
+      "kelime": "Sence",
+      "foto": "ucar-portre.jpg",
+      "son": [
+        "SUÇ",
+        "KİMDE?"
+      ]
+    }
+  ],
+  "kapak": {
+    "foto": "ucar-portre.jpg",
+    "ust": "GALATASARAY'I",
+    "buyuk": "İKİ KEZ DURDURDU",
+    "rozet": "2 TAKIM",
+    "rozet_alt": "SÜPER LİGDE İLK"
+  }
+}
