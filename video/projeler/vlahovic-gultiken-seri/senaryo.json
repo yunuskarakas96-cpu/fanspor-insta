@@ -1,0 +1,37 @@
+{
+  "baslik": "6 maçta 8 gol: Vlahovic bu akşam Ali Gültiken'in serisini yakalar mı? | Beşiktaş-Rizespor",
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "metin": "Altı maçta sekiz gol. {Vlahoviç|Vlahovic}'in bu akşam kimin rekorunu kovaladığına inanmayacaksın. Beşiktaş'ın Sırp golcüsü son altı lig maçının hepsinde gol attı: Kasımpaşa, Gençlerbirliği, Konyaspor, Galatasaray, Samsunspor ve Gaziantep. Bu, kariyerindeki en uzun seriye eşit. Bu akşam saat yedide Rizespor karşısında bir gol daha atarsa, Ali Gültiken'in seksen yedi-seksen sekiz sezonundaki yedi maçlık serisini yakalayacak. Gültiken o seride on bir gol atmıştı, ikisi de Rizespor'a. Neredeyse kırk yıl sonra aynı rakip, aynı eşik. Sence {Vlahoviç|Vlahovic} bu akşam atar mı? Yorumlara yaz.",
+  "kanca": "Altı maçta sekiz gol. Vlahovic'in bu akşam kimin rekorunu kovaladığına inanmayacaksın.",
+  "kanca_puan": 78.7,
+  "kanca_en": "8 goals in 6 games. You won't believe whose record Vlahovic is chasing tonight.",
+  "kanca_en_dosya": "video/projeler/vlahovic-gultiken-seri/kanca_en.txt",
+  "aciklama": "6 maçta 8 gol. Vlahovic bu akşam tarihi bir serinin eşiğinde.\n\nBeşiktaş'ın golcüsü son 6 lig maçının hepsinde gol attı: Kasımpaşa 1, Gençlerbirliği 2, Konyaspor 2, Galatasaray 1, Samsunspor 1, Gaziantep FK 1. Bu, kariyer rekoruna eşit. Bu akşam 19.00'da Rizespor'a gol atarsa Ali Gültiken'in 1987-88'deki 7 maçlık serisini yakalayacak. Gültiken o seride 11 gol atmıştı, 2'si Rizespor'a.\n\nSence Vlahovic bu akşam atar mı? Yorumlara yaz.\n\n#beşiktaş #vlahovic #süperlig",
+  "etiketler": ["vlahovic", "dusan vlahovic", "beşiktaş", "ali gültiken", "beşiktaş rizespor", "çaykur rizespor", "süper lig", "gol serisi", "italiano", "tüpraş stadyumu"],
+  "fotograf_istegi": [
+    "Vlahovic Beşiktaş formalı portre (temiz yüz, kapak için)",
+    "Vlahovic Beşiktaş gol sevinci (klip olursa 2-4 sn)",
+    "Vlahovic Galatasaray derbisinde gol/sevinç anı",
+    "Ali Gültiken 1980'ler Beşiktaş formalı (arşiv fotoğrafı)",
+    "Tüpraş Stadyumu gece genel plan / tribün",
+    "Vlahovic kameraya dönük/işaret eden poz (kapanış)"
+  ],
+  "not": "Seri ve rakip bazında goller: Sporx (20 Aralık 2026) ve Duhuliye; 6 maç = kariyer rekoruna eşit: Hürriyet, Sporx, GZT. Gültiken 1987-88: üst üste 7 lig maçı, 11 gol, Çaykur Rizespor'a 2 (Sporx). Maç saati 19:00 (Sporx maç listesi). VİDEO MAÇ BAŞLAMADAN YAYINLANMALI; maçtan sonra metin sonuca göre güncellenir (attıysa 'yakaladı', atmadıysa 'seri bitti').",
+  "muzik": {"prompt": "tense build-up before a big night match, pulsing drums, ticking clock feel, rising strings, stadium crowd ambience, no vocals", "ses": 0.22},
+  "kaynak": "Sporx, Duhuliye, Hürriyet, GZT (20 Aralık 2026). https://www.sporx.com/futbol/superlig/besiktas/dusan-vlahovic-ali-gultiken-in-rekorunu-yakalamak-istiyor-SXHBQ1187326SXQ ; https://www.duhuliye.com/futbol/vlahovic-ali-gultikenin-7-maclik-serisine-cok-yakin-74981 ; https://www.hurriyet.com.tr/sporarena/vlahovic-kariyer-rekorunu-egale-etti-43414363",
+  "kareler": [
+    {"kelime": "Altı", "foto": "vlahovic-portre.jpg", "hook": ["6 MAÇ", "8 GOL"]},
+    {"kelime": "Beşiktaş'ın", "foto": "vlahovic-gol.jpg", "etiket": "DUSAN VLAHOVIC"},
+    {"kelime": "Kasımpaşa,", "grafik": {"tip": "halka", "deger": 8, "max": 11, "kicker": "SON 6 LİG MAÇI", "baslik": "VLAHOVIC", "alt_baslik": "GOL", "etiket": "6 MAÇTA ÜST ÜSTE"}},
+    {"kelime": "Galatasaray,", "foto": "vlahovic-derbi.jpg", "etiket": "DERBİDE DE ATTI"},
+    {"kelime": "kariyerindeki", "foto": "vlahovic-portre.jpg", "etiket": "KARİYER REKORUNA EŞİT"},
+    {"kelime": "akşam", "foto": "tupras-gece.jpg", "etiket": "BU AKŞAM 19.00 · RİZESPOR"},
+    {"kelime": "Ali", "foto": "gultiken.jpg", "etiket": "ALİ GÜLTİKEN · 1987-88"},
+    {"kelime": "yedi", "grafik": {"tip": "kiyas", "kicker": "ÜST ÜSTE GOL ATILAN LİG MAÇI", "baslik": "SERİ YARIŞI", "satirlar": [{"ad": "ALİ GÜLTİKEN", "deger": 7, "not": "1987-88"}, {"ad": "VLAHOVIC", "deger": 6, "not": "2026-27"}], "rozet": "1 GOL KALDI"}},
+    {"kelime": "on", "grafik": {"tip": "halka", "deger": 11, "max": 11, "kicker": "7 MAÇLIK SERİ", "baslik": "ALİ GÜLTİKEN", "alt_baslik": "GOL", "etiket": "2'Sİ RİZESPOR'A"}},
+    {"kelime": "Neredeyse", "foto": "vlahovic-gol.jpg", "hook": ["AYNI RAKİP", "AYNI EŞİK"]},
+    {"kelime": "Sence", "foto": "vlahovic-isaret.jpg", "son": ["ATAR MI?", "YORUMLARA YAZ"]}
+  ],
+  "kapak": {"foto": "vlahovic-portre.jpg", "ust": "BU AKŞAM", "buyuk": "TARİH YAZAR MI?", "rozet": "6 MAÇ 8 GOL", "rozet_alt": "GÜLTİKEN'E 1 GOL"}
+}
