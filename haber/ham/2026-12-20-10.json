@@ -1,0 +1,3006 @@
+{
+ "ozet": {
+  "zaman": "2026-12-20T07:16:18.355483+00:00",
+  "saat": 6.0,
+  "kaynak_sayisi": 192,
+  "calisan_kaynak": 62,
+  "haber_veren_kaynak": 41,
+  "haber_sayisi": 204,
+  "tur_dagilimi": {
+   "ajans": 1,
+   "dergi": 3,
+   "gazete": 30,
+   "gazete/site": 1,
+   "kulüp": 0,
+   "kurum": 0,
+   "lig": 0,
+   "olay": 0,
+   "oyuncu": 0,
+   "radyo/tv": 1,
+   "site": 16,
+   "sosyal": 0,
+   "toplayıcı": 0,
+   "tv": 10
+  },
+  "kaynaklar": [
+   {
+    "ad": "BBC Sport Football",
+    "tur": "gazete/site",
+    "durum": "ok",
+    "toplam": 66,
+    "yeni": 2
+   },
+   {
+    "ad": "Sky Sports Football",
+    "tur": "tv",
+    "durum": "ok",
+    "toplam": 20,
+    "yeni": 2
+   },
+   {
+    "ad": "ESPN FC",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "The Guardian Football",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "The Independent Football",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 19,
+    "yeni": 0
+   },
+   {
+    "ad": "Daily Mail Football",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 150,
+    "yeni": 4
+   },
+   {
+    "ad": "The Telegraph Football",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 120,
+    "yeni": 0
+   },
+   {
+    "ad": "Mirror Football",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 25,
+    "yeni": 1
+   },
+   {
+    "ad": "The Sun Football",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 19,
+    "yeni": 1
+   },
+   {
+    "ad": "Evening Standard Football",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 22,
+    "yeni": 1
+   },
+   {
+    "ad": "Football365",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 28,
+    "yeni": 2
+   },
+   {
+    "ad": "FourFourTwo",
+    "tur": "dergi",
+    "durum": "ok",
+    "toplam": 50,
+    "yeni": 1
+   },
+   {
+    "ad": "90min",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 90,
+    "yeni": 0
+   },
+   {
+    "ad": "Goal",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Football Italia",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 20,
+    "yeni": 1
+   },
+   {
+    "ad": "Football London",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 25,
+    "yeni": 3
+   },
+   {
+    "ad": "Manchester Evening News Football",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 25,
+    "yeni": 6
+   },
+   {
+    "ad": "Liverpool Echo Football",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 25,
+    "yeni": 5
+   },
+   {
+    "ad": "talkSPORT",
+    "tur": "radyo/tv",
+    "durum": "ok",
+    "toplam": 100,
+    "yeni": 1
+   },
+   {
+    "ad": "CBS Sports Soccer",
+    "tur": "tv",
+    "durum": "ok",
+    "toplam": 36,
+    "yeni": 0
+   },
+   {
+    "ad": "Fox Sports Soccer",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Yahoo Sports Soccer",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 50,
+    "yeni": 6
+   },
+   {
+    "ad": "NBC Sports Soccer",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "The Athletic Football",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 100,
+    "yeni": 4
+   },
+   {
+    "ad": "Reuters Sports",
+    "tur": "ajans",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "AP Soccer",
+    "tur": "ajans",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Marca",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 49,
+    "yeni": 0
+   },
+   {
+    "ad": "Marca Real Madrid",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 49,
+    "yeni": 0
+   },
+   {
+    "ad": "Marca Barcelona",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 54,
+    "yeni": 0
+   },
+   {
+    "ad": "AS",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 68,
+    "yeni": 0
+   },
+   {
+    "ad": "AS Real Madrid",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Mundo Deportivo",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 100,
+    "yeni": 22
+   },
+   {
+    "ad": "Sport.es",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Relevo",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "El País Deportes",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 32,
+    "yeni": 4
+   },
+   {
+    "ad": "Estadio Deportivo",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Defensa Central",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Gazzetta dello Sport",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 100,
+    "yeni": 0
+   },
+   {
+    "ad": "Corriere dello Sport",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 30,
+    "yeni": 3
+   },
+   {
+    "ad": "Tuttosport",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 30,
+    "yeni": 2
+   },
+   {
+    "ad": "Sky Sport Italia",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Calciomercato.com",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Football Italia News",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "L'Équipe Football",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 50,
+    "yeni": 5
+   },
+   {
+    "ad": "RMC Sport Football",
+    "tur": "tv",
+    "durum": "ok",
+    "toplam": 30,
+    "yeni": 4
+   },
+   {
+    "ad": "Foot Mercato",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 50,
+    "yeni": 0
+   },
+   {
+    "ad": "Le Parisien Sport",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 100,
+    "yeni": 0
+   },
+   {
+    "ad": "So Foot",
+    "tur": "dergi",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Kicker",
+    "tur": "dergi",
+    "durum": "ok",
+    "toplam": 20,
+    "yeni": 2
+   },
+   {
+    "ad": "Sport1",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Sportschau",
+    "tur": "tv",
+    "durum": "ok",
+    "toplam": 37,
+    "yeni": 0
+   },
+   {
+    "ad": "Bild Fußball",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Transfermarkt DE",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 10,
+    "yeni": 0
+   },
+   {
+    "ad": "Spox",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Record",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 20,
+    "yeni": 15
+   },
+   {
+    "ad": "A Bola",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "O Jogo",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Maisfutebol",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 20,
+    "yeni": 0
+   },
+   {
+    "ad": "Globo Esporte Futebol",
+    "tur": "tv",
+    "durum": "ok",
+    "toplam": 100,
+    "yeni": 11
+   },
+   {
+    "ad": "UOL Esporte",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Lance!",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Olé",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 10,
+    "yeni": 6
+   },
+   {
+    "ad": "TyC Sports",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "ESPN Deportes",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Voetbal International",
+    "tur": "dergi",
+    "durum": "ok",
+    "toplam": 24,
+    "yeni": 8
+   },
+   {
+    "ad": "NOS Voetbal",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "De Telegraaf Sport",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "HLN Voetbal",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 30,
+    "yeni": 5
+   },
+   {
+    "ad": "Sport.pl",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "UEFA",
+    "tur": "kurum",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "FIFA",
+    "tur": "kurum",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "OneFootball",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Bleacher Report World Football",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Squawka",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Opta Analyst",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Planet Football",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 10,
+    "yeni": 0
+   },
+   {
+    "ad": "GiveMeSport Football",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "SI Soccer",
+    "tur": "dergi",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "World Soccer Talk",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 100,
+    "yeni": 0
+   },
+   {
+    "ad": "Get Football News France",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 10,
+    "yeni": 0
+   },
+   {
+    "ad": "Get Spanish Football News",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 10,
+    "yeni": 0
+   },
+   {
+    "ad": "Get Italian Football News",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Get German Football News",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Barca Universal",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 10,
+    "yeni": 1
+   },
+   {
+    "ad": "Managing Madrid",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 10,
+    "yeni": 0
+   },
+   {
+    "ad": "Al Jazeera Sport",
+    "tur": "tv",
+    "durum": "ok",
+    "toplam": 25,
+    "yeni": 15
+   },
+   {
+    "ad": "Fanatik",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Fotomaç",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 50,
+    "yeni": 0
+   },
+   {
+    "ad": "Sabah Spor",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 10,
+    "yeni": 2
+   },
+   {
+    "ad": "Hürriyet Spor",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 86,
+    "yeni": 8
+   },
+   {
+    "ad": "Milliyet Spor",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Sözcü Spor",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 50,
+    "yeni": 9
+   },
+   {
+    "ad": "Habertürk Spor",
+    "tur": "tv",
+    "durum": "ok",
+    "toplam": 30,
+    "yeni": 1
+   },
+   {
+    "ad": "NTV Spor",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "TRT Spor",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "A Spor",
+    "tur": "tv",
+    "durum": "ok",
+    "toplam": 100,
+    "yeni": 8
+   },
+   {
+    "ad": "beIN Sports TR",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Sporx",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 40,
+    "yeni": 7
+   },
+   {
+    "ad": "Ajansspor",
+    "tur": "site",
+    "durum": "ok",
+    "toplam": 30,
+    "yeni": 7
+   },
+   {
+    "ad": "Fotospor",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "TRT Haber Spor",
+    "tur": "tv",
+    "durum": "ok",
+    "toplam": 60,
+    "yeni": 0
+   },
+   {
+    "ad": "CNN Türk Spor",
+    "tur": "tv",
+    "durum": "ok",
+    "toplam": 35,
+    "yeni": 4
+   },
+   {
+    "ad": "Anadolu Ajansı Spor",
+    "tur": "ajans",
+    "durum": "ok",
+    "toplam": 30,
+    "yeni": 1
+   },
+   {
+    "ad": "DHA Spor",
+    "tur": "ajans",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "İHA Spor",
+    "tur": "ajans",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Takvim Spor",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 100,
+    "yeni": 2
+   },
+   {
+    "ad": "Star Spor",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 10,
+    "yeni": 6
+   },
+   {
+    "ad": "Türkiye Gazetesi Spor",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Yeni Şafak Spor",
+    "tur": "gazete",
+    "durum": "ok",
+    "toplam": 60,
+    "yeni": 6
+   },
+   {
+    "ad": "Karar Spor",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Mackolik",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Goal Türkiye",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Fanatik Galatasaray",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Fanatik Fenerbahçe",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Fanatik Beşiktaş",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Google News Futbol TR",
+    "tur": "toplayıcı",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Google News Football EN",
+    "tur": "toplayıcı",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Google News Fabrizio Romano",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Google News David Ornstein",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Google News Viral Football",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Fabrizio Romano",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "David Ornstein",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Gianluca Di Marzio",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Florian Plettenberg",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Matteo Moretto",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Ben Jacobs",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "433",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "B/R Football",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Yağız Sabuncuoğlu",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Ekrem Konur",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Sercan Hamzaoğlu",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Viral futbol (TR)",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Viral football video",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Futbol olay (TR)",
+    "tur": "sosyal",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "DAZN",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "TNT Sports",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Movistar Plus Deportes",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Canal+ Sport",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "beIN Sports",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "CBS Golazo",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Sky Sport Deutschland",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "RMC (google)",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Exxen Spor",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "TV8 Spor",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Tivibu Spor",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "S Sport",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Kicker (google)",
+    "tur": "dergi",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "The Athletic (google)",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Daily Express Football",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "The Times Football",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "La Repubblica Sport",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Il Corriere della Sera Sport",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Le Figaro Sport",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Die Welt Sport",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Süddeutsche Sport",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Clarín Deportes",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "La Nación Deportes",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "ABC Deportes",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "El Mundo Deportes",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Público Deportes",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "O Globo Esportes",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Folha Esporte",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Arab News Sport",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Saudi Gazette Sport",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Dünya Gazetesi Spor",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Posta Spor",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Akşam Spor",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Cumhuriyet Spor",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Gazete Duvar Spor",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "BirGün Spor",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Hürriyet Daily News Sports",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Daily Sabah Football",
+    "tur": "gazete",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Kontraspor",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Futbolarena",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Sporx (google)",
+    "tur": "site",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Bein Sports Haber",
+    "tur": "tv",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Galatasaray resmi",
+    "tur": "kulüp",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Fenerbahçe resmi",
+    "tur": "kulüp",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Beşiktaş resmi",
+    "tur": "kulüp",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Trabzonspor resmi",
+    "tur": "kulüp",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "TFF",
+    "tur": "kurum",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Galatasaray haberleri",
+    "tur": "kulüp",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Fenerbahçe haberleri",
+    "tur": "kulüp",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Beşiktaş haberleri",
+    "tur": "kulüp",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Trabzonspor haberleri",
+    "tur": "kulüp",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Milli Takım",
+    "tur": "kurum",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Arda Güler",
+    "tur": "oyuncu",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Kenan Yıldız",
+    "tur": "oyuncu",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Hakan Çalhanoğlu",
+    "tur": "oyuncu",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Ferdi Kadıoğlu",
+    "tur": "oyuncu",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Süper Lig",
+    "tur": "lig",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   },
+   {
+    "ad": "Hakem tartışması TR",
+    "tur": "olay",
+    "durum": "HTTP 503",
+    "toplam": 0,
+    "yeni": 0
+   }
+  ]
+ },
+ "haberler": [
+  {
+   "kaynak": "Star Spor",
+   "tur": "gazete",
+   "baslik": "Liderle puan farkını 2'ye indirme peşinde! Trabzonspor'da tek hedef galibiyet",
+   "ozet": "Trendyol Süper Lig'in 16. haftasında Trabzonspor sahasında Kocaelispor'u konuk edecek. Bordo mavili ekip taraftarı önünde kazanması halinde lider Galatasaray ile puan farkını 2'ye düşürmeyi hedefliyor. İşte detaylar...",
+   "link": "https://www.star.com.tr/spor/liderle-puan-farkini-2ye-indirme-pesinde-trabzonsporda-tek-hedef-galibiyet-haber-2061170/",
+   "zaman": "2026-12-20T10:15:00+03:00"
+  },
+  {
+   "kaynak": "CNN Türk Spor",
+   "tur": "tv",
+   "baslik": "Galatasaray’da Lemina için umutlu hedef: 2027’nin ilk maçına yetişebilir",
+   "ozet": "Galatasaray’da Mario Lemina’nın sakatlığı netleşti. Alanyaspor karşılaşması öncesi alt adalesinde ağrı hisseden Gabonlu orta saha, yapılan kontrollerin ardından riske edilmeyerek maç kadrosunda yer almadı.",
+   "link": "https://www.cnnturk.com/spor/futbol/galatasarayda-lemina-icin-umutlu-hedef-2027nin-ilk-macina-yetisebilir-3509510",
+   "zaman": "2026-12-20T10:14:34+00:00"
+  },
+  {
+   "kaynak": "Yeni Şafak Spor",
+   "tur": "gazete",
+   "baslik": "Beşiktaş - Çaykur Rizespor Maç Kadrosu ve Muhtemel 11’ler",
+   "ozet": "Trendyol Süper Lig’in 16. haftasında Beşiktaş evinde Çaykur Rizespor’u konuk ediyor. Tüpraş Stadyumu’nda oynanacak karşılaşma saat 19.00’da başlayacak. Siyah-beyazlılarda iki oyuncu, Rizespor maçında forma giyemeyecek.Sakatlıkları nedeniyle sezonun ilk bölümünü kapatan Leandro Trossard ve Emmanuel A",
+   "link": "https://www.yenisafak.com/spor/besiktas-caykur-rizespor-ilk-11ler-besiktas-caykur-rizespor-mac-kadrosu-belli-oldu-mu-kimler-eksik-4884322",
+   "zaman": "2026-12-20T10:13:28+03:00"
+  },
+  {
+   "kaynak": "Sözcü Spor",
+   "tur": "gazete",
+   "baslik": "Trabzonspor Batista Mendy için kararını verdi",
+   "ozet": "Trabzonspor, Batista Mendy'nin sözleşmesindeki 1 yıllık opsiyonu devreye sokarak Fransız oyuncudan 4-5 milyon euro bonse...",
+   "link": "https://www.sozcu.com.tr/trabzonspor-batista-mendy-icin-kararini-verdi-p392125",
+   "zaman": "2026-12-20T10:11:06+03:00"
+  },
+  {
+   "kaynak": "Ajansspor",
+   "tur": "site",
+   "baslik": "CR Belouizdad - Maniema Union maçında Exaucia Moanda ölümden son anda kurtuldu",
+   "ozet": "CR Belouizdad-Maniema Union maçında rakip futbolcu Exaucia Moanda fenalaştı. Kaleci Farid Chaal'ın hızlı müdahalesi futbol dünyasında gündem oldu.",
+   "link": "https://ajansspor.com/haber/cr-belouizdad-maniema-union-macinda-exaucia-moanda-olumden-son-anda-kurtuldu-741296",
+   "zaman": "2026-12-20T10:00:22+03:00"
+  },
+  {
+   "kaynak": "Sözcü Spor",
+   "tur": "gazete",
+   "baslik": "Yeşil sahalarda korku dolu anlar: Rakibinin hayatını kurtardı kahraman oldu",
+   "ozet": "Afrika Konfederasyon Kupası maçında Cezayir temsilcisi CR Belouizdad'ın kalecisi Farid Chaal, bilincini kaybeden rakip o...",
+   "link": "https://www.sozcu.com.tr/yesil-sahalarda-korku-dolu-anlar-rakibinin-hayatini-kurtardi-kahraman-oldu-p392119",
+   "zaman": "2026-12-20T09:49:28+03:00"
+  },
+  {
+   "kaynak": "Star Spor",
+   "tur": "gazete",
+   "baslik": "Denizli Basket uzatmalarda kazandı",
+   "ozet": "Türkiye Sigorta Basketbol Süper Liginin 12'inci hafta maçında Y. Denizli Basket sahasında konuk ettiği P. Bordo Bandırma'yı normal süresi 78-78 biten maçta uzatmada 93-85 mağlup etti.",
+   "link": "https://www.star.com.tr/spor/denizli-basket-uzatmalarda-kazandi-haber-2061166/",
+   "zaman": "2026-12-20T09:48:00+03:00"
+  },
+  {
+   "kaynak": "Yeni Şafak Spor",
+   "tur": "gazete",
+   "baslik": "Rıdvan Dilmen Okan Buruk'la sorun yaşayan Galatasaraylı futbolcuyu açıkladı: \"Artık bağlar kopmuş\"",
+   "ozet": "Galatasaray'da Alanyaspor beraberliğinin ardından Rıdvan Dilmen'den dikkat çeken bir iddia geldi. Dilmen, Okan Buruk ile yıldız futbolcu arasındaki ilişkinin koptuğunu ifade etti.",
+   "link": "https://www.yenisafak.com/galeri/spor/ridvan-dilmen-okan-burukla-sorun-yasayan-galatasarayli-futbolcuyu-acikladi-artik-baglar-kopmus-4884315",
+   "zaman": "2026-12-20T09:46:47+03:00"
+  },
+  {
+   "kaynak": "Ajansspor",
+   "tur": "site",
+   "baslik": "Trabzonspor'un Batista Mendy planı ortaya çıktı!",
+   "ozet": "Trabzonspor, Batista Mendy'nin sözleşmesini uzatmaya hazırlanıyor. Bordo-mavililerin Fransız futbolcu için 4-5 milyon euro bonservis geliri hedeflediği iddia edildi.",
+   "link": "https://ajansspor.com/haber/trabzonsporun-batista-mendy-plani-ortaya-cikti-741295",
+   "zaman": "2026-12-20T09:46:27+03:00"
+  },
+  {
+   "kaynak": "A Spor",
+   "tur": "tv",
+   "baslik": "Bülent Timurlenk Galatasaray'da iki ismi işaret etti: Gönderilmeleri lazım",
+   "ozet": "Galatasaray, Corendon Alanyaspor karşısında sahasında 2 puan bırakırken Bülent Timurlenk, sarı-kırmızılıların performansını ve yaşanan puan kaybını çarpıcı ifadelerle değerlendirdi. Usta yorumcunun... Devamı için tıklayınız",
+   "link": "https://www.aspor.com.tr/galatasaray/2026/12/20/bulent-timurlenk-galatasarayda-iki-ismi-isaret-etti-gonderilmeleri-lazim",
+   "zaman": "2026-12-20T09:45:58+03:00"
+  },
+  {
+   "kaynak": "Yeni Şafak Spor",
+   "tur": "gazete",
+   "baslik": "Mert Hakan dev kulübü reddetti: \"Fenerbahçe için hapis yattım...\"",
+   "ozet": "Fenerbahçe'de Mert Hakan Yandaş'ın geleceği merak konusu olurken, deneyimli orta saha gelen teklife dikkat çeken bir yanıt verdi.",
+   "link": "https://www.yenisafak.com/galeri/spor/mert-hakan-dev-kulubu-reddetti-fenerbahce-icin-hapis-yattim-4884312",
+   "zaman": "2026-12-20T09:41:30+03:00"
+  },
+  {
+   "kaynak": "CNN Türk Spor",
+   "tur": "tv",
+   "baslik": "Fenerbahçe’den flaş hamle! Manchester City’nin yıldızı Kovacic için resmi temaslar başlıyor",
+   "ozet": "Ara transfer döneminin yaklaşmasıyla birlikte kadrosunu güçlendirme çalışmalarını hızlandıran Fenerbahçe, İngiltere’den sürpriz bir iddiayla gündeme geldi. İngiliz basınında yer alan TEAMtalk’ın haberine göre sarı-lacivertli yönetim, Manchester City forması giyen deneyimli Hırvat orta saha Mateo Kov",
+   "link": "https://www.cnnturk.com/spor/futbol/fenerbahceden-flas-hamle-manchester-citynin-yildizi-kovacic-icin-resmi-temaslar-basliyor-3509498",
+   "zaman": "2026-12-20T09:36:09+00:00"
+  },
+  {
+   "kaynak": "Sabah Spor",
+   "tur": "gazete",
+   "baslik": "Trabzonspor’da Salah sevinci",
+   "ozet": "Sol uyluk ön kısmında gerilme ve ödem meydana gelen Muhammed Salah'tan güzel haber geldi. Devamı için tıklayınız",
+   "link": "https://www.sabah.com.tr/spor/futbol/2026/12/20/trabzonsporda-salah-sevinci",
+   "zaman": "2026-12-20T09:28:09+03:00"
+  },
+  {
+   "kaynak": "Yeni Şafak Spor",
+   "tur": "gazete",
+   "baslik": "Galatasaray'da ilk ayrılık: Maç sonu herkesle vedalaştı",
+   "ozet": "Galatasaray'da Alanyaspor beraberliğinin ardından ayrılık gelişmesi yaşandı. Sarı-kırmızılılarda yıldız isim, maç sonu takım arkadaşları ve teknik ekiple vedalaştı.",
+   "link": "https://www.yenisafak.com/galeri/spor/galatasarayda-ilk-ayrilik-mac-sonu-herkesle-vedalasti-4884311",
+   "zaman": "2026-12-20T09:23:20+03:00"
+  },
+  {
+   "kaynak": "Star Spor",
+   "tur": "gazete",
+   "baslik": "Beşiktaş'ın konuğu Çaykur Rizespor! İşte maçın muhtemel 11'leri",
+   "ozet": "Trendyol Süper Lig'in 16. hafta maçında Beşiktaş sahasında Çaykur Rizespor'u konuk edecek. Ligde oynadığı son 7 maçta kaybetmeyen siyah beyazlı ekip serisini sürdürmek istiyor. İşte detaylar...",
+   "link": "https://www.star.com.tr/spor/besiktasin-konugu-caykur-rizespor-iste-macin-muhtemel-11leri-haber-2061161/",
+   "zaman": "2026-12-20T09:22:00+03:00"
+  },
+  {
+   "kaynak": "Sabah Spor",
+   "tur": "gazete",
+   "baslik": "Trabzonspor fırsat peşinde",
+   "ozet": "Trabzonspor, Trendyol Süper Lig'in 16. haftasında yarın sahasında Kocaelispor ile mücadele edecek. Bordo-mavili takım, mücadeleyi kazanması halinde Galatasaray ile arasındaki puan farkını 2'ye indirecek... Devamı için tıklayınız",
+   "link": "https://www.sabah.com.tr/spor/futbol/2026/12/20/trabzonspor-firsat-pesinde",
+   "zaman": "2026-12-20T09:21:47+03:00"
+  },
+  {
+   "kaynak": "CNN Türk Spor",
+   "tur": "tv",
+   "baslik": "TRABZONSPOR'UN MUHTEMEL RAKİPLERİ: UEFA Konferans Ligi'nde Trabzonspor'un Muhtemel Rakipleri Kimler? Temsilcimiz Son 16'da!",
+   "ozet": "Trabzonspor muhtemel rakipleri, UEFA Konferans Ligi son 16 turu ve Trabzonspor'un rakibi kim olacak soruları bordo-mavili taraftarların gündemine yerleşti. UEFA Konferans Ligi'nin 6. haftasında Kızılyıldız deplasmanından 2-1'lik mağlubiyetle ayrılan Trabzonspor, lig aşamasını 12 puanla 7. sırada tam",
+   "link": "https://www.cnnturk.com/spor/futbol/trabzonsporun-muhtemel-rakipleri-uefa-konferans-liginde-trabzonsporun-muhtemel-rakipleri-kimler-temsilcimiz-son-16da-3508845",
+   "zaman": "2026-12-20T09:20:58+00:00"
+  },
+  {
+   "kaynak": "Ajansspor",
+   "tur": "site",
+   "baslik": "Kırşehir FSK - Adanaspor maç sonucu: 9-0",
+   "ozet": "72 yıllık köklü kulüp Adanaspor, Kırşehir FSK karşısında aldığı 9-0'lık mağlubiyetle tarihinin en ağır yenilgisini yaşadı.",
+   "link": "https://ajansspor.com/haber/kirsehir-fsk-adanaspor-mac-sonucu-9-0-741293",
+   "zaman": "2026-12-20T09:20:50+03:00"
+  },
+  {
+   "kaynak": "Sözcü Spor",
+   "tur": "gazete",
+   "baslik": "Beşiktaş'a Trossard'tan müjdeli haber geldi",
+   "ozet": "Avrupa Ligi'nde sakatlanan Trossard'tan Beşiktaş'a müjdeli haber geldi... Belçikalı oyuncu bireysel çalışmalara başladı.",
+   "link": "https://www.sozcu.com.tr/besiktas-a-trossard-tan-mujdeli-haber-geldi-p392108",
+   "zaman": "2026-12-20T09:17:46+03:00"
+  },
+  {
+   "kaynak": "CNN Türk Spor",
+   "tur": "tv",
+   "baslik": "Zeki Çelik eski takımını üzdü",
+   "ozet": "İtalya Serie A'nın 16. haftasında Juventus, deplasmanda karşılaştığı Roma'yı 3-0 mağlup etti. Siyah-beyazlılar kritik mücadeleden üç puanla ayrılırken, Roma'nın ligdeki kötü gidişatı devam etti.",
+   "link": "https://www.cnnturk.com/spor/futbol/zeki-celik-eski-takimini-uzdu-3509491",
+   "zaman": "2026-12-20T09:13:31+00:00"
+  },
+  {
+   "kaynak": "Star Spor",
+   "tur": "gazete",
+   "baslik": "Torreira erken attı ama yetmedi! Galatasaray evinde 1 puana razı oldu",
+   "ozet": "Trendyol Süper Lig'in 16. haftasında Galatasaray sahasında konuk ettiği Alanyaspor ile 1-1 berabere kaldı. İşte detaylar...",
+   "link": "https://www.star.com.tr/spor/torreira-erken-atti-ama-yetmedi-galatasaray-evinde-1-puana-razi-oldu-haber-2061160/",
+   "zaman": "2026-12-20T09:12:00+03:00"
+  },
+  {
+   "kaynak": "Sözcü Spor",
+   "tur": "gazete",
+   "baslik": "Rıdvan Dilmen'den Galatasaray'ın yıldızına sert eleştiri: Artık hedefsiz oyuncu",
+   "ozet": "Galatasaray son dakikada yediği golle Alanyaspor ile 1-1 berabere kaldı. Rıdvan Dilmen'den maç sonu Sane'ye eleştiri gel...",
+   "link": "https://www.sozcu.com.tr/ridvan-dilmen-den-galatasaray-in-yildizina-sert-elestiri-artik-hedefsiz-oyuncu-p392100",
+   "zaman": "2026-12-20T09:11:20+03:00"
+  },
+  {
+   "kaynak": "A Spor",
+   "tur": "tv",
+   "baslik": "Beşiktaş - Çaykur Rizespor maçı saat kaçta, hangi kanalda?",
+   "ozet": "Beşiktaş, Trendyol Süper Lig'in 16. haftasında Çaykur Rizespor ile karşı karşıya gelecek. Son 7 lig maçında mağlup olmayan siyah-beyazlı ekip, sahasında üç puan arayacak. Kritik mücadele öncesinde... Devamı için tıklayınız",
+   "link": "https://www.aspor.com.tr/besiktas/2026/12/20/besiktas-caykur-rizespor-maci-saat-kacta-hangi-kanalda",
+   "zaman": "2026-12-20T09:08:39+03:00"
+  },
+  {
+   "kaynak": "Anadolu Ajansı Spor",
+   "tur": "ajans",
+   "baslik": "Trabzonspor, sahasında Kocaelispor ile karşılaşacak",
+   "ozet": "Trabzonspor, Trendyol Süper Lig'in 16. haftasında yarın sahasında Kocaelispor ile mücadele edecek.",
+   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-sahasinda-kocaelispor-ile-karsilasacak/4164893",
+   "zaman": "2026-12-20T09:06:45+03:00"
+  },
+  {
+   "kaynak": "Star Spor",
+   "tur": "gazete",
+   "baslik": "Trabzonspor'a İtalya'dan fırsat transferi! Edon Zhegrova'yı gündemine aldı",
+   "ozet": "İtalyan devi Juventus 27 yaşındaki sağ kanat oyuncusu Edon Zhegrova'yı gözden çıkardı. Trabzonspor'un peşinde olduğu Kosovalı futbolcuyu Beşiktaş'ın da gündemine aldığı öne sürüldü. İşte detaylar...",
+   "link": "https://www.star.com.tr/spor/trabzonspora-italyadan-firsat-transferi-edon-zhegrovayi-gundemine-aldi-haber-2061159/",
+   "zaman": "2026-12-20T09:06:00+03:00"
+  },
+  {
+   "kaynak": "Sözcü Spor",
+   "tur": "gazete",
+   "baslik": "72 yıllık köklü kulübün en kara günü: Tarihi hezimet",
+   "ozet": "Kırşehir FSK'ya 9-0 yenilerek tarihinin en ağır mağlubiyetini alan Adanaspor, amatör lige düşme tehlikesiyle karşı karşı...",
+   "link": "https://www.sozcu.com.tr/72-yillik-koklu-kulubun-en-kara-gunu-tarihi-hezimet-p392102",
+   "zaman": "2026-12-20T09:03:59+03:00"
+  },
+  {
+   "kaynak": "A Spor",
+   "tur": "tv",
+   "baslik": "Spor yazarları Galatasaray-Corendon Alanyaspor karşılaşmasını değerlendirdi",
+   "ozet": "Trendyol Süper Lig'in 16. haftasında lider Galatasaray, sahasında Corendon Alanyaspor ile 1-1 berabere kaldı. Karşılaşmanın ardından Fotomaç Gazetesi yazarları; sarı-kırmızılıların oyununu, son... Devamı için tıklayınız",
+   "link": "https://www.aspor.com.tr/galatasaray/2026/12/20/spor-yazarlari-galatasaray-corendon-alanyaspor-karsilasmasini-degerlendirdi",
+   "zaman": "2026-12-20T09:01:36+03:00"
+  },
+  {
+   "kaynak": "Ajansspor",
+   "tur": "site",
+   "baslik": "Rıdvan Dilmen Galatasaraydaki krizi açıkladı: Zor gözüküyor",
+   "ozet": "Rıdvan Dilmen, Galatasarayın Alanyaspor ile 1-1 berabere kaldığı maçın ardından Leroy Sane hakkında dikkat çeken açıklamalarda bulundu.",
+   "link": "https://ajansspor.com/haber/ridvan-dilmen-galatasaraydaki-krizi-acikladi-zor-gozukuyor-741292",
+   "zaman": "2026-12-20T09:00:56+03:00"
+  },
+  {
+   "kaynak": "Star Spor",
+   "tur": "gazete",
+   "baslik": "Talisca'nın yokluğu hissedildi! Fenerbahçe'de isabet oranı dört kat düştü",
+   "ozet": "Gençlerbirliği maçında yaklaşık her 4 topla buluşmasında şut deneyen ve %57,1 isabet yakalayan Talisca'nın çizgisine karşın, Fenerbahçe Kasımpaşa önünde %14,3'te kalarak dört katlık isabet farkı gördü. İşte detaylar...",
+   "link": "https://www.star.com.tr/spor/taliscanin-yoklugu-hissedildi-fenerbahcede-isabet-orani-dort-kat-dustu-haber-2061158/",
+   "zaman": "2026-12-20T09:00:00+03:00"
+  },
+  {
+   "kaynak": "Takvim Spor",
+   "tur": "gazete",
+   "baslik": "Oh mu Vlahovic mi? Beşiktaş'ın Rizespor maçı muhtemel 11'i",
+   "ozet": "Trendyol Süper Lig'de zirve mücadelesi veren Beşiktaş, 16. haftada Rizespor ile evinde karşı karşıya geliyor. Kartal alacağı galibiyet sonrası maç fazlasıyla ikincilik koltuğuna oturmak ve ilk devreyi mutlu bitirmek amacında. Teknik direktör Vincenzo Italiano, zorlu randevu öncesi kadrosunu netleşti",
+   "link": "https://www.takvim.com.tr/spor/besiktas/2026/12/20/canli-besiktas-rizespor-super-lig-maci",
+   "zaman": "2026-12-20T08:58:16+03:00"
+  },
+  {
+   "kaynak": "Yeni Şafak Spor",
+   "tur": "gazete",
+   "baslik": "Raphinha şov yaptı, Flick'in öğrencileri durdurulamıyor: Barcelona evinde Real Sociedad'ı 3 golle geçti!",
+   "ozet": "İspanya La Liga'nın 17. haftasında Barcelona, sahasında Real Sociedad'ı 3-0 mağlup etti. Raphinha'nın ilk 5 dakikada attığı iki golle üstünlüğü yakalayan Katalan ekibi, Gerard Martín'in kırmızı kart görmesiyle 10 kişi kalmasına rağmen galibiyete uzandı. João Cancelo'nun harika golü ise maçın skorunu",
+   "link": "https://www.yenisafak.com/spor/barcelona-3-0-real-sociedad-mac-ozeti-izle-video-4884303",
+   "zaman": "2026-12-20T08:54:29+03:00"
+  },
+  {
+   "kaynak": "Sözcü Spor",
+   "tur": "gazete",
+   "baslik": "Barcelona'nın şakası yok: Üst üste 8. galibiyet",
+   "ozet": "10 kişi kaldığı maçta Real Sociedad'ı 3-0 yenen Barcelona, üst üste 8. galibiyetini alarak maç fazlasıyla Real Madrid il...",
+   "link": "https://www.sozcu.com.tr/barcelona-nin-sakasi-yok-ust-uste-8-galibiyet-p392097",
+   "zaman": "2026-12-20T08:54:01+03:00"
+  },
+  {
+   "kaynak": "Takvim Spor",
+   "tur": "gazete",
+   "baslik": "Galatasaray'ı yerden yere vurdular: Onunla bu iş olmaz!",
+   "ozet": "Galatasaray, Alanyaspor karşısında yaşadığı puan kaybıyla Süper Lig'in ilk yarısını buruk kapattı. Spor yazarları, sarı-kırmızılıların oyununu, kaçan gol fırsatlarını, Okan Buruk'un tercihlerini ve Victor Osimhen'in yokluğunu değerlendirdi.",
+   "link": "https://www.takvim.com.tr/galeri/spor/galatasaray-alanyaspor-maci-spor-yazarlari-yoruimlari",
+   "zaman": "2026-12-20T08:45:15+03:00"
+  },
+  {
+   "kaynak": "Ajansspor",
+   "tur": "site",
+   "baslik": "Arsenal'in yıldızı İstanbul'a geliyor! Gelecek hafta imza atacak",
+   "ozet": "Fenerbahçe, ara transfer dönemi öncesinde Arsenal forması giyen Christian Mosquera transferinde sona yaklaştı. İspanyol savunmacı ve kulübüyle prensip anlaşmasına varan sarı-lacivertlilerin, gelecek hafta resmi imzaları atması bekleniyor.",
+   "link": "https://ajansspor.com/haber/arsenalin-yildizi-istanbula-geliyor-gelecek-hafta-imza-atacak-741291",
+   "zaman": "2026-12-20T08:34:49+03:00"
+  },
+  {
+   "kaynak": "Ajansspor",
+   "tur": "site",
+   "baslik": "Trio, Galatasaray - Alanyaspor maçındaki tartışmalı golü yorumladı: Ofsayt var mı?",
+   "ozet": "Galatasaray - Alanyaspor maçında son gol öncesinde ofsayt tartışması yaşandı. Trio yorumcuları Bülent Yıldırım ve Seçim Demirel, Alanyasporun golündeki pozisyonu değerlendirdi.",
+   "link": "https://ajansspor.com/haber/trio-galatasaray-alanyaspor-macindaki-tartismali-golu-yorumladi-ofsayt-var-mi-741290",
+   "zaman": "2026-12-20T08:23:40+03:00"
+  },
+  {
+   "kaynak": "Sözcü Spor",
+   "tur": "gazete",
+   "baslik": "Fenerbahçe 6 yıldır peşinde olduğu yıldızı devre arasında bitirecek",
+   "ozet": "Lukaku ile yollarını ayırmaya hazırlanan Fenerbahçe, Atletico Madrid'in satış listesine koyduğu Alexander Sörloth için d...",
+   "link": "https://www.sozcu.com.tr/fenerbahce-6-yildir-pesinde-oldugu-yildizi-devre-arasinda-bitirecek-p392089",
+   "zaman": "2026-12-20T08:15:00+03:00"
+  },
+  {
+   "kaynak": "Voetbal International",
+   "tur": "dergi",
+   "baslik": "VI Live: Man Utd op bezoek bij Arsenal, NEC tegen ADO en Groningen naar Cambuur",
+   "ozet": "Buiten de traditionele topdrie (die een apart liveblog hebben) staan er zondag met NEC tegen ADO Den Haag en SC Cambuur tegen FC Groningen nog twee Eredivisie-duels klaar. In Engeland gaat het in nood verkerende Manchester United op bezoek bij koploper Arsenal. In Spanje komen Real en Atlético Madri",
+   "link": "https://www.vi.nl/nieuws/vi-live-man-utd-op-bezoek-bij-arsenal-nec-tegen-ado-en-groningen-naar-cambuur",
+   "zaman": "2026-12-20T08:15:00+01:00"
+  },
+  {
+   "kaynak": "Ajansspor",
+   "tur": "site",
+   "baslik": "Galatasaray, Alanyaspor karşısında neden kazanamadı? Nihat Kahveciden dikkat çeken sözler",
+   "ozet": "Galatasarayın Alanyaspor ile 1-1 berabere kaldığı karşılaşmayı değerlendiren Nihat Kahveci, sarı-kırmızılıların kaçırdığı net gol fırsatlarına dikkat çekti.",
+   "link": "https://ajansspor.com/haber/galatasaray-alanyaspor-karsisinda-neden-kazanamadi-nihat-kahveciden-dikkat-ceken-sozler-741289",
+   "zaman": "2026-12-20T08:09:54+03:00"
+  },
+  {
+   "kaynak": "Yeni Şafak Spor",
+   "tur": "gazete",
+   "baslik": "Galatasaray - Alanyaspor maçı sonrası Tugay Kerimoğlu'ndan uyarı! \"Bu son mesajdır\"",
+   "ozet": "RAMS Park'ta son dakikalarda yediği golle Corendon Alanyaspor'a puan bırakan Galatasaray'da Tugay Kerimoğlu, camianın tepki eşiğine vurgu yaptı.",
+   "link": "https://www.yenisafak.com/galeri/spor/galatasaray-alanyaspor-maci-sonrasi-tugay-kerimoglundan-uyari-bu-son-mesajdir-4884298",
+   "zaman": "2026-12-20T08:08:30+03:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "El Betis acostumbra a perder ante el Athletic en San Mamés",
+   "ozet": "El Betis llega mañana a San Mamés con la vitola de equipo Champions, no solamente porque está disputando esta competición sino porque también es cuarto clasificado actualmente, una posición que lleva a jugar el mejor torneo mundial de clubs la próxima temporada.",
+   "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261220/1004265069/betis-acostumbra-perder-athletic-san-mames.html",
+   "zaman": "2026-12-20T08:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "El Real Madrid despide el año en Riazor",
+   "ozet": "Después de doce meses de fútbol y, sobre todo, de muchas idas y venidas en el Real Madrid , la última parada del equipo blanco en este 2026 será Riazor, el estadio del Deportivo de la Coruña . Y allí, a partir de las 21:00 horas, cerrarán los de Mourinho el año natural enfrentándose al equipo galleg",
+   "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004264961/real-madrid-despide-ano-riazor.html",
+   "zaman": "2026-12-20T08:00:00+01:00"
+  },
+  {
+   "kaynak": "Voetbal International",
+   "tur": "dergi",
+   "baslik": "De lach als revanche: het verhaal achter de penalty van Esmir Bajraktarevic",
+   "ozet": "PSV’er Esmir Bajraktarevic (21) schoot zijn land naar het WK. Extra bijzonder als je naar zijn familiegeschiedenis en die van Bosnië-Herzegovina kijkt. Zijn ouders vluchtten vanwege de oorlog vanuit Srebrenica naar de Verenigde Staten, maar de band met Bosnië is hecht. ‘We willen laten zien dat we t",
+   "link": "https://www.vi.nl/pro/de-lach-als-revanche-het-verhaal-achter-de-penalty-van-esmir-bajraktarevic",
+   "zaman": "2026-12-20T08:00:00+01:00"
+  },
+  {
+   "kaynak": "Voetbal International",
+   "tur": "dergi",
+   "baslik": "VI Live: PSV kan zich tegen PEC Zwolle verzekeren van winterkampioenschap",
+   "ozet": "PSV en PEC Zwolle sluiten zondag om 20.00 uur het Eredivisie-jaar 2026 af. De ploeg van Peter Bosz, die een voorsprong van drie punten op Ajax heeft, kan als koploper de winterstop ingaan. Volg de wedstrijd in deze VI Live.",
+   "link": "https://www.vi.nl/nieuws/vi-live-psv-kan-zich-tegen-pec-zwolle-verzekeren-van-winterkampioenschap",
+   "zaman": "2026-12-20T07:45:00+01:00"
+  },
+  {
+   "kaynak": "Sözcü Spor",
+   "tur": "gazete",
+   "baslik": "Yıldız futbolcudan sözleşme yaktıracak hata: Galatasaraylıların tahammülü kalmadı",
+   "ozet": "Galatasaray'ın Burnley'den satın alma opsiyonuyla kiraladığı Lesley Ugochukwu, AEK maçının ardından Alanya karşılaşmasın...",
+   "link": "https://www.sozcu.com.tr/yildiz-futbolcudan-sozlesme-yaktiracak-hata-galatasaraylilarin-tahammulu-kalmadi-p392082",
+   "zaman": "2026-12-20T07:30:14+03:00"
+  },
+  {
+   "kaynak": "Voetbal International",
+   "tur": "dergi",
+   "baslik": "Twente met bravoure naar De Kuip: 'Waarom zouden we bang zijn?'",
+   "ozet": "In Enschede hebben ze uitgekeken naar bezoek van FC Twente aan Feyenoord in De Kuip van zondagmiddag. Donderdag beleefden de Tukkers een goede generale voor die wedstrijd, door in eigen huis te winnen van Kairat Almaty. Al had het beter gekund tegen de Kazachen.",
+   "link": "https://www.vi.nl/nieuws/twente-met-bravoure-naar-de-kuip-waarom-zouden-we-bang-zijn",
+   "zaman": "2026-12-20T07:30:00+01:00"
+  },
+  {
+   "kaynak": "Corriere dello Sport",
+   "tur": "gazete",
+   "baslik": "Soulé e la nostalgia della fascia destra: il dilemma con Dybala e quell'equivoco tattico che Gasperini deve risolvere",
+   "ozet": "L'argentino prova a dare la scossa, lotta, corre e litiga, ma per esprimersi al meglio ha bisogno della fascia che lui chiama casa",
+   "link": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/20-153423376/soul_e_la_nostalgia_della_fascia_destra_il_dilemma_con_dybala_e_quell_equivoco_tattico_che_gasperini_deve_risolvere/",
+   "zaman": "2026-12-20T07:16:09+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Aos 91 anos, o bicampeão europeu pelo Benfica dá uma entrevista a Record",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/mario-joao-recorda-o-dia-em-que-o-benfica-foi-recebido-com-hostilidades-em-viena-salazar-fascistas-angola-mocambique",
+   "zaman": "2026-12-20T07:15:00+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Cinco jogadores cedidos têm cláusulas de compra, com Iván Jaime a surgir em especial destaque",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/emprestados-com-opcao-de-compra-10-milhoes-em-potencia-a-espera-de-resgate",
+   "zaman": "2026-12-20T07:12:00+00:00"
+  },
+  {
+   "kaynak": "Corriere dello Sport",
+   "tur": "gazete",
+   "baslik": "Disastro Marinelli, inventa un rigore e si perde la gara: l'arbitro di Milan-Como è da 4,5!",
+   "ozet": "L’analisi di tutti gli episodi accaduti durante il match di San Siro con il direttore di gara protagonista",
+   "link": "https://www.corrieredellosport.it/news/calcio/moviola/2026/12/20-153423566/disastro_marinelli_inventa_un_rigore_e_si_perde_la_gara_l_arbitro_di_milan-como_da_4_5_/",
+   "zaman": "2026-12-20T07:11:08+00:00"
+  },
+  {
+   "kaynak": "Sözcü Spor",
+   "tur": "gazete",
+   "baslik": "Galatasaray taraftarından Alanyaspor’lu futbolcuya büyük destek",
+   "ozet": "Galatasaray’ın evinde Alanyaspor’u ağırladığı maça sarı-kırmızılı taraftarla damga vurdu. Galatasaray’ın efsane futbolcu...",
+   "link": "https://www.sozcu.com.tr/galatasaray-taraftarindan-alanyaspor-lu-futbolcuya-buyuk-destek-oyundan-cikarken-alkis-tufani-koptu-p392047",
+   "zaman": "2026-12-20T07:10:50+03:00"
+  },
+  {
+   "kaynak": "Barca Universal",
+   "tur": "site",
+   "baslik": "Barcelona superstar suffers broken nose in Real Sociedad win; raises doubts over Espanyol derby",
+   "ozet": "Barcelona could face a goalkeeping selection dilemma for their derby against Espanyol after Joan Garcia suffered a broken nose during the 3-0 victory over Real Sociedad. The goalkeeper was forced off in the second half after an accidental collision with teammate Pau Cubarsi left him bleeding heavily",
+   "link": "https://barcauniversal.com/barcelona-superstar-suffers-broken-nose-in-real-sociedad-win-raises-doubts-over-espanyol-derby/",
+   "zaman": "2026-12-20T07:10:00+00:00"
+  },
+  {
+   "kaynak": "HLN Voetbal",
+   "tur": "gazete",
+   "baslik": "“We weten dat hij nog steeds bij ons is”: zieke Philippe Clement videobelde met spelers en staf Norwich City na straffe zege en knap eerbetoon",
+   "ozet": "“Grinta, Philippe!” Met een prachtige tifo en een overwinning hebben de supporters en spelers van Norwich City hun coach Philippe Clement (52) een hart onder de riem gestoken. Een emotionele Clement, die springend in z’n woonkamer stond, reageerde op zijn Instagram. “Jullie zitten allemaal diep in m",
+   "link": "https://www.hln.be/buitenlands-voetbal/we-weten-dat-hij-nog-steeds-bij-ons-is-zieke-philippe-clement-videobelde-met-spelers-en-staf-norwich-city-na-straffe-zege-en-knap-eerbetoon~a8c5b8a2/",
+   "zaman": "2026-12-20T07:09:00+00:00"
+  },
+  {
+   "kaynak": "Corriere dello Sport",
+   "tur": "gazete",
+   "baslik": "“Non si prendono solo gli applausi”, Dybala chiama i compagni: cosa è successo sotto la curva sud dopo la sconfitta con la Juve",
+   "ozet": "L’argentino della Roma ha subito capito la situazione dopo il ko all’Olimpico: il suo è un gesto da vero leader",
+   "link": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/20-153423560/non_si_prendono_solo_gli_applausi_dybala_chiama_i_compagni_cosa_successo_sotto_la_curva_sud_dopo_la_sconfitta_con_la_juve/",
+   "zaman": "2026-12-20T07:07:20+00:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "Una final antes de Navidad para el Atlético de Simeone",
+   "ozet": "El Atlético de Madrid se juega en Balaídos algo más que tres puntos. Se juega el derecho a marcharse de vacaciones con alguna esperanza de pelear por LaLiga .",
+   "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261220/1004265086/final-navidad-atletico-simeone.html",
+   "zaman": "2026-12-20T07:05:00+01:00"
+  },
+  {
+   "kaynak": "Voetbal International",
+   "tur": "dergi",
+   "baslik": "Zo kijk je zondag naar Eredivisie-duels PSV, Ajax, FC Twente en Feyenoord",
+   "ozet": "Zondag is de laatste Eredivisie-dag van 2026. De traditionele topdrie komt in actie: Feyenoord – FC Twente, Go Ahead Eagles – Ajax en PSV – PEC Zwolle. Lees in dit artikel waar de duels worden uitgezonden.",
+   "link": "https://www.vi.nl/nieuws/zo-kijk-je-zondag-naar-eredivisie-duels-psv-ajax-fc-twente-en-feyenoord",
+   "zaman": "2026-12-20T07:04:00+01:00"
+  },
+  {
+   "kaynak": "BBC Sport Football",
+   "tur": "gazete/site",
+   "baslik": "Who am I? Plus today's other quizzes",
+   "ozet": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
+   "zaman": "2026-12-20T07:02:56+00:00"
+  },
+  {
+   "kaynak": "L'Équipe Football",
+   "tur": "gazete",
+   "baslik": "David Le Frapper, à coeur ouvert pour son retour sur le banc de Valenciennes face à Lille en Coupe de France",
+   "ozet": "Opéré en urgence du coeur le 19 novembre, l'entraîneur de Valenciennes David Le Frapper reprendra sa place sur le banc de touche dimanche après-midi (14 h 45) pour un derby du Nord contre Lille annoncé riche en émotions.",
+   "link": "https://www.lequipe.fr/Football/Actualites/David-le-frapper-a-coeur-ouvert-pour-son-retour-sur-le-banc-de-valenciennes-face-a-lille-en-coupe-de-france/1752155#at_medium=RSS_feeds",
+   "zaman": "2026-12-20T07:02:00+01:00"
+  },
+  {
+   "kaynak": "Daily Mail Football",
+   "tur": "gazete",
+   "baslik": "Tottenham's need for goals is getting more desperate by the game: Spurs must act in the transfer market as Dominic Solanke struggles and £60m Omar Marmoush fails to fit in, writes MATT BARLOW",
+   "ozet": "The first of the Solanke misses came inside a minute, the chance to take a grip on the contest poked wide with only Alisson to beat after taking a Sandro Tonali pass nicely in his stride.",
+   "link": "https://www.dailymail.com/sport/football/article-16379453/Tottenham-desperation-goals-Dominic-Solankes-struggles-Roberto-Zerbi.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "zaman": "2026-12-20T07:00:56+00:00"
+  },
+  {
+   "kaynak": "Daily Mail Football",
+   "tur": "gazete",
+   "baslik": "Jeremy Jacquet is a Rolls Royce defender in the making: Liverpool star has surpassed expectations, repaid Andoni Iraola's faith tenfold - and ensured Reds do NOT miss Virgil van Dijk, writes LEWIS STEELE",
+   "ozet": "LEWIS STEELE: After signing from Rennes last January, on a deal that was struck in the winter ahead of moving in the summer , the Frenchman is outperforming expectations.",
+   "link": "https://www.dailymail.com/sport/football/article-16379451/Liverpool-Virgil-van-Dijk-Jeremy-Jacquet.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "zaman": "2026-12-20T07:00:52+00:00"
+  },
+  {
+   "kaynak": "Daily Mail Football",
+   "tur": "gazete",
+   "baslik": "Inside Man United's spectacular collapse from third to 19th: The transfer mistakes, injury crisis and off-field turmoil that have left Mauricio Pochettino's side in a relegation scrap",
+   "ozet": "CHRIS WHEELER: Matheus Cunha turned into space midway inside Arsenal's half, advanced on goal and curled a stunning effort from 20 yards around Gabriel and into the bottom corner.",
+   "link": "https://www.dailymail.com/sport/football/article-16380045/man-united-relegation-scrap-inside.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "zaman": "2026-12-20T07:00:49+00:00"
+  },
+  {
+   "kaynak": "Evening Standard Football",
+   "tur": "gazete",
+   "baslik": "How to watch Arsenal vs Manchester United: TV channel and live stream for Premier League today",
+   "ozet": "An old Premier League rivalry is renewed at the Emirates Stadium",
+   "link": "https://www.standard.co.uk/sport/football/how-to-watch-arsenal-fc-vs-man-utd-tv-channel-live-stream-premier-league-today-b1309454.html",
+   "zaman": "2026-12-20T07:00:02+00:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "'Enamorados' de Sarabia y enchufados para afrontar el derbi",
+   "ozet": "El Espanyol arañó un soberbio triunfo de Mestalla , tres merecidos puntos para irse al parón navideño con la moral y la autoestima reforzada de cara al exigente enero que se abre nada más y nada menos que con el derbi ante el Barça en el RCDE Stadium (2 de enero).",
+   "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261220/1004265093/enamorados-sarabia-enchufados-afrontar-derbi.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "Se completa la jornada 17 en el g. 2 de Primera Federación. Todas las previas",
+   "ozet": "Después de lograr la gesta de superar a domicilio de forma consecutiva a los dos equipos malagueños, Antequera (1-2) y Juventud de Torremolinos (0-1), el Europa ha logrado salir de la zona de la descenso directo, una vez que ha conseguido ganar tres de los último cuatro partidos disputados.",
+   "link": "https://www.mundodeportivo.com/futbol/futbol-catala/20261220/1004265091/titular-previas-primera-federacion-g2.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "Las previas de los partidos de este domingo en Segunda Federación (grupo 2)",
+   "ozet": "OLOT/TAFALLA - El Olot, sin el sancionado Martí Soler y sin los lastimados Gil Muntadas, Mario, Joel Arumí, Josep Jaume y Robert Costa, quiere llegar al parón navideño cosechando un nuevo triunfo. La Peña Sport buscará dar su mejor versión . Para ello, Ion Vélez tiene las bajas de Samu Sánchez, por ",
+   "link": "https://www.mundodeportivo.com/futbol/futbol-catala/20261220/1004265087/titular-previas-primera-federacion-g2.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "Este domingo se completa la jornada 16 en Tercera Federación",
+   "ozet": "BARCELONA/PERALADA - La Montañesa confía mantener una semana más la cabeza, mientras que el Peralada quiere recuperar los tres puntos que se llevó el Martinenc. Luis Gallego se queda sin el sancionado Moha Traoré y sin Álvaro Torres, Forgas, Toro, Manel Busquets, Pau Rosales, Marc Bello y Ashot. Ále",
+   "link": "https://www.mundodeportivo.com/futbol/futbol-catala/20261220/1004265083/titular-previas-tercera-federacion-g5.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "El Athletic tiene la flecha hacia arriba: cuatro victorias y dos empates en seis partidos",
+   "ozet": "El choque del jueves en Granada se preveía complicado. Eliminatoria a partido único en campo rival, un equipo de Segunda situado en la zona alta, Pacheta en el banquillo contrario... El conjunto nazarí comenzó bien, presionando la salida de balón del Athletic, pero la esperanza de lograr el billete ",
+   "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261220/1004265067/athletic-flecha-cuatro-victorias-dos-empates-seis-partidos.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "Notable y más exigencia",
+   "ozet": "El Barça de Flick cierra 2026 con motivos para presumir. El equipo engancha a la afición y seduce al espectador. Juega con el estilo que implantó Cruyff y tiene en La Masia su fuente de talento, no un simple eslogan. En el fútbol de hoy, eso tiene mucho valor. Pero el aplauso no debe rebajar la exig",
+   "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265061/notable-exigencia.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "Progreso individual y colectivo",
+   "ozet": "El Athletic de Terzic está ante su mejor momento de la temporada. No solo por los resultados, que también, sino por las sensaciones. El equipo ha encontrado el fútbol que le permite hacer goles con facilidad a pesar de no disponer de un artillero como en su día fue Aduriz . La exhibición ofensiva re",
+   "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261220/1004265053/progreso-individual-colectivo.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "El Barça inicia la defensa del trono copero en Logroño",
+   "ozet": "El FC Barcelona , vigente campeón de la Copa de la Reina , debuta este domingo (20.00 horas/Teledeporte, Esport3) en el torneo con el duelo de octavos de final ante el Logroño United . Una eliminatoria a partido único que pondrá a prueba la reacción del equipo azulgrana tras la derrota en Champions ",
+   "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265047/barca-inicia-defensa-trono-copero-logrono.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "Balaídos sonríe a Simeone: a un paso de un récord histórico",
+   "ozet": "Diego Pablo Simeone vuelve este domingo 20 de diciembre a un escenario que le sonríe desde hace tiempo. Balaídos representa hoy una de las salidas más agradecidas para el Atlético de Madrid desde la llegada del preparador argentino, quien halló en el feudo del Celta un terreno fértil para mejorar su",
+   "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261220/1004265031/balaidos-sonrie-simeone-paso-record-historico.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "El Málaga busca una reacción en Vallecas en el debut de Paco López",
+   "ozet": "El Málaga CF , en el debut de Paco López en el banquillo, busca su primer triunfo en LaLiga y recuperar la confianza de una plantilla hundida tras no haber podido estrenarse aún y que cada vez se ve más descolgada como colista de la clasificación. Y lo hace visitando a un Rayo Vallecano que necesita",
+   "link": "https://www.mundodeportivo.com/futbol/malaga/20261220/1004265016/malaga-busca-reaccion-vallecas-debut-paco-lopez.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "El Andorra busca cerrar el año con una victoria de récord",
+   "ozet": "El Andorra quiere poner el broche de oro a un gran mes de diciembre. Tras la eliminación en la Copa del Rey ante el Tenerife , el conjunto tricolor recibe este domingo al Cádiz en el Nou Estadi de la FAF de Encamp (18:30 horas) con la posibilidad de encadenar cuatro victorias consecutivas por segund",
+   "link": "https://www.mundodeportivo.com/futbol/andorra/20261220/1004264991/andorra-busca-cerrar-ano-victoria-record.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "Este es el once probable del Real Madrid ante el Deportivo de la Coruña",
+   "ozet": "El Real Madrid quiere cerrar bien un año, el 2026, en el que desde luego no ha tenido motivos para catalogarlo como bueno. Tres entrenadores y ningún título es su bagaje y, por ello, una victoria en un estadio complicado como Riazor al menos dejaría un buen sabor de boca.",
+   "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004264963/once-probable-real-madrid-deportivo-coruna.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "El Alavés mira a Europa y el Elche, tras anunciar a Coudet como nuevo técnico, a la permanencia",
+   "ozet": "El conjunto de Quique Sánchez Flores regresa a Mendizorroza para intentar cerrar un año casi redondo mirando a Europa, ante un Elche que afronta la visita a Vitoria con el objetivo de lograr un triunfo que, en función de los resultados del resto de la jornada, podría permitirle pasar las fiestas nav",
+   "link": "https://www.mundodeportivo.com/futbol/laliga/20261220/1004264962/alaves-mira-europa-elche-permanencia-ultimo-partido-ano.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "Getafe-Levante, duelo directo para evitar una pesadilla antes de Navidad",
+   "ozet": "Igualados a trece puntos y separados por la frontera que delimita los puestos de descenso, el Getafe y el Levante cerrarán este domingo el año en el Coliseum con un enfrentamiento directo por la permanencia al que el equipo de José Bordalás llegará revitalizado por su éxito europeo y el de Luís Cast",
+   "link": "https://www.mundodeportivo.com/futbol/laliga/20261220/1004264955/getafe-levante-duelo-directo-evitar-pesadilla-navidad.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "Visita trampa del Barça Atlètic para cerrar el año",
+   "ozet": "El Barça Atlètic tiene la oportunidad de cerrar el año con buen sabor de boca en su visita al colista, tras la derrota ante el Ebro y el empate ante el Reus . El filial azulgrana se enfrenta esta tarde al Calamocha (16 horas / Barça Play, Aragón Play), un equipo que hasta la fecha solo ha sumado una",
+   "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004264862/visita-placida-barca-atletic-cerrar-ano.html",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Voetbal International",
+   "tur": "dergi",
+   "baslik": "Feyenoord moet tegen Twente slechtste jaar in tijden zien te voorkomen",
+   "ozet": "Feyenoord zal zondag tegen FC Twente gebrand zijn om te winnen. Is het niet om gewoon weer eens een meevaller te beleven na zware weken, dan is het wel om te voorkomen dat 2026 als een van de slechtste jaren van de club de boeken in gaat.",
+   "link": "https://www.vi.nl/nieuws/feyenoord-moet-tegen-twente-slechtste-jaar-in-tijden-zien-te-voorkomen",
+   "zaman": "2026-12-20T07:00:00+01:00"
+  },
+  {
+   "kaynak": "Sky Sports Football",
+   "tur": "tv",
+   "baslik": "Greaves set for Clemens clash with more history on line",
+   "ozet": "Beau Greaves will take on Gabriel Clemens in the second round of the World Darts Championship at Alexandra Palace with more history on the line.",
+   "link": "https://www.skysports.com/darts/news/12040/13623746/beau-greaves-is-set-to-take-on-gabriel-clemens-in-the-second-round-of-the-world-darts-championship-at-alexandra-palace",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Mirror Football",
+   "tur": "gazete",
+   "baslik": "'Arsenal and Chelsea wanted to sign me - I regret snubbing Mikel Arteta'",
+   "ozet": "Manuel Locatelli became one of Europe's most sought-after midfielders after helping Italy win the European Championship in 2021, and Arsenal were desperate to sign him",
+   "link": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-chelsea-arteta-locatelli-juventus-37994445",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "The Sun Football",
+   "tur": "gazete",
+   "baslik": "Arsenal vs Man Utd | Premier League predictions, preview and free bets for Super Sunday showdown",
+   "ozet": "LEADERS Arsenal welcome old foes and joint-bottom Manchester United to the Emirates on Sunday - a full 23 POINTS ahead of the Reds Devils after 15 games. SunSport’s betting experts have previewed the game and selected the best betting tips, odds and exclusive sign-up bonuses from our leading bookmak",
+   "link": "https://www.thesun.co.uk/sport/41410840/arsenal-man-utd-predictions-free-bets/",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "FourFourTwo",
+   "tur": "dergi",
+   "baslik": "Pre-Match Poser no.58: Can you answer this elite-level football quiz question?",
+   "ozet": "Let's fall out over another Pre-Match Poser from FourFourTwo",
+   "link": "https://www.fourfourtwo.com/quiz/pre-match-poser-no-58",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Football Italia",
+   "tur": "site",
+   "baslik": "Football Italia Show: Juventus shock Roma, reaction from the Olimpico",
+   "ozet": "Football Italia editor Lorenzo Bettoni was at the Stadio Olimpico to cover Roma’s home clash...",
+   "link": "https://football-italia.net/football-italia-juventus-shock-roma-reaction/",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Football London",
+   "tur": "site",
+   "baslik": "Mikel Arteta admits Arsenal 'fear' and how he's changed in seven years as manager",
+   "ozet": "Mikel Arteta marks seven years as Arsenal manager and he's reflected on his time with the Premier League giants",
+   "link": "https://www.football.london/arsenal-fc/news/mikel-arteta-seven-years-arsenal-35078987",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Football London",
+   "tur": "site",
+   "baslik": "Chelsea duo at risk of suspension vs Aston Villa with Xabi Alonso stance revealed",
+   "ozet": "Chelsea face Aston Villa on Monday evening with two of Xabi Alonso's star players dangerously close to a one-match suspension",
+   "link": "https://www.football.london/chelsea-fc/news/chelsea-duo-risk-suspension-vs-35074848",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Liverpool Echo Football",
+   "tur": "gazete",
+   "baslik": "Furious Roberto De Zerbi blasts 'clear penalty' decision in 'unfair' Tottenham loss to Liverpool",
+   "ozet": "A furious Roberto De Zerbi slammed the decision not to award Tottenham Hotspur a penalty at Anfield as his side were beaten 2-1 by Liverpool",
+   "link": "https://www.liverpoolecho.co.uk/sport/football/football-news/furious-roberto-de-zerbi-blasts-35080248",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Liverpool Echo Football",
+   "tur": "gazete",
+   "baslik": "Jarrad Branthwaite and Tyrique George decisions made - Everton line-ups vs Nottingham Forest",
+   "ozet": "Our Everton FC writers select their starting line-ups for this afternoon's Premier League game against Nottingham Forest at the City Ground tomorrow",
+   "link": "https://www.liverpoolecho.co.uk/sport/football/football-news/everton-nottingham-forest-team-news-35079519",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "talkSPORT",
+   "tur": "radyo/tv",
+   "baslik": "talkSPORT tips – Best football bets and expert advice for Sunday 20 December",
+   "ozet": "",
+   "link": "https://talksport.com/football/4776853/talksport-tips-football-sunday-20-december/",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Yahoo Sports Soccer",
+   "tur": "site",
+   "baslik": "Football Italia Show: Juventus shock Roma, reaction from the Olimpico",
+   "ozet": "Football Italia editor Lorenzo Bettoni was at the Stadio Olimpico to cover Roma’s home clash against Juventus, which ended in a surprising 3-0 Bianconeri win.Click here to subscribe to the official ...",
+   "link": "https://sports.yahoo.com/soccer/articles/football-italia-show-juventus-shock-070000294.html",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Globo Esporte Futebol",
+   "tur": "tv",
+   "baslik": "De terceira opção a joia de R$ 120 milhões: Otávio vive ascensão meteórica e se firma no Cruzeiro",
+   "ozet": "Cruzeiro estuda repatriar o lateral-esquerdo Kauã Prates O Cruzeiro terminou a temporada com Kaio Jorge e Matheus Pereira em absoluto destaque, mas viveu um 2026 de afirmação para nomes inesperados. Entre eles está Otávio, que começou o ano como terceiro goleiro e terminou como uma das principais jo",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/20/de-terceira-opcao-a-joia-de-r-120-milhoes-otavio-vive-ascensao-meteorica-e-se-firma-no-cruzeiro.ghtml",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Globo Esporte Futebol",
+   "tur": "tv",
+   "baslik": "Corinthians reformula ataque e pode iniciar 2027 só com Memphis Depay no setor",
+   "ozet": "Central do Mercado atualiza situações de Yuri Alberto e André no Corinthians Memphis Depay pode ser o único remanescente deste ano no ataque do Corinthians no início da temporada de 2027. O clube passa por um processo de reformulação no setor e terá de buscar novas peças no mercado para recompor o e",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/20/corinthians-reformula-ataque-e-pode-iniciar-2027-so-com-memphis-depay-no-setor.ghtml",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Globo Esporte Futebol",
+   "tur": "tv",
+   "baslik": "Da Copa do Mundo às oscilações: como foi o 2026 dos titulares na lista de possíveis vendas do Botafogo",
+   "ozet": "Bizarelo detalha desafios e presença de Gabriel de Alba na reestruturação do Botafogo O Botafogo pediu autorização judicial prévia para poder, caso necessário, negociar jogadores durante o período de recesso da Justiça. Como mostrou o ge, a lista tem desde a dupla Danilo e Montoro até nomes como Hug",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/20/da-copa-do-mundo-as-oscilacoes-como-foi-o-2026-dos-titulares-na-lista-de-possiveis-vendas-do-botafogo.ghtml",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Globo Esporte Futebol",
+   "tur": "tv",
+   "baslik": "Savarino, do Fluminense, é o vice-artilheiro do Maracanã em 2026, atrás de Pedro, do Flamengo; veja os gols",
+   "ozet": "Veja todos os gols de Savarino no Maracanã pelo Fluminense em 2026 Além de ter sido o vice-artilheiro do Fluminense temporada, o meia Savarino, reforço contratado pelo clube em 2026, ficou também em segundo lugar em gols marcados no Maracanã no ano. O venezuelano foi superado apenas por Pedro, do Fl",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/20/savarino-do-fluminense-e-o-vice-artilheiro-do-maracana-em-2026-atras-de-pedro-do-flamengo-veja-os-gols.ghtml",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Globo Esporte Futebol",
+   "tur": "tv",
+   "baslik": "Flaco tem melhor temporada de um artilheiro do Palmeiras desde o ano mágico de Barcos",
+   "ozet": "Na saída da Academia de Futebol, Flaco López analisa temporada vitoriosa do Palmeiras Flaco López encerrou a temporada de 2026 com números que não eram alcançados por um jogador do Palmeiras desde o ano mágico de outro argentino: Hernán Barcos, em 2012. Naquela temporada, Barcos marcou 28 gols com a",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/20/flaco-tem-melhor-temporada-de-um-artilheiro-do-palmeiras-desde-o-ano-magico-de-barcos.ghtml",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Globo Esporte Futebol",
+   "tur": "tv",
+   "baslik": "São Paulo vai ao mercado em busca de reforços e inicia contatos para contratar jogadores",
+   "ozet": "São Paulo abre negociações com Patrick, do Novorizontino O São Paulo intensificou a busca por reforços para a próxima temporada. Nos últimos dias, o clube iniciou contatos com empresários e transformou o interesse em tentativas de reforçar o elenco que será comandado pelo técnico Rafael Guanaes. + S",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/20/sao-paulo-vai-ao-mercado-em-busca-de-reforcos-e-inicia-contatos-para-contratar-jogadores.ghtml",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Globo Esporte Futebol",
+   "tur": "tv",
+   "baslik": "Palmeiras x Ferroviária na final do Paulistão Feminino: onde assistir ao vivo e horário",
+   "ozet": "Ferroviária e Palmeiras se preparam para decisão do Campeonato Paulista Feminino Ferroviária e Palmeiras se enfrentam neste domingo, às 15h30 (de Brasília), pela partida de volta da final do Campeonato Paulista Feminino de 2026. O palco da partida será a Arena da Fonte Luminosa, em Araraquara (SP). ",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/futebol-feminino/paulista-feminino/noticia/2026/12/20/palmeiras-x-ferroviaria-na-final-do-paulistao-feminino-onde-assistir-ao-vivo-e-horario.ghtml",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Globo Esporte Futebol",
+   "tur": "tv",
+   "baslik": "Raio-X dos reforços: Paquetá terá brecha para crescer no Flamengo em 2027, e Freitas ganha espaço",
+   "ozet": "Papo de Colecionador: Uma viagem no tempo pelas camisas do Fla A temporada do futebol brasileiro chegou ao fim, e o Flamengo pode analisar com calma os seus reforços contratados. Em comum, todos eles vivem uma situação parecida: terão que convencer ao novo técnico Joaquín Papa que podem ser titulare",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/20/raio-x-dos-reforcos-paqueta-tera-brecha-para-crescer-no-flamengo-em-2027-e-freitas-ganha-espaco.ghtml",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Globo Esporte Futebol",
+   "tur": "tv",
+   "baslik": "Dupla de atacantes do Atlético-MG custou R$ 8 milhões por gol em 2026",
+   "ozet": "Torcida do Atlético avalia quem merece uma nova chance em 2027 Um dos setores alvo de crítica no Atlético-MG foi o ataque. Nesta temporada, o artilheiro, o meia Bernard, marcou 11 gols. A dupla em que o Galo mais investiu decepcionou nos números. Cassierra e Alan Minda custaram R$ 83 milhões ao club",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/20/dupla-de-atacantes-do-atletico-mg-custou-r-8-milhoes-por-gol-em-2026.ghtml",
+   "zaman": "2026-12-20T07:00:00+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
+   "ozet": "Barcelona romps to a 3-0 win over Real Sociedad despite playing more than half the game with 10 men.",
+   "link": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
+   "zaman": "2026-12-20T06:59:54+00:00"
+  },
+  {
+   "kaynak": "Sporx",
+   "tur": "site",
+   "baslik": "Fenerbahçe'den McTominay için ilk temas",
+   "ozet": "Fenerbahçe, Napoli forması giyen İskoç orta saha oyuncusu Scott McTominay için harekete geçti. Fenerbahçe",
+   "link": "https://www.sporx.com/futbol/superlig/fenerbahce/fenerbahce-den-mctominay-icin-ilk-temas-SXHBQ1187327SXQ?utm_source=icerikPaylas",
+   "zaman": "2026-12-20T06:58:12+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "Africa is not poor, but much of its wealth goes uncounted",
+   "ozet": "The global rush for Congo’s minerals risks overlooking the need to pay artisanal miners fairly.",
+   "link": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
+   "zaman": "2026-12-20T06:58:01+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "Mexico’s Zapatistas join march for the country’s disappeared",
+   "ozet": "More than 1,500 members of the EZLN marched with families of the disappeared demanding more action and accountability.",
+   "link": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
+   "zaman": "2026-12-20T06:57:25+00:00"
+  },
+  {
+   "kaynak": "Sporx",
+   "tur": "site",
+   "baslik": "Dusan Vlahovic, Ali Gültiken'in rekorunu yakalamak istiyor!",
+   "ozet": "Beşiktaş'ın golcüsü Dusan Vlahovic, son 6 lig maçında Kasımpaşa, Gençlerbirliği, Konyaspor, Galatasaray, Samsunspor ve Gaziantep FK'ya karşı toplam 8 gol kaydetti. Sırp futbolcu, Çaykur Rizespor karşısında fileleri havalandırırsa Ali Gültiken'in 1987-88 sezonundaki 7 maçlık serisini yakalayacak. Beş",
+   "link": "https://www.sporx.com/futbol/superlig/besiktas/dusan-vlahovic-ali-gultiken-in-rekorunu-yakalamak-istiyor-SXHBQ1187326SXQ?utm_source=icerikPaylas",
+   "zaman": "2026-12-20T06:57:00+00:00"
+  },
+  {
+   "kaynak": "Football365",
+   "tur": "site",
+   "baslik": "Man Utd XI of promotion heroes features Stepney and Macari",
+   "ozet": "Man Utd have only been relegated five times in their storied history and they’ve had some legendary players who helped them escape the second tier.",
+   "link": "https://www.football365.com/news/man-utd-xi-promotion-heroes-stepney-macari",
+   "zaman": "2026-12-20T06:55:31+00:00"
+  },
+  {
+   "kaynak": "HLN Voetbal",
+   "tur": "gazete",
+   "baslik": "Hij is intussen 49 jaar oud, maar staat scherper dan ooit: spierbundel Thierry Henry deelt zijn geheim voor indrukwekkende sixpack",
+   "ozet": "Op het eerste gezicht lijkt het een zoveelste bodybuilder, maar het is wel degelijk Thierry Henry op de cover van het tijdschrift Men’s Health. De Franse ex-topvoetballer is een spierbundel op z’n 49ste, dankzij twee krachtrainingen per dag, pijn lijden en een resolute mindset . “Het is mijn manier ",
+   "link": "https://www.hln.be/voetbal/hij-is-intussen-49-jaar-oud-maar-staat-scherper-dan-ooit-spierbundel-thierry-henry-deelt-zijn-geheim-voor-indrukwekkende-sixpack~ac1b85dd/",
+   "zaman": "2026-12-20T06:54:00+00:00"
+  },
+  {
+   "kaynak": "Football365",
+   "tur": "site",
+   "baslik": "Best available centre-backs as Man Utd eye January signing: Tomori, Stones, Quansah",
+   "ozet": "Manchester United need to sign at least one centre-back in January, and these 10 players are the best available options out there.",
+   "link": "https://www.football365.com/news/best-available-centre-backs-man-utd-january-transfer",
+   "zaman": "2026-12-20T06:53:21+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Joga preferencialmente com o direito, mas também usa o esquerdo sem perder precisão",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/inbeom-hwang-com-o-pe-que-tem-mais-a-mao",
+   "zaman": "2026-12-20T06:51:00+00:00"
+  },
+  {
+   "kaynak": "Sporx",
+   "tur": "site",
+   "baslik": "Yazarlardan Galatasaray değerlendirmesi",
+   "ozet": "Galatasaray, Trendyol Süper Lig'in 16. haftasında son dakikalarda yediği golle sahasında Corendon Alanyaspor ile 1-1 berabere kaldı. Spor yazarları Galatasaray-Alanyaspor maçını değerlendirdi. Galatasaray",
+   "link": "https://www.sporx.com/futbol/superlig/galatasaray/yazarlardan-galatasaray-degerlendirmesi-SXHBQ1187325SXQ?utm_source=icerikPaylas",
+   "zaman": "2026-12-20T06:47:58+00:00"
+  },
+  {
+   "kaynak": "HLN Voetbal",
+   "tur": "gazete",
+   "baslik": "“De huidige teams? Ze mogen onze veters nog niet binden”: Steven Defour en Jelle Van Damme over het verval Standard-Anderlecht",
+   "ozet": "Scherp, ‘to the point’ en een tikkeltje nostalgisch — “Hoor ons bezig, we klinken als twee oude mannen.” Steven Defour (38) en Jelle Van Damme (43) schetsen de sfeer voor, tijdens en na een Standard-Anderlecht in Luik. “Die countdown, dat lawaai… Eigenlijk is Sclessin niet te evenaren.” Om er ook we",
+   "link": "https://www.hln.be/belgisch-voetbal/de-huidige-teams-ze-mogen-onze-veters-nog-niet-binden-steven-defour-en-jelle-van-damme-over-het-verval-standard-anderlecht~a8460bb6/",
+   "zaman": "2026-12-20T06:47:00+00:00"
+  },
+  {
+   "kaynak": "Hürriyet Spor",
+   "tur": "gazete",
+   "baslik": "Nihat Kahveci'den Galatasaray yorumu: 'Resmen bedel ödedi!'",
+   "ozet": "Süper Lig'in 16. haftasında Galatasaray, evinde Alanyaspor ile 1-1 berabere kaldı. Nihat Kahveci, maçın ardından değerlendirmelerde bulundu.",
+   "link": "https://www.hurriyet.com.tr/sporarena/nihat-kahveciden-galatasaray-yorumu-resmen-bedel-odedi-43420466",
+   "zaman": "2026-12-20T06:46:43+00:00"
+  },
+  {
+   "kaynak": "HLN Voetbal",
+   "tur": "gazete",
+   "baslik": "LIVE (18u30). “Of ik voor mijn job vrees? Daar moet ik om lachen”: Club Brugge-coach Ivan Leko vol vertrouwen naar topper tegen Union",
+   "ozet": "Kraker in het Dudenpark op zondagavond. Leider Union ontvangt eerste achtervolger Club Brugge. Dienen de Brusselaars hun rivaal een nieuwe tik toe of nadert blauw-zwart tot op één punt van de koppositie? En hoe zit het met de positie van Ivan Leko, trainer onder vuur?",
+   "link": "https://www.hln.be/jupiler-pro-league/live-18u30-of-ik-voor-mijn-job-vrees-daar-moet-ik-om-lachen-club-brugge-coach-ivan-leko-vol-vertrouwen-naar-topper-tegen-union~a262a33d/",
+   "zaman": "2026-12-20T06:45:00+00:00"
+  },
+  {
+   "kaynak": "Habertürk Spor",
+   "tur": "tv",
+   "baslik": "\"AEK maçının benzeri yaşandı\"",
+   "ozet": "Trendyol Süper Lig'in 16. haftasında lider Galatasaray, Corendon Alanyaspor'u ağırladı ve 89. dakikada yediği golle sahadan 1-1 beraberlikle ayrıldı. Spor yazarları, bu mücadeleyi çarpıcı sözlerle değerlendirdi.",
+   "link": "https://www.haberturk.com/spor/foto/spor-yazarlari-galatasaray-alanyaspor-macini-degerlendirdi-3936367",
+   "zaman": "2026-12-20T06:42:15+00:00"
+  },
+  {
+   "kaynak": "A Spor",
+   "tur": "tv",
+   "baslik": "TRANSFER HABERİ: Fenerbahçe'den Sörloth bombası!",
+   "ozet": "Romelu Lukaku'dan beklediği katkıyı alamayan Fenerbahçe, ara transferde golcü takviyesi yapmak için harekete geçti. Bu doğrultuda sarı-lacivertliler, eski gözdesi Alexander Sörloth için yeniden... Devamı için tıklayınız",
+   "link": "https://www.aspor.com.tr/fenerbahce/2026/12/20/transfer-haberi-fenerbahceden-sorloth-bombasi",
+   "zaman": "2026-12-20T06:40:54+03:00"
+  },
+  {
+   "kaynak": "A Spor",
+   "tur": "tv",
+   "baslik": "Fenerbahçe'den fırsat transferi! Kulübündeki karmaşa Kanarya'ya yaradı",
+   "ozet": "Fenerbahçe'de bu sezon alınan kötü sonuçların ardından gözler ara transfer çalışmalarına çevrilmiş durumda. Ocak ayında önemli transferler yapması beklenen Kanarya'da sürpriz bir gelişme yaşandı.... Devamı için tıklayınız",
+   "link": "https://www.aspor.com.tr/fenerbahce/2026/12/20/fenerbahceden-firsat-transferi-kulubundeki-karmasa-kanaryaya-yaradi",
+   "zaman": "2026-12-20T06:40:54+03:00"
+  },
+  {
+   "kaynak": "A Spor",
+   "tur": "tv",
+   "baslik": "TRANSFER HABERİ: Trabzonspor'da Richarlison gelişmesi! Ayrılığa onay çıktı ve...",
+   "ozet": "Ocak ayı için planlamalarına devam eden Trabzonspor, Brezilyalı futbolcu Richarlison'un transferinde mutlu sona çok yaklaştı.Tottenham’ın ayrılığına onay verdiği 29 yaşındaki oyuncunun menajeri bordo... Devamı için tıklayınız",
+   "link": "https://www.aspor.com.tr/trabzonspor/2026/12/20/transfer-haberi-trabzonsporda-richarlison-gelismesi-ayriliga-onay-cikti-ve",
+   "zaman": "2026-12-20T06:40:54+03:00"
+  },
+  {
+   "kaynak": "A Spor",
+   "tur": "tv",
+   "baslik": "Trabzonspor'dan şampiyonluk transferi: Christian Pulisic!",
+   "ozet": "Ara transfer çalışmalarını sürdüren Trabzonspor'dan sürpriz bir hamle geldi. Bordo-mavililerin, İtalyan devi Milan’da görev yapan 28 yaşındaki ABD’li Christian Pulisic'i kadrosuna katmak istediği öne... Devamı için tıklayınız",
+   "link": "https://www.aspor.com.tr/trabzonspor/2026/12/20/trabzonspordan-sampiyonluk-transferi-christian-pulisic",
+   "zaman": "2026-12-20T06:40:54+03:00"
+  },
+  {
+   "kaynak": "A Spor",
+   "tur": "tv",
+   "baslik": "Beşiktaş 3 puan peşinde! İşte Vincenzo Italiano'nun Çaykur Rizespor maçı muhtemel 11'i",
+   "ozet": "Beşiktaş, Trendyol Süper Lig'in 16. haftasında sahasında Çaykur Rizespor'u konuk edecek. Siyah-beyazlılar zorlu mücadeleden 3 puanla ayrılmayı hedefliyor. İşte Beşiktaş - Çaykur Rizespor maçının... Devamı için tıklayınız",
+   "link": "https://www.aspor.com.tr/besiktas/2026/12/20/besiktas-3-puan-pesinde-iste-vincenzo-italianonun-caykur-rizespor-maci-muhtemel-11i",
+   "zaman": "2026-12-20T06:40:54+03:00"
+  },
+  {
+   "kaynak": "Sporx",
+   "tur": "site",
+   "baslik": "Fenerbahçe'de acı tablo!",
+   "ozet": "Fenerbahçe, Süper Lig'de ilk 10'da yer alan takımlara karşı yalnızca 2 galibiyet elde edebildi. Fenerbahçe",
+   "link": "https://www.sporx.com/futbol/superlig/fenerbahce/fenerbahce-de-aci-tablo-SXHBQ1187323SXQ?utm_source=icerikPaylas",
+   "zaman": "2026-12-20T06:39:22+00:00"
+  },
+  {
+   "kaynak": "Yahoo Sports Soccer",
+   "tur": "site",
+   "baslik": "Man Utd's January signings need 'mentality for a relegation battle'",
+   "ozet": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+   "link": "https://sports.yahoo.com/college-football/articles/man-utds-january-signings-mentality-063741301.html",
+   "zaman": "2026-12-20T06:37:41+00:00"
+  },
+  {
+   "kaynak": "BBC Sport Football",
+   "tur": "gazete/site",
+   "baslik": "Man Utd's January signings need 'mentality for a relegation battle'",
+   "ozet": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+   "zaman": "2026-12-20T06:37:35+00:00"
+  },
+  {
+   "kaynak": "RMC Sport Football",
+   "tur": "tv",
+   "baslik": "\"Je ne pensais pas dire un jour que c’est magnifique de perdre 6-0\": le gardien de Milizac raconte sa soirée \"magique\" face au PSG",
+   "ozet": "Titouan Gueguen, gardien de Milizac, club de N2, a raconté à chaud dans l’After sur RMC le match des 32e de finale de la Coupe de France face au PSG perdu 6-0 samedi soir à Brest. Avec des étoiles plein les yeux malgré la défaite.",
+   "link": "https://rmcsport.bfmtv.com/football/coupe-de-france/je-ne-pensais-pas-dire-un-jour-que-c-est-magnifique-de-perdre-6-0-le-gardien-de-milizac-raconte-sa-soiree-magique-face-au-psg_AV-202612200073.html",
+   "zaman": "2026-12-20T06:36:27+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Médio regressa com as baterias carregadas, depois de ter sido poupado nos últimos dois jogos",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/pablo-rosario-direto-ao-onze-do-fc-porto",
+   "zaman": "2026-12-20T06:35:00+00:00"
+  },
+  {
+   "kaynak": "Sporx",
+   "tur": "site",
+   "baslik": "Fenerbahçe'de 4 ayrılık kararı",
+   "ozet": "Fenerbahçe Yönetimi, devre arası transfer döneminde 4 futbolcuyla yollarını ayırmak istiyor. Fenerbahçe",
+   "link": "https://www.sporx.com/futbol/superlig/fenerbahce/fenerbahce-de-4-ayrilik-karari-SXHBQ1187322SXQ?utm_source=icerikPaylas",
+   "zaman": "2026-12-20T06:32:27+00:00"
+  },
+  {
+   "kaynak": "Sporx",
+   "tur": "site",
+   "baslik": "Fenerbahçe'nin Talisca hasreti! Rakamlar arasındaki fark dikkat çekti",
+   "ozet": "Fenerbahçe'nin Kasımpaşa deplasmanında 21 şutta yalnızca 3 kez isabet bulması, Anderson Talisca'nın Gençlerbirliği karşısındaki performansını yeniden gündeme getirdi. Fenerbahçe",
+   "link": "https://www.sporx.com/futbol/superlig/fenerbahce/fenerbahce-nin-talisca-hasreti-rakamlar-arasindaki-fark-dikkat-cekti-SXHBQ1187321SXQ?utm_source=icerikPaylas",
+   "zaman": "2026-12-20T06:31:05+00:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "\"Ciutadans de Catalunya, ja sóc aquí!!!\"",
+   "ozet": "Tal como confirmó la junta directiva del FC Barcelona, después de la reunión del jueves pasado, Carles Puigdemont presidió en el palco el partido de ayer en el Camp Nou, tras su regreso el sábado pasado, después de nueve años en el exilio en Waterloo (Bélgica). Esta presencia en la zona noble del es",
+   "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265058/ciutadans-catalunya-ja-soc.html",
+   "zaman": "2026-12-20T06:30:00+01:00"
+  },
+  {
+   "kaynak": "L'Équipe Football",
+   "tur": "gazete",
+   "baslik": "Ambiance surchauffée attendue, atmosphère digne d'un guêpier : le stade qui accueille Riviera FC-Monaco ressemble à un traquenard",
+   "ozet": "Le match de Coupe de France Riviera FC-Monaco se jouera ce dimanche (17 h 30) au stade Charles-Ehrmann à Nice. Une enceinte vétuste qui a toutes les apparences d'un piège pour les Monégasques.",
+   "link": "https://www.lequipe.fr/Football/Article/Web-ambiance-surchauffee-attendue-atmosphere-digne-d-un-guepier-le-stade-qui-accueille-le-32e-de-coupe-riviera-fc-monaco-ressemble-a-un-traquenard/1752070#at_medium=RSS_feeds",
+   "zaman": "2026-12-20T06:30:00+01:00"
+  },
+  {
+   "kaynak": "Voetbal International",
+   "tur": "dergi",
+   "baslik": "PSV stevent af op zeldzame vierde wintertitel op rij",
+   "ozet": "De kans is extreem groot dat PSV de winterstop ingaat als koploper van de Eredivisie. Dat zou voor de vierde keer op rij zijn, een zeldzaamheid in de geschiedenis van onze competitie.",
+   "link": "https://www.vi.nl/nieuws/psv-stevent-af-op-zeldzame-vierde-wintertitel-op-rij",
+   "zaman": "2026-12-20T06:30:00+01:00"
+  },
+  {
+   "kaynak": "HLN Voetbal",
+   "tur": "gazete",
+   "baslik": "Een mythisch record van Lionel Messi kan sneuvelen: Raphinha dikt statistieken bij FC Barcelona nog wat aan en zit nú al aan 24 (!) goals",
+   "ozet": "24 goals in 17 La Liga-matchen. Het is géén flashback naar de glorietijd van ene Lionel Messi bij FC Barcelona, het zijn wel de geweldige cijfers van de Braziliaanse winger Raphinha voor de Catalanen. Een duik in zijn geweldige statistieken tot dusver.",
+   "link": "https://www.hln.be/primera-division/een-mythisch-record-van-lionel-messi-kan-sneuvelen-raphinha-dikt-statistieken-bij-fc-barcelona-nog-wat-aan-en-zit-nu-al-aan-24-goals~aee32c6c/",
+   "zaman": "2026-12-20T06:27:00+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "Heavy rain triggers powerful mudslide in Ecuador",
+   "ozet": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+   "zaman": "2026-12-20T06:26:42+00:00"
+  },
+  {
+   "kaynak": "L'Équipe Football",
+   "tur": "gazete",
+   "baslik": "Plus de 3 000 supporters pour un village de 850 habitants : le défi logistique des Alsaciens de Reipertswiller pour aller supporter leur équipe à Lens",
+   "ozet": "Départ à l'aube, retour au lever du jour le lendemain : des milliers de supporters des amateurs alsaciens de Reipertswiller (R1) sont attendus à Lens, ce dimanche soir (21 heures), pour une affiche hors norme des 32es de finale de Coupe de France.",
+   "link": "https://www.lequipe.fr/Football/Actualites/Plus-de-3-000-supporters-pour-un-village-de-850-habitants-le-defi-logistique-des-alsaciens-de-reipertswiller-pour-aller-supporter-leur-equipe-a-lens/1752093#at_medium=RSS_feeds",
+   "zaman": "2026-12-20T06:22:00+01:00"
+  },
+  {
+   "kaynak": "Sporx",
+   "tur": "site",
+   "baslik": "Aziz Yıldırım'dan Hakan Safi tepkisi!",
+   "ozet": "Kasımpaşa maçındaki görüntü Fenerbahçe'yi karıştırdı. Seçim sürecinin konuşulduğu Fenerbahçe'de Hakan Safi protokol tribününe çıkarma yaptı. Aziz Yıldırım bu duruma tepki göstererek protokolü terk edince ortaya ilginç bir görüntü çıktı Fenerbahçe",
+   "link": "https://www.sporx.com/futbol/superlig/fenerbahce/aziz-yildirim-dan-hakan-safi-tepkisi-SXHBQ1187320SXQ?utm_source=icerikPaylas",
+   "zaman": "2026-12-20T06:19:59+00:00"
+  },
+  {
+   "kaynak": "Tuttosport",
+   "tur": "gazete",
+   "baslik": "Pagelle Roma-Juve: Vicario mani d’oro, aura Woltemade, Bremer sbrana Malen. Kolo Muani e Spalletti...",
+   "ozet": "Voti e giudizi di giallorossi e bianconeri dopo la sfida disputata all'Olimpico e vinta 3-0 dalla Vecchia Signora",
+   "link": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/20-153420363/pagelle_roma-juve_vicario_mani_doro_aura_woltemade_bremer_sbrana_malen_kolo_muani_e_spalletti_/",
+   "zaman": "2026-12-20T06:16:00+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Aos 91 anos, o bicampeão europeu pelo Benfica recorda as vitórias, sobre Barcelona e Real Madrid, que mudaram a história",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/mario-joao-ninguem-sabia-o-que-era-o-benfica-e-portugal",
+   "zaman": "2026-12-20T06:15:00+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Al Nassr recebe o Al Ahli nas meias-finais da Supertaça da Arábia Saudita",
+   "link": "https://www.record.pt/internacional/paises/arabia-saudita/detalhe/trincao-a-espera-de-ronaldo",
+   "zaman": "2026-12-20T06:02:00+00:00"
+  },
+  {
+   "kaynak": "Globo Esporte Futebol",
+   "tur": "tv",
+   "baslik": "Vasco aceita proposta por Spinelli, que avalia transferência para o Mirassol",
+   "ozet": "\"Pedro Emanuel ligou para convencer Lucas Rodrigues sobre o projeto do Vasco\", diz João Gu O Vasco aceitou a proposta do Mirassol por Claudio Spinelli. O clube paulista tem interesse em contar com o atacante de 29 anos por empréstimo em 2027. Mesmo assim, a negociação ainda não está perto de um desf",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/20/vasco-aceita-proposta-por-spinelli-que-avalia-transferencia-para-o-mirassol.ghtml",
+   "zaman": "2026-12-20T06:00:01+00:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "El Barça, a sumar para ser segundo clasificado",
+   "ozet": "El Illes Balears Palma Futsal se convirtió ayer en el campeón del Torneo Apertura de la Liga Prime. El Barça , por su parte, se enfrenta esta mañana (12.30 horas / Esport 3, DAZN) al Wanapix Zaragoza con el objetivo de sumar para ser segundo clasificado. Completarlo depende exclusivamente de los azu",
+   "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004264952/barca-sumar-segundo-clasificado.html",
+   "zaman": "2026-12-20T06:00:00+01:00"
+  },
+  {
+   "kaynak": "Voetbal International",
+   "tur": "dergi",
+   "baslik": "Zo keken de voorzitters van Ajax, Feyenoord en PSV in 1992 naar de toekomst",
+   "ozet": "In de rubriek VI Tijdmachine brengen we met regelmaat nieuwe verhalen over toen, en elke dag van het weekeinde herplaatsen we een artikel uit ons rijke archief. Deze keer reizen we terug naar 1992, toen we in het kerstnummer de voorzitters van Ajax, Feyenoord en PSV interviewden.",
+   "link": "https://www.vi.nl/pro/zo-keken-de-voorzitters-van-ajax-feyenoord-en-psv-in-1992-naar-de-toekomst",
+   "zaman": "2026-12-20T06:00:00+01:00"
+  },
+  {
+   "kaynak": "Football London",
+   "tur": "site",
+   "baslik": "Arsenal predicted line-up vs Man Utd as Christos Tzolis decision among four big calls",
+   "ozet": "Here is our predicted Arsenal XI for the Gunners' Premier League clash against Manchester United",
+   "link": "https://www.football.london/arsenal-fc/fixtures-results/arsenal-predicted-line-up-vs-35077960",
+   "zaman": "2026-12-20T06:00:00+00:00"
+  },
+  {
+   "kaynak": "Manchester Evening News Football",
+   "tur": "gazete",
+   "baslik": "I joined Man United from Arsenal after they lied - but I do have one regret about transfer",
+   "ozet": "Manchester United travel to north London to play Arsenal on Sunday, with one man who played for both clubs expected to have a close eye on the Premier League clash",
+   "link": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-arsenal-transfer-news-35077705",
+   "zaman": "2026-12-20T06:00:00+00:00"
+  },
+  {
+   "kaynak": "Manchester Evening News Football",
+   "tur": "gazete",
+   "baslik": "How Manchester United should line up vs Arsenal as key man returns",
+   "ozet": "Man United play Arsenal in the Premier League today as they look to avoid being bottom of the table at Christmas.",
+   "link": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35072879",
+   "zaman": "2026-12-20T06:00:00+00:00"
+  },
+  {
+   "kaynak": "Liverpool Echo Football",
+   "tur": "gazete",
+   "baslik": "Cody Gakpo reminds Liverpool what they nearly lost as Andoni Iraola changes raise big questions",
+   "ozet": "Morgan King with the talking points from Liverpool's Premier League home win over Tottenham Hotspur on Saturday evening",
+   "link": "https://www.liverpoolecho.co.uk/sport/football/football-news/cody-gakpo-reminds-liverpool-what-35079675",
+   "zaman": "2026-12-20T06:00:00+00:00"
+  },
+  {
+   "kaynak": "Liverpool Echo Football",
+   "tur": "gazete",
+   "baslik": "What David Moyes is sick of saying to his Everton players as he shares Brennan Johnson talks",
+   "ozet": "David Moyes was speaking ahead of Everton's Premier League game against Nottingham Forest at the City Ground this afternoon",
+   "link": "https://www.liverpoolecho.co.uk/sport/football/football-news/david-moyes-everton-nottingham-forest-35078710",
+   "zaman": "2026-12-20T06:00:00+00:00"
+  },
+  {
+   "kaynak": "Kicker",
+   "tur": "dergi",
+   "baslik": "Wer überträgt SC Freiburg gegen VfB Stuttgart live im TV und Stream?",
+   "ozet": "Nach dem direkten Achtelfinaleinzug in der Conference League muss der SC Freiburg in der Bundesliga gegen den VfB Stuttgart ran. Wo ihr die Partie live im TV und Stream verfolgen könnt, erfahrt ihr hier.",
+   "link": "https://www.kicker.de/wer-uebertraegt-sc-freiburg-gegen-vfb-stuttgart-live-im-tv-und-stream-1281781/artikel#omrss",
+   "zaman": "2026-12-20T06:00:00+00:00"
+  },
+  {
+   "kaynak": "Kicker",
+   "tur": "dergi",
+   "baslik": "Wer überträgt Schalke 04 gegen Borussia Mönchengladbach live im TV und Stream?",
+   "ozet": "Im Abstiegskracher treffen der FC Schalke 04 und Borussia Mönchengladbach aufeinander. Wo ihr die Partie live verfolgen könnt, erfahrt ihr hier.",
+   "link": "https://www.kicker.de/wer-uebertraegt-schalke-04-gegen-borussia-moenchengladbach-live-im-tv-und-stream-1281780/artikel#omrss",
+   "zaman": "2026-12-20T06:00:00+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Processo de renovação considerado prioritário com aval de Paulo Fonseca",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/sporting-vai-ate-ao-limite-para-segurar-fresneda-face-a-cobica-dos-tubaroes",
+   "zaman": "2026-12-20T06:00:00+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Defesa-central de 21 anos cedido pelo Benfica tem estado em bom plano",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/joshua-wynder-titular-na-mls-gera-interesse",
+   "zaman": "2026-12-20T05:50:00+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
+   "ozet": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
+   "link": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
+   "zaman": "2026-12-20T05:44:55+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Encarnados são a equipa que menos oportunidades concedem",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/inseguranca-e-so-percecao-benfica-em-destaque-no-dados-defensivos-da-liga",
+   "zaman": "2026-12-20T05:37:00+00:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "¿Accidente o síntoma?",
+   "ozet": "El jueves, en una de sus habituales encuestas, el programa ‘ Tot Costa’ de Catalunya Ràdio , preguntaba si la derrota del Barça en Múnich por 4-2 era un accidente o un síntoma de algo más. Un 60% respondió que apostaban más bien por el síntoma. El culé tiene por definición un punto de pesimismo inco",
+   "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265010/accidente-sintoma.html",
+   "zaman": "2026-12-20T05:35:00+01:00"
+  },
+  {
+   "kaynak": "L'Équipe Football",
+   "tur": "gazete",
+   "baslik": "Qui est Cédric Messina, président du Riviera FC et fils spirituel de Maurice Cohen dans le milieu des affaires niçois ?",
+   "ozet": "Le principal dirigeant du Riviera FC (N2), qui affronte Monaco ce dimanche (17 h 30) en Coupe de France, est réputé à Nice pour sa capacité à impulser des projets. Et à peser sur l'économie locale.",
+   "link": "https://www.lequipe.fr/Football/Article/Qui-est-cedric-messina-president-du-riviera-fc-et-fils-spirituel-de-maurice-cohen-dans-le-milieu-des-affaires-nicois/1752102#at_medium=RSS_feeds",
+   "zaman": "2026-12-20T05:35:00+01:00"
+  },
+  {
+   "kaynak": "Hürriyet Spor",
+   "tur": "gazete",
+   "baslik": "Alanyaspor beraberliğinin ardından Galatasaray'a eleştiri: 'Okan Buruk'un hemen her hamlesi defansifti!'",
+   "ozet": "Galatasaray, Süper Lig'in 16. haftasında konuk ettiği Alanyaspor'la son dakikalarda yediği golle 1-1 berabere kaldı. Sarı-kırmızılıların maçta sergilediği performansı Hürriyet yazarları Uğur Meleke ve Fırat Aydınus, bugünkü köşe yazılarında değerlendirdi.",
+   "link": "https://www.hurriyet.com.tr/sporarena/alanyaspor-beraberliginin-ardindan-galatasaraya-elestiri-macin-belirleyici-faktoru-oyuncu-degisiklikleri-oldu-okan-burukun-o-43420438",
+   "zaman": "2026-12-20T05:32:00+00:00"
+  },
+  {
+   "kaynak": "Tuttosport",
+   "tur": "gazete",
+   "baslik": "Frattesi, da 12° uomo a leader della Lazio",
+   "ozet": "Il centrocampista ha già vinto la Supercoppa con l’Inter. In nerazzurro era una risorsa entrando dalla panchina, a Roma è l’espressione di Gattuso in campo",
+   "link": "https://www.tuttosport.com/news/calcio/serie-a/lazio/2026/12/20-153418159/frattesi_da_12_uomo_a_leader_della_lazio/",
+   "zaman": "2026-12-20T05:30:00+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Brasileiro já conta com 9 assistências nos seus registos da presente temporada",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/pepe-da-a-marcar-como-nunca-e-corre-por-recorde-de-carreira",
+   "zaman": "2026-12-20T05:30:00+00:00"
+  },
+  {
+   "kaynak": "The Athletic Football",
+   "tur": "gazete",
+   "baslik": "Joshua Ajala is the latest West Ham youngster taking his chance under Scott Parker",
+   "ozet": "The 20-year-old academy graduate scored on his first Championship start in Saturday's 2-0 victory at Birmingham City",
+   "link": "https://www.nytimes.com/athletic/7874644/2026/12/20/west-ham-ajala-parker-birmingham-goal/",
+   "zaman": "2026-12-20T05:20:45+00:00"
+  },
+  {
+   "kaynak": "RMC Sport Football",
+   "tur": "tv",
+   "baslik": "Deportivo - Real Madrid : à quelle heure et sur quelle chaîne regarder le match de Liga en direct ?",
+   "ozet": "Le Real Madrid n’a pas dit son dernier mot dans la course au titre ! Revigorés par leur large succès face à Osasuna, les Merengues se déplacent sur la pelouse du Deportivo La Corogne avec l’ambition de poursuivre sur leur lancée. Voici toutes les informations pour suivre cette rencontre en direct.",
+   "link": "https://rmcsport.bfmtv.com/football/liga/deportivo-real-madrid-a-quelle-heure-et-sur-quelle-chaine-regarder-le-match-de-liga-en-direct_AN-202612200002.html",
+   "zaman": "2026-12-20T05:20:00+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+   "ozet": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+   "link": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
+   "zaman": "2026-12-20T05:17:46+00:00"
+  },
+  {
+   "kaynak": "The Athletic Football",
+   "tur": "gazete",
+   "baslik": "Premier League Forum: Is the title race over already? Was picking Donnarumma over Trafford an error?",
+   "ozet": "Jacob Whitehead, Sebastian Stafford-Bloor and Amelie Claydon discuss the key talking points from Saturday's action",
+   "link": "https://www.nytimes.com/athletic/7875358/2026/12/20/premier-league-talking-points-forum-title-race-arsenal/",
+   "zaman": "2026-12-20T05:15:48+00:00"
+  },
+  {
+   "kaynak": "L'Équipe Football",
+   "tur": "gazete",
+   "baslik": "On a suivi la journée des joueurs de Milizac avant le match de leur vie face au PSG : « Ce n'est que du bonheur »",
+   "ozet": "Bien que logiquement battue (0-6) par un PSG remanié, la Saint-Pierre Milizac aura été digne de son statut amateur dans un stade Francis-Le Blé aux anges.",
+   "link": "https://www.lequipe.fr/Football/Article/On-a-suivi-la-journee-des-joueurs-de-milizac-avant-le-match-de-leur-vie-face-au-psg-ce-n-est-que-du-bonheur/1752207#at_medium=RSS_feeds",
+   "zaman": "2026-12-20T05:15:00+01:00"
+  },
+  {
+   "kaynak": "The Athletic Football",
+   "tur": "gazete",
+   "baslik": "Decisions from a shipping container: How 'VAR Light' disrupted one of Europe's smallest leagues",
+   "ozet": "How VAR, the great divider of modern football, has impacted its smallest European league so far",
+   "link": "https://www.nytimes.com/athletic/7865402/2026/12/20/decisions-from-a-shipping-container-how-var-light-disrupted-one-of-europes-smallest-leagues/",
+   "zaman": "2026-12-20T05:10:26+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Médio costa-marfinense tem cláusula de rescisão de 10 milhões de euros",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/alverca/detalhe/davy-gui-com-interessados-em-inglaterra",
+   "zaman": "2026-12-20T05:09:00+00:00"
+  },
+  {
+   "kaynak": "The Athletic Football",
+   "tur": "gazete",
+   "baslik": "The history of the Women’s World Cup final – 1999: Home glory for USWNT caps off iconic tournament",
+   "ozet": "This is part three of a series looking at historic Women’s World Cup finals ahead of the 2027 tournament, which will be hosted by Brazil",
+   "link": "https://www.nytimes.com/athletic/7872922/2026/12/20/history-of-womens-world-cup-final-1999-uswnt/",
+   "zaman": "2026-12-20T05:02:58+00:00"
+  },
+  {
+   "kaynak": "Sky Sports Football",
+   "tur": "tv",
+   "baslik": "December 20th - Open door twenty of the Sky Sports Advent Calendar",
+   "ozet": "It's December 20th, what's behind the twentieth door of the Sky Sports Advent Calendar?",
+   "link": "https://www.skysports.com/watch/video/13624829/ssn-advent-calendar-day-20-digi",
+   "zaman": "2026-12-20T05:00:00+00:00"
+  },
+  {
+   "kaynak": "Manchester Evening News Football",
+   "tur": "gazete",
+   "baslik": "Enzo Maresca is sleepwalking into a Gianluigi Donnarumma problem at Man City - 'brain fade'",
+   "ozet": "Gianluigi Donnarumma made another mistake in Manchester City's win over Hull City in the Premier League",
+   "link": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-maresca-sleepwalking-gianluigi-donnarumma-35080162",
+   "zaman": "2026-12-20T05:00:00+00:00"
+  },
+  {
+   "kaynak": "Manchester Evening News Football",
+   "tur": "gazete",
+   "baslik": "Manchester United guaranteed to be without four players vs Arsenal but three could be back",
+   "ozet": "Man United know they are staring at the possibility of being bottom of the Premier League table at Christmas if they don't beat Arsenal today.",
+   "link": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-guaranteed-without-four-35073237",
+   "zaman": "2026-12-20T05:00:00+00:00"
+  },
+  {
+   "kaynak": "Liverpool Echo Football",
+   "tur": "gazete",
+   "baslik": "Liverpool have been given four transfer green lights for January targets worth £239million",
+   "ozet": "Liverpool could be active in the January transfer market with a midfielder possibly on the agenda to strengthen Andoni Iraola's ranks at Anfield",
+   "link": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfer-news-alex-scott-35078042",
+   "zaman": "2026-12-20T05:00:00+00:00"
+  },
+  {
+   "kaynak": "RMC Sport Football",
+   "tur": "tv",
+   "baslik": "Celta Vigo - Atlético Madrid en direct : à quelle heure et sur quelle chaîne suivre le match de Liga ?",
+   "ozet": "L’Atlético Madrid doit rapidement retrouver le chemin de la victoire ! En perte de vitesse ces dernières semaines et confrontés à une fébrilité défensive inhabituelle, les Colchoneros se déplacent sur la pelouse du Celta Vigo avec l’ambition de relancer la machine. Voici toutes les informations pour",
+   "link": "https://rmcsport.bfmtv.com/football/liga/celta-vigo-atletico-madrid-en-direct-a-quelle-heure-et-sur-quelle-chaine-suivre-le-match-de-liga_AN-202612200010.html",
+   "zaman": "2026-12-20T05:00:00+00:00"
+  },
+  {
+   "kaynak": "RMC Sport Football",
+   "tur": "tv",
+   "baslik": "Arsenal - Manchester United : à quelle heure et sur quelle chaîne TV regarder le match de Premier League en direct ?",
+   "ozet": "Deux monuments du football anglais aux trajectoires diamétralement opposées s’apprêtent à croiser le fer ! Solidement installés en tête de la Premier League, les Gunners accueillent un Manchester United englué dans la zone de relégation et en pleine crise. Voici toutes les informations pour suivre c",
+   "link": "https://rmcsport.bfmtv.com/football/premier-league/arsenal-manchester-united-a-quelle-heure-et-sur-quelle-chaine-tv-regarder-le-match-de-premier-league-en-direct_AN-202612200011.html",
+   "zaman": "2026-12-20T05:00:00+00:00"
+  },
+  {
+   "kaynak": "Yahoo Sports Soccer",
+   "tur": "site",
+   "baslik": "Reynolds chat inspires Kabore's first Wrexham goal",
+   "ozet": "Former Manchester City wing-back Issa Kabore reveals he spoke with co-owner Ryan Reynolds before and after Wrexham's 2-1 win over QPR.",
+   "link": "https://sports.yahoo.com/soccer/articles/reynolds-chat-inspires-kabores-first-044026379.html",
+   "zaman": "2026-12-20T04:53:21+00:00"
+  },
+  {
+   "kaynak": "Yahoo Sports Soccer",
+   "tur": "site",
+   "baslik": "Alexandersson must find answers - but boos feel harsh",
+   "ozet": "[Huw Evans Picture Agency] Freyr Alexandersson has not made a dream start to life as Swansea City's head coach – but it could hardly be described as a nightmare either. He may feel it was a little harsh, therefore, that boos rained down from a considerable section of Swansea fans following Saturday'",
+   "link": "https://sports.yahoo.com/soccer/articles/alexandersson-must-answers-boos-feel-044618417.html",
+   "zaman": "2026-12-20T04:46:18+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "US strike on alleged drug boat in Caribbean kills four",
+   "ozet": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+   "zaman": "2026-12-20T04:32:33+00:00"
+  },
+  {
+   "kaynak": "Hürriyet Spor",
+   "tur": "gazete",
+   "baslik": "Beşiktaş ile Fenerbahçe, transferde karşı karşıya geldi! Resmi girişimler başlıyor",
+   "ozet": "Ara transfer döneminin başlamasına iki haftadan az bir süre kala orta sahasını güçlendirmeyi planlayan Beşiktaş ve Fenerbahçe, transferde karşı karşıya geldi. İşte detaylar...",
+   "link": "https://www.hurriyet.com.tr/sporarena/besiktas-ile-fenerbahce-transferde-karsi-karsiya-geldi-resmi-girisimler-basliyor-43420428",
+   "zaman": "2026-12-20T04:32:00+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Treinador pondera optar pelo esquema de três centrais frente ao Santa Clara",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/alvaro-pacheco-prepara-mais-novidades-no-v-guimaraes",
+   "zaman": "2026-12-20T04:31:00+00:00"
+  },
+  {
+   "kaynak": "Yahoo Sports Soccer",
+   "tur": "site",
+   "baslik": "Cardiff owed fans first away win, says Barry-Murphy",
+   "ozet": "[Huw Evans Picture Agency] Head coach Brian Barry-Murphy says Cardiff City owed their fans a first away win of the season, which they delivered in style by thrashing Bristol City. The Bluebirds triumphed 4-1 at Ashton Gate on Saturday, blowing their Severnside rivals away with a clinical second-half",
+   "link": "https://sports.yahoo.com/soccer/articles/cardiff-owed-fans-first-away-043050079.html",
+   "zaman": "2026-12-20T04:30:50+00:00"
+  },
+  {
+   "kaynak": "El País Deportes",
+   "tur": "gazete",
+   "baslik": "Endrick, su agente y Mourinho: cuatro días de pullas, pulsos, fotos, réplicas y contrarréplicas",
+   "ozet": "Mourinho, que también acusa al Milan de no ser ético, asegura que la puerta de salida del brasileño “está más cerrada todavía”",
+   "link": "https://elpais.com/deportes/futbol/2026-12-20/endrick-su-agente-y-mourinho-cuatro-dias-de-pullas-pulsos-fotos-replicas-y-contrarreplicas.html",
+   "zaman": "2026-12-20T04:30:01+00:00"
+  },
+  {
+   "kaynak": "El País Deportes",
+   "tur": "gazete",
+   "baslik": "Amaya Valdemoro, la clave de bóveda de nuestro baloncesto femenino",
+   "ozet": "Superó muchas dificultades personales, siempre se vació y lo dio todo por una camiseta, la de España, que es la que nos representa a todos",
+   "link": "https://elpais.com/deportes/baloncesto/2026-12-20/amaya-valdemoro-la-clave-de-boveda-de-nuestro-baloncesto-femenino.html",
+   "zaman": "2026-12-20T04:30:01+00:00"
+  },
+  {
+   "kaynak": "El País Deportes",
+   "tur": "gazete",
+   "baslik": "Iker Pou, el escalador que hizo lo casi imposible y se revaloriza con el paso del tiempo",
+   "ozet": "Ocho años después de encadenar la vía Artaburu, el alavés logra el merecido reconocimiento gracias al alemán Alex Megos, autor de la primera repetición y propuesta de dificultad 9b, algo solo al alcance de 65 deportistas en el mundo",
+   "link": "https://elpais.com/deportes/el-montanista/2026-12-20/iker-pou-el-escalador-que-hizo-lo-casi-imposible-y-se-revaloriza-con-el-paso-del-tiempo.html",
+   "zaman": "2026-12-20T04:30:01+00:00"
+  },
+  {
+   "kaynak": "El País Deportes",
+   "tur": "gazete",
+   "baslik": "Amaya Valdemoro, un caballo de carreras... ganador",
+   "ozet": "La mejor baloncestista española de la historia revive en un documental de Movistar una trayectoria marcada por la continua superación",
+   "link": "https://elpais.com/deportes/baloncesto/2026-12-20/amaya-valdemoro-un-caballo-de-carreras-ganador.html",
+   "zaman": "2026-12-20T04:30:01+00:00"
+  },
+  {
+   "kaynak": "Yahoo Sports Soccer",
+   "tur": "site",
+   "baslik": "Biggins return bonus amid Newport illness concerns",
+   "ozet": "[Huw Evans Picture Agency] Newport County welcomed back Harrison Biggins from injury as the Exiles played out their first goalless draw since October 3 against Oldham. Biggins' return offered a welcome boost to boss Hayden Mullins, who had been without his chief creator since Newport's 2-2 draw with",
+   "link": "https://sports.yahoo.com/college-football/articles/biggins-return-bonus-amid-newport-042747353.html",
+   "zaman": "2026-12-20T04:27:47+00:00"
+  },
+  {
+   "kaynak": "Globo Esporte Futebol",
+   "tur": "tv",
+   "baslik": "Raphinha fecha 2026 com 43 gols pelo Barcelona e supera Harry Kane; veja números",
+   "ozet": "Barcelona 3 x 0 Real Sociedad | Melhores momentos | 17ª rodada | Campeonato Espanhol Raphinha encerrou com chave de ouro neste sábado o melhor ano da carreira - o Barcelona só volta a jogar em 2 de janeiro. Foram impressionantes 43 gols em 41 jogos, números que o fizeram superar Harry Kane quando o ",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/20/raphinha-fecha-2026-com-43-gols-pelo-barcelona-e-supera-harry-kane-veja-numeros.ghtml",
+   "zaman": "2026-12-20T04:00:01+00:00"
+  },
+  {
+   "kaynak": "Manchester Evening News Football",
+   "tur": "gazete",
+   "baslik": "Enzo Maresca makes Arsenal point as he defends 'shaking' Man City",
+   "ozet": "Manchester City manager Enzo Maresca spoke about the reaction of his team after they conceded to Hull City",
+   "link": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-maresca-makes-arsenal-point-35079938",
+   "zaman": "2026-12-20T04:00:00+00:00"
+  },
+  {
+   "kaynak": "Manchester Evening News Football",
+   "tur": "gazete",
+   "baslik": "Manchester United line-up vs Arsenal predicted as bold call made and Marcus Rashford returns",
+   "ozet": "Man United face the daunting task of a trip to Arsenal today as they try to avoid being bottom of the Premier League table at Christmas.",
+   "link": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-line-up-vs-35069980",
+   "zaman": "2026-12-20T04:00:00+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Vilacondenses quebraram jejum de dois meses",
+   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/rio-ave/detalhe/confianca-do-rio-ave-reforcada-a-tempo-das-aguias",
+   "zaman": "2026-12-20T04:00:00+00:00"
+  },
+  {
+   "kaynak": "Hürriyet Spor",
+   "tur": "gazete",
+   "baslik": "Beşiktaş'ın konuğu Rizespor!",
+   "ozet": "Süper Lig'de son 7 maçını kaybetmeyen Beşiktaş son haftaların bir diğer formda ekibi ağırlıyor. Beşiktaş’ta sakatlıkları nedeniyle sezonun ilk bölümünü kapatan Leandro Trossard ve Emmanuel Agbadou, Karadeniz ekibi karşısında formasından uzak kalacak.",
+   "link": "https://www.hurriyet.com.tr/sporarena/besiktasin-konugu-rizespor-43420312",
+   "zaman": "2026-12-20T04:00:00+00:00"
+  },
+  {
+   "kaynak": "Hürriyet Spor",
+   "tur": "gazete",
+   "baslik": "Galatasaray kalesini yine kapatamadı!",
+   "ozet": "8 maçın 7'sinde gole engel olunamadı...",
+   "link": "https://www.hurriyet.com.tr/sporarena/galatasaray-kalesini-yine-kapatamadi-43420311",
+   "zaman": "2026-12-20T04:00:00+00:00"
+  },
+  {
+   "kaynak": "Hürriyet Spor",
+   "tur": "gazete",
+   "baslik": "Lemina'da hedef 2027'nin ilk maçı!",
+   "ozet": "Devre arasından sonra sahalara dönecek.",
+   "link": "https://www.hurriyet.com.tr/sporarena/leminada-hedef-2027nin-ilk-maci-43420310",
+   "zaman": "2026-12-20T04:00:00+00:00"
+  },
+  {
+   "kaynak": "Hürriyet Spor",
+   "tur": "gazete",
+   "baslik": "Serdal Adalı: 'Türkiye'nin en iyisiyiz hakem hataları olmasa liderlik!'",
+   "ozet": "Beşiktaş Kulübü Başkanı Serdal Adalı rakipleriyle aralarındaki makası hızla kapattıklarını söyledi.",
+   "link": "https://www.hurriyet.com.tr/sporarena/serdal-adali-turkiyenin-en-iyisiyiz-hakem-hatalari-olmasa-liderlik-43420308",
+   "zaman": "2026-12-20T04:00:00+00:00"
+  },
+  {
+   "kaynak": "Hürriyet Spor",
+   "tur": "gazete",
+   "baslik": "Fenerbahçe ilk transferini bitirdi! Gelecek hafta imza bekleniyor",
+   "ozet": "Ara transfer döneminin başlamasına 11 gün kala Fenerbahçe, ilk takviyesini İngiliz devi Arsenal'den yapmak üzere. İşte detaylar...",
+   "link": "https://www.hurriyet.com.tr/sporarena/fenerbahce-ilk-transferini-bitirdi-gelecek-hafta-imza-bekleniyor-43420304",
+   "zaman": "2026-12-20T04:00:00+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "Australia’s Department of Home Affairs hit by cyberattack",
+   "ozet": "Australia’s most powerful government department has come under cyber attack.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+   "zaman": "2026-12-20T03:55:02+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "US Vice President JD Vance jeered at conservative convention",
+   "ozet": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+   "link": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+   "zaman": "2026-12-20T03:47:48+00:00"
+  },
+  {
+   "kaynak": "Mundo Deportivo",
+   "tur": "gazete",
+   "baslik": "Portada de hoy de la Edición Bizkaia-Araba de Mundo Deportivo",
+   "ozet": "La mejoría experimentada por el Athletic tanto en resultados como en juego centra la portada de la Edición Bizkaia-Araba de Mundo Deportivo del domingo 20 de diciembre de 2026.",
+   "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261220/1004265055/portada-hoy-edicion-bizkaia-araba-mundo-deportivo.html",
+   "zaman": "2026-12-20T03:41:22+01:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "Thief robs Brazilian reporter live on air",
+   "ozet": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
+   "zaman": "2026-12-20T03:41:10+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "5.7 magnitude earthquake hits eastern Turkiye",
+   "ozet": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+   "zaman": "2026-12-20T03:32:09+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+   "ozet": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+   "link": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+   "zaman": "2026-12-20T03:14:20+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "Can a US military aircraft sale to Libya unite its rival forces?",
+   "ozet": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+   "zaman": "2026-12-20T02:47:23+00:00"
+  },
+  {
+   "kaynak": "Olé",
+   "tur": "gazete",
+   "baslik": "La tremenda pregunta de Lucas Beltrán a Santi Beltrán",
+   "ozet": "En medio de los festejos por la consagración del Trofeo de Campeones, el delantero lo apuró al arquero a responder una incógnita que varios querían saber su respuesta. Mirá.",
+   "link": "https://www.ole.com.ar/river-plate/santiago-lucas-beltran-river-trofeo-campeones-belgrano_0_2C5ysORFBv.html",
+   "zaman": "2026-12-20T02:14:19+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "Dozens injured at Israel’s biggest protest yet against new government",
+   "ozet": "Police say 43 officers injured and 45 people arrested as demonstrators light bonfires and block a highway.",
+   "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+   "zaman": "2026-12-20T02:13:56+00:00"
+  },
+  {
+   "kaynak": "Olé",
+   "tur": "gazete",
+   "baslik": "La revelación de Otamendi: \"Jugué con un esguince en la clavícula\"",
+   "ozet": "Luego de la consagración en el Trofeo de Campeones, el zaguero contó que disputó la final ante Belgrano lesionado.",
+   "link": "https://www.ole.com.ar/river-plate/nicolasotamendi-revelacion-jugue-esguince-clavicula-river-trofeodecampeones_0_54ZyLhJo7h.html",
+   "zaman": "2026-12-20T02:13:32+00:00"
+  },
+  {
+   "kaynak": "Daily Mail Football",
+   "tur": "gazete",
+   "baslik": "Arsenal never planned to rely on Christos Tzolis but missing out on Vinicius Jr forced their hand. He's thrilled and infuriated fans in equal measure, but is becoming Mikel Arteta's agent of chaos",
+   "ozet": "ISAAN KHAN: Two assists and zero goals in 11 Premier League appearances do not exactly speak of a roaring success. Yet Arsenal's 24-year-old agent of chaos has brought a directness.",
+   "link": "https://www.dailymail.com/sport/football/article-16377531/arsenal-christos-tzolis-agent-chaos.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "zaman": "2026-12-20T02:00:46+00:00"
+  },
+  {
+   "kaynak": "Olé",
+   "tur": "gazete",
+   "baslik": "Martínez Quarta: \"Después del partido con Boca pensé en dejar de jugar al fútbol\"",
+   "ozet": "Luego de obtener el Trofeo de Campeones, el zaguero de River reveló que el Superclásico marcó su semestre y que incluso analizó el retiro. \"Ojalá pueda quedarme\", explicó.",
+   "link": "https://www.ole.com.ar/river-plate/lucas-martinez-quarte-river-campeon-trofeo-campeones_0_vmzX1u6GEY.html",
+   "zaman": "2026-12-20T01:53:40+00:00"
+  },
+  {
+   "kaynak": "Olé",
+   "tur": "gazete",
+   "baslik": "Borré: del golpe en el ojo que le dio Martínez Quarta al \"de River tienen que echarte\"",
+   "ozet": "El colombiano, que tenía un ojo morado, explicó que el culpable fue su compañero, quien le pegó sin querer en un entrenamiento.",
+   "link": "https://www.ole.com.ar/futbol-primera/borre-golpe-ojo-martinez-quarta-river-echarte_0_4j1NEGSw6P.html",
+   "zaman": "2026-12-20T01:42:44+00:00"
+  },
+  {
+   "kaynak": "Al Jazeera Sport",
+   "tur": "tv",
+   "baslik": "13 year old Iranian girl invades pitch to hug favourite player",
+   "ozet": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+   "zaman": "2026-12-20T01:41:09+00:00"
+  },
+  {
+   "kaynak": "Olé",
+   "tur": "gazete",
+   "baslik": "Zielisnki: de \"River nos ganó muy bien\" al \"hay cosas que no tolero\"",
+   "ozet": "Tras la goleada sufrida en el Trofeo de Campeones, el DT de Belgrano habló en conferencia de prensa. Mirá lo que dijo.",
+   "link": "https://www.ole.com.ar/futbol-primera/trofeo-campeones-belgrano-zielisnki-conferencia_0_ftnGfpAKCW.html",
+   "zaman": "2026-12-20T01:38:52+00:00"
+  },
+  {
+   "kaynak": "Olé",
+   "tur": "gazete",
+   "baslik": "Los cantitos de River contra Boca en los festejos: \"Un minuto de silencio\" y \"cada vez nos falta menos para volvernos a ver\"",
+   "ozet": "El plantel del CARP celebró la obtención del Trofeo de Campeones acordándose del clásico rival tanto en la vuelta olímpica como arriba del micro.",
+   "link": "https://www.ole.com.ar/river-plate/river-boca-finales-cantitos-canticos-minuto-silencio-trofeo-campeones-belgrano_0_ihVH2IRilq.html",
+   "zaman": "2026-12-20T01:31:55+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Siga o encontro mais mediático e com maior talento individual em campo desta noite",
+   "link": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/denver-nuggets-los-angeles-lakers-ao-minuto",
+   "zaman": "2026-12-20T01:29:00+00:00"
+  },
+  {
+   "kaynak": "Record",
+   "tur": "gazete",
+   "baslik": "",
+   "ozet": "Millionarios bateram o Belgrano por 4-0 em Córdoba",
+   "link": "https://www.record.pt/internacional/detalhe/river-plate-conquista-trofeu-dos-campeoes-com-goleada-e-otamendi-envolvido-em-polemica",
+   "zaman": "2026-12-20T01:25:00+00:00"
+  }
+ ]
+}
