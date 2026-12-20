@@ -1,0 +1,34 @@
+{
+  "baslik": "90 yılda ilk kez: Manchester United Noel'i son sırada geçirecek | Arsenal 3-2 Man United",
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "metin": "Doksan yılda ilk kez: Manchester United Noel'i son sırada geçirecek. Sonrasında ne olduğuna inanmayacaksın. Bu akşam lider Arsenal, United'ı üç-iki yendi. {Hristos Zolis|Christos Tzolis} yedinci dakikada açtı, {Piero İnkapiye|Piero Hincapié} kafayla ikinciyi attı, {Havertz|Kai Havertz} üçüncüyü. {Bruno Fernandes|Bruno Fernandes} iki gol attı ama yetmedi. United on altı maçta sadece on bir puanda. Noel'i en son bin dokuz yüz otuz altıda son sırada geçirmişlerdi. O sezonun sonunda küme düştüler. Premier Lig'de Noel'i son sırada geçiren otuz dört takımın otuzu düştü, sadece dördü kurtuldu. {Poçettino|Pochettino} da ilk altı lig maçının beşini kaybetti; United tarihinde hiçbir hoca bu kadar kötü başlamamıştı. Sence Manchester United küme düşer mi? Yorumlara yaz.",
+  "kanca": "Doksan yılda ilk kez: Manchester United Noel'i son sırada geçirecek. Sonrasında ne olduğuna inanmayacaksın.",
+  "kanca_puan": 76.6,
+  "kanca_en": "First time in 90 years: United bottom at Christmas. You won't believe what came next.",
+  "kanca_en_dosya": "video/projeler/manutd-noel-1936/kanca_en.txt",
+  "aciklama": "90 yılda ilk kez: Manchester United Noel'i son sırada geçirecek.\n\nArsenal 3-2 kazandı, Bruno Fernandes'in iki golü yetmedi. United 16 maçta 11 puanda. En son 1936'da Noel'i son sırada geçirmişlerdi ve o sezon küme düştüler. Premier Lig'de Noel'i son sırada geçiren 34 takımın 30'u düştü.\n\nSence Manchester United küme düşer mi? Yorumlara yaz.\n\n#manchesterunited #premierlig #arsenal",
+  "etiketler": ["manchester united", "man united son sıra", "manchester united küme düşer mi", "arsenal manchester united", "arsenal 3-2 manchester united", "premier lig", "pochettino", "bruno fernandes", "1936", "noel son sıra"],
+  "fotograf_istegi": [
+    "Bruno Fernandes Emirates'te üzgün, elleri belinde (temiz yüz, kapak için)",
+    "Arsenal gol sevinci: Tzolis veya Havertz (klip olursa 2-4 sn)",
+    "Bruno Fernandes penaltı golü / sevinçsiz dönüş (klip olursa 2-4 sn)",
+    "Pochettino kenarda, düşünceli/üzgün",
+    "Manchester United 1936-37 arşiv takım fotoğrafı (siyah-beyaz)",
+    "Old Trafford gece genel plan (boş tribün olursa daha iyi)"
+  ],
+  "not": "Skor ve goller: Arsenal 3-2 Man United, 20 Aralık 2026 (Opta Analyst, Mirror, Sky Sports, Reuters; taramada 66 kaynak). Tzolis 7', Hincapié kafa, Havertz; Bruno Fernandes penaltı (devre öncesi) + Rashford asistiyle 2. gol (Opta Analyst). 1936'dan beri ilk kez Noel'de son sıra: Sky Sports, Daily Mail, Opta Analyst. 1936-37'de küme düştüler: Opta Analyst + Wikipedia 1936-37 sezonu. 34 takımın 30'u düştü, 4'ü kurtuldu: Opta Analyst; Maisfutebol 'sadece dört takım kurtuldu'. 16 maçta 11 puan, Pochettino 6 lig maçında 5 yenilgi: Opta Analyst. Opta süper bilgisayarı düşme ihtimali %41,3 (metinde yok, açıklamaya eklenebilir). Penaltı tartışması (Keane-Wright) içerikte kullanılmadı. Skor okuması 'üç-iki' (KURALLAR).",
+  "muzik": {"prompt": "dark tense cinematic underscore, slow heavy drums, low strings, melancholic piano motif, crisis mood, no vocals", "ses": 0.22},
+  "kaynak": "Opta Analyst, Sky Sports, Daily Mail, Mirror, Reuters (20 Aralık 2026). https://theanalyst.com/articles/manchester-united-bottom-premier-league-table-christmas-arsenal-defeat ; https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594 ; https://www.mirror.co.uk/sport/football/match-reports/arsenal-man-utd-goals-highlights-37997666 ; https://en.wikipedia.org/wiki/1936%E2%80%9337_Manchester_United_F.C._season",
+  "kareler": [
+    {"kelime": "Doksan", "foto": "bruno-uzgun.jpg", "hook": ["90 YILDA İLK KEZ", "NOEL'DE SON SIRA"]},
+    {"kelime": "Arsenal", "foto": "arsenal-gol.jpg", "etiket": "ARSENAL 3-2 MAN UNITED"},
+    {"kelime": "Bruno", "foto": "bruno-penalti.jpg", "etiket": "BRUNO'NUN 2 GOLÜ YETMEDİ"},
+    {"kelime": "on altı", "grafik": {"tip": "halka", "deger": 11, "max": 48, "kicker": "16 MAÇ", "baslik": "MAN UNITED", "alt_baslik": "PUAN", "etiket": "20. SIRA"}},
+    {"kelime": "otuz altıda", "foto": "united-1936.jpg", "etiket": "1936-37 · KÜME DÜŞTÜLER"},
+    {"kelime": "otuz dört", "grafik": {"tip": "halka", "deger": 30, "max": 34, "kicker": "NOEL'DE SON SIRA", "baslik": "PREMIER LİG", "alt_baslik": "DÜŞTÜ", "etiket": "SADECE 4'Ü KURTULDU"}},
+    {"kelime": "Poçettino", "foto": "pochettino.jpg", "etiket": "6 LİG MAÇI · 5 YENİLGİ"},
+    {"kelime": "Sence", "foto": "old-trafford.jpg", "son": ["KÜME DÜŞER Mİ?", "YORUMLARA YAZ"]}
+  ],
+  "kapak": {"foto": "bruno-uzgun.jpg", "ust": "90 YIL SONRA", "buyuk": "SON SIRADA", "rozet": "1936", "rozet_alt": "O SEZON DÜŞTÜLER"}
+}
