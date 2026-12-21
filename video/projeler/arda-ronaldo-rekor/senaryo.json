@@ -1,7 +1,7 @@
 {
   "baslik": "Arda Güler, Ronaldo'nun Real Madrid rekorunu 17 haftada geçti | Deportivo 0-3 Real Madrid",
   "tarz": "foto",
-  "durum": "taslak - fotoğraf bekleniyor",
+  "durum": "hazır - önizleme bekliyor",
   "metin": "Arda Güler, Ronaldo'nun Real Madrid rekorunu sadece on yedi haftada geçti. Rakama inanmayacaksın. Dün gece Real Madrid, {Deportivo|Deportivo} deplasmanında üç-sıfır kazandı. {Mbape|Mbappé} doğum gününde iki gol attı, ikincisinin pasını Arda verdi. Ama asıl hikâye başka. Arda bu sezon La Liga'da yirmi bir net gol fırsatı yarattı. Bu yüzyılda hiçbir Real Madrid oyuncusu, bir lig sezonunda bu sayıya ulaşamadı. Önceki zirve kimdeydi? {Kristiyano Ronaldo|Cristiano Ronaldo}. İki bin on-on bir sezonunda yirmi. Ronaldo bunu otuz sekiz haftada yaptı, Arda'ya on yedi hafta yetti. Bu sezon yirmi iki maçta altı gol, on üç asist. Asistleri, gollerinin iki katından fazla. Sence Arda sezon sonunda bu rekoru kaça çıkarır? Yorumlara yaz.",
   "kanca": "Arda Güler, Ronaldo'nun Real Madrid rekorunu sadece on yedi haftada geçti. Rakama inanmayacaksın.",
   "kanca_puan": 76.6,
@@ -21,12 +21,7 @@
     "la liga"
   ],
   "fotograf_istegi": [
-    "Arda Güler Riazor'da, Real Madrid formasıyla yakın plan (temiz yüz, kapak için)",
-    "Arda'nın Mbappé'ye asist pası ve gol anı, 65. dakika (klip olursa 2-4 sn)",
-    "Mbappé gol sevinci, Arda'yla sarılma (klip olursa 2-4 sn)",
-    "Cristiano Ronaldo, Real Madrid forması, 2010-11 sezonu (beyaz forma, sevinç)",
-    "Arda Güler top sürerken veya pas atarken geniş plan (hareketli an)",
-    "Arda kameraya dönük / alkışlarken veya tribünü selamlarken (kapanış için)"
+    "tamam: kullanıcı 4 Arda fotoğrafı gönderdi (21 Aralık); Ronaldo 2010-11 yerine ronaldo-989 Real Madrid fotoğrafları kullanıldı."
   ],
   "not": "Skor ve goller: Deportivo 0-3 Real Madrid, 20 Aralık 2026, La Liga 17. hafta (Fanatik, Kicker, ESPN, Mundo Deportivo). Mbappé 20' penaltı ve 65' (asist Arda), Bellingham 78'. Mbappé 28. yaş günü (beIN, Kicker). Arda ilk 11'de başladı, 80'de Vinicius ile değişti, maçta 3 net gol fırsatı yarattı (Ajansspor). Rekor: La Liga'da bu sezon 21 net gol fırsatı; 21. yüzyılda bir Real Madrid oyuncusunun tek La Liga sezonundaki en yüksek sayı; Ronaldo 2010/11'de 20, 2014/15'te 19 (Ajansspor, 12punto, Dosya Haber). Opta'ya açık atıf yok, rakamlar 3 sayfada aynı. '38 hafta' = Ronaldo'nun rekoru tam sezon toplamı; La Liga sezonu 38 hafta. Sezon: 22 maç, 6 gol, 13 asist (Ajansspor, Fanatik, 12punto). 'Asistleri gollerinin iki katından fazla' = 13 > 12. Skor okuması 'üç-sıfır' (büyük sayı önce, KURALLAR).",
   "muzik": {
@@ -38,10 +33,16 @@
     {
       "kelime": "Arda",
       "foto": "arda-yakin.jpg",
+      "kesim": true,
       "hook": [
         "RONALDO'NUN REKORU",
         "17 HAFTADA GEÇİLDİ"
       ]
+    },
+    {
+      "kelime": "Rakama",
+      "foto": "arda-kapanis.jpg",
+      "etiket": "REKORA İNANMAYACAKSIN"
     },
     {
       "kelime": "Dün",
@@ -49,12 +50,17 @@
       "etiket": "DEPORTIVO 0-3 REAL MADRID"
     },
     {
-      "kelime": "Mbape",
+      "kelime": "Mbappé",
       "foto": "mbappe-gol.jpg",
       "etiket": "65' · ASİST ARDA"
     },
     {
-      "kelime": "yirmi bir",
+      "kelime": "Ama",
+      "foto": "arda-yakin.jpg",
+      "etiket": "ASIL HİKÂYE"
+    },
+    {
+      "kelime": "yirmi",
       "grafik": {
         "tip": "halka",
         "deger": 21,
@@ -66,33 +72,46 @@
       }
     },
     {
-      "kelime": "Kristiyano",
-      "foto": "ronaldo-2011.jpg",
+      "kelime": "Bu",
+      "foto": "arda-yakin.jpg",
+      "kesim": true,
+      "etiket": "BU YÜZYILDA İLK"
+    },
+    {
+      "kelime": "Önceki",
+      "foto": "real_yuruyus.jpg",
+      "kesim": true,
+      "etiket": "ÖNCEKİ ZİRVE?"
+    },
+    {
+      "kelime": "Cristiano",
+      "foto": "real_portre.jpg",
+      "kesim": true,
       "etiket": "2010-11 · 20 FIRSAT"
     },
     {
-      "kelime": "otuz sekiz",
+      "kelime": "otuz",
       "grafik": {
         "tip": "kiyas",
         "kicker": "LA LIGA · TEK SEZON",
         "baslik": "NET GOL FIRSATI",
         "satirlar": [
           {
-            "ad": "RONALDO",
-            "deger": 20,
-            "not": "2010-11 · 38 HAFTA"
-          },
-          {
             "ad": "ARDA",
             "deger": 21,
             "not": "2026-27 · 17 HAFTA"
+          },
+          {
+            "ad": "RONALDO",
+            "deger": 20,
+            "not": "2010-11 · 38 HAFTA"
           }
         ],
         "rozet": "+1 ARDA"
       }
     },
     {
-      "kelime": "yirmi iki",
+      "kelime": "yirmi",
       "grafik": {
         "tip": "halka",
         "deger": 13,
@@ -102,6 +121,11 @@
         "alt_baslik": "ASİST",
         "etiket": "6 GOL · 13 ASİST"
       }
+    },
+    {
+      "kelime": "Asistleri",
+      "foto": "mbappe-gol.jpg",
+      "etiket": "ASİST > 2 × GOL"
     },
     {
       "kelime": "Sence",
