@@ -115,6 +115,11 @@
       }
     },
     {
+      "kelime": "Dokuzunda",
+      "foto": "fb-sevinc.jpg",
+      "etiket": "9'UNDA İLK DÖRT"
+    },
+    {
       "kelime": "tek",
       "foto": "kasimpasa2.jpg",
       "etiket": "30 PUAN ALTINDA TEK SEZON"
@@ -124,6 +129,12 @@
       "foto": "emre-uzgun.jpg",
       "kesim": true,
       "etiket": "\"BİTİRİCİLİK SORUNU\""
+    },
+    {
+      "kelime": "transferin",
+      "foto": "kasimpasa.jpg",
+      "odak_x": 0.55,
+      "etiket": "ARA TRANSFER"
     },
     {
       "kelime": "Cristhian",
@@ -137,6 +148,12 @@
       "etiket": "MATTEO MORETTO DUYURDU"
     },
     {
+      "kelime": "oyuncunun",
+      "foto": "mosquera.jpg",
+      "kesim": true,
+      "etiket": "OCAKTA AYRILMIYOR"
+    },
+    {
       "kelime": "Sence",
       "foto": "fb-sevinc.jpg",
       "son": [
@@ -146,10 +163,11 @@
     }
   ],
   "kapak": {
-    "foto": "emre-uzgun.jpg",
+    "foto": "emre-kapak.jpg",
     "ust": "39 GOL",
     "buyuk": "YİNE 5.",
     "rozet": "40",
-    "rozet_alt": "SEZONDA İLK"
+    "rozet_alt": "SEZONDA İLK",
+    "boy": 0.85
   }
 }
