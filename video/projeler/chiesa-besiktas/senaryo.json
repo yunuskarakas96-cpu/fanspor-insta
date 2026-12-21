@@ -1,0 +1,37 @@
+{
+  "baslik": "Bütün sezon 2 dakika: Avrupa şampiyonu Chiesa'ya Beşiktaş talip | Liverpool",
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "metin": "Bütün sezon iki dakika. {Kiyeza|Chiesa}'yı şimdi kimin istediğine inanmayacaksın. Avrupa şampiyonu İtalyan kanat, bu sezon {Liverpul|Liverpool}'da sadece bir maça çıktı. Ekimde {Mançestır Siti|Manchester City}'ye üç-sıfır kaybedilen maçta son anlarda oyuna girdi, iki dakika oynadı. O günden beri yedek kulübesinde. {Liverpul|Liverpool} onu iki bin yirmi dörtte on iki milyon euroya almıştı. Toplamda elli bir maçta beş gol, beş asist. Şimdi {Kiyeza|Chiesa} ocakta ayrılmak istiyor. İtalyan gazeteci Matteo Moretto'ya göre talip listesinde bir Türk takımı var: Beşiktaş. Italiano onu kadrosunda görmek istiyor. Ama yarış zor. Lazio, Roma, Como ve Napoli de devrede, oyuncunun yıllık maaşı da altı milyon euro. Sence {Kiyeza|Chiesa} Beşiktaş'a gelir mi? Yorumlara yaz.",
+  "kanca": "Bütün sezon iki dakika. Chiesa'yı şimdi kimin istediğine inanmayacaksın.",
+  "kanca_puan": 83.0,
+  "kanca_en": "2 minutes all season. You won't believe which club wants Chiesa now.",
+  "kanca_en_dosya": "video/projeler/chiesa-besiktas/kanca_en.txt",
+  "aciklama": "Bütün sezon 2 dakika. Avrupa şampiyonu Chiesa'ya Beşiktaş talip.\n\nChiesa bu sezon Liverpool'da yalnızca 1 maça çıktı: Ekimde Manchester City'ye 3-0 kaybedilen maçta 2 dakika. Liverpool'daki toplamı 51 maç, 5 gol, 5 asist. Ocakta ayrılmak istiyor. Matteo Moretto'ya göre Beşiktaş da talipler arasında; Lazio, Roma, Como ve Napoli de devrede. Yıllık maaşı 6 milyon euro.\n\nSence Chiesa Beşiktaş'a gelir mi? Yorumlara yaz.\n\n#beşiktaş #chiesa #transfer",
+  "etiketler": ["chiesa", "federico chiesa", "beşiktaş", "beşiktaş transfer", "liverpool", "italiano", "matteo moretto", "ara transfer", "süper lig", "avrupa şampiyonu"],
+  "fotograf_istegi": [
+    "Chiesa Liverpool formalı temiz portre (kapak için, yüz net)",
+    "Chiesa yedek kulübesinde oturan/montlu kare (Liverpool)",
+    "Chiesa İtalya formasıyla EURO 2020 kupası ya da kutlama",
+    "Chiesa gol sevinci veya dripling anı (klip olursa 2-4 sn)",
+    "Vincenzo Italiano Beşiktaş kenar çizgisinde",
+    "Tüpraş Stadyumu tribün / gece genel plan (kapanış)"
+  ],
+  "not": "2 dakika (bu sezon tek maç, Ekimde City 0-3), 51 maç 5 gol 5 asist, 12 milyon euro + 3 milyon bonus (2024), sözleşme Haziran 2028, net 6 milyon euro maaş, Moretto'ya göre Beşiktaş/Italiano, Lazio-Roma-Como (Gazzetta), Napoli (Tuttosport): Goal (21 Aralık 2026). '2 dakika' ve Iraola dönemi Goal US (Gazzetta'ya atıfla). Beşiktaş ilgisi: Sporx, A Spor, NTV Spor, Mackolik, Moretto (6 kaynak). Juventus'un Fiorentina'ya ödediği bedel kaynaklarda farklı (60-67 milyon euro), metne alınmadı. Bu bir ilgi haberi, anlaşma yok; metin buna göre yazıldı.",
+  "muzik": {"prompt": "moody transfer-rumour suspense, low pulsing synth bass, soft ticking percussion, rising strings toward the end, stadium crowd murmur, no vocals", "ses": 0.22},
+  "kaynak": "Goal, Sporx, A Spor, NTV Spor, Matteo Moretto (21 Aralık 2026). https://www.goal.com/en/news/liverpool-s-chiesa-asks-to-leave-he-wants-serie-a-return-but-italiano-calls-him-to-besiktas/blt133826d8a6d47f9c ; https://www.goal.com/en-us/news/federico-chiesa-liverpool-exit-italy-january-serie-a-andoni-iraola-transfer/bltfa8223816552cc15 ; https://www.sporx.com/futbol/superlig/besiktas/besiktas-ta-yeni-gundem-federico-chiesa-SXHBQ1187525SXQ ; https://www.aspor.com.tr/besiktas/2026/12/21/besiktastan-federico-chiesa-bombasi-transferi-boyle-duyuruldu",
+  "kareler": [
+    {"kelime": "Bütün", "foto": "chiesa-portre.jpg", "hook": ["BÜTÜN SEZON", "2 DAKİKA"]},
+    {"kelime": "Avrupa", "foto": "chiesa-euro.jpg", "etiket": "EURO 2020 ŞAMPİYONU"},
+    {"kelime": "Ekimde", "grafik": {"tip": "halka", "deger": 2, "max": 90, "kicker": "2026-27 SEZONU", "baslik": "CHIESA", "alt_baslik": "DAKİKA", "etiket": "TEK MAÇ · CITY 0-3"}},
+    {"kelime": "O", "foto": "chiesa-kulube.jpg", "etiket": "EKİMDEN BERİ YEDEK"},
+    {"kelime": "on", "foto": "chiesa-gol.jpg", "etiket": "2024 · 12 MİLYON EURO"},
+    {"kelime": "Toplamda", "grafik": {"tip": "kiyas", "kicker": "LIVERPOOL KARİYERİ", "baslik": "51 MAÇ", "satirlar": [{"ad": "GOL", "deger": 5, "not": ""}, {"ad": "ASİST", "deger": 5, "not": ""}], "rozet": "51 MAÇTA 10 KATKI"}},
+    {"kelime": "Şimdi", "foto": "chiesa-portre.jpg", "etiket": "OCAKTA AYRILMAK İSTİYOR"},
+    {"kelime": "Beşiktaş.", "foto": "italiano-besiktas.jpg", "hook": ["TALİP", "BEŞİKTAŞ"]},
+    {"kelime": "Lazio,", "foto": "chiesa-kulube.jpg", "etiket": "LAZIO · ROMA · COMO · NAPOLI"},
+    {"kelime": "altı", "foto": "chiesa-gol.jpg", "etiket": "YILLIK MAAŞ 6 MİLYON EURO"},
+    {"kelime": "Sence", "foto": "tupras-gece.jpg", "son": ["GELİR Mİ?", "YORUMLARA YAZ"]}
+  ],
+  "kapak": {"foto": "chiesa-portre.jpg", "ust": "BÜTÜN SEZON", "buyuk": "2 DAKİKA", "rozet": "BEŞİKTAŞ TALİP", "rozet_alt": "AVRUPA ŞAMPİYONU"}
+}
