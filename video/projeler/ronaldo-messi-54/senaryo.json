@@ -1,6 +1,6 @@
 {
   "tarz": "foto",
-  "durum": "hazır - önizleme bekliyor",
+  "durum": "hazır",
   "baslik": "Ronaldo 991, Messi 937: aradaki fark | 1000 gole geri sayım",
   "kanca": "Ronaldo 991. Messi 937. Aradaki farka inanmayacaksın.",
   "kanca_en": "Ronaldo 991. Messi 937. You won't believe how big the gap is.",
@@ -148,5 +148,8 @@
   "fotograf_istegi": [
     "tamam: kullanıcı 4 Messi fotoğrafı gönderdi (21 Aralık)"
   ],
-  "kaynak": "991: The National, Türkiye Today (16-17 Aralık 2026). 937: Bolavip, Messistat (Aralık 2026). 91 gol/2012: ESPN, FC Barcelona."
+  "kaynak": "991: The National, Türkiye Today (16-17 Aralık 2026). 937: Bolavip, Messistat (Aralık 2026). 91 gol/2012: ESPN, FC Barcelona.",
+  "yayin": {
+    "youtube": "2026-12-21 17:15"
+  }
 }

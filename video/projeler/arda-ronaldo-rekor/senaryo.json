@@ -1,7 +1,7 @@
 {
   "baslik": "Arda Güler, Ronaldo'nun Real Madrid rekorunu 17 haftada geçti | Deportivo 0-3 Real Madrid",
   "tarz": "foto",
-  "durum": "hazır - önizleme bekliyor",
+  "durum": "hazır",
   "metin": "Arda Güler, Ronaldo'nun Real Madrid rekorunu sadece on yedi haftada geçti. Rakama inanmayacaksın. Dün gece Real Madrid, {Deportivo|Deportivo} deplasmanında üç-sıfır kazandı. {Mbape|Mbappé} doğum gününde iki gol attı, ikincisinin pasını Arda verdi. Ama asıl hikâye başka. Arda bu sezon La Liga'da yirmi bir net gol fırsatı yarattı. Bu yüzyılda hiçbir Real Madrid oyuncusu, bir lig sezonunda bu sayıya ulaşamadı. Önceki zirve kimdeydi? {Kristiyano Ronaldo|Cristiano Ronaldo}. İki bin on-on bir sezonunda yirmi. Ronaldo bunu otuz sekiz haftada yaptı, Arda'ya on yedi hafta yetti. Bu sezon yirmi iki maçta altı gol, on üç asist. Asistleri, gollerinin iki katından fazla. Sence Arda sezon sonunda bu rekoru kaça çıkarır? Yorumlara yaz.",
   "kanca": "Arda Güler, Ronaldo'nun Real Madrid rekorunu sadece on yedi haftada geçti. Rakama inanmayacaksın.",
   "kanca_puan": 76.6,
@@ -142,5 +142,8 @@
     "buyuk": "GEÇTİ",
     "rozet": "21",
     "rozet_alt": "NET GOL FIRSATI"
+  },
+  "yayin": {
+    "youtube": "2026-12-21 17:00"
   }
 }

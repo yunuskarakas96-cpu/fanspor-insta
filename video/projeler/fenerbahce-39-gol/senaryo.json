@@ -1,7 +1,7 @@
 {
   "baslik": "Fenerbahçe 39 gol attı, yine de 5. sırada | Son 40 sezonda ilk",
   "tarz": "foto",
-  "durum": "hazır - önizleme bekliyor",
+  "durum": "hazır",
   "metin": "Fenerbahçe: otuz dokuz gol, artı yirmi dört averaj, yine de beşinci. Kırk yıllık istatistiğe inanmayacaksın. Fenerbahçe ligde on altı maçta otuz dokuz gol attı, sadece on beş gol yedi. Ama puan tablosu başka bir şey söylüyor: sekiz galibiyet, dört beraberlik, dört yenilgi, yirmi sekiz puan. Lider Galatasaray'ın on bir puan gerisinde, beşinci sırada. Son kırk sezonda Fenerbahçe bu noktada on kez otuz dokuz ve üstü gol attı. Dokuzunda en az otuz puanla ilk dörtteydi. Otuz puanın altında kalan tek sezon bu. Emre Belözoğlu ne diyor? Bitiricilik sorununu aşıp takviye yaparsak daha iyi olacağız. Ama ara transferin ilk imzası olarak beklenen Arsenal'in stoperi {Kristiyan Moskera|Cristhian Mosquera} de gelmiyor. İtalyan gazeteci {Mateo Moretto|Matteo Moretto}, oyuncunun ocakta ayrılmak istemediğini duyurdu. Sence Fenerbahçe'nin sorunu ne: forvet mi, savunma mı, hoca mı? Yorumlara yaz.",
   "kanca": "Fenerbahçe: otuz dokuz gol, artı yirmi dört averaj, yine de beşinci. Kırk yıllık istatistiğe inanmayacaksın.",
   "kanca_puan": 93.8,
@@ -169,5 +169,8 @@
     "rozet": "40",
     "rozet_alt": "SEZONDA İLK",
     "boy": 0.85
+  },
+  "yayin": {
+    "youtube": "2026-12-21 17:30"
   }
 }
