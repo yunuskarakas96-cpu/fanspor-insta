@@ -1,6 +1,6 @@
 {
   "tarz": "foto",
-  "durum": "taslak - fotoğraf bekleniyor",
+  "durum": "hazır - önizleme bekliyor",
   "baslik": "Ronaldo 991, Messi 937: aradaki fark | 1000 gole geri sayım",
   "kanca": "Ronaldo 991. Messi 937. Aradaki farka inanmayacaksın.",
   "kanca_en": "Ronaldo 991. Messi 937. You won't believe how big the gap is.",
@@ -98,6 +98,13 @@
       }
     },
     {
+      "kelime": "Messi'nin",
+      "foto": "messi_arjantin.jpg",
+      "kesim": false,
+      "odak_x": 0.5,
+      "etiket": "EN İYİ YILI?"
+    },
+    {
       "kelime": "91.",
       "grafik": {
         "tip": "halka",
@@ -123,7 +130,7 @@
     },
     {
       "kelime": "Sence",
-      "foto": "nassr_sus.jpg",
+      "foto": "messi_gulus.jpg",
       "kesim": true,
       "son": [
         "MESSI",
@@ -139,8 +146,7 @@
     "rozet_alt": "GOL FARK"
   },
   "fotograf_istegi": [
-    "messi_portre.jpg: Messi Inter Miami portre, temiz yüz",
-    "messi_sevinc.jpg: Messi gol sevinci (Inter Miami ya da Arjantin)"
+    "tamam: kullanıcı 4 Messi fotoğrafı gönderdi (21 Aralık)"
   ],
   "kaynak": "991: The National, Türkiye Today (16-17 Aralık 2026). 937: Bolavip, Messistat (Aralık 2026). 91 gol/2012: ESPN, FC Barcelona."
 }
