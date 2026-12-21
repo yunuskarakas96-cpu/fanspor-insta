@@ -46,3 +46,4 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ru
 2026-12-18 08:00:12 | YAYINLANDI 2026-12-18_anime-final-gecesi.json -> 17981392265935799
 2026-12-18 16:00:42 | YAYINLANDI 2026-12-18_kerem-guendouzi-tokat.json -> 18291874642295964
 2026-12-18 16:50:17 | YAYINLANDI 2026-12-18_hakem-bahis-hesap.json -> 18101796500134032
+2026-12-21 18:05:20 | YAYINLANDI 2026-12-21_arda-ronaldo-rekor.json -> 18126018581055820
