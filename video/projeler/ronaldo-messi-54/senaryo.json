@@ -1,0 +1,40 @@
+{
+  "tarz": "foto",
+  "durum": "hazır - önizleme bekliyor",
+  "baslik": "Ronaldo 991, Messi 937: aradaki fark | 1000 gole geri sayım",
+  "kanca": "Ronaldo 991. Messi 937. Aradaki farka inanmayacaksın.",
+  "kanca_en": "Ronaldo 991. Messi 937. You won't believe how big the gap is.",
+  "kanca_puan": 83.0,
+  "metin": "Ronaldo 991. {Mesi|Messi} 937. Aradaki farka inanmayacaksın. Cristiano Ronaldo 41 yaşında. 16 Aralık'ta {El Feyha'ya|Al Fayha'ya} iki gol attı ve 991'e çıktı. Bine sadece 9 gol kaldı. Lionel {Mesi|Messi} ise 937'de. Aradaki fark tam 54 gol. {Mesi'nin|Messi'nin} bir yılda attığı en çok gol 91. O da 14 yıl önceydi. Ve Ronaldo durmuyor. Sence {Mesi|Messi} bine ulaşabilir mi? Yorumlara yaz.",
+  "aciklama": "Ronaldo 991, Messi 937. Aradaki fark 54 gol.\n\nCristiano Ronaldo 16 Aralık'ta Al Fayha'ya iki gol attı ve 991'e çıktı: 1000'e 9 gol kaldı. Lionel Messi aynı tarihte 937 golde. Messi'nin bir takvim yılındaki rekoru 91 gol (2012).\n\nSence Messi 1000'e ulaşabilir mi? Yorumlara yaz.\n\n#ronaldo #messi #1000gol",
+  "etiketler": ["ronaldo", "messi", "ronaldo 1000 gol", "ronaldo messi", "cr7"],
+  "muzik": {
+    "prompt": "dark cinematic hybrid trap instrumental for a football documentary short, tense pulsing synth bass, big punchy drums, rising tension, no vocals",
+    "ses": 0.22
+  },
+  "ai_fotolar": {
+    "gece_stad.jpg": "empty football stadium at night, single football resting on the center spot, pink and black floodlight glow, mist, no people"
+  },
+  "kareler": [
+    {"kelime": "Ronaldo", "foto": "nassr_sus.jpg", "kesim": true, "hook": ["991", "VS 937"]},
+    {"kelime": "Messi", "grafik": {"tip": "halka", "deger": 937, "max": 1000, "kicker": "KARİYER GOLÜ", "baslik": "LIONEL MESSI", "alt_baslik": "GOL", "etiket": "16 ARALIK İTİBARIYLA"}},
+    {"kelime": "Aradaki", "foto": "portekiz_portre.jpg", "kesim": true, "etiket": "FARK KAÇ GOL?"},
+    {"kelime": "Cristiano", "foto": "nassr_gulus.jpg", "kesim": true, "etiket": "41 YAŞINDA"},
+    {"kelime": "16", "foto": "nassr_penalti.jpg", "kesim": false, "odak_x": 0.22, "etiket": "16 ARALIK · AL FAYHA'YA 2 GOL"},
+    {"kelime": "991'e", "grafik": {"tip": "halka", "deger": 991, "max": 1000, "kicker": "KARİYER GOLÜ", "baslik": "CRISTIANO RONALDO", "alt_baslik": "GOL", "etiket": "9 GOL KALDI"}},
+    {"kelime": "Lionel", "foto": "gece_stad.jpg", "kesim": false, "etiket": "LIONEL MESSI · 937"},
+    {"kelime": "fark", "grafik": {"tip": "kiyas", "baslik": "KARİYER GOLÜ", "satirlar": [{"ad": "RONALDO", "deger": 991, "not": "41 YAŞ"}, {"ad": "MESSI", "deger": 937, "not": "39 YAŞ"}], "rozet": "+54 RONALDO"}},
+    {"kelime": "91.", "grafik": {"tip": "halka", "deger": 91, "max": 91, "kicker": "2012 · REKOR YIL", "baslik": "LIONEL MESSI", "alt_baslik": "GOL", "etiket": "BİR YILDA EN ÇOK"}},
+    {"kelime": "durmuyor.", "foto": "real_yuruyus.jpg", "kesim": true, "etiket": "SAYAÇ DÖNÜYOR"},
+    {"kelime": "Sence", "foto": "nassr_sus.jpg", "kesim": true, "son": ["MESSI", "1000'E ULAŞIR MI?"]}
+  ],
+  "kapak": {
+    "foto": "portekiz_portre.jpg",
+    "ust": "RONALDO",
+    "buyuk": "VS MESSI",
+    "rozet": "+54",
+    "rozet_alt": "GOL FARK"
+  },
+  "fotograf_istegi": ["Messi fotoğrafı yok: Messi sahneleri grafik + yapay zekâ stadyum görseli. Kullanıcı Messi fotoğrafı gönderirse değiştirilecek."],
+  "kaynak": "991: The National, Türkiye Today (16-17 Aralık 2026). 937: Bolavip, Messistat (Aralık 2026). 91 gol/2012: ESPN, FC Barcelona."
+}

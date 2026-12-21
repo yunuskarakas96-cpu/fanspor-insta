@@ -1,0 +1,42 @@
+{
+  "tarz": "foto",
+  "durum": "hazır - önizleme bekliyor",
+  "baslik": "15 kupa, en yakını 7: kimse Real Madrid'e yetişemiyor | Şampiyonlar Ligi",
+  "kanca": "15 Şampiyonlar Ligi kupası. Kimsenin Real Madrid'e yetiştiğini göremeyeceksin.",
+  "kanca_en": "15 Champions League titles. You won't see anyone catch Real Madrid.",
+  "kanca_puan": 83.0,
+  "metin": "15 Şampiyonlar Ligi kupası. Kimsenin Real Madrid'e yetiştiğini göremeyeceksin. Real'in tam 15 Avrupa kupası var. İkinci sırada Milan: 7. Sonra Bayern ve Liverpool 6, Barcelona 5. Yani Real, en yakın rakibinin iki katından fazlasına sahip. Turnuvanın ilk beş kupasını üst üste kazandılar. Bu yıl PSG kupayı üst üste ikinci kez aldı. Ama toplamda hâlâ 2'de. Ve bugün o beyaz formayı bir Türk giyiyor: Arda Güler. Sence 16. kupa geldiğinde sahada Arda da olur mu? Yorumlara yaz.",
+  "aciklama": "15 kupa. En yakın rakip Milan'ın 7'si var.\n\nReal Madrid 15 Avrupa Kupası/Şampiyonlar Ligi ile açık ara zirvede: Milan 7, Bayern ve Liverpool 6, Barcelona 5. Turnuvanın ilk beş kupasını üst üste kazandılar. PSG bu yıl kupayı üst üste ikinci kez aldı, toplamı 2.\n\nSence 16. kupa geldiğinde sahada Arda Güler de olur mu? Yorumlara yaz.\n\n#realmadrid #ardagüler #şampiyonlarligi",
+  "etiketler": ["real madrid", "şampiyonlar ligi", "arda güler", "15 kupa", "rekor"],
+  "muzik": {
+    "prompt": "epic orchestral hybrid trap, triumphant choir pads, big drums, majestic, no vocals",
+    "ses": 0.22
+  },
+  "ai_fotolar": {
+    "kupa.jpg": "large silver football trophy with big handles on a pedestal under stadium spotlights, golden confetti falling, night, no logos, no text",
+    "stadyum.jpg": "huge modern football stadium at night packed with fans in white, bright floodlights, seen from high in the stands, no logos",
+    "konfeti.jpg": "football players in plain all-white kits celebrating together seen from behind, confetti and fireworks, night stadium, no logos, no numbers"
+  },
+  "kareler": [
+    {"kelime": "15", "foto": "kupa.jpg", "hook": ["15", "KUPA"]},
+    {"kelime": "Kimsenin", "foto": "stadyum.jpg", "etiket": "REAL MADRID"},
+    {"kelime": "tam", "grafik": {"tip": "halka", "deger": 15, "max": 15, "kicker": "AVRUPA KUPASI", "baslik": "REAL MADRID", "alt_baslik": "KUPA", "etiket": "TÜM ZAMANLAR REKORU"}},
+    {"kelime": "İkinci", "grafik": {"tip": "kiyas", "baslik": "AVRUPA KUPASI", "satirlar": [{"ad": "REAL MADRID", "deger": 15}, {"ad": "MILAN", "deger": 7}, {"ad": "BAYERN", "deger": 6}], "rozet": "+8 REAL"}},
+    {"kelime": "Sonra", "foto": "konfeti.jpg", "etiket": "LIVERPOOL 6 · BARCELONA 5"},
+    {"kelime": "Yani", "foto": "kupa.jpg", "etiket": "RAKİBİNİN 2 KATINDAN FAZLA"},
+    {"kelime": "Turnuvanın", "grafik": {"tip": "halka", "deger": 5, "max": 5, "kicker": "1956-1960", "baslik": "REAL MADRID", "alt_baslik": "ÜST ÜSTE", "etiket": "İLK 5 TURNUVA"}},
+    {"kelime": "PSG", "foto": "stadyum.jpg", "etiket": "PSG · TOPLAM 2"},
+    {"kelime": "Türk", "foto": "arda_tanitim.jpg", "kesim": true, "etiket": "BİR TÜRK"},
+    {"kelime": "Güler.", "foto": "arda_portre.jpg", "kesim": true, "etiket": "ARDA GÜLER"},
+    {"kelime": "Sence", "foto": "arda_sevinc.jpg", "kesim": true, "son": ["16. KUPADA", "ARDA DA OLUR MU?"]}
+  ],
+  "kapak": {
+    "foto": "arda_portre.jpg",
+    "ust": "15 KUPA",
+    "buyuk": "REAL MADRID",
+    "rozet": "15",
+    "rozet_alt": "EN YAKINI 7"
+  },
+  "fotograf_istegi": ["Arda fotoğrafları kullanıcının daha önce gönderdikleri (arda-gulerinho). Kupa/stadyum sahneleri yapay zekâ (yüzsüz)."],
+  "kaynak": "El Debate (30 Mayıs 2026) ve Noticias Caracol: Real 15, Milan 7, Bayern 6, Liverpool 6, Barcelona 5, PSG 2. UEFA: Real ilk 5 turnuvayı kazandı, PSG üst üste ikinci kez."
+}
