@@ -1,44 +1,138 @@
 {
   "tarz": "foto",
-  "durum": "hazır - önizleme bekliyor",
+  "durum": "taslak - fotoğraf bekleniyor",
   "baslik": "30 maç, 0 yenilgi: 34 yıldır kimse yapamadı | Beşiktaş 1992",
   "kanca": "30 maçta sıfır yenilgi. Bunu Türkiye'de bir daha göremeyeceksin.",
   "kanca_en": "0 defeats in 30 games. You won't see this again in Turkey.",
   "kanca_puan": 84.4,
   "metin": "30 maçta sıfır yenilgi. Bunu Türkiye'de bir daha göremeyeceksin. Yıl 1992. Gordon {Miln'in|Milne'in} Beşiktaş'ı 30 maça çıktı. 23 galibiyet, 7 beraberlik ve sıfır yenilgi. Lig tarihinde yenilmeden şampiyon olan ilk ve tek takım bu. Galatasaray 1986'da 36 maç yenilmedi ama averajla ikinci oldu. Geçen sezon Fenerbahçe sadece 2 maç kaybetti. Yine de şampiyon olamadı. Tam 34 yıl geçti. Kimse bunu tekrarlayamadı. Sence bu rekoru kim kırar? Yorumlara yaz.",
   "aciklama": "30 maç, 0 yenilgi. 34 yıldır kimse tekrarlayamadı.\n\n1991-92 sezonunda Gordon Milne'in Beşiktaş'ı 23 galibiyet, 7 beraberlik ve 0 yenilgiyle şampiyon oldu: lig tarihinde yenilmeden şampiyon olan ilk ve tek takım. Galatasaray 1985-86'da 36 maç yenilmedi ama averajla ikinci oldu. 2025-26'da Fenerbahçe sadece 2 maç kaybetti, şampiyon 5 yenilgili Galatasaray oldu.\n\nSence bu rekoru kim kırar? Yorumlara yaz.\n\n#beşiktaş #süperlig #rekor",
-  "etiketler": ["beşiktaş", "namağlup şampiyon", "1992", "süper lig rekor", "gordon milne"],
+  "etiketler": [
+    "beşiktaş",
+    "namağlup şampiyon",
+    "1992",
+    "süper lig rekor",
+    "gordon milne"
+  ],
   "muzik": {
     "prompt": "nostalgic epic cinematic sports documentary beat, deep drums, rising strings, proud and emotional, no vocals",
     "ses": 0.22
   },
-  "ai_fotolar": {
-    "tribun.jpg": "1990s football fans in black and white scarves celebrating in old concrete stands at night, seen from behind, flares smoke, vintage film grain, no logos",
-    "saha.jpg": "old 1990s football stadium at night with tall floodlights, wet grass, empty pitch, vintage film grain, black and white color scheme in the stands",
-    "forma.jpg": "vintage white football shirt hanging alone in an old dim locker room, black collar, spotlight, no logos, no numbers",
-    "hoca.jpg": "silhouette of a football coach in a long 1990s coat standing on the touchline at night, seen from behind, floodlights, vintage film grain",
-    "kupa.jpg": "old silver football league trophy on a wooden table in a dim room, black and white scarf next to it, warm spotlight, vintage feel, no logos"
-  },
   "kareler": [
-    {"kelime": "30", "foto": "tribun.jpg", "hook": ["30 MAÇ", "0 YENİLGİ"]},
-    {"kelime": "Bunu", "foto": "saha.jpg", "etiket": "TÜRKİYE'DE TEK"},
-    {"kelime": "Yıl", "foto": "forma.jpg", "etiket": "1991-92 SEZONU"},
-    {"kelime": "Gordon", "foto": "hoca.jpg", "etiket": "GORDON MILNE · BEŞİKTAŞ"},
-    {"kelime": "23", "grafik": {"tip": "halka", "deger": 23, "max": 30, "kicker": "1991-92", "baslik": "BEŞİKTAŞ", "alt_baslik": "GALİBİYET", "etiket": "7 BERABERLİK · 0 YENİLGİ"}},
-    {"kelime": "Lig", "foto": "kupa.jpg", "etiket": "İLK VE TEK NAMAĞLUP ŞAMPİYON"},
-    {"kelime": "Galatasaray", "grafik": {"tip": "halka", "deger": 36, "max": 36, "kicker": "1985-86", "baslik": "GALATASARAY", "alt_baslik": "MAÇ YENİLMEDİ", "etiket": "AMA AVERAJLA 2."}},
-    {"kelime": "Fenerbahçe", "grafik": {"tip": "kiyas", "baslik": "2025-26 PUAN", "satirlar": [{"ad": "GALATASARAY", "deger": 77, "not": "5 YENİLGİ"}, {"ad": "FENERBAHÇE", "deger": 74, "not": "2 YENİLGİ"}], "rozet": "2 YENİLGİYLE 2."}},
-    {"kelime": "34", "grafik": {"tip": "halka", "deger": 34, "max": 34, "kicker": "BEŞİKTAŞ 1992", "baslik": "NAMAĞLUP ŞAMPİYON", "alt_baslik": "YIL", "etiket": "HÂLÂ TEK"}},
-    {"kelime": "Kimse", "foto": "saha.jpg", "etiket": "TEKRARI YOK"},
-    {"kelime": "Sence", "foto": "tribun.jpg", "son": ["KİM", "KIRAR?"]}
+    {
+      "kelime": "30",
+      "foto": "tribun.jpg",
+      "hook": [
+        "30 MAÇ",
+        "0 YENİLGİ"
+      ]
+    },
+    {
+      "kelime": "Bunu",
+      "foto": "saha.jpg",
+      "etiket": "TÜRKİYE'DE TEK"
+    },
+    {
+      "kelime": "Yıl",
+      "foto": "uclu.jpg",
+      "etiket": "METİN · ALİ · FEYYAZ"
+    },
+    {
+      "kelime": "Gordon",
+      "foto": "hoca.jpg",
+      "etiket": "GORDON MILNE · BEŞİKTAŞ",
+      "kesim": true
+    },
+    {
+      "kelime": "23",
+      "grafik": {
+        "tip": "halka",
+        "deger": 23,
+        "max": 30,
+        "kicker": "1991-92",
+        "baslik": "BEŞİKTAŞ",
+        "alt_baslik": "GALİBİYET",
+        "etiket": "7 BERABERLİK · 0 YENİLGİ"
+      }
+    },
+    {
+      "kelime": "Lig",
+      "foto": "kupa.jpg",
+      "etiket": "İLK VE TEK NAMAĞLUP ŞAMPİYON"
+    },
+    {
+      "kelime": "Galatasaray",
+      "grafik": {
+        "tip": "halka",
+        "deger": 36,
+        "max": 36,
+        "kicker": "1985-86",
+        "baslik": "GALATASARAY",
+        "alt_baslik": "MAÇ YENİLMEDİ",
+        "etiket": "AMA AVERAJLA 2."
+      }
+    },
+    {
+      "kelime": "Fenerbahçe",
+      "grafik": {
+        "tip": "kiyas",
+        "baslik": "2025-26 PUAN",
+        "satirlar": [
+          {
+            "ad": "GALATASARAY",
+            "deger": 77,
+            "not": "5 YENİLGİ"
+          },
+          {
+            "ad": "FENERBAHÇE",
+            "deger": 74,
+            "not": "2 YENİLGİ"
+          }
+        ],
+        "rozet": "2 YENİLGİYLE 2."
+      }
+    },
+    {
+      "kelime": "34",
+      "grafik": {
+        "tip": "halka",
+        "deger": 34,
+        "max": 34,
+        "kicker": "BEŞİKTAŞ 1992",
+        "baslik": "NAMAĞLUP ŞAMPİYON",
+        "alt_baslik": "YIL",
+        "etiket": "HÂLÂ TEK"
+      }
+    },
+    {
+      "kelime": "Kimse",
+      "foto": "kapak.jpg",
+      "etiket": "TEKRARI YOK",
+      "kesim": true
+    },
+    {
+      "kelime": "Sence",
+      "foto": "tribun.jpg",
+      "son": [
+        "KİM",
+        "KIRAR?"
+      ]
+    }
   ],
   "kapak": {
-    "foto": "forma.jpg",
+    "foto": "kapak.jpg",
     "ust": "30 MAÇ",
     "buyuk": "0 YENİLGİ",
     "rozet": "1992",
     "rozet_alt": "TEK NAMAĞLUP ŞAMPİYON"
   },
-  "fotograf_istegi": ["1992 Beşiktaş fotoğrafı yok: tüm sahneler yapay zekâ atmosfer görseli (yüzsüz) + grafik. Kullanıcı fotoğraf gönderirse değiştirilecek."],
+  "fotograf_istegi": [
+    "kapak.jpg: 1992 Beşiktaş yıldızı yakın plan, temiz yüz (Feyyaz, Metin ya da Ali)",
+    "uclu.jpg: Metin-Ali-Feyyaz birlikte",
+    "hoca.jpg: Gordon Milne Beşiktaş dönemi",
+    "kupa.jpg: 1991-92 takım fotoğrafı ya da şampiyonluk kupası",
+    "tribun.jpg: 1990'lar İnönü tribünü, siyah-beyaz taraftar",
+    "saha.jpg: İnönü Stadı genel plan (eski ya da gece)"
+  ],
   "kaynak": "Wikipedia 1991-92 Beşiktaş sezonu (30 maç 23G 7B 0M, Gordon Milne); NTV ve Milliyet (ilk ve tek namağlup şampiyon, GS 1985-86 36 maç); Wikipedia 2025-26 Süper Lig (GS 77 puan 5M, FB 74 puan 2M)."
 }
