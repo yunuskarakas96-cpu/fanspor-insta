@@ -48,3 +48,4 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ru
 2026-12-18 16:50:17 | YAYINLANDI 2026-12-18_hakem-bahis-hesap.json -> 18101796500134032
 2026-12-21 18:05:20 | YAYINLANDI 2026-12-21_arda-ronaldo-rekor.json -> 18126018581055820
 2026-12-21 18:07:46 | YAYINLANDI 2026-12-21_fenerbahce-39-gol.json -> 18126772880070662
+2026-12-21 18:08:26 | YAYINLANDI 2026-12-21_ronaldo-messi-54.json -> 18148999036586222
