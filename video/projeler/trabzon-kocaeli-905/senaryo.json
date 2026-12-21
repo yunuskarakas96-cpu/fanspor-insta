@@ -1,0 +1,36 @@
+{
+  "baslik": "Evinde 7'de 7 yapan Trabzonspor 90+5'te yıkıldı | Kocaelispor",
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "metin": "Evinde yedi maç, yedi galibiyet. Doksan artı beşinci dakikada olanlara inanmayacaksın. Trabzonspor bu sezon kendi sahasında oynadığı yedi lig maçının yedisini de kazanmıştı. Bu akşam rakip Kocaelispor'du. Bordo-mavililer pozisyon buldu ama Kocaelispor kalecisi Serhat'ı geçemedi. Skor sıfır-sıfır giderken doksan artı beşinci dakikada {Gulliksın|Gulliksen} vurdu, top ağlarla buluştu. Kocaelispor bir-sıfır kazandı, Trabzonspor evinde ilk kez kaybetti. Üstelik Galatasaray'ın da puan kaybettiği haftaydı. Kazansalar ikinci sıraya çıkacak, liderle fark ikiye inecekti. Şimdi tablo şöyle: Galatasaray otuz dokuz, Beşiktaş otuz beş, Trabzonspor otuz dört. Kocaelispor ise otuz puanla beşinci sıraya yükseldi. Sence bu yenilgi Trabzonspor'un şampiyonluk umudunu bitirir mi? Yorumlara yaz.",
+  "kanca": "Evinde yedi maç, yedi galibiyet. Doksan artı beşinci dakikada olanlara inanmayacaksın.",
+  "kanca_puan": 84.4,
+  "kanca_en": "7 home games, 7 wins. You won't believe the 95th minute.",
+  "kanca_en_dosya": "video/projeler/trabzon-kocaeli-905/kanca_en.txt",
+  "aciklama": "Evinde 7'de 7 yapan Trabzonspor, 90+5'te yıkıldı.\n\nTrabzonspor bu sezon iç sahadaki 7 lig maçının hepsini kazanmıştı. Süper Lig'in 16. haftasında Kocaelispor, 90+5'te Gulliksen'in golüyle 1-0 kazandı ve seriyi bitirdi. Galatasaray'ın puan kaybettiği haftada kazansa 2. sıraya çıkacak olan Trabzonspor, ilk yarıyı 34 puanla 3. bitirdi. Galatasaray 39, Beşiktaş 35. Kocaelispor 30 puanla 5. sırada.\n\nSence bu yenilgi şampiyonluk umudunu bitirir mi? Yorumlara yaz.\n\n#trabzonspor #kocaelispor #süperlig",
+  "etiketler": ["trabzonspor", "kocaelispor", "trabzonspor kocaelispor", "90+5", "gulliksen", "süper lig", "puan durumu", "papara park", "thomas reis", "şampiyonluk yarışı"],
+  "fotograf_istegi": [
+    "Trabzonspor oyuncusu yere çökmüş/üzgün, temiz yüz (kapak için)",
+    "Gulliksen'in gol anı ya da gol sevinci (klip olursa 2-4 sn)",
+    "Kocaelispor oyuncularının toplu sevinci (Papara Park)",
+    "Kocaelispor kalecisi Serhat'ın kurtarışı",
+    "Thomas Reis kenar çizgisinde düşünceli/üzgün",
+    "Papara Park gece genel plan, bordo-mavi tribün (kapanış)"
+  ],
+  "not": "Skor 0-1, gol Gulliksen 90+5: AA, A Spor, Sabah, Ajansspor, Yeni Şafak, Türkgün, 12punto, Haber Global (Fanatik 90+4 yazıyor, çoğunluk 90+5). Evinde 7/7 ve ilk iç saha yenilgisi: Fanatik ('evinde ilk kez kayıp', önceki 7 iç saha lig maçı galibiyet), Sporx ('kusursuz seri bozuldu'). Puan durumu (GS 39, BJK 35, TS 34, Amed 33, Kocaeli 30, FB 28): haberler.com, Habertürk (TS 34 ile 3.), Türkgün (Kocaeli 30). GS'nin Alanyaspor'la 1-1 berabere kaldığı hafta. Serhat'ın kurtarışları Fanatik. Salah'ın ilk 11'de olduğu yalnızca Fanatik'te geçiyor, metne alınmadı. 'Kocaelispor 24 yıl sonra kazandı' tek kaynak (61saat), alınmadı. Gulliksen'in ön adı kaynaklarda yok.",
+  "muzik": {"prompt": "tense late-drama football build-up, ticking clock percussion, deep pulsing bass, sudden impact hit then melancholic strings, stadium crowd gasp, no vocals", "ses": 0.22},
+  "kaynak": "Ajansspor, Fanatik, Sporx, A Spor, Sabah, AA, Habertürk, haberler.com (21 Aralık 2026). https://ajansspor.com/haber/trabzonspor-0-1-kocaelispor-mac-sonucu-or-gulliksenden-3-puan-741528 ; https://www.fanatik.com.tr/trabzonspor/live-ozet-trabzonspor-evinde-ilk-kez-kayip-gulliksenden-son-dakika-golu-trabzonspor-kocaelispor-mac-sonucu-0-1-2648935 ; https://www.aspor.com.tr/spor-toto-super-lig/2026/12/21/akyazida-sok-gece-kocaelispor-905te-galip-geldi ; https://www.haberler.com/spor/super-lig-in-16-haftasinda-besiktas-kazandi-20548098-haberi/",
+  "kareler": [
+    {"kelime": "Evinde", "foto": "ts-uzgun.jpg", "hook": ["EVİNDE 7'DE 7", "90+5'"]},
+    {"kelime": "Trabzonspor", "grafik": {"tip": "halka", "deger": 7, "max": 7, "kicker": "2026-27 İÇ SAHA", "baslik": "TRABZONSPOR", "alt_baslik": "GALİBİYET", "etiket": "7 MAÇ · 7 GALİBİYET"}},
+    {"kelime": "Bu", "foto": "papara-park.jpg", "etiket": "TRABZONSPOR - KOCAELİSPOR"},
+    {"kelime": "Bordo-mavililer", "foto": "serhat-kurtaris.jpg", "etiket": "SERHAT GEÇİT VERMEDİ"},
+    {"kelime": "doksan", "foto": "gulliksen-gol.jpg", "hook": ["90+5'", "GULLIKSEN"]},
+    {"kelime": "Kocaelispor", "foto": "kocaeli-sevinc.jpg", "etiket": "TRABZONSPOR 0-1 KOCAELİSPOR"},
+    {"kelime": "Üstelik", "foto": "reis-uzgun.jpg", "etiket": "GALATASARAY DA PUAN KAYBETMİŞTİ"},
+    {"kelime": "Şimdi", "grafik": {"tip": "kiyas", "kicker": "16. HAFTA SONU", "baslik": "PUAN DURUMU", "satirlar": [{"ad": "GALATASARAY", "deger": 39, "not": ""}, {"ad": "BEŞİKTAŞ", "deger": 35, "not": ""}, {"ad": "TRABZONSPOR", "deger": 34, "not": ""}], "rozet": "LİDERE 5 PUAN"}},
+    {"kelime": "Kocaelispor", "foto": "kocaeli-sevinc.jpg", "etiket": "KOCAELİSPOR 30 PUAN · 5."},
+    {"kelime": "Sence", "foto": "papara-park.jpg", "son": ["UMUT BİTTİ Mİ?", "YORUMLARA YAZ"]}
+  ],
+  "kapak": {"foto": "ts-uzgun.jpg", "ust": "EVİNDE 7'DE 7", "buyuk": "90+5'TE YIKILDI", "rozet": "0-1", "rozet_alt": "KOCAELİSPOR"}
+}
