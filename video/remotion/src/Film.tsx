@@ -36,7 +36,7 @@ const B1: React.FC = () => (<>
   <Klip s="p_h.mp4" bas={0} a={7.7} b={12.05} k={[1, 1.08]} org="36% 45%" />
   <Sahne a={12.05} b={15} cik={0.9}><Foto s="rcocuk" a={12.05} b={15} p={[0.5, 0.26, 1.75]} q={[0.5, 0.262, 1.98]} f="brightness(.72) saturate(.6)" vin={0.95} /></Sahne>
   <Sahne a={15} b={19.35} gir={0.6}><Vid s="k_cocuk.mp4" a={15} b={19.35} bas={0.6} k={[1.12, 1.2]} f="saturate(.55) sepia(.22) contrast(1.1) brightness(.68)" /><Kart a={15.3} b={19.3} ust="ROSARIO" alt="ARJANTİN" y={735} /></Sahne>
-  <Foto s="mcocuk" a={19.35} b={23.15} p={[0.52, 0.26, 0.86]} q={[0.52, 0.235, 1.02]} />
+  <Foto s="mcocuk" a={19.35} b={23.15} p={[0.52, 0.25, 1.01]} q={[0.52, 0.235, 1.17]} />
   <Foto s="mgenc" a={23.15} b={27.3} p={[0.47, 0.46, 1.04]} q={[0.44, 0.43, 1.2]} />
   <Sahne a={27.3} b={31.45}><Foto s="mnew" a={27.3} b={31.45} p={[0.5, 0.2, 0.74]} q={[0.5, 0.175, 0.86]} px={1330} f="brightness(.8)" /><Kart a={27.5} b={31.4} ust="14 ARALIK 2000" alt="BARSELONA" y={700} /></Sahne>
   <Klip s="p_j.mp4" bas={0} a={31.45} b={37.3} k={[1.02, 1.14]} org="60% 55%" />
@@ -61,7 +61,7 @@ const B3: React.FC = () => (<>
   <Sahne a={0} b={3.6} gir={0.7}><Foto s="sirt" a={0} b={3.6} p={[0.225, 0.268, 1.9]} q={[0.225, 0.262, 2.15]} px={800} /><Bolum no="ÜÇ" ad="EL CLÁSICO" /></Sahne>
   <Foto s="sirt" a={3.6} b={7.2} p={[0.786, 0.243, 1.9]} q={[0.786, 0.237, 2.15]} px={1120} />
   <Sahne a={7.2} b={12.7}><Foto s="sirt" a={7.2} b={12.7} p={[0.45, 0.22, 1.0]} q={[0.45, 0.26, 1.1]} f="brightness(.62)" /><Kart a={7.4} b={9.5} ust="29 KASIM 2010" alt="NOU CAMP" y={735} /><Yaz a={W(3, 2, 3)} b={12.7} y={540} boy={300}>5 – 0</Yaz></Sahne>
-  <Vid s="k_kafa.mp4" a={12.7} b={15.85} bas={0} hiz={0.75} k={[1.08, 1.16]} />
+  <Vid s="y_kafa0.mp4" a={12.7} b={15.85} k={[1.08, 1.16]} />
   <Sahne a={15.85} b={19.3}><Vid s="y_kafa2.mp4" a={15.85} b={19.3} k={[1.1, 1.22]} /><Kart a={16} b={19.2} ust="20 NİSAN 2011" alt="KRAL KUPASI FİNALİ  ·  UZATMALAR" y={735} /></Sahne>
   <Vid s="y_kafa1.mp4" a={19.3} b={23.05} k={[1.25, 1.5]} org="55% 45%" />
   <Vid s="k_kafa.mp4" a={23.05} b={26.2} bas={5.9} hiz={0.95} k={[1.02, 1.1]} />
@@ -97,7 +97,7 @@ const B5: React.FC = () => (<>
   <Sahne a={37} b={42.6} cik={0.6}><AbsoluteFill style={{ background: "#020308" }}><Res s="nc.jpg" k={1.3} f="brightness(.18) blur(6px)" /><Toz n={24} seed={3} /></AbsoluteFill><Yaz a={W(5, 9, 2)} b={42.5} x={600} boy={330} renk={BUZ} alt="RONALDO">140</Yaz><Yaz a={W(5, 9, 7)} b={42.5} x={1330} boy={330} renk="#F29AB4" alt="MESSI">129</Yaz></Sahne>
   <Sahne a={42.6} b={46.15} gir={0.6}><Foto s="copa" a={42.6} b={46.15} p={[0.5, 0.26, 0.98]} q={[0.52, 0.25, 1.06]} f="brightness(.8)" /></Sahne>
   <Sahne a={46.15} b={52.3} cik={0.7}><Foto s="copa" a={46.15} b={52.3} p={[0.46, 0.21, 1.5]} q={[0.47, 0.2, 1.8]} f="brightness(.85)" /></Sahne>
-  <Foto s="euro" a={52.3} b={56.45} p={[0.55, 0.32, 0.9]} q={[0.54, 0.28, 1.06]} d={0.05} />
+  <Foto s="euro" a={52.3} b={56.45} p={[0.55, 0.31, 1.01]} q={[0.54, 0.28, 1.14]} d={0.05} />
   <Sahne a={56.45} b={62.4} cik={2.0}><AbsoluteFill style={{ background: "#010207" }}><Foto s="copa" a={56.45} b={62.4} p={[0.5, 0.42, 0.56]} q={[0.5, 0.42, 0.5]} tek f="brightness(.6)" vin={0.95} /></AbsoluteFill></Sahne></>);
 
 const B6: React.FC = () => (<>
@@ -109,14 +109,14 @@ const B6: React.FC = () => (<>
   <Foto s="formag" a={14.35} b={16.75} p={[0.58, 0.23, 2.15]} q={[0.585, 0.22, 2.3]} />
   <Sahne a={16.75} b={20.4} cik={0.6}><Foto s="forma" a={16.75} b={20.4} p={[0.5, 0.42, 1.05]} q={[0.56, 0.46, 1.2]} d={0.04} /></Sahne>
   <Sahne a={20.4} b={25.9} cik={0.5}><Yari a={20.4} b={25.9} sol={<Foto s="ryuz" a={20.4} b={25.9} p={[0.29, 0.34, 1.12]} q={[0.29, 0.33, 1.2]} px={490} f="brightness(.75)" />} sag={<Foto s="forma" a={20.4} b={25.9} p={[0.62, 0.45, 0.95]} q={[0.62, 0.45, 1.02]} px={1440} f="brightness(.75)" />} /><AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 55%, rgba(2,4,9,.9) 84%)" }} /><Yaz a={21} b={25.8} x={430} y={800} boy={70} kalin={300}>23 NİSAN 2008</Yaz><Yaz a={21.8} b={25.8} x={1480} y={800} boy={70} kalin={300}>23 NİSAN 2017</Yaz></Sahne>
-  <Sahne a={25.9} b={29.85} gir={0.2}><Foto s="rforma" a={25.9} b={29.85} p={[0.42, 0.42, 1.3]} q={[0.42, 0.35, 1.12]} e={E.sin} /><Kart a={26.0} b={28.6} ust="13 AĞUSTOS 2017" alt="NOU CAMP" y={735} /></Sahne>
+  <Sahne a={25.9} b={29.85} gir={0.2}><Foto s="rforma" a={25.9} b={29.85} p={[0.4, 0.4, 1.75]} q={[0.4, 0.37, 1.5]} e={E.sin} /><Kart a={26.0} b={28.6} ust="13 AĞUSTOS 2017" alt="NOU CAMP" y={735} /></Sahne>
   <Foto s="rforma" a={29.85} b={34.1} p={[0.6, 0.23, 1.22]} q={[0.5, 0.26, 0.96]} d={0.05} />
   <Sahne a={34.1} b={40.1} cik={1.6}><Yari a={34.1} b={40.1} sol={<Foto s="forma" a={34.1} b={40.1} p={[0.42, 0.42, 0.86]} q={[0.42, 0.42, 0.93]} px={430} />} sag={<Foto s="rforma" a={34.1} b={40.1} p={[0.52, 0.27, 0.66]} q={[0.52, 0.27, 0.72]} px={1430} />} /></Sahne></>);
 
 const B7: React.FC = () => (<>
   <Sahne a={0} b={7.0} gir={0.6}><Vid s="k_rov.mp4" a={0} b={7.0} bas={8.9} k={[1.03, 1.12]} f="saturate(.7) contrast(1.15) brightness(.85)" /><Bolum no="YEDİ" ad="BOŞ KOLTUK" /><Kart a={1.7} b={6.5} ust="3 NİSAN 2018" alt="TORİNO" y={735} /></Sahne>
   <Vid s="y_rov.mp4" a={7.0} b={13.1} bas={0.2} k={[1.12, 1.62]} org="57% 55%" f="saturate(.7) contrast(1.18) brightness(.88)" />
-  <Vid s="k_rov.mp4" a={13.1} b={15.4} bas={19.95} hiz={0.8} k={[1.02, 1.08]} />
+  <Vid s="y_sev.mp4" a={13.1} b={15.4} k={[1.02, 1.08]} />
   <Klip s="p_r.mp4" bas={0} a={15.4} b={21.35} k={[1.02, 1.1]} org="60% 50%" />
   <Sahne a={21.35} b={26.5} cik={0.6}><Foto s="juve" a={21.35} b={26.5} p={[0.42, 0.62, 1.35]} q={[0.42, 0.36, 1.12]} e={E.sin} f="brightness(.9)" /></Sahne>
   <Sahne a={26.5} b={32.8} gir={0.6} cik={0.7}><Eksik a={26.5} b={32.8} giden="r" ne={W(7, 6, 2)} /></Sahne>
@@ -129,7 +129,7 @@ const B8: React.FC = () => (<>
   <Foto s="selam" a={4.7} b={9.4} p={[0.5, 0.15, 1.9]} q={[0.5, 0.215, 1.35]} d={0.02} e={E.sin} />
   <Klip s="p_a.mp4" bas={0.5} a={9.4} b={13.5} k={[1.06, 1.14]} />
   <Vid s="y_pen1.mp4" a={13.5} b={20.6} bas={0} k={[1.25, 1.62]} org="49% 42%" />
-  <Vid s="y_pen2a.mp4" a={20.6} b={22.75} k={[1.08, 1.14]} /><Vid s="k_pen2.mp4" a={22.75} b={24.95} bas={11.25} hiz={0.8} k={[1.05, 1.1]} />
+  <Vid s="y_pen2a.mp4" a={20.6} b={22.75} k={[1.08, 1.14]} /><Vid s="y_pen2d.mp4" a={22.75} b={24.95} k={[1.05, 1.1]} />
   <Foto s="ryuz" a={24.95} b={28.1} p={[0.3, 0.35, 1.2]} q={[0.3, 0.33, 1.36]} />
   <Vid s="k_pen2.mp4" a={30.2} b={31.75} bas={7.4} k={[1.2, 1.32]} org="50% 60%" /><Vid s="y_pen2b.mp4" a={28.1} b={30.2} k={[1.12, 1.24]} org="50% 45%" />
   <Sahne a={31.75} b={36.8} cik={1.2}><Foto s="selam" a={31.75} b={36.8} p={[0.52, 0.18, 1.7]} q={[0.5, 0.265, 1.06]} d={0.05} e={E.sin} /></Sahne>
@@ -139,22 +139,22 @@ const B8: React.FC = () => (<>
 const B9: React.FC = () => (<>
   <Sahne a={0} b={6.0} gir={1.2}><Foto s="m26c" a={0} b={6.0} p={[0.47, 0.72, 1.7]} q={[0.47, 0.55, 1.45]} f="brightness(.75)" vin={0.95} /><Bolum no="DOKUZ" ad="AYNI DUVAR" /></Sahne>
   <Sahne a={6.0} b={13.9} cik={0.8}><Foto s="rtunel" a={6.0} b={13.9} p={[0.55, 0.48, 1.03]} q={[0.54, 0.36, 1.5]} d={0.04} /><Kart a={6.2} b={9.6} ust="KATAR 2022" alt="ÇEYREK FİNAL" y={735} /></Sahne>
-  <Foto s="mkupa2" a={13.9} b={16.5} p={[0.5, 0.36, 0.98]} q={[0.5, 0.25, 1.04]} d={0.04} />
+  <Foto s="mkupa2" a={13.9} b={16.5} p={[0.5, 0.335, 1.01]} q={[0.5, 0.325, 1.12]} d={0.04} />
   <Sahne a={16.5} b={22.9} cik={3.2}><Foto s="mkupa" a={16.5} b={22.9} p={[0.42, 0.38, 1.24]} q={[0.48, 0.44, 1.03]} d={0.05} e={E.sin} /></Sahne>
-  <Sahne a={22.9} b={26.6} gir={0.4}><Vid s="y_r30b.mp4" a={22.9} b={26.6} bas={0} k={[1.04, 1.1]} /><Yaz a={W(9, 5, 6)} b={26.6} x={1560} y={760} boy={170}>41</Yaz></Sahne>
-  <Sahne a={26.6} b={29.1}><Foto s="m26d" a={26.6} b={29.1} p={[0.44, 0.32, 1.12]} q={[0.44, 0.31, 1.2]} /><Yaz a={26.75} b={29.1} x={1560} y={760} boy={170}>39</Yaz></Sahne>
+  <Sahne a={22.9} b={26.8} gir={0.4}><Vid s="y_r30b2.mp4" a={22.9} b={26.8} bas={0} k={[1.01, 1.05]} org="50% 10%" /><Yaz a={W(9, 5, 8)} b={26.95} x={1560} y={760} boy={170}>41</Yaz></Sahne>
+  <Sahne a={26.8} b={29.1}><Foto s="m26d" a={26.8} b={29.1} p={[0.44, 0.32, 1.12]} q={[0.44, 0.31, 1.2]} /><Yaz a={W(9, 5, 12)} b={29.1} x={1560} y={760} boy={170}>39</Yaz></Sahne>
   <Sahne a={29.1} b={34.5}><Vid s="y_r30c.mp4" a={29.1} b={34.5} bas={0} k={[1.03, 1.1]} /><Kart a={29.4} b={32.4} ust="SON 16" alt="PORTEKİZ 0 – 1 İSPANYA" y={735} x={900} /></Sahne>
   <Sahne a={34.5} b={39.2} cik={0.9}><Vid s="y_r30a.mp4" a={34.5} b={39.2} bas={0} k={[1.08, 1.26]} org="62% 35%" /></Sahne>
   <Sahne a={39.2} b={45.4} gir={0.5}><Foto s="m26e" a={39.2} b={45.4} p={[0.5, 0.42, 1.03]} q={[0.57, 0.22, 1.5]} d={0.03} /><Kart a={39.5} b={43.4} ust="FİNAL" alt="ARJANTİN 0 – 1 İSPANYA" y={735} /></Sahne>
   <Foto s="dk14" a={45.4} b={49.25} p={[0.55, 0.45, 1.5]} q={[0.53, 0.43, 1.85]} d={0.02} f="saturate(.45) brightness(.9)" />
   <Foto s="m26b" a={49.25} b={53.15} p={[0.46, 0.335, 1.01]} q={[0.62, 0.29, 1.3]} d={0.05} />
   <Sahne a={53.15} b={58.4} cik={0.7}><Foto s="m26c" a={53.15} b={58.4} p={[0.47, 0.3, 1.0]} q={[0.47, 0.52, 1.2]} d={0.04} e={E.sin} /></Sahne>
-  <Foto s="ryuz" a={58.4} b={W(9, 12, 3) - 0.05} p={[0.3, 0.34, 1.35]} q={[0.3, 0.33, 1.45]} /><Foto s="pec" a={W(9, 12, 3) - 0.05} b={W(9, 12, 7) - 0.05} p={[0.49, 0.45, 1.5]} q={[0.49, 0.45, 1.65]} d={0} /><Foto s="mucadele" a={W(9, 12, 7) - 0.05} b={65.85} p={[0.45, 0.3, 1.0]} q={[0.47, 0.29, 1.12]} />
+  <Foto s="ryuz" a={58.4} b={W(9, 12, 4) - 0.05} p={[0.3, 0.34, 1.35]} q={[0.3, 0.33, 1.45]} /><Foto s="pec" a={W(9, 12, 4) - 0.05} b={W(9, 12, 9) - 0.05} p={[0.49, 0.45, 1.5]} q={[0.49, 0.45, 1.65]} d={0} /><Foto s="mucadele" a={W(9, 12, 9) - 0.05} b={65.85} p={[0.45, 0.3, 1.0]} q={[0.47, 0.29, 1.12]} />
   <Sahne a={65.85} b={70.3} cik={2.2}><Vid s="s5.mp4" a={65.85} b={70.3} bas={1} k={[1.12, 1.2]} org="55% 40%" f="contrast(1.25) brightness(.55)" /></Sahne></>);
 
 const B10: React.FC = () => (<>
   <Sahne a={0} b={4.3} gir={0.9} cik={0.4}><Foto s="toren" a={0} b={4.3} p={[0.55, 0.33, 1.2]} q={[0.56, 0.31, 1.34]} f="brightness(.75)" /><Bolum no="ON" ad="SON SÖZ" /></Sahne>
-  <Sahne a={4.3} b={8.9} cik={0.3}><AbsoluteFill style={{ background: "#020308" }}><AbsoluteFill style={{ background: "radial-gradient(ellipse 60% 50% at 50% 48%, rgba(60,90,150,.28), transparent 75%)" }} /><Isik n={36} a={4.5} sure={1.6} kol={12} ara={108} boy={34} y={450} renk={(i) => (i < 16 ? "#F0759A" : i < 27 ? "#7CC4FF" : "#8B93A3")} /></AbsoluteFill><Yaz a={W(10, 2, 3)} b={8.9} x={620} y={770} boy={120} renk="#F29AB4" alt="MESSI">16</Yaz><Yaz a={W(10, 2, 6)} b={8.9} x={1000} y={770} boy={120} renk={BUZ} alt="RONALDO">11</Yaz><Yaz a={W(10, 2, 6) + 0.5} b={8.9} x={1370} y={770} boy={120} renk="#AEB6C4" alt="BERABERE">9</Yaz></Sahne>
+  <Sahne a={4.3} b={8.9} cik={0.3}><AbsoluteFill style={{ background: "#020308" }}><AbsoluteFill style={{ background: "radial-gradient(ellipse 60% 50% at 50% 48%, rgba(60,90,150,.28), transparent 75%)" }} /><Isik n={36} a={4.5} sure={1.6} kol={12} ara={108} boy={34} y={450} renk={(i) => (i < 16 ? "#F0759A" : i < 27 ? "#7CC4FF" : "#8B93A3")} /></AbsoluteFill><Yaz a={W(10, 2, 3)} b={8.9} x={620} y={770} boy={120} renk="#F29AB4" alt="MESSI">16</Yaz><Yaz a={W(10, 2, 7)} b={8.9} x={1000} y={770} boy={120} renk={BUZ} alt="RONALDO">11</Yaz><Yaz a={W(10, 2, 7) + 0.5} b={8.9} x={1370} y={770} boy={120} renk="#AEB6C4" alt="BERABERE">9</Yaz></Sahne>
   <Sahne a={8.9} b={W(10, 3, 4) - 0.05}><Foto s="mbd" a={8.9} b={W(10, 3, 4) - 0.05} p={[0.5, 0.4, 0.8]} q={[0.5, 0.36, 0.87]} px={1250} /><Yaz a={9.1} b={W(10, 3, 4)} x={480} boy={180}>8 – 5</Yaz></Sahne>
   <Sahne a={W(10, 3, 4) - 0.05} b={W(10, 3, 7) - 0.05}><Foto s="rucl" a={W(10, 3, 4) - 0.05} b={W(10, 3, 7) - 0.05} p={[0.45, 0.34, 0.9]} q={[0.45, 0.32, 0.97]} px={660} /><Yaz a={W(10, 3, 4)} b={W(10, 3, 7)} x={1610} boy={180}>5 – 4</Yaz></Sahne>
   <Sahne a={W(10, 3, 7) - 0.05} b={14.85}><Foto s="mkupa" a={W(10, 3, 7) - 0.05} b={14.85} p={[0.43, 0.4, 1.05]} q={[0.44, 0.38, 1.13]} /></Sahne>

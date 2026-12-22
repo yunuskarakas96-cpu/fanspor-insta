@@ -39,7 +39,7 @@ export const Goster: React.FC<{ a: number; b: number; gir?: number; cik?: number
 export type N3 = [number, number, number];
 export const Foto: React.FC<{ s: string; a: number; b: number; p: N3; q: N3; d?: number; px?: number; py?: number; f?: string; e?: (n: number) => number; tek?: boolean; vin?: number; children?: React.ReactNode }> = ({ s, a, b, p, q, d = 0.03, px = 960, py = 540, f, e = E.lin, tek, vin = 0.75, children }) => {
   const t = useT(); if (t < a - 1e-6 || t >= b) return null;
-  const [w, h] = (FOLCU as unknown as Record<string, [number, number]>)[s], u = ip(t, a, b, 0, 1, e), z = p[2] * Math.pow(q[2] / p[2], u), m = (1920 * z) / w;
+  const [w, h] = (FOLCU as unknown as Record<string, [number, number]>)[s], u = ip(t, a, b, 0, 1, e), dolu = Math.max(p[2], q[2]) >= 1, z0 = dolu ? Math.max(1.008, p[2]) : p[2], z1 = dolu ? Math.max(1.008, q[2]) : q[2], z = z0 * Math.pow(z1 / z0, u), m = (1920 * z) / w; /* bir ucu tam ekran olan çekim hep tam ekran kalır: yarıda maske atlaması olmaz */
   /* kenar taşmasın: odak, fotoğraf görünen alanı dolduracak şekilde sınırlanır */
   const sin = (v: number, lo: number, hi: number) => (lo > hi ? v : Math.min(hi, Math.max(lo, v))), sx = (v: number) => (z < 0.999 ? v : sin(v, (px + 6) / (1920 * z), 1 - (1926 - px) / (1920 * z))), sy = (v: number) => sin(v, (py - 130) / (h * m), 1 - (950 - py) / (h * m));
   const cx = sx(p[0] + (q[0] - p[0]) * u), cy = sy(p[1] + (q[1] - p[1]) * u);
