@@ -1,0 +1,8 @@
+{
+ "durum": "taslak",
+ "metin": "Peki, kim kazandı?\n\nOtuz altı maçın on altısını {Mesi|Messi} kazandı. On birini Ronaldo.\n\nAltın Top'ta {Mesi|Messi} önde. Şampiyonlar Ligi'nde Ronaldo. Dünya Kupası {Mesi'de.|Messi'de.}\n\nHangi rakamı seçersen, kazanan o olur.\n\nAma rakamların göstermediği bir şey var.\n\nHer zirveye çıktığında, karşı tepede onu gördü. Ve bir adım daha attı.\n\nRonaldo olmasaydı, {Mesi|Messi} bu kadar {Mesi|Messi} olur muydu?\n\n{Mesi|Messi} olmasaydı, Ronaldo?\n\nO yemeği yediler mi, bilmiyoruz.\n\nAma o masada oturacak üçüncü bir kişi yok.\n\nSence kim kazandı?",
+ "ses_ayar": {
+  "stability": 0.45,
+  "speed": 0.9
+ }
+}

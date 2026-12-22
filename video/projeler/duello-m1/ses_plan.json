@@ -1,0 +1,32 @@
+{
+ "efektler": [
+  {
+   "id": "ag",
+   "prompt": "football hitting the goal net hard, sharp net swish and rattle, close, then silence",
+   "sure": 1.5,
+   "etki": 0.6
+  },
+  {
+   "id": "alkis",
+   "prompt": "large stadium crowd rising to its feet and applauding with respect, warm sustained applause, no whistles, no music",
+   "sure": 9,
+   "etki": 0.6
+  },
+  {
+   "id": "dalga",
+   "prompt": "slow ocean waves breaking on volcanic rocks, wind, distant seagulls",
+   "sure": 10,
+   "etki": 0.6
+  },
+  {
+   "id": "kalem",
+   "prompt": "ballpoint pen writing slowly on a paper napkin on a wooden table, close, quiet cafe room",
+   "sure": 4,
+   "etki": 0.6
+  }
+ ],
+ "muzik": {
+  "ms": 95000,
+  "prompt": "Original score for a prestige sports documentary, childhood chapter. No vocals, no drums. Lonely felt piano, warm solo cello, soft high strings slowly joining, tender, nostalgic, hopeful but sad. 70 bpm, D minor to F major, intimate, cinematic."
+ }
+}

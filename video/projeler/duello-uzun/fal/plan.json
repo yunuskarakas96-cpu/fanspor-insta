@@ -43,6 +43,62 @@
    "gorsel": "Medium shot of a dense crowd of football supporters in white at night in the stands, all watching the pitch off camera with held breath, hands clasped, faces tense, soft background.",
    "hareket": "Slow motion: at the same instant the whole crowd in white realises their team has conceded a goal. Hands go to heads, faces fall in disbelief, people freeze and sink into their seats. Slow push in. No celebration. No cuts.",
    "sure": "5"
+  },
+  {
+   "id": "g",
+   "sec": "g_1.png",
+   "stil": "Cinematic film still, anamorphic 2.39:1, ARRI Alexa, natural film grain, deep blacks, shallow depth of field, photorealistic, no logos, no text, no letters, no recognizable faces. ",
+   "gorsel": "Inside a football goal at night, camera low behind the white net, a classic white football a metre in front of the net flying straight at it, wet grass, floodlight bokeh, players far out of focus.",
+   "hareket": "Slow motion: the ball slams into the net toward the camera, the net bulges violently, water droplets spray, the ball drops. One ball only. No cuts.",
+   "sure": "3"
+  },
+  {
+   "id": "h",
+   "sec": "h_1.png",
+   "stil": "Cinematic film still, anamorphic 2.39:1, ARRI Alexa, natural film grain, deep blacks, shallow depth of field, photorealistic, no logos, no text, no letters, no recognizable faces. ",
+   "gorsel": "A small boy of about twelve seen only from behind, small old suitcase in hand, standing alone on an island harbour at blue hour looking at the dark ocean, a distant ship light, wind in his jacket, 1990s.",
+   "hareket": "The boy stands still, wind moves his jacket and hair, waves roll, very slow push in from behind. No cuts.",
+   "sure": "5"
+  },
+  {
+   "id": "j",
+   "sec": "j_1.png",
+   "stil": "Cinematic film still, anamorphic 2.39:1, ARRI Alexa, natural film grain, deep blacks, shallow depth of field, photorealistic, no logos, no text, no letters, no recognizable faces. ",
+   "gorsel": "Extreme close up of a man's hand with a blue ballpoint pen about to write on a white paper napkin on a cafe table, warm tungsten light, espresso cup out of focus, dark background, blank napkin.",
+   "hareket": "The hand slowly writes a line on the napkin, tiny natural finger movement, shallow focus, slow push in. No cuts.",
+   "sure": "5"
+  },
+  {
+   "id": "m",
+   "sec": "m_1.png",
+   "stil": "Cinematic film still, anamorphic 2.39:1, ARRI Alexa, natural film grain, deep blacks, shallow depth of field, photorealistic, no logos, no text, no letters, no recognizable faces. ",
+   "gorsel": "A dark elegant empty restaurant at night, one small table with white cloth set for two, two empty chairs facing each other, a single candle, untouched plates and glasses, window with rain in the background.",
+   "hareket": "Very slow dolly in toward the table, the candle flame flickers, rain runs down the window. No cuts.",
+   "sure": "8"
+  },
+  {
+   "id": "n",
+   "sec": "n_1.png",
+   "stil": "Cinematic film still, anamorphic 2.39:1, ARRI Alexa, natural film grain, deep blacks, shallow depth of field, photorealistic, no logos, no text, no letters, no recognizable faces. ",
+   "gorsel": "Two sharp mountain peaks rising above a sea of clouds at dawn, a tiny lone human silhouette standing on top of each peak, facing each other across the abyss, cold blue sky on the left, warm red sky on the right.",
+   "hareket": "Very slow aerial drift forward between the two peaks, clouds flow below, the two tiny figures stand still. No cuts.",
+   "sure": "6"
+  },
+  {
+   "id": "r",
+   "sec": "r_1.png",
+   "stil": "Cinematic film still, anamorphic 2.39:1, ARRI Alexa, natural film grain, deep blacks, shallow depth of field, photorealistic, no logos, no text, no letters, no recognizable faces. ",
+   "gorsel": "A steep football stand at night filled with supporters wearing plain black and white striped scarves and dark coats, seen from pitch level, most still seated, soft warm floodlight haze.",
+   "hareket": "The supporters rise to their feet one after another and applaud slowly with respect, slow motion, haze drifts. No cuts.",
+   "sure": "5"
+  },
+  {
+   "id": "s",
+   "sec": "s_1.png",
+   "stil": "Cinematic film still, anamorphic 2.39:1, ARRI Alexa, natural film grain, deep blacks, shallow depth of field, photorealistic, no logos, no text, no letters, no recognizable faces. ",
+   "gorsel": "A dark stadium tunnel seen from behind, two football players as black silhouettes walking side by side toward the blinding white light of the pitch, one in a plain white shirt, one in a plain dark red and blue shirt, no numbers, no names, steam in the air.",
+   "hareket": "The two silhouettes walk slowly side by side away from camera toward the light, slow motion, light rays and steam. No cuts.",
+   "sure": "6"
   }
  ]
 }

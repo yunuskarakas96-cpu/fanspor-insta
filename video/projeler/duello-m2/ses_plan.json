@@ -1,0 +1,20 @@
+{
+ "efektler": [
+  {
+   "id": "bosstat",
+   "prompt": "empty stadium at night, single football kick echoing far away, players voices distant, cold air, large reverb",
+   "sure": 6,
+   "etki": 0.6
+  },
+  {
+   "id": "fluor",
+   "prompt": "restaurant room tone late at night, almost empty, faint cutlery, candle quiet",
+   "sure": 8,
+   "etki": 0.6
+  }
+ ],
+ "muzik": {
+  "ms": 120000,
+  "prompt": "Original score for a prestige sports documentary, rivalry chapter. No vocals. Pulsing low string ostinato, ticking muted pizzicato, deep taiko accents, brass swells, building tension step by step, relentless, elegant, never epic trailer cliche. 92 bpm, D minor, dark, cinematic."
+ }
+}
