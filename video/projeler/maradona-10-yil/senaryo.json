@@ -1,0 +1,36 @@
+{
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Maradona'nın doktoruna 10 yıl hapis | Ama hiçbiri cezaevine girmiyor",
+  "kanca": "Maradona'nın doktoruna on yıl hapis. Ama onu cezaevinde görmeyeceksin.",
+  "kanca_en": "Maradona's doctor got 10 years. But you won't see him in jail.",
+  "kanca_en_dosya": "video/projeler/maradona-10-yil/kanca_en.txt",
+  "kanca_puan": 93.8,
+  "metin": "Maradona'nın doktoruna on yıl hapis. Ama onu cezaevinde görmeyeceksin. {Diego Maradona|Diego Maradona}, yirmi beş Kasım iki bin yirmide, altmış yaşında evinde hayatını kaybetti. Beyin ameliyatından sadece birkaç hafta sonraydı. Altı yıl sonra, bugün Arjantin'de karar çıktı. Sağlık ekibindeki altı kişinin altısı da suçlu bulundu. Özel doktoru, beyin cerrahı {Leopoldo Luke|Leopoldo Luque}: on yıl. Psikiyatrist {Agustina Kosaçov|Agustina Cosachov}: dokuz yıl. Evde bakım koordinatörü {Nensi Forlini|Nancy Forlini}: sekiz yıl. Diğer üç kişi de hapis cezası aldı. Elli bir duruşma, yetmişten fazla tanık. Mahkemenin önünde taraftarlar gözyaşlarıyla kutladı. Kızı {Dalma|Dalma}: Artık huzur içinde yatabilir, dedi. Ama altı sanığın hepsi itiraz edecek. Karar kesinleşene kadar hiçbiri cezaevine girmiyor. Sence bu ceza yeterli mi? Yorumlara yaz.",
+  "aciklama": "Maradona'nın doktoruna 10 yıl hapis, ama kimse şimdilik cezaevine girmiyor.\n\nArjantin'de San Isidro mahkemesi, Maradona'nın 2020'deki ölümüyle ilgili davada sağlık ekibindeki 6 kişinin hepsini suçlu buldu. Beyin cerrahı Leopoldo Luque 10, psikiyatrist Agustina Cosachov 9, bakım koordinatörü Nancy Forlini 8 yıl hapis cezası aldı. Sanıklar karara itiraz edecek; karar kesinleşene kadar cezaevine girmeyecekler.\n\nSence bu ceza yeterli mi? Yorumlara yaz.\n\n#maradona #arjantin #futbol",
+  "etiketler": ["maradona", "diego maradona", "maradona davası", "leopoldo luque", "arjantin", "napoli", "futbol efsanesi"],
+  "muzik": {
+    "prompt": "somber cinematic piano and low strings for a football documentary short, slow heartbeat pulse, tension rising toward a courtroom verdict, restrained drums, no vocals",
+    "ses": 0.22
+  },
+  "kapak": {
+    "foto": "maradona_portre.jpg",
+    "ust": "DOKTORUNA",
+    "buyuk": "10 YIL",
+    "rozet": "6/6",
+    "rozet_alt": "SUÇLU BULUNDU"
+  },
+  "grafik_onerisi": [
+    {"kelime": "altısı", "grafik": {"tip": "halka", "deger": 6, "max": 6, "kicker": "MARADONA DAVASI", "baslik": "SAĞLIK EKİBİ", "alt_baslik": "SUÇLU BULUNDU", "etiket": "6 SANIKTAN 6'SI"}},
+    {"kelime": "on", "grafik": {"tip": "kiyas", "baslik": "HAPİS CEZASI (YIL)", "satirlar": [{"ad": "LUQUE (DOKTOR)", "deger": 10}, {"ad": "COSACHOV (PSİKİYATRİST)", "deger": 9}, {"ad": "FORLINI (KOORDİNATÖR)", "deger": 8}], "rozet": "10 YIL"}}
+  ],
+  "fotograf_istegi": [
+    "maradona_portre: Maradona temiz yüz portre, Arjantin ya da Napoli formasıyla (kapak)",
+    "maradona_1986: Maradona 1986 Dünya Kupası'nı kaldırırken",
+    "maradona_son: Maradona'nın son yıllarından bir fotoğraf (Gimnasia teknik direktörlüğü, 2020)",
+    "luque: Doktor Leopoldo Luque, mahkemede ya da basın önünde",
+    "mahkeme: San Isidro mahkemesi önünde taraftarlar, 22 Aralık 2026 karar günü",
+    "napoli_mural: Napoli'deki Maradona duvar resmi ya da taraftar anma alanı"
+  ],
+  "kaynak": "6 sanığın 6'sı suçlu, Luque 10, Cosachov 9, Forlini 8 yıl: AA, Hürriyet, Sporx, Goal, RMC, Tuttosport, The Athletic, BBC, Reuters, Al Jazeera (22 Aralık 2026, 27 kaynak). Diğer üç sanığa da hapis (cezalar 3-10 yıl arası): ESPN, El País, Bleacher Report. 51 duruşma, 70'ten fazla tanık: Goal, Mundo Deportivo. Ölüm 25 Kasım 2020, 60 yaş: Goal, Mirror. Sanıkların hepsi itiraz edecek: RMC; hiçbiri şimdilik cezaevine girmiyor: El País. Dalma Maradona'nın 'huzur içinde yatabilir' sözü: Mundo Deportivo, RMC. Taraftarların kutlaması: Mundo Deportivo, HLN."
+}
