@@ -50,3 +50,4 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ru
 2026-12-21 18:07:46 | YAYINLANDI 2026-12-21_fenerbahce-39-gol.json -> 18126772880070662
 2026-12-21 18:08:26 | YAYINLANDI 2026-12-21_ronaldo-messi-54.json -> 18148999036586222
 2026-12-22 15:45:50 | YAYINLANDI 2026-12-22_montella-corum.json -> 17925250329516578
+2026-12-22 19:57:45 | YAYINLANDI 2026-12-22_ronaldo-messi-ucl.json -> 18441445009146198
