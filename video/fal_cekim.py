@@ -18,7 +18,7 @@ def main(d, asama):
     for c in p["cekimler"]:
         if asama == "gorsel":
             if os.path.exists(f"{d}/{c['id']}_1.png"): continue
-            o = cagir("fal-ai/nano-banana-pro", {"prompt": c["gorsel"] + " " + p["stil"], "num_images": 2, "aspect_ratio": "21:9", "resolution": "2K", "output_format": "png"})
+            o = cagir("fal-ai/nano-banana-pro", {"prompt": c["gorsel"] + " " + c.get("stil", p["stil"]), "num_images": 2, "aspect_ratio": "21:9", "resolution": "2K", "output_format": "png"})
             for i, g in enumerate(o.get("images", []), 1): open(f"{d}/{c['id']}_{i}.png", "wb").write(requests.get(g["url"], timeout=120).content); print("kare", c["id"], i)
         elif c.get("sec") and not os.path.exists(f"{d}/{c['id']}.mp4"):
             b = "data:image/png;base64," + base64.b64encode(open(f"{d}/{c['sec']}", "rb").read()).decode()
