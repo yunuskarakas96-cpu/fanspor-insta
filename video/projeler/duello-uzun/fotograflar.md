@@ -46,3 +46,8 @@ S5. [bağıran taraftar silüeti](https://www.pexels.com/search/videos/football%
 S6. [okyanus ve ada, havadan](https://www.pexels.com/search/videos/ocean%20island%20aerial/?orientation=landscape)
 S7. [sokakta top oynayan çocuk, arkadan](https://www.pexels.com/search/videos/kid%20playing%20football%20street/?orientation=landscape)
 S8. [boş sandalye ya da masa, loş ışık](https://www.pexels.com/search/videos/empty%20table%20dark%20room/?orientation=landscape)
+
+## Durum (22 Aralık, 1. grup)
+Geldi: 1, 2, 3, 8, 9, 10, 30, 31, 32. Kliple karşılandı: 11, 12, 13.
+Bekleniyor: 4, 5, 6, 7, 14-29, 33 ve stok videolar.
+Not: 10'un altındaki skor grafiği kırpılacak. 30 yapay zekâyla işlenmiş görünüyor, gerçek ajans fotoğrafı gelirse değiştirilecek. Klipler "Rankify" kanalından (FREE CLIP), hak sahibi yayıncı: kısa ve işlenmiş kullanılacak, her birinin fotoğraf yedeği olacak.

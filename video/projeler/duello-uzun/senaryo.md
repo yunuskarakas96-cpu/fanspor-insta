@@ -75,6 +75,7 @@ Katar, 2022. [28] Ronaldo çeyrek finalde elendi. Tünele ağlayarak girdi. [29]
 Hikâye burada bitebilirdi. Bitmedi. Dört yıl sonra ikisi de geri döndü. Biri 41 yaşında. Biri 39.
 Son on altı. Portekiz'in karşısında İspanya. Bir sıfır. [30] Ronaldo'nun Dünya Kupası orada bitti.
 Final. Arjantin'in karşısında yine İspanya. Yine bir sıfır. [31]
+[15][31b] On iki yıl önce Maracanã'da kupanın yanından eli boş geçmişti. (…) Yine geçiyor. Yine bakıyor. [31c] Ama bu kez onu bir kere kaldırmış biri olarak.
 Ronaldo'nun penaltıyı kaçırdığı ülke. Messi'nin peçeteyle geldiği ülke. Birbirlerini büyüttükleri ülke. Kapıyı da o kapattı.
 
 ## 10. Son söz
