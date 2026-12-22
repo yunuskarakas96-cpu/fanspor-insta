@@ -3,36 +3,52 @@ import React from "react";
 import { AbsoluteFill, Audio, Composition, Easing, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { loadFont } from "@remotion/fonts";
 import OLCU from "./duello_olcu.json";
+import FOLCU from "./film_olcu.json";
 loadFont({ family: "OswaldV", url: staticFile("Oswald.ttf"), weight: "200 700" });
 
-const FPS = 24, SURE = 83, W = 1920, H = 1080, BANT = 138;
-const KOYU = "#04060B", BUZ = "#9FD3FF", ALTIN = "#E9C988";
-const useT = () => useCurrentFrame() / FPS;
-const E = { out: Easing.bezier(0.16, 1, 0.3, 1), in: Easing.bezier(0.6, 0, 0.9, 0.4), io: Easing.bezier(0.65, 0, 0.35, 1), sin: Easing.bezier(0.37, 0, 0.63, 1), lin: (x: number) => x };
-const ip = (t: number, a: number, b: number, x: number, y: number, e: (n: number) => number = E.sin) => interpolate(t, [a, b], [x, y], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: e });
-const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
-const D = (s: string) => staticFile(`duello/${s}`);
+export const FPS = 24, SURE = 83, W = 1920, H = 1080, BANT = 138;
+export const KOYU = "#04060B", BUZ = "#9FD3FF", ALTIN = "#E9C988";
+export const useT = () => useCurrentFrame() / FPS;
+export const E = { out: Easing.bezier(0.16, 1, 0.3, 1), in: Easing.bezier(0.6, 0, 0.9, 0.4), io: Easing.bezier(0.65, 0, 0.35, 1), sin: Easing.bezier(0.37, 0, 0.63, 1), lin: (x: number) => x };
+export const ip = (t: number, a: number, b: number, x: number, y: number, e: (n: number) => number = E.sin) => interpolate(t, [a, b], [x, y], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: e });
+export const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+export const D = (s: string) => staticFile(`duello/${s}`);
 
 type Ad = keyof typeof OLCU;
-const Kat: React.FC<{ s: Ad; ax: number; ay: number; x: number; y: number; k: number; f?: string; o?: number; style?: React.CSSProperties }> = ({ s, ax, ay, x, y, k, f, o = 1, style }) => {
+export const Kat: React.FC<{ s: Ad; ax: number; ay: number; x: number; y: number; k: number; f?: string; o?: number; style?: React.CSSProperties }> = ({ s, ax, ay, x, y, k, f, o = 1, style }) => {
   const [, , w, h] = OLCU[s];
   return <Img src={D(`${s}.png`)} style={{ position: "absolute", left: 0, top: 0, width: w, height: h, maxWidth: "none", transformOrigin: `${ax}px ${ay}px`, transform: `translate(${x - ax}px,${y - ay}px) scale(${k})`, filter: f, opacity: o, ...style }} />; };
-const Res: React.FC<{ s: string; k?: number; x?: number; y?: number; o?: number; f?: string; org?: string }> = ({ s, k = 1, x = 0, y = 0, o = 1, f, org = "50% 50%" }) => (
+export const Res: React.FC<{ s: string; k?: number; x?: number; y?: number; o?: number; f?: string; org?: string }> = ({ s, k = 1, x = 0, y = 0, o = 1, f, org = "50% 50%" }) => (
   <Img src={D(s)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", transformOrigin: org, transform: `translate(${x}px,${y}px) scale(${k})`, opacity: o, filter: f }} />);
-const Sis: React.FC<{ bas: number; o?: number; k?: number; y?: number; ters?: boolean }> = ({ bas, o = 0.4, k = 1.2, y = 0, ters }) => (
+export const Sis: React.FC<{ bas: number; o?: number; k?: number; y?: number; ters?: boolean }> = ({ bas, o = 0.4, k = 1.2, y = 0, ters }) => (
   <Sequence from={Math.round(bas * FPS)} layout="none"><OffthreadVideo muted src={D("sis.mp4")} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", mixBlendMode: "screen", opacity: o, WebkitMaskImage: "linear-gradient(180deg, transparent 0%, #000 38%)", transform: `translateY(${y}px) scale(${ters ? -k : k},${k})` }} /></Sequence>);
-const Duman: React.FC<{ y: number; hiz?: number; o?: number; renk?: string; k?: number }> = ({ y, hiz = 16, o = 0.2, renk = "#BFD8F0", k = 1.6 }) => { const t = useT();
+export const Duman: React.FC<{ y: number; hiz?: number; o?: number; renk?: string; k?: number }> = ({ y, hiz = 16, o = 0.2, renk = "#BFD8F0", k = 1.6 }) => { const t = useT();
   return <div style={{ position: "absolute", left: -800, top: y, width: 4400, height: 1200, backgroundColor: renk, opacity: o, transform: `translateX(${-t * hiz}px) scale(${k})`, WebkitMaskImage: `url(${D("duman.png")})`, WebkitMaskSize: "1600px 1200px", WebkitMaskRepeat: "repeat-x" }} />; };
-const Toz: React.FC<{ n?: number; seed?: number; o?: number }> = ({ n = 34, seed = 0, o = 1 }) => { const t = useT();
+export const Toz: React.FC<{ n?: number; seed?: number; o?: number }> = ({ n = 34, seed = 0, o = 1 }) => { const t = useT();
   return <>{Array.from({ length: n }, (_, i) => { const z = 0.4 + rnd(i * 7 + seed) * 1.8, y = (((rnd(i * 3 + seed) * 1200 - t * 16 * z) % 1200) + 1200) % 1200 - 60;
     return <div key={i} style={{ position: "absolute", left: rnd(i + seed) * W + Math.sin(t * 0.5 + i) * 20 * z, top: y, width: 3.4 * z, height: 3.4 * z, borderRadius: 9, background: "#FFF3DC", opacity: o * (0.1 + 0.35 * rnd(i * 11 + seed)), filter: z > 1.6 ? "blur(2.5px)" : undefined }} />; })}</>; };
-const Kart: React.FC<{ a: number; b: number; ust: string; alt?: string; y?: number; x?: number; hiza?: "left" | "center" | "right"; boy?: number }> = ({ a, b, ust, alt, y = 780, x = 170, hiza = "left", boy = 92 }) => { const t = useT(); if (t < a || t > b) return null;
+export const Kart: React.FC<{ a: number; b: number; ust: string; alt?: string; y?: number; x?: number; hiza?: "left" | "center" | "right"; boy?: number }> = ({ a, b, ust, alt, y = 780, x = 170, hiza = "left", boy = 92 }) => { const t = useT(); if (t < a || t > b) return null;
   const p = ip(t, a, a + 1.4, 0, 1, E.out), o = p * (1 - ip(t, b - 0.7, b, 0, 1));
   return <div style={{ position: "absolute", left: hiza === "left" ? x : 0, right: hiza === "left" ? undefined : hiza === "right" ? x : 0, top: y, textAlign: hiza, opacity: o, color: "white", fontFamily: "OswaldV" }}>
     <div style={{ fontWeight: 300, fontSize: boy, letterSpacing: 10 + (1 - p) * 26, lineHeight: 1.1, textShadow: "0 0 40px rgba(0,0,0,.7)" }}>{ust}</div>
     {alt && <div style={{ fontWeight: 300, fontSize: 34, letterSpacing: 12, marginTop: 14, color: "#CFE6FF", textShadow: "0 0 14px rgba(0,0,0,.9)", opacity: ip(t, a + 0.6, a + 1.6, 0, 1) }}>{alt}</div>}</div>; };
-const Goster: React.FC<{ a: number; b: number; gir?: number; cik?: number; children: React.ReactNode }> = ({ a, b, gir = 0, cik = 0, children }) => { const t = useT(); if (t < a - 1e-6 || t >= b) return null;
+export const Goster: React.FC<{ a: number; b: number; gir?: number; cik?: number; children: React.ReactNode }> = ({ a, b, gir = 0, cik = 0, children }) => { const t = useT(); if (t < a - 1e-6 || t >= b) return null;
   return <AbsoluteFill style={{ opacity: (gir ? ip(t, a, a + gir, 0, 1) : 1) * (cik ? 1 - ip(t, b - cik, b, 0, 1) : 1) }}>{children}</AbsoluteFill>; };
+
+/* derinlikli fotoğraf: p,q = [odak x, odak y, yakınlık]; yakınlık 1 = fotoğraf genişliği ekran genişliği */
+export type N3 = [number, number, number];
+export const Foto: React.FC<{ s: string; a: number; b: number; p: N3; q: N3; d?: number; px?: number; py?: number; f?: string; e?: (n: number) => number; tek?: boolean; vin?: number; children?: React.ReactNode }> = ({ s, a, b, p, q, d = 0.03, px = 960, py = 540, f, e = E.lin, tek, vin = 0.75, children }) => {
+  const t = useT(); if (t < a - 1e-6 || t >= b) return null;
+  const [w, h] = (FOLCU as unknown as Record<string, [number, number]>)[s], u = ip(t, a, b, 0, 1, e), cx = p[0] + (q[0] - p[0]) * u, cy = p[1] + (q[1] - p[1]) * u, z = p[2] * Math.pow(q[2] / p[2], u), m = (1920 * z) / w;
+  const st = (k: number, dx: number): React.CSSProperties => ({ position: "absolute", left: 0, top: 0, width: w, height: h, maxWidth: "none", transformOrigin: "0 0", transform: `translate(${px + dx - cx * w * m * k}px, ${py - cy * h * m * k}px) scale(${m * k})` });
+  const kenar = z < 0.999 ? "linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%)" : undefined;
+  return (<AbsoluteFill style={{ background: "#020308", overflow: "hidden", filter: f }}>
+    <Img src={D(`f/${s}_f.jpg`)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", transform: `scale(${1.25 + u * 0.05})` }} />
+    {!tek && <Img src={D(`f/${s}_b.jpg`)} style={{ ...st(1, 0), WebkitMaskImage: kenar }} />}
+    <Img src={D(`f/${s}_k.webp`)} style={st(1 + d * (0.3 + 0.7 * u), (0.5 - u) * d * 260)} />
+    {children && <div style={st(1, 0)}>{children}</div>}
+    <AbsoluteFill style={{ background: `radial-gradient(ellipse 76% 86% at 50% 48%, transparent 42%, rgba(2,4,9,${vin}) 100%)` }} />
+  </AbsoluteFill>); };
 
 /* 0 – 6.3 : Nou Camp karanlıkta, ışıklar sıra sıra yanar (gerçek fotoğraf) */
 const YAN = [1.2, 1.7, 2.1], LAMBA = [[60, 86], [150, 92], [330, 108], [517, 132], [592, 136], [700, 140], [868, 148], [992, 150], [1232, 150]];
@@ -67,7 +83,7 @@ const Ikisi: React.FC = () => {
 };
 
 /* 13.4 – 21 : penaltı (fal.ai canlandırması, oyuncu kimliksiz) */
-const Klip: React.FC<{ s: string; bas: number; a: number; b: number; k?: [number, number]; org?: string }> = ({ s, bas, a, b, k = [1, 1.03], org = "50% 55%" }) => { const t = useT(); if (t < a - 1e-6 || t >= b) return null;
+export const Klip: React.FC<{ s: string; bas: number; a: number; b: number; k?: [number, number]; org?: string }> = ({ s, bas, a, b, k = [1, 1.03], org = "50% 55%" }) => { const t = useT(); if (t < a - 1e-6 || t >= b) return null;
   return <Sequence from={Math.round(a * FPS)} layout="none"><OffthreadVideo muted startFrom={Math.round(bas * FPS)} src={D(s)} style={{ position: "absolute", left: 0, top: 133, width: 1920, height: 814, transformOrigin: org, transform: `scale(${ip(t, a, b, k[0], k[1], E.lin)})`, filter: "contrast(1.06) saturate(.86) brightness(.92)" }} /></Sequence>; };
 const Penalti: React.FC = () => (<AbsoluteFill style={{ background: "#000" }}>
     <Klip s="p_a.mp4" bas={0.4} a={13.4} b={17.5} k={[1.02, 1.1]} /><Klip s="p_c.mp4" bas={0.9} a={17.5} b={19.17} k={[1.04, 1.1]} org="38% 60%" /><Klip s="p_b.mp4" bas={0.25} a={19.17} b={20.95} k={[1.02, 1.05]} />
@@ -92,9 +108,9 @@ const Yillar: React.FC = () => { const t = useT(), i = Math.max(0, Math.min(8, M
     <div style={{ position: "absolute", left: 0, right: 0, bottom: 190, textAlign: "center", fontFamily: "OswaldV", fontWeight: 300, fontSize: 76, letterSpacing: 26, color: "white", textShadow: "0 0 30px #000" }}>{2009 + i}</div></AbsoluteFill>); };
 
 /* 33.15 – 55.4 : Madrid, dirsek, peçete, uzatma */
-const Flas: React.FC<{ n?: number; g?: number; s?: number }> = ({ n = 30, g = 1, s = 0 }) => { const t = useT(); return <>{Array.from({ length: n }, (_, i) => { const p = Math.max(0, Math.sin(t * (2 + rnd(i + s) * 3) + i * 7));
+export const Flas: React.FC<{ n?: number; g?: number; s?: number }> = ({ n = 30, g = 1, s = 0 }) => { const t = useT(); return <>{Array.from({ length: n }, (_, i) => { const p = Math.max(0, Math.sin(t * (2 + rnd(i + s) * 3) + i * 7));
   return <div key={i} style={{ position: "absolute", left: rnd(i + 3 + s) * 1920, top: 150 + rnd(i * 5 + s) * 430, width: 30, height: 30, borderRadius: 30, background: "radial-gradient(circle,#fff,rgba(190,215,255,.3) 40%,transparent 70%)", opacity: Math.min(1, Math.pow(p, 12) * g) }} />; })}</>; };
-const DIR = 38.3;
+const DIR = 38.3, GOLBAS = 0.1;
 const Madrid: React.FC = () => { const t = useT();
   if (t < 37.1) return (<AbsoluteFill style={{ background: KOYU }}><Klip s="p_e.mp4" bas={0.2} a={33.15} b={37.1} k={[1.2, 1.3]} org="62% 45%" />
     <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 45%, rgba(3,5,11,.88) 90%)" }} /><Kart a={33.5} b={37.1} ust="23 NİSAN 2017" alt="SANTIAGO BERNABÉU  ·  MADRİD" y={715} /></AbsoluteFill>);
@@ -106,21 +122,18 @@ const Madrid: React.FC = () => { const t = useT();
   if (t < 47.5) { const u = t - 43; return (<AbsoluteFill style={{ background: KOYU }}><Res s="f20.jpg" k={1.15 + u * 0.004} x={-u * 4} /><Duman y={200} o={0.12} /><Flas n={22} g={0.7} s={40} />
     <Kat s="m17" ax={400} ay={360} x={960 - u * 3} y={510} k={1.36 - u * 0.03} /><AbsoluteFill style={{ background: "radial-gradient(ellipse 60% 85% at 50% 45%, transparent 40%, rgba(3,5,10,.85) 100%)" }} /></AbsoluteFill>); }
   if (t < 50.3) { const u = t - 47.5; return (<AbsoluteFill style={{ background: "#000" }}><Res s="pecete.jpg" k={1.02 + u * 0.03} org="53% 70%" f="saturate(.85) brightness(.9)" y={-40} /><Sis bas={47.6} o={0.2} y={120} k={1.4} /><AbsoluteFill style={{ background: "radial-gradient(ellipse 65% 80% at 52% 58%, transparent 40%, rgba(2,4,8,.85) 100%)", opacity: 1 }} /><AbsoluteFill style={{ background: "#000", opacity: ip(t, 49.8, 50.3, 0, 1) }} /></AbsoluteFill>); }
-  if (t >= 54.2) return (<AbsoluteFill style={{ background: "#000" }}><Klip s="p_f.mp4" bas={0.85} a={54.2} b={57} k={[1.06, 1.14]} org="60% 45%" /><AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 85% at 55% 50%, transparent 45%, rgba(2,4,8,.85) 100%)" }} /><AbsoluteFill style={{ background: "white", opacity: Math.exp(-(t - 54.2) * 9) * 0.5 }} /></AbsoluteFill>);
+  if (t >= 54.0) return (<AbsoluteFill style={{ background: "#000" }}><Klip s="p_g.mp4" bas={GOLBAS} a={54.0} b={54.86} k={[1.1, 1.2]} org="58% 42%" />
+    <Klip s="p_f.mp4" bas={1.32} a={54.86} b={57} k={[1.16, 1.24]} org="62% 42%" /><AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 88% at 55% 50%, transparent 50%, rgba(2,4,8,.8) 100%)" }} /></AbsoluteFill>);
   const fl = t >= 54.15 ? Math.exp(-(t - 54.15) * 2.2) : 0, p = ip(t, 50.6, 52, 0, 1, E.out);
   return (<AbsoluteFill style={{ background: "#000", opacity: ip(t, 50.3, 51, 0, 1) }}><Res s="bern.jpg" k={1.3 + (t - 50.3) * 0.02} f={`brightness(${0.4 + fl * 1.5})`} /><Duman y={200} o={0.18} hiz={40} /><Flas n={46} g={0.8 + fl * 6} s={80} />
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 60% 70% at 50% 50%, rgba(3,5,11,.55), rgba(3,5,11,.85) 100%)", opacity: 1 - fl * 0.8 }} />
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}><div style={{ fontFamily: "OswaldV", fontWeight: 200, fontSize: 300, color: "white", letterSpacing: 14, opacity: p * (1 - ip(t, 54.12, 54.2, 0, 1, E.lin)), transform: `scale(${1 + (t - 50.6) * 0.012})`, textShadow: "0 0 90px rgba(120,175,240,.5)" }}>90<span style={{ color: BUZ }}>+2'</span></div></AbsoluteFill>
     <AbsoluteFill style={{ background: "white", opacity: fl * 0.42 }} /></AbsoluteFill>); };
 
-/* 42.4 – 50.6 : forma */
-const Forma: React.FC = () => { const t = useT(), g = ip(t, 44.3, 48.2, 0, 1, Easing.bezier(0.5, 0, 0.15, 1)), u = t - 42.4;
-  // 10 numaranın kumaşından başlar, bütün stada açılır
-  const k = 2.7 - g * 1.93 - u * 0.004, x = 960 + g * 60, y = 560 - u * 14 * (1 - g) + g * 40;
-  return (<AbsoluteFill style={{ background: KOYU }}><Res s="f21.jpg" k={1.5 - g * 0.36} y={-20} f={`blur(${5 - g * 2}px) brightness(${0.35 + g * 0.55})`} />
-    {Array.from({ length: 34 }, (_, i) => { const p = Math.max(0, Math.sin(t * (2.4 + rnd(i) * 3) + i * 5)); return <div key={i} style={{ position: "absolute", left: rnd(i + 13) * 1920, top: 130 + rnd(i * 5 + 1) * 480, width: 34, height: 34, borderRadius: 30, background: "radial-gradient(circle,#fff,rgba(190,215,255,.35) 35%,transparent 70%)", opacity: g * Math.pow(p, 10) }} />; })}
-    <Kat s="m_forma" ax={1070} ay={560} x={x} y={y} k={k} f={`brightness(${ip(t, 42.4, 43.6, 0.25, 0.8) + g * 0.22})`} />
-    <Sis bas={45.2} o={0.25} y={280} k={1.5} /><AbsoluteFill style={{ background: "radial-gradient(ellipse 72% 85% at 55% 48%, transparent 45%, rgba(3,5,10,.85) 100%)" }} /><Toz n={30} seed={90} /></AbsoluteFill>); };
+/* 41.3 – 50.6 : forma. Önce bütün stat (gerçek geniş fotoğraf), sonra isim */
+const Forma: React.FC = () => { const t = useT();
+  if (t < 46.6) return <AbsoluteFill><Foto s="formag" a={41.3} b={46.6} p={[0.47, 0.34, 1.62]} q={[0.52, 0.42, 1.06]} d={0.02} /><Flas n={16} g={0.7} s={13} /></AbsoluteFill>;
+  return <AbsoluteFill><Foto s="forma" a={46.6} b={51} p={[0.62, 0.52, 1.34]} q={[0.55, 0.47, 1.12]} d={0.035} /><Flas n={26} g={0.9} s={33} /></AbsoluteFill>; };
 
 /* 50.4 – 53.7 : sırt sırta */
 const Duello: React.FC = () => { const t = useT(), u = t - 50.2;
@@ -152,8 +165,8 @@ export const Acilis: React.FC<{ ses?: boolean }> = ({ ses }) => { const f = useC
     <Goster a={6.0} b={13.6} gir={0.9} cik={0.5}><Ikisi /></Goster><Goster a={0} b={6.6} cik={0.7}><Isiklar /></Goster>
     <Goster a={13.4} b={20.95}><Penalti /></Goster>
     <Kay s={1}><Goster a={20.7} b={25} gir={0.8} cik={1}><Kacirdi /></Goster><Goster a={24.5} b={29.3} cik={1}><Sifir /></Goster>
-      <Goster a={MON} b={MON + 9 * ADIM}><Yillar /></Goster><Goster a={33.15} b={56.6} cik={0.5}><Madrid /></Goster></Kay>
-    <Kay s={15.4}><Goster a={42.4} b={50.8} gir={0.5} cik={0.6}><Forma /></Goster><Goster a={50.4} b={53.5} gir={0.6}><Duello /></Goster>
+      <Goster a={MON} b={MON + 9 * ADIM}><Yillar /></Goster><Goster a={33.15} b={56.7}><Madrid /></Goster></Kay>
+    <Kay s={15.4}><Goster a={41.3} b={50.8} cik={0.6}><Forma /></Goster><Goster a={50.4} b={53.5} gir={0.6}><Duello /></Goster>
       <Goster a={53.5} b={60} cik={0.8}><Ayni /></Goster><Goster a={60} b={67.6} cik={1.6}><Baslik /></Goster></Kay>
     <div style={{ position: "absolute", inset: -512, backgroundImage: `url(${D("gren.png")})`, backgroundPosition: `${Math.floor(rnd(f) * 512)}px ${Math.floor(rnd(f + 99) * 512)}px`, mixBlendMode: "overlay", opacity: 0.17 }} />
     <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: BANT, background: "#000" }} /><div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: BANT, background: "#000" }} />
