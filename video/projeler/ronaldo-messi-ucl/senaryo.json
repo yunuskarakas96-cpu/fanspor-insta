@@ -1,6 +1,6 @@
 {
   "tarz": "foto",
-  "durum": "taslak: kullanıcı kurguyu beğenmedi, Remotion ile yeniden yapılıyor",
+  "durum": "hazır",
   "baslik": "Ronaldo 140, Messi 129: Şampiyonlar Ligi'nin kralı kim?",
   "kanca": "140'a 129. Şampiyonlar Ligi'nde kimin önde olduğuna inanmayacaksın.",
   "kanca_en": "140 to 129. You won't believe who leads the Champions League.",
@@ -154,7 +154,7 @@
     "tamam: kullanıcı 6 fotoğraf gönderdi (22 Aralık). ikili-arka.jpg bilinen bir montaj, sadece kapanışta."
   ],
   "kaynak": "UCL golleri 140/129: UEFA, Opta Analyst. Ballon d'Or 8/5 ve UCL kupaları 5/4: Olympics.com, beIN Sports.",
-  "yayin_iptal": {
+  "yayin": {
     "youtube": "2026-12-22 19:15"
   }
 }
