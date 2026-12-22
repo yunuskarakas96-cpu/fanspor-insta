@@ -1,30 +1,147 @@
 {
   "tarz": "foto",
-  "durum": "hazır",
+  "durum": "taslak: kullanıcı kurguyu beğenmedi, Remotion ile yeniden yapılıyor",
   "baslik": "Ronaldo 140, Messi 129: Şampiyonlar Ligi'nin kralı kim?",
   "kanca": "140'a 129. Şampiyonlar Ligi'nde kimin önde olduğuna inanmayacaksın.",
   "kanca_en": "140 to 129. You won't believe who leads the Champions League.",
   "kanca_puan": 83.0,
   "metin": "140'a 129. Şampiyonlar Ligi'nde kimin önde olduğuna inanmayacaksın. {Mesi|Messi} 8 kez {Balon dor|Ballon d'Or} kazandı. Ronaldo 5. Ödüllerde {Mesi|Messi} açık ara önde. Ama bir rakam var ki {Mesi|Messi} hiç yetişemedi. Şampiyonlar Ligi golleri. Ronaldo 140. {Mesi|Messi} 129. Aradaki fark 11 gol. Kupada da Ronaldo önde. 5'e 4. Sence hangisi daha değerli? {Balon dor|Ballon d'Or} mu, Şampiyonlar Ligi mi? Yorumlara yaz.",
   "aciklama": "Ronaldo 140, Messi 129. Şampiyonlar Ligi'nin tüm zamanlar gol kralı Ronaldo.\n\nMessi 8 Ballon d'Or ile ödüllerde önde, Ronaldo 5'te. Ama Şampiyonlar Ligi'nde hem gol (140-129) hem kupa (5-4) Ronaldo'nun.\n\nSence hangisi daha değerli: Ballon d'Or mu, Şampiyonlar Ligi mi? Yorumlara yaz.\n\n#ronaldo #messi #şampiyonlarligi",
-  "etiketler": ["ronaldo", "messi", "ronaldo messi", "şampiyonlar ligi", "ballon d'or"],
+  "etiketler": [
+    "ronaldo",
+    "messi",
+    "ronaldo messi",
+    "şampiyonlar ligi",
+    "ballon d'or"
+  ],
   "muzik": {
     "prompt": "dark cinematic hybrid trap instrumental for a football documentary short, tense pulsing synth bass, big punchy drums, rising tension, no vocals",
     "ses": 0.22
   },
   "kareler": [
-    {"kelime": "140'a", "foto": "ronaldo-ucl-kupa.jpg", "kesim": true, "hook": ["140", "VS 129"]},
-    {"kelime": "Şampiyonlar", "foto": "messi-ucl-kupa.jpg", "kesim": false, "odak_x": 0.5, "etiket": "KİM ÖNDE?"},
-    {"kelime": "Messi", "foto": "messi-ballondor.jpg", "kesim": true, "etiket": "8 BALLON D'OR"},
-    {"kelime": "Ronaldo", "foto": "ronaldo-ballondor.jpg", "kesim": true, "etiket": "5 BALLON D'OR"},
-    {"kelime": "Ödüllerde", "grafik": {"tip": "kiyas", "baslik": "BALLON D'OR", "satirlar": [{"ad": "MESSI", "deger": 8, "not": "2009-2023"}, {"ad": "RONALDO", "deger": 5, "not": "2008-2017"}], "rozet": "+3 MESSI"}},
-    {"kelime": "Ama", "foto": "clasico-ikili.jpg", "kesim": false, "odak_x": 0.6, "etiket": "AMA BİR RAKAM VAR"},
-    {"kelime": "golleri.", "grafik": {"tip": "halka", "deger": 140, "max": 140, "kicker": "ŞAMPİYONLAR LİGİ", "baslik": "CRISTIANO RONALDO", "alt_baslik": "GOL", "etiket": "TÜM ZAMANLARIN 1 NUMARASI"}},
-    {"kelime": "129.", "grafik": {"tip": "halka", "deger": 129, "max": 140, "kicker": "ŞAMPİYONLAR LİGİ", "baslik": "LIONEL MESSI", "alt_baslik": "GOL", "etiket": "11 GOL GERİDE"}},
-    {"kelime": "Aradaki", "grafik": {"tip": "kiyas", "baslik": "ŞAMPİYONLAR LİGİ GOLÜ", "satirlar": [{"ad": "RONALDO", "deger": 140, "not": "1. SIRA"}, {"ad": "MESSI", "deger": 129, "not": "2. SIRA"}], "rozet": "+11 RONALDO"}},
-    {"kelime": "Kupada", "foto": "ronaldo-ucl-kupa.jpg", "kesim": false, "odak_x": 0.6, "etiket": "5 ŞAMPİYONLAR LİGİ KUPASI"},
-    {"kelime": "5'e", "foto": "messi-ucl-kupa.jpg", "kesim": false, "odak_x": 0.5, "etiket": "MESSI: 4 KUPA"},
-    {"kelime": "Sence", "foto": "ikili-arka.jpg", "kesim": false, "odak_x": 0.5, "son": ["BALLON D'OR MU", "ŞAMPİYONLAR LİGİ Mİ?"]}
+    {
+      "kelime": "140'a",
+      "foto": "ronaldo-ucl-kupa.jpg",
+      "kesim": true,
+      "hook": [
+        "140",
+        "VS 129"
+      ]
+    },
+    {
+      "kelime": "Şampiyonlar",
+      "foto": "messi-ucl-kupa.jpg",
+      "kesim": false,
+      "odak_x": 0.5,
+      "etiket": "KİM ÖNDE?"
+    },
+    {
+      "kelime": "Messi",
+      "foto": "messi-ballondor.jpg",
+      "kesim": true,
+      "etiket": "8 BALLON D'OR"
+    },
+    {
+      "kelime": "Ronaldo",
+      "foto": "ronaldo-ballondor.jpg",
+      "kesim": true,
+      "etiket": "5 BALLON D'OR"
+    },
+    {
+      "kelime": "Ödüllerde",
+      "grafik": {
+        "tip": "kiyas",
+        "baslik": "BALLON D'OR",
+        "satirlar": [
+          {
+            "ad": "MESSI",
+            "deger": 8,
+            "not": "2009-2023"
+          },
+          {
+            "ad": "RONALDO",
+            "deger": 5,
+            "not": "2008-2017"
+          }
+        ],
+        "rozet": "+3 MESSI"
+      }
+    },
+    {
+      "kelime": "Ama",
+      "foto": "clasico-ikili.jpg",
+      "kesim": false,
+      "odak_x": 0.6,
+      "etiket": "AMA BİR RAKAM VAR"
+    },
+    {
+      "kelime": "golleri.",
+      "grafik": {
+        "tip": "halka",
+        "deger": 140,
+        "max": 140,
+        "kicker": "ŞAMPİYONLAR LİGİ",
+        "baslik": "CRISTIANO RONALDO",
+        "alt_baslik": "GOL",
+        "etiket": "TÜM ZAMANLARIN 1 NUMARASI"
+      }
+    },
+    {
+      "kelime": "129.",
+      "grafik": {
+        "tip": "halka",
+        "deger": 129,
+        "max": 140,
+        "kicker": "ŞAMPİYONLAR LİGİ",
+        "baslik": "LIONEL MESSI",
+        "alt_baslik": "GOL",
+        "etiket": "11 GOL GERİDE"
+      }
+    },
+    {
+      "kelime": "Aradaki",
+      "grafik": {
+        "tip": "kiyas",
+        "baslik": "ŞAMPİYONLAR LİGİ GOLÜ",
+        "satirlar": [
+          {
+            "ad": "RONALDO",
+            "deger": 140,
+            "not": "1. SIRA"
+          },
+          {
+            "ad": "MESSI",
+            "deger": 129,
+            "not": "2. SIRA"
+          }
+        ],
+        "rozet": "+11 RONALDO"
+      }
+    },
+    {
+      "kelime": "Kupada",
+      "foto": "ronaldo-ucl-kupa.jpg",
+      "kesim": false,
+      "odak_x": 0.6,
+      "etiket": "5 ŞAMPİYONLAR LİGİ KUPASI"
+    },
+    {
+      "kelime": "5'e",
+      "foto": "messi-ucl-kupa.jpg",
+      "kesim": false,
+      "odak_x": 0.5,
+      "etiket": "MESSI: 4 KUPA"
+    },
+    {
+      "kelime": "Sence",
+      "foto": "ikili-arka.jpg",
+      "kesim": false,
+      "odak_x": 0.5,
+      "son": [
+        "BALLON D'OR MU",
+        "ŞAMPİYONLAR LİGİ Mİ?"
+      ]
+    }
   ],
   "kapak": {
     "foto": "ronaldo-ballondor.jpg",
@@ -33,7 +150,11 @@
     "rozet": "140-129",
     "rozet_alt": "ŞAMPİYONLAR LİGİ GOLÜ"
   },
-  "fotograf_istegi": ["tamam: kullanıcı 6 fotoğraf gönderdi (22 Aralık). ikili-arka.jpg bilinen bir montaj, sadece kapanışta."],
+  "fotograf_istegi": [
+    "tamam: kullanıcı 6 fotoğraf gönderdi (22 Aralık). ikili-arka.jpg bilinen bir montaj, sadece kapanışta."
+  ],
   "kaynak": "UCL golleri 140/129: UEFA, Opta Analyst. Ballon d'Or 8/5 ve UCL kupaları 5/4: Olympics.com, beIN Sports.",
-  "yayin": {"youtube": "2026-12-22 19:15"}
+  "yayin_iptal": {
+    "youtube": "2026-12-22 19:15"
+  }
 }
