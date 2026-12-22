@@ -1,0 +1,36 @@
+{
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Fenerbahçe'de 1 dakikası 2 milyon euro | Mimovic neden hiç oynamıyor?",
+  "kanca": "Sahada tek bir dakika, Fenerbahçe'ye iki milyon euro. Nedenine inanmayacaksın.",
+  "kanca_en": "One minute on the pitch costs Fenerbahce 2 million euros. You won't believe why.",
+  "kanca_en_dosya": "video/projeler/mimovic-2-milyon/kanca_en.txt",
+  "kanca_puan": 78.7,
+  "metin": "Sahada tek bir dakika, Fenerbahçe'ye iki milyon euro. Nedenine inanmayacaksın. {Ognyen Mimoviç|Ognjen Mimović}, yirmi iki yaşında Sırp sağ bek. Fenerbahçe onu Kızılyıldız'dan aldı. Ama sarı lacivert formayla tek bir resmi maça bile çıkmadı. Önce {Zenit|Zenit}'e, sonra Kıbrıs'ta {Pafos|Pafos}'a kiralandı. Bu yaz geri döndü. Bu sezon beş Şampiyonlar Ligi, beş Süper Lig maçında yedek kulübesindeydi. Bir dakika bile oynamadı. Sırp basınına göre sebep sözleşmedeki bir madde. Mimoviç resmi bir maçta tek bir dakika oynarsa, Fenerbahçe Kızılyıldız'a iki milyon euro bonus ödeyecek. Şimdiye kadar ödenen yaklaşık altı virgül yedi milyon. O dakikayla toplam sekiz virgül yedi milyona çıkacak. Kızılyıldız ise onu ocakta kiralık geri istiyor. Fenerbahçe bu akşam kupada Erzincanspor'la oynuyor. Sence Fenerbahçe o bir dakikayı verir mi? Yorumlara yaz.",
+  "aciklama": "Fenerbahçe'de 1 dakikası 2 milyon euro olan oyuncu.\n\nOgnjen Mimović, Kızılyıldız'dan gelmesine rağmen Fenerbahçe formasıyla hiç resmi maça çıkmadı. Zenit ve Pafos'a kiralandı, bu sezon 5 Şampiyonlar Ligi ve 5 Süper Lig maçında yedek kulübesinde kaldı. Sırp basınına göre bir resmi maçta 1 dakika oynarsa Fenerbahçe, Kızılyıldız'a 2 milyon euro bonus ödeyecek; toplam bedel yaklaşık 6,7 milyondan 8,7 milyon euroya çıkacak.\n\nSence Fenerbahçe o bir dakikayı verir mi? Yorumlara yaz.\n\n#fenerbahçe #mimovic #süperlig",
+  "etiketler": ["fenerbahçe", "mimovic", "ognjen mimović", "kızılyıldız", "süper lig", "emre belözoğlu", "transfer"],
+  "muzik": {
+    "prompt": "dark cinematic hybrid trap instrumental for a football documentary short, ticking clock suspense, pulsing synth bass, punchy drums, ironic tension, no vocals",
+    "ses": 0.22
+  },
+  "kapak": {
+    "foto": "mimovic_portre.jpg",
+    "ust": "1 DAKİKASI",
+    "buyuk": "2 MİLYON €",
+    "rozet": "0 DK",
+    "rozet_alt": "FENERBAHÇE'DE"
+  },
+  "grafik_onerisi": [
+    {"kelime": "beş", "grafik": {"tip": "halka", "deger": 10, "max": 10, "kicker": "BU SEZON", "baslik": "OGNJEN MIMOVIĆ", "alt_baslik": "MAÇ YEDEK", "etiket": "0 DAKİKA"}},
+    {"kelime": "toplam", "grafik": {"tip": "kiyas", "baslik": "BONSERVİS (MİLYON €)", "satirlar": [{"ad": "ŞU ANA KADAR", "deger": 6.7}, {"ad": "1 DAKİKA SONRA", "deger": 8.7}], "rozet": "+2 MİLYON €"}}
+  ],
+  "fotograf_istegi": [
+    "mimovic_portre: Mimović Fenerbahçe formasıyla temiz portre (kapak)",
+    "mimovic_kulube: Mimović yedek kulübesinde ya da yelekli ısınırken",
+    "mimovic_zvezda: Mimović Kızılyıldız formasıyla",
+    "mimovic_pafos: Mimović Pafos formasıyla (ya da Zenit)",
+    "emre_kenar: Emre Belözoğlu kenarda düşünceli",
+    "kadikoy: Chobani/Şükrü Saracoğlu stadı gece genel plan"
+  ],
+  "kaynak": "2 milyon euro bonus maddesi, ödenen ~6,7 milyon ve toplam ~8,7 milyon euro, 5 Şampiyonlar Ligi + 5 Süper Lig maçında kulübede: Ajansspor ve Sporx (Mozzart'tan), Mondo.rs (22 Aralık 2026). Zenit ve Pafos kiralıkları, Kızılyıldız'ın ocakta kiralık isteği: Mondo.rs, GZT. Hiç resmi maça çıkmadı: Sözcü, Fanatik, Yeni Şafak, Haber 7 (22 Aralık 2026, 8 kaynak). Fenerbahçe-Erzincanspor 22 Aralık 20.30: CNN Türk."
+}
