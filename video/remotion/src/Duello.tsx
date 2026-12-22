@@ -5,7 +5,7 @@ import { loadFont } from "@remotion/fonts";
 import OLCU from "./duello_olcu.json";
 loadFont({ family: "OswaldV", url: staticFile("Oswald.ttf"), weight: "200 700" });
 
-const FPS = 24, SURE = 82, W = 1920, H = 1080, BANT = 138;
+const FPS = 24, SURE = 83, W = 1920, H = 1080, BANT = 138;
 const KOYU = "#04060B", BUZ = "#9FD3FF", ALTIN = "#E9C988";
 const useT = () => useCurrentFrame() / FPS;
 const E = { out: Easing.bezier(0.16, 1, 0.3, 1), in: Easing.bezier(0.6, 0, 0.9, 0.4), io: Easing.bezier(0.65, 0, 0.35, 1), sin: Easing.bezier(0.37, 0, 0.63, 1), lin: (x: number) => x };
@@ -96,7 +96,7 @@ const Flas: React.FC<{ n?: number; g?: number; s?: number }> = ({ n = 30, g = 1,
   return <div key={i} style={{ position: "absolute", left: rnd(i + 3 + s) * 1920, top: 150 + rnd(i * 5 + s) * 430, width: 30, height: 30, borderRadius: 30, background: "radial-gradient(circle,#fff,rgba(190,215,255,.3) 40%,transparent 70%)", opacity: Math.min(1, Math.pow(p, 12) * g) }} />; })}</>; };
 const DIR = 38.3;
 const Madrid: React.FC = () => { const t = useT();
-  if (t < 37.1) return (<AbsoluteFill style={{ background: KOYU }}><Res s="bern.jpg" k={1.12 + (t - 33.15) * 0.012} f="brightness(.62)" /><Duman y={180} o={0.2} hiz={30} /><Flas g={0.9} /><Sis bas={33.2} o={0.3} y={260} k={1.5} />
+  if (t < 37.1) return (<AbsoluteFill style={{ background: KOYU }}><Klip s="p_e.mp4" bas={0.2} a={33.15} b={37.1} k={[1.2, 1.3]} org="62% 45%" />
     <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 45%, rgba(3,5,11,.88) 90%)" }} /><Kart a={33.5} b={37.1} ust="23 NİSAN 2017" alt="SANTIAGO BERNABÉU  ·  MADRİD" y={715} /></AbsoluteFill>);
   if (t < 39) { const v = Math.max(0, t - DIR), e = t < DIR ? 0 : Math.exp(-v * 7), u = t - 37.1;
     return (<AbsoluteFill style={{ background: "#000" }}><AbsoluteFill style={{ transform: `translate(${e * 150 * Math.sin(v * 70)}px,${e * 60 * Math.cos(v * 55)}px) rotate(${e * 5}deg) scale(${1 + e * 0.12})`, filter: `blur(${e * 22 + Math.min(7, v * 9)}px) brightness(${t < DIR ? 0.8 : 1.15 - v * 0.9})`, opacity: v > 0 && v < 0.09 ? 0 : 1 }}>
@@ -106,6 +106,7 @@ const Madrid: React.FC = () => { const t = useT();
   if (t < 47.5) { const u = t - 43; return (<AbsoluteFill style={{ background: KOYU }}><Res s="f20.jpg" k={1.15 + u * 0.004} x={-u * 4} /><Duman y={200} o={0.12} /><Flas n={22} g={0.7} s={40} />
     <Kat s="m17" ax={400} ay={360} x={960 - u * 3} y={510} k={1.36 - u * 0.03} /><AbsoluteFill style={{ background: "radial-gradient(ellipse 60% 85% at 50% 45%, transparent 40%, rgba(3,5,10,.85) 100%)" }} /></AbsoluteFill>); }
   if (t < 50.3) { const u = t - 47.5; return (<AbsoluteFill style={{ background: "#000" }}><Res s="pecete.jpg" k={1.02 + u * 0.03} org="53% 70%" f="saturate(.85) brightness(.9)" y={-40} /><Sis bas={47.6} o={0.2} y={120} k={1.4} /><AbsoluteFill style={{ background: "radial-gradient(ellipse 65% 80% at 52% 58%, transparent 40%, rgba(2,4,8,.85) 100%)", opacity: 1 }} /><AbsoluteFill style={{ background: "#000", opacity: ip(t, 49.8, 50.3, 0, 1) }} /></AbsoluteFill>); }
+  if (t >= 54.2) return (<AbsoluteFill style={{ background: "#000" }}><Klip s="p_f.mp4" bas={0.85} a={54.2} b={57} k={[1.06, 1.14]} org="60% 45%" /><AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 85% at 55% 50%, transparent 45%, rgba(2,4,8,.85) 100%)" }} /><AbsoluteFill style={{ background: "white", opacity: Math.exp(-(t - 54.2) * 9) * 0.5 }} /></AbsoluteFill>);
   const fl = t >= 54.15 ? Math.exp(-(t - 54.15) * 2.2) : 0, p = ip(t, 50.6, 52, 0, 1, E.out);
   return (<AbsoluteFill style={{ background: "#000", opacity: ip(t, 50.3, 51, 0, 1) }}><Res s="bern.jpg" k={1.3 + (t - 50.3) * 0.02} f={`brightness(${0.4 + fl * 1.5})`} /><Duman y={200} o={0.18} hiz={40} /><Flas n={46} g={0.8 + fl * 6} s={80} />
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 60% 70% at 50% 50%, rgba(3,5,11,.55), rgba(3,5,11,.85) 100%)", opacity: 1 - fl * 0.8 }} />
@@ -151,8 +152,8 @@ export const Acilis: React.FC<{ ses?: boolean }> = ({ ses }) => { const f = useC
     <Goster a={6.0} b={13.6} gir={0.9} cik={0.5}><Ikisi /></Goster><Goster a={0} b={6.6} cik={0.7}><Isiklar /></Goster>
     <Goster a={13.4} b={20.95}><Penalti /></Goster>
     <Kay s={1}><Goster a={20.7} b={25} gir={0.8} cik={1}><Kacirdi /></Goster><Goster a={24.5} b={29.3} cik={1}><Sifir /></Goster>
-      <Goster a={MON} b={MON + 9 * ADIM}><Yillar /></Goster><Goster a={33.15} b={55.5} cik={0.25}><Madrid /></Goster></Kay>
-    <Kay s={14.4}><Goster a={42.4} b={50.8} gir={0.5} cik={0.6}><Forma /></Goster><Goster a={50.4} b={53.5} gir={0.6}><Duello /></Goster>
+      <Goster a={MON} b={MON + 9 * ADIM}><Yillar /></Goster><Goster a={33.15} b={56.6} cik={0.5}><Madrid /></Goster></Kay>
+    <Kay s={15.4}><Goster a={42.4} b={50.8} gir={0.5} cik={0.6}><Forma /></Goster><Goster a={50.4} b={53.5} gir={0.6}><Duello /></Goster>
       <Goster a={53.5} b={60} cik={0.8}><Ayni /></Goster><Goster a={60} b={67.6} cik={1.6}><Baslik /></Goster></Kay>
     <div style={{ position: "absolute", inset: -512, backgroundImage: `url(${D("gren.png")})`, backgroundPosition: `${Math.floor(rnd(f) * 512)}px ${Math.floor(rnd(f + 99) * 512)}px`, mixBlendMode: "overlay", opacity: 0.17 }} />
     <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: BANT, background: "#000" }} /><div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: BANT, background: "#000" }} />
