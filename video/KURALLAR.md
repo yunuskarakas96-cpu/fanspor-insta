@@ -41,3 +41,11 @@ Referans: video/remotion/src/V2.tsx (deneme 3, YouTube 6hM-h9w9JRM). Yeni videol
 - Altyazı: Anton 84 px, 3 kelimelik sayfalar, söylenen kelime buz mavisi kutuda (#40D6FF), alttan 300 px.
 - Renkler: zemin #080C16, kobalt #2896FF, buz mavisi #40D6FF, gri #6B778F. Logo sol üst 120 px, altta mavi ilerleme çubuğu.
 - Ses karışımı: seslendirme Doğal zincirden geçer (loudnorm -16). Müzik 0.07, whoosh 0.07 (her kesimden 4 kare önce), vuruş 0.05 (kelimeden 0.12 sn önce, 0.6 sn, sönümlü), tribün girişte 0.06. Konuşmada ses yataktan ortalama ~19 dB önde.
+
+## Yeni kurgu düzeni (22 Aralık 2026)
+Kullanıcı eski videolarda geçişleri ve grafik animasyonlarını beğenmedi. Araçlar: Remotion + video-shotcraft + FFmpeg + OpenCV. Örnek: video/remotion/src/Ucl.tsx (kullanıcı onayı bekliyor), katman/ses/render betikleri video/remotion/araclar.
+- Eski `tarz: foto` şablonu, halka, sayaç ve yarışan çubuk grafik yeni videolarda KULLANILMAZ.
+- Geçiş efektle değil görüntüdeki nesneyle yapılır: oyuncu kameranın önünden geçer, topun içine girilip diğer toptan çıkılır, kupa sabit kalıp dünya değişir. Aynı geçiş tekrarlanmaz.
+- Rakam nesneyle anlatılır: her top bir ödül, her bilye bir gol. Oran gerçek olur.
+- Tüm ekranı sarsan vuruş videoda en fazla 3 kez.
+- Kullanıcı izleyip onaylamadan video yayınlanmaz (senaryo durumu "taslak" kalır).
