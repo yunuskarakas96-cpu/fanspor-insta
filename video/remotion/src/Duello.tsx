@@ -39,14 +39,17 @@ export const Goster: React.FC<{ a: number; b: number; gir?: number; cik?: number
 export type N3 = [number, number, number];
 export const Foto: React.FC<{ s: string; a: number; b: number; p: N3; q: N3; d?: number; px?: number; py?: number; f?: string; e?: (n: number) => number; tek?: boolean; vin?: number; children?: React.ReactNode }> = ({ s, a, b, p, q, d = 0.03, px = 960, py = 540, f, e = E.lin, tek, vin = 0.75, children }) => {
   const t = useT(); if (t < a - 1e-6 || t >= b) return null;
-  const [w, h] = (FOLCU as unknown as Record<string, [number, number]>)[s], u = ip(t, a, b, 0, 1, e), cx = p[0] + (q[0] - p[0]) * u, cy = p[1] + (q[1] - p[1]) * u, z = p[2] * Math.pow(q[2] / p[2], u), m = (1920 * z) / w;
+  const [w, h] = (FOLCU as unknown as Record<string, [number, number]>)[s], u = ip(t, a, b, 0, 1, e), z = p[2] * Math.pow(q[2] / p[2], u), m = (1920 * z) / w;
+  /* kenar taşmasın: odak, fotoğraf görünen alanı dolduracak şekilde sınırlanır */
+  const sin = (v: number, lo: number, hi: number) => (lo > hi ? v : Math.min(hi, Math.max(lo, v))), sx = (v: number) => (z < 0.999 ? v : sin(v, (px + 6) / (1920 * z), 1 - (1926 - px) / (1920 * z))), sy = (v: number) => sin(v, (py - 130) / (h * m), 1 - (950 - py) / (h * m));
+  const cx = sx(p[0] + (q[0] - p[0]) * u), cy = sy(p[1] + (q[1] - p[1]) * u);
   const st = (k: number, dx: number): React.CSSProperties => ({ position: "absolute", left: 0, top: 0, width: w, height: h, maxWidth: "none", transformOrigin: "0 0", transform: `translate(${px + dx - cx * w * m * k}px, ${py - cy * h * m * k}px) scale(${m * k})` });
   const kenar = z < 0.999 ? "linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%)" : undefined;
   return (<AbsoluteFill style={{ background: "#020308", overflow: "hidden", filter: f }}>
     <Img src={D(`f/${s}_f.jpg`)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", transform: `scale(${1.25 + u * 0.05})` }} />
     {!tek && <Img src={D(`f/${s}_b.jpg`)} style={{ ...st(1, 0), WebkitMaskImage: kenar }} />}
     <Img src={D(`f/${s}_k.webp`)} style={st(1 + d * (0.3 + 0.7 * u), (0.5 - u) * d * 260)} />
-    {children && <div style={st(1, 0)}>{children}</div>}
+    {children && <div style={{ ...st(1, 0), mixBlendMode: "multiply" }}>{children}</div>}
     <AbsoluteFill style={{ background: `radial-gradient(ellipse 76% 86% at 50% 48%, transparent 42%, rgba(2,4,9,${vin}) 100%)` }} />
   </AbsoluteFill>); };
 
@@ -132,7 +135,7 @@ const Madrid: React.FC = () => { const t = useT();
 
 /* 41.3 – 50.6 : forma. Önce bütün stat (gerçek geniş fotoğraf), sonra isim */
 const Forma: React.FC = () => { const t = useT();
-  if (t < 46.6) return <AbsoluteFill><Foto s="formag" a={41.3} b={46.6} p={[0.47, 0.34, 1.62]} q={[0.52, 0.42, 1.06]} d={0.02} /><Flas n={16} g={0.7} s={13} /></AbsoluteFill>;
+  if (t < 46.6) return <AbsoluteFill><Foto s="formag" a={42.2} b={46.6} p={[0.47, 0.34, 1.62]} q={[0.52, 0.42, 1.06]} d={0.02} /><Flas n={16} g={0.7} s={13} /></AbsoluteFill>;
   return <AbsoluteFill><Foto s="forma" a={46.6} b={51} p={[0.62, 0.52, 1.34]} q={[0.55, 0.47, 1.12]} d={0.035} /><Flas n={26} g={0.9} s={33} /></AbsoluteFill>; };
 
 /* 50.4 – 53.7 : sırt sırta */
@@ -166,7 +169,7 @@ export const Acilis: React.FC<{ ses?: boolean }> = ({ ses }) => { const f = useC
     <Goster a={13.4} b={20.95}><Penalti /></Goster>
     <Kay s={1}><Goster a={20.7} b={25} gir={0.8} cik={1}><Kacirdi /></Goster><Goster a={24.5} b={29.3} cik={1}><Sifir /></Goster>
       <Goster a={MON} b={MON + 9 * ADIM}><Yillar /></Goster><Goster a={33.15} b={56.7}><Madrid /></Goster></Kay>
-    <Kay s={15.4}><Goster a={41.3} b={50.8} cik={0.6}><Forma /></Goster><Goster a={50.4} b={53.5} gir={0.6}><Duello /></Goster>
+    <Kay s={15.4}><Goster a={42.2} b={50.8} cik={0.6}><Forma /></Goster><Goster a={50.4} b={53.5} gir={0.6}><Duello /></Goster>
       <Goster a={53.5} b={60} cik={0.8}><Ayni /></Goster><Goster a={60} b={67.6} cik={1.6}><Baslik /></Goster></Kay>
     <div style={{ position: "absolute", inset: -512, backgroundImage: `url(${D("gren.png")})`, backgroundPosition: `${Math.floor(rnd(f) * 512)}px ${Math.floor(rnd(f + 99) * 512)}px`, mixBlendMode: "overlay", opacity: 0.17 }} />
     <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: BANT, background: "#000" }} /><div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: BANT, background: "#000" }} />
