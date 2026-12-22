@@ -1,0 +1,33 @@
+{
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Ronaldo 991 değil 996 mı? Bine 4 gol kaldı | 1000 gole geri sayım",
+  "kanca": "Ronaldo 991 mi? Hayır, 996. Bine sadece 4 gol kaldı.",
+  "kanca_en": "Ronaldo 991? No, 996. You only need 4 more goals to see 1000.",
+  "kanca_en_dosya": "video/projeler/ronaldo-996-lusa/kanca_en.txt",
+  "kanca_puan": 88.0,
+  "metin": "Ronaldo 991 mi? Hayır, 996. Bine sadece 4 gol kaldı. Bu sayıyı Portekiz'in resmi haber ajansı {Luza|Lusa} tutuyor. Çoğu kaynak Ronaldo'yu 991'de gösteriyor. Ama {Luza|Lusa}, genç milli takımlarda attığı 6 golü de sayıyor. Ümit Milli Takım'da 3 gol. Olimpiyat takımında 2 gol, biri 2004 Atina'da. 20 yaş altı takımda 1 gol. Ekimde {El Feysali'ye|Al Faisaly'ye} attığı golü ise kendi kale sayıp çıkarıyor. 991 artı 6, eksi 1: 996. Ronaldo 20 Aralık'ta {El Hulud|Al Kholood} maçında gol atmadı, asist yaptı. {El Nasır|Al Nassr} iki-sıfır kazandı ve finale çıktı. Final 23 Aralık'ta, {El Ehli|Al Ahli} karşısında. Yani bin, bir hesaba göre 9, diğerine göre 4 gol uzakta. Sence genç takım golleri sayılmalı mı? Yorumlara yaz.",
+  "aciklama": "Ronaldo 991 mi, 996 mı? Bine 4 gol mü kaldı, 9 mu?\n\nÇoğu kaynak Cristiano Ronaldo'yu 991 golde gösteriyor. Portekiz'in resmi haber ajansı Lusa ise genç milli takımlardaki 6 golü ekliyor (Ümit 3, Olimpiyat 2, U20 1) ve Ekim'deki Al Faisaly golünü kendi kale sayıyor: 996. Al Nassr Süper Kupa finalinde 23 Aralık'ta Al Ahli ile oynayacak.\n\nSence genç takım golleri sayılmalı mı? Yorumlara yaz.\n\n#ronaldo #1000gol #cr7",
+  "etiketler": ["ronaldo", "ronaldo 1000 gol", "ronaldo 996", "cr7", "al nassr"],
+  "muzik": {
+    "prompt": "dark cinematic hybrid trap instrumental for a football documentary short, tense pulsing synth bass, big punchy drums, rising tension, no vocals",
+    "ses": 0.22
+  },
+  "grafik_onerisi": [
+    {"kelime": "996.", "grafik": {"tip": "halka", "deger": 996, "max": 1000, "kicker": "LUSA SAYIMI", "baslik": "CRISTIANO RONALDO", "alt_baslik": "GOL", "etiket": "4 GOL KALDI"}},
+    {"kelime": "991'de", "grafik": {"tip": "kiyas", "baslik": "KARİYER GOLÜ · İKİ HESAP", "satirlar": [{"ad": "LUSA", "deger": 996, "not": "GENÇ TAKIMLAR DAHİL"}, {"ad": "ÇOĞU KAYNAK", "deger": 991, "not": "A TAKIM + KULÜP"}], "rozet": "+5 GOL"}},
+    {"kelime": "6", "grafik": {"tip": "halka", "deger": 6, "max": 6, "kicker": "GENÇ MİLLİ TAKIMLAR", "baslik": "ÜMİT 3 · OLİMPİYAT 2 · U20 1", "alt_baslik": "GOL", "etiket": "LUSA EKLİYOR"}},
+    {"kelime": "bin,", "grafik": {"tip": "kiyas", "baslik": "BİNE KAÇ GOL KALDI?", "satirlar": [{"ad": "ÇOĞU KAYNAK", "deger": 9}, {"ad": "LUSA", "deger": 4}], "rozet": "4 Mü 9 MU?"}}
+  ],
+  "kapak": {"foto": "portekiz_portre.jpg", "ust": "RONALDO", "buyuk": "991 MI 996 MI?", "rozet": "4", "rozet_alt": "GOL KALDI"},
+  "fotograf_istegi": [
+    "elde var (ronaldo-989/foto): portekiz_portre, nassr_sus, nassr_gulus, nassr_penalti",
+    "1) genc_portekiz: Ronaldo Portekiz Ümit Milli Takım formasıyla (2002-2003), genç yüz",
+    "2) atina_2004: Ronaldo 2004 Atina Olimpiyatları, Portekiz formasıyla",
+    "3) kholood_asist: Ronaldo 20 Aralık Al Kholood maçı (Kuveyt), Mane'ye asist ya da sevinç (klip olursa 2-4 sn)",
+    "4) kholood_tribun: Jaber Al-Ahmad Stadı, 56 bin kişilik tribün genel plan",
+    "5) supercup_kupa: Suudi Süper Kupa kupası ya da Al Ahli-Al Nassr final afişi",
+    "6) ronaldo_dusunceli: Ronaldo Al Nassr formasıyla düşünceli, temiz yüz (kapanış)"
+  ],
+  "kaynak": "996 (Lusa): Goal (19 Aralık 2026), The Saudi Times (19 Aralık 2026), mycristianoronaldo.com, Times of India. 991 ve Al Fayha golleri: The Saudi Times, The National. Al Nassr 2-0 Al Kholood, Ronaldo asist, final 23 Aralık Al Ahli: 1news.az, CNN Indonesia, detik.com (20-21 Aralık 2026)."
+}
