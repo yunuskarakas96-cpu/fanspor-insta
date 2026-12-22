@@ -46,7 +46,7 @@ Dünyada başka büyük futbolcular da vardı. Sadece yanlış zamanda doğmuşl
 O yaz herkes aynı şeyi düşündü. Bu iş bitti.
 
 ## 6. Forma
-23 Nisan 2017. Bernabéu. Açılışta gördüğün o peçete ağzındayken, skoru bir bire getirdi. [20] Şimdi son saniyeler. Skor iki iki.
+23 Nisan 2017. Bernabéu. O dirsekten kısa süre sonra skoru bir bire getirmişti. [20] Şimdi son saniyeler. Skor iki iki.
 Son saniyeler. Top ceza sahasının önüne geliyor. (…) [21] Gol.
 Barcelona formasıyla beş yüzüncü golü. Koşmuyor. Bağırmıyor. Formasını çıkarıyor ve iki eliyle tribüne tutuyor. Sanki kim olduğunu bilmiyorlarmış gibi.
 İlk karşılaşmalarının üzerinden tam dokuz yıl geçmişti. Günü gününe.

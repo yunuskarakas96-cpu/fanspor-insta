@@ -1,0 +1,38 @@
+name: Fan Spor fal cekim
+on:
+  workflow_dispatch:
+    inputs:
+      klasor:
+        description: "plan.json klasörü"
+        required: true
+      asama:
+        description: "gorsel ya da video"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: fal-cekim
+  cancel-in-progress: false
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - env:
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+          KLASOR: ${{ github.event.inputs.klasor }}
+          ASAMA: ${{ github.event.inputs.asama }}
+        run: python video/fal_cekim.py "$KLASOR" "$ASAMA"
+      - if: always()
+        env:
+          KLASOR: ${{ github.event.inputs.klasor }}
+        run: |
+          git config user.name "fanspor-bot"
+          git config user.email "fanspor-bot@users.noreply.github.com"
+          git add "$KLASOR"
+          git diff --cached --quiet || (git commit -m "fal cekim" && git pull --rebase -q && git push -q)
