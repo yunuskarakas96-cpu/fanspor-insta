@@ -49,7 +49,7 @@ def main(proje):
     ses_metni, parcalar = metinleri_ayir(sen["metin"])
     hata = None
     for model in model_sec(h):
-        body = {"text": ses_metni, "model_id": model, "voice_settings": AYAR, "language_code": "tr"}
+        body = {"text": ses_metni, "model_id": model, "voice_settings": {**AYAR, **sen.get("ses_ayar", {})}, "language_code": "tr"}
         r = requests.post(f"{API}/text-to-speech/{SES_ID}/with-timestamps?output_format=mp3_44100_192",
                           headers=h, json=body, timeout=300)
         if r.status_code == 400 and "language_code" in r.text:

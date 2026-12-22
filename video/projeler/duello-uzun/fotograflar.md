@@ -47,7 +47,8 @@ S6. [okyanus ve ada, havadan](https://www.pexels.com/search/videos/ocean%20islan
 S7. [sokakta top oynayan çocuk, arkadan](https://www.pexels.com/search/videos/kid%20playing%20football%20street/?orientation=landscape)
 S8. [boş sandalye ya da masa, loş ışık](https://www.pexels.com/search/videos/empty%20table%20dark%20room/?orientation=landscape)
 
-## Durum (22 Aralık, 1. grup)
-Geldi: 1, 2, 3, 8, 9, 10, 30, 31, 32. Kliple karşılandı: 11, 12, 13.
-Bekleniyor: 4, 5, 6, 7, 14-29, 33 ve stok videolar.
-Not: 10'un altındaki skor grafiği kırpılacak. 30 yapay zekâyla işlenmiş görünüyor, gerçek ajans fotoğrafı gelirse değiştirilecek. Klipler "Rankify" kanalından (FREE CLIP), hak sahibi yayıncı: kısa ve işlenmiş kullanılacak, her birinin fotoğraf yedeği olacak.
+## Durum (22 Aralık, hepsi geldi)
+Fotoğrafı olmayan ve çizimle/başka görselle çözülecekler: 4-5 (gece haritası), 6 (çizilmiş peçete, "canlandırma" etiketiyle), 7 (01 ile), 17 (iki ayrı Ballon d'Or fotoğrafı), 19 (Euro 2016 fotoğrafı yok), stok videolar (kodla sis, projektör, yağmur).
+Klip: 11, 12, 13, 23, 26a, 26b, 30.
+KULLANMA: XX-ronaldo-uluslar-ligi (2019 Uluslar Ligi kupası, Euro 2016 değil). 22b'de realmadrid.com filigranı, 32b tanınmış reklam fotoğrafı (hak riski yüksek).
+Klipler kısa ve işlenmiş kullanılacak, hak sahibi yayıncı.

@@ -1,0 +1,32 @@
+name: Fan Spor uzun video sesi
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["video/projeler/*/bolum*/senaryo.json"]
+permissions:
+  contents: write
+concurrency:
+  group: uzun-ses
+  cancel-in-progress: false
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Eksik bolumleri seslendir
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          for f in video/projeler/*/bolum*/senaryo.json; do d=$(dirname "$f"); [ -f "$d/ses.mp3" ] || python video/tts.py "$d"; done
+      - name: Kaydet
+        run: |
+          git config user.name "fanspor-bot"
+          git config user.email "fanspor-bot@users.noreply.github.com"
+          git add video/projeler/*/bolum*
+          git diff --cached --quiet || (git commit -m "uzun video sesi" && git pull --rebase -q && git push -q)
