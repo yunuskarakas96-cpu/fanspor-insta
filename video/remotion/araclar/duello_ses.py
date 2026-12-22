@@ -54,9 +54,10 @@ koy(fade(lp(nz(u),320)[:int(11*SR)],.6,2),39.5,.5);koy(fade(np.concatenate([k,k]
 koy(fade(nz(S['nefes'])[int(2.4*SR):int(4*SR)],.15,.2),43.4,.16)
 koy(fade(nz(S['yagmur'])[:int(3.2*SR)],.6,1),48.4,.10)
 koy(fade(np.concatenate([k,k])[:int(3.5*SR)],.4,.05),51.6,.5);koy(fade(nz(u)[int(6*SR):int(9.6*SR)],1,.02),51.5,.2)
-p=nz(S['patlama']);koy(fade(nz(S['sut']),.001,.05),55.08,.5);koy(fade(p[:int(1.35*SR)],.03,.08),55.18,.58)
-koy(fade(lp(p,420)[int(1.5*SR):int(7.5*SR)],.05,3),42.7+X,.30);koy(yanki(nz(S['kumas']),.2),42.75+X,.5);koy(b,47.5+X,.42)
-koy(fade(p[int(1*SR):int(7*SR)],1.6,3),47.3+X,.2);koy(b,57.3+X,.12);koy(b,63.1+X,.6)
+p=nz(S['patlama']);koy(fade(nz(S['sut']),.001,.05),54.93,.5);koy(fade(nz(yuk('/home/claude/fanspor-insta/video/projeler/duello-m1/ses/ag.mp3')),.001,.3),55.0,.55)
+koy(fade(p[:int(2.75*SR)],.03,.25),55.04,.55);koy(fade(nz(S['ah']),.03,1.6),55.78,.42)
+koy(fade(lp(p,900)[int(1.2*SR):int(7.5*SR)],.12,3),57.6,.34);koy(yanki(nz(S['kumas']),.2),57.75,.5);koy(b,62.0,.45)
+sh2=nz(S['deklansor']);koy(fade(sh2[:int(3.2*SR)],.05,1.2),62.05,.10);koy(fade(p[int(1*SR):int(7*SR)],1.2,3),61.7,.2);koy(b,57.3+X,.12);koy(b,63.1+X,.6)
 # --- müzik
 M=np.zeros((N+8*SR,2));m=S['muzik'];exec(open('/tmp/claude-0/duello/muzik_plan.py').read())
 def env(pts):x,y=zip(*pts);return np.interp(np.arange(len(M))/SR,x,y)[:,None]
@@ -64,7 +65,12 @@ M*=env(OTO)
 # karışım
 a=np.clip(np.convolve(np.abs(V).max(1),np.ones(1440)/1440,'same')/.04,0,1);kk=np.exp(-1/(.35*SR));o=np.clip(np.maximum(a,lfilter([1-kk],[1,-kk],a)),0,1)[:,None]
 mm=M[:N];mm*=MG/np.sqrt((mm[int(61.4*SR):int(65.4*SR)]**2).mean())
-Y=mm*(1-.66*o)+F[:N]*.55*(1-.62*o);X=V+Y;s=a>.6;r=lambda x:20*np.log10(np.sqrt((x[s]**2).mean()))
+Y=mm*(1-.66*o)+F[:N]*.55*(1-.62*o);
+gd=np.zeros(N//480+1)
+for k0,a0,b0,t in A:
+    u,v=int(t*SR),int((t+b0-a0)*SR);q=20*np.log10(np.sqrt((V[u:v]**2).mean())/np.sqrt((Y[u:v]**2).mean()));gd[max(0,u//480-12):v//480+10]=min(0,max(-7,q-9))
+gd=np.convolve(gd,np.hanning(40)/np.hanning(40).sum(),'same');Y=Y*(10**(np.interp(np.arange(N),np.arange(len(gd))*480,gd)/20))[:,None]
+X=V+Y;s=a>.6;r=lambda x:20*np.log10(np.sqrt((x[s]**2).mean()))
 print('konusma-muzik',round(r(V)-r(mm*(1-.66*o)),1),'konusma-hepsi',round(r(V)-r(Y),1))
 for k0,a0,b0,t in A:
     i,j=int(t*SR),int((t+b0-a0)*SR);print(t,round(20*np.log10(np.sqrt((V[i:j]**2).mean())/np.sqrt((Y[i:j]**2).mean())),1),end=' | ')
