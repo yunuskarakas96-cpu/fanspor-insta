@@ -3,7 +3,7 @@
 [x] = görsel numarası (fotograflar.md). (…) = sessizlik.
 
 ## 0. 23 Nisan
-[1] 23 Nisan 2008. Barselona. Camp Nou'da iki genç adam ilk kez karşı karşıya. [2] Biri 23 yaşında. Öteki 20.
+[1] 23 Nisan 2008. Barselona. Nou Camp'ta iki genç adam ilk kez karşı karşıya. [2] Biri 23 yaşında. Öteki 20.
 [3] Maçın hemen başında penaltı. Topun başında Ronaldo var. (…) Kaçırıyor.
 Maç sıfır sıfır bitiyor. O geceden geriye bir skor bile kalmıyor.
 Dokuz yıl sonra. Yine 23 Nisan. Bu kez Madrid. Uzatma dakikaları. [21] Messi, Ronaldo'nun evinde golü atıyor. Formasını çıkarıyor. (…) Ve bütün stada adını gösteriyor.
@@ -28,7 +28,7 @@ Boyu uzamayan çocuk, finali kafasıyla bitirdi.
 29 Kasım 2010. Barcelona beş, Real Madrid sıfır.
 Ronaldo cevabı beş ay sonra verdi. 20 Nisan 2011. Kral Kupası finali. Maç uzatmalara gitti. [11] Bu kez kafayla atan oydu. Bir sıfır. Kupa Madrid'in.
 Bir hafta sonra Şampiyonlar Ligi. Bernabéu. [12] Messi iki gol attı. Madrid sustu.
-Bir yıl sonra Camp Nou. [13] Ronaldo golü attı ve eliyle tribünü sakinleştirdi. Sakin olun, dedi. Ben buradayım.
+Bir yıl sonra Nou Camp. [13] Ronaldo golü attı ve eliyle tribünü sakinleştirdi. Sakin olun, dedi. Ben buradayım.
 Vuruyorlar. Cevap geliyor. Vuruyorlar. Cevap geliyor.
 [E1] Kameralar bazen bu anı yakalardı. İki rakip, yan yana, tek kelime etmeden.
 
@@ -46,11 +46,11 @@ Dünyada başka büyük futbolcular da vardı. Sadece yanlış zamanda doğmuşl
 O yaz herkes aynı şeyi düşündü. Bu iş bitti.
 
 ## 6. Forma
-23 Nisan 2017. Bernabéu. Skor iki iki. [20] Messi'nin ağzında kanlı bir pamuk var.
+23 Nisan 2017. Bernabéu. Açılışta gördüğün o peçete ağzındayken, skoru bir bire getirdi. [20] Şimdi son saniyeler. Skor iki iki.
 Son saniyeler. Top ceza sahasının önüne geliyor. (…) [21] Gol.
 Barcelona formasıyla beş yüzüncü golü. Koşmuyor. Bağırmıyor. Formasını çıkarıyor ve iki eliyle tribüne tutuyor. Sanki kim olduğunu bilmiyorlarmış gibi.
 İlk karşılaşmalarının üzerinden tam dokuz yıl geçmişti. Günü gününe.
-[22] Dört ay sonra Camp Nou'da Ronaldo golü attı. O da formasını çıkardı. O da tribüne tuttu.
+[22] Dört ay sonra Nou Camp'ta Ronaldo golü attı. O da formasını çıkardı. O da tribüne tuttu.
 Bu artık bir maç değildi. Bir konuşmaydı.
 
 ## 7. Boş koltuk
@@ -61,7 +61,7 @@ Rakibin gidince rahatlarsın sanırsın. (…) Öyle olmadı.
 [25] Ağustos 2019. Monaco. Bir törende yan yana oturdular. Ronaldo şöyle dedi: Bu sahneyi on beş yıl paylaştık. Henüz birlikte yemek yemedik. Ama umarım ileride.
 Salon güldü. Messi de.
 ## 8. Son karşılaşma
-8 Aralık 2020. Camp Nou. On iki yıl önce başladıkları yer. Tribünler bomboş. Dünya salgının içinde.
+8 Aralık 2020. Nou Camp. On iki yıl önce başladıkları yer. Tribünler bomboş. Dünya salgının içinde.
 [26] Maçın başında penaltı. Topun başında yine Ronaldo var. Aynı stat. Aynı rakip. (…) Bu kez atıyor.
 İkinci yarıda bir penaltı daha. Onu da atıyor. Juventus üç, Barcelona sıfır.
 İlk maçlarında kaçırdığı penaltının cevabını, son resmî maçlarında verdi. Hem de iki kez.

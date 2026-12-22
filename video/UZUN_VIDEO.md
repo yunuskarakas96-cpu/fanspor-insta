@@ -21,3 +21,7 @@ Kullanıcı seçimleri: ağırbaşlı belgesel anlatım; fotoğraf + maç klibi 
 
 ## Klipler
 - Maç klibi 2-4 sn, dönüştürülerek ve üstünde anlatımla kullanılır. Bu telif riskini azaltır, sıfırlamaz. Klip olmadan da çalışan sahne yedeği hazırlanır.
+
+## Yazım
+- Stat adı her yerde "Nou Camp" (kullanıcı tercihi), okunuşu "Nu Kamp".
+- Fotoğraf, anlatılan anın kendisi olmalı; aynı maç olması yetmez.
