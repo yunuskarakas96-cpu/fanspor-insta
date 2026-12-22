@@ -1,6 +1,6 @@
 {
   "tarz": "foto",
-  "durum": "taslak - fotoğraf bekleniyor",
+  "durum": "hazır",
   "baslik": "Montella'ya Çorum'dan yılda 5 milyon euro | Milli takım maaşının 2 katı",
   "kanca": "Montella dört maçta dört yenilgi aldı. Çorum ona yılda beş milyon euro teklif etti.",
   "kanca_en": "Montella lost 4 out of 4. Çorum offers him 5 million.",
@@ -8,24 +8,155 @@
   "kanca_puan": 62.6,
   "metin": "Montella dört maçta dört yenilgi aldı. Çorum ona yılda beş milyon euro teklif etti. {Vinçenzo Montella|Vincenzo Montella}, A Milli Takım'daki görevinden ekimde alındı. Dünya Kupası'nda grubunu son sırada bitirmişti. Uluslar Ligi'nde ise oynadığı dört maçın dördünü de kaybetmişti. Şimdi Süper Lig'den teklif var. Üst üste altı maç kaybeden Çorum FK, Burak Yılmaz'la yollarını ayırdı. Sportif direktörlüğe Hamit Altıntop geldi. Teknik direktör için ilk isim ise Montella. Haberlere göre teklif yıllık beş milyon euro. Milli takımda aldığı yaklaşık iki virgül iki milyon euronun iki katından fazla. Masada tek teklif de bu değil. İtalyan basınına göre Mısır'ın {El Ehli|Al Ahly} kulübü de Montella'yla ilgileniyor. Montella henüz cevap vermedi. Sence Montella Çorum'u kurtarabilir mi? Yorumlara yaz.",
   "aciklama": "Montella'ya Çorum FK'dan yılda 5 milyon euro teklif.\n\nÜst üste 6 maç kaybedip Burak Yılmaz'la ayrılan Çorum FK, sportif direktörlüğe Hamit Altıntop'u getirdi ve teknik direktörlük için Vincenzo Montella'ya yıllık 5 milyon euro teklif etti. Montella milli takımda yılda yaklaşık 2,2 milyon euro alıyordu. Dünya Kupası'nda grubu son bitirip Uluslar Ligi'nde 4 maçın 4'ünü kaybedince ekimde görevden alınmıştı. Al Ahly de ilgileniyor.\n\nSence Montella Çorum'u kurtarabilir mi? Yorumlara yaz.\n\n#montella #çorumfk #süperlig",
-  "etiketler": ["montella", "vincenzo montella", "çorum fk", "süper lig", "hamit altıntop", "burak yılmaz"],
+  "etiketler": [
+    "montella",
+    "vincenzo montella",
+    "çorum fk",
+    "süper lig",
+    "hamit altıntop",
+    "burak yılmaz"
+  ],
   "muzik": {
     "prompt": "dark cinematic hybrid trap instrumental for a football documentary short, tense pulsing synth bass, punchy drums, ironic suspense, no vocals",
     "ses": 0.22
   },
-  "grafik_onerisi": [
-    {"kelime": "dördünü", "grafik": {"tip": "halka", "deger": 4, "max": 4, "kicker": "ULUSLAR LİGİ A", "baslik": "VINCENZO MONTELLA", "alt_baslik": "YENİLGİ", "etiket": "4 MAÇTA"}},
-    {"kelime": "altı", "grafik": {"tip": "halka", "deger": 6, "max": 6, "kicker": "ÇORUM FK", "baslik": "ÜST ÜSTE", "alt_baslik": "YENİLGİ", "etiket": "BURAK YILMAZ GİTTİ"}},
-    {"kelime": "Milli", "grafik": {"tip": "kiyas", "baslik": "YILLIK MAAŞ (MİLYON EURO)", "satirlar": [{"ad": "ÇORUM TEKLİFİ", "deger": 5.0}, {"ad": "MİLLİ TAKIM", "deger": 2.2}], "rozet": "2 KATINDAN FAZLA"}}
-  ],
-  "kapak": {"foto": "montella_portre.jpg", "ust": "MONTELLA", "buyuk": "ÇORUM'A MI?", "rozet": "5M €", "rozet_alt": "YILLIK TEKLİF"},
+  "kapak": {
+    "foto": "montella_portre.jpg",
+    "ust": "MONTELLA",
+    "buyuk": "ÇORUM'A MI?",
+    "rozet": "5M €",
+    "rozet_alt": "YILLIK TEKLİF"
+  },
   "fotograf_istegi": [
-    "1) montella_portre: Montella A Milli Takım eşofmanıyla yakın plan, temiz yüz (kapak)",
-    "2) montella_uzgun: Montella Dünya Kupası 2026 ya da Uluslar Ligi maçında kenarda üzgün/düşünceli",
-    "3) corum_stad: Çorum FK stadı genel plan ya da kırmızı-siyah Çorum taraftarı",
-    "4) burak_corum: Burak Yılmaz Çorum FK kenarında (son maçlardan)",
-    "5) hamit_altintop: Hamit Altıntop yakın plan (güncel)",
-    "6) montella_isaret: Montella kameraya bakan ya da işaret eden kare (kapanış)"
+    "tamam: kullanıcı 6 fotoğraf gönderdi (22 Aralık, klip yok)"
   ],
-  "kaynak": "Teklif 5 milyon euro, Altıntop, 6 yenilgi: CNN Türk, Sözcü, Hürriyet, Sporx, Fanatik, Yeni Şafak, NTV Spor (22 Aralık 2026, 11 kaynak). Milli takım maaşı ~2,2 milyon euro, Dünya Kupası grup sonunculuğu, Uluslar Ligi 4'te 4 yenilgi, ekimde görevden alınma, Al Ahly ilgisi: CNN Türk ve Sözcü (22 Aralık 2026)."
+  "kaynak": "Teklif 5 milyon euro, Altıntop, 6 yenilgi: CNN Türk, Sözcü, Hürriyet, Sporx, Fanatik, Yeni Şafak, NTV Spor (22 Aralık 2026, 11 kaynak). Milli takım maaşı ~2,2 milyon euro, Dünya Kupası grup sonunculuğu, Uluslar Ligi 4'te 4 yenilgi, ekimde görevden alınma, Al Ahly ilgisi: CNN Türk ve Sözcü (22 Aralık 2026).",
+  "kareler": [
+    {
+      "kelime": "Montella",
+      "foto": "montella_uzgun.jpg",
+      "odak_x": 0.52,
+      "hook": [
+        "4 MAÇTA",
+        "4 YENİLGİ"
+      ]
+    },
+    {
+      "kelime": "Çorum",
+      "foto": "montella_portre.jpg",
+      "odak_x": 0.5,
+      "etiket": "YILDA 5 MİLYON €"
+    },
+    {
+      "kelime": "ekimde",
+      "foto": "montella_isaret.jpg",
+      "odak_x": 0.37,
+      "etiket": "EKİMDE GÖREVDEN ALINDI"
+    },
+    {
+      "kelime": "Dünya",
+      "foto": "montella_uzgun.jpg",
+      "odak_x": 0.52,
+      "etiket": "DÜNYA KUPASI: GRUP SONUNCUSU"
+    },
+    {
+      "kelime": "dördünü",
+      "grafik": {
+        "tip": "halka",
+        "deger": 4,
+        "max": 4,
+        "kicker": "ULUSLAR LİGİ A",
+        "baslik": "VINCENZO MONTELLA",
+        "alt_baslik": "YENİLGİ",
+        "etiket": "4 MAÇTA"
+      }
+    },
+    {
+      "kelime": "Şimdi",
+      "foto": "montella_portre.jpg",
+      "odak_x": 0.5,
+      "etiket": "SÜPER LİG'DEN TEKLİF"
+    },
+    {
+      "kelime": "altı",
+      "grafik": {
+        "tip": "halka",
+        "deger": 6,
+        "max": 6,
+        "kicker": "ÇORUM FK",
+        "baslik": "ÜST ÜSTE",
+        "alt_baslik": "YENİLGİ",
+        "etiket": "SON 6 MAÇ"
+      }
+    },
+    {
+      "kelime": "Burak",
+      "foto": "burak_corum.jpg",
+      "etiket": "BURAK YILMAZ GİTTİ"
+    },
+    {
+      "kelime": "Sportif",
+      "foto": "hamit_altintop.jpg",
+      "odak_x": 0.52,
+      "etiket": "SPORTİF DİREKTÖR: ALTINTOP"
+    },
+    {
+      "kelime": "Teknik",
+      "foto": "montella_isaret.jpg",
+      "odak_x": 0.37,
+      "etiket": "İLK İSİM: MONTELLA"
+    },
+    {
+      "kelime": "Haberlere",
+      "foto": "corum_stad.jpg",
+      "etiket": "YILLIK 5 MİLYON €"
+    },
+    {
+      "kelime": "Milli",
+      "grafik": {
+        "tip": "kiyas",
+        "baslik": "YILLIK MAAŞ (BİN EURO)",
+        "satirlar": [
+          {
+            "ad": "ÇORUM TEKLİFİ",
+            "deger": 5000
+          },
+          {
+            "ad": "MİLLİ TAKIM",
+            "deger": 2200
+          }
+        ],
+        "rozet": "2 KATINDAN FAZLA"
+      }
+    },
+    {
+      "kelime": "Masada",
+      "foto": "corum_stad.jpg",
+      "etiket": "TEK TEKLİF DEĞİL"
+    },
+    {
+      "kelime": "İtalyan",
+      "foto": "montella_portre.jpg",
+      "odak_x": 0.5,
+      "etiket": "AL AHLY DE İSTİYOR"
+    },
+    {
+      "kelime": "henüz",
+      "foto": "montella_uzgun.jpg",
+      "odak_x": 0.52,
+      "etiket": "CEVAP BEKLENİYOR"
+    },
+    {
+      "kelime": "Sence",
+      "foto": "montella_isaret.jpg",
+      "odak_x": 0.37,
+      "son": [
+        "ÇORUM'U",
+        "KURTARIR MI?"
+      ]
+    }
+  ],
+  "yayin": {
+    "youtube": "2026-12-22 12:00"
+  }
 }
