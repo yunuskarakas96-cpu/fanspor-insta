@@ -1,6 +1,6 @@
 # 23 Nisan: Ronaldo ve Messi (uzun video, plan)
 
-Durum: taslak. Sıra: bölüm planı onayı -> tam senaryo -> ilk 1 dakika -> kalan bölümler.
+Durum: hikâye onaylandı (kullanıcı "Başla" dedi), tam senaryo senaryo.md, görseller fotograflar.md. Sıra: görseller -> tam senaryo -> ilk 1 dakika -> kalan bölümler.
 
 ## Doğrulananlar
 - 23 Nisan 2008, Camp Nou, Barcelona 0-0 Man United. İlk karşılaşma, Ronaldo maçın başında penaltı kaçırdı (UEFA, beIN).
