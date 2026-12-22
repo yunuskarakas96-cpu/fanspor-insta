@@ -1,0 +1,80 @@
+{
+ "efektler": [
+  {
+   "id": "isik",
+   "prompt": "single huge stadium floodlight switching on, heavy electrical relay clunk followed by low electric hum, large empty stadium reverb",
+   "sure": 3,
+   "etki": 0.55
+  },
+  {
+   "id": "ugultu",
+   "prompt": "distant muffled football stadium crowd murmur heard from inside the tunnel, low, tense, no music, no whistles",
+   "sure": 15,
+   "etki": 0.55
+  },
+  {
+   "id": "kalp",
+   "prompt": "slow deep human heartbeat, close, dark, cinematic, no music",
+   "sure": 8,
+   "etki": 0.55
+  },
+  {
+   "id": "sut",
+   "prompt": "single powerful football kick, leather ball struck by boot, close microphone, dry thud, outdoor night",
+   "sure": 1,
+   "etki": 0.55
+  },
+  {
+   "id": "ah",
+   "prompt": "huge football stadium crowd collective gasp and disappointed groan after a missed penalty, then falling quiet",
+   "sure": 5,
+   "etki": 0.55
+  },
+  {
+   "id": "patlama",
+   "prompt": "massive football stadium crowd eruption after a last minute goal, seventy thousand people screaming, wide stereo",
+   "sure": 8,
+   "etki": 0.55
+  },
+  {
+   "id": "kumas",
+   "prompt": "football jersey fabric being pulled off and shaken open, close cloth foley, slow",
+   "sure": 2.5,
+   "etki": 0.55
+  },
+  {
+   "id": "yagmur",
+   "prompt": "steady rain falling on grass football pitch at night, close, calm",
+   "sure": 10,
+   "etki": 0.55
+  },
+  {
+   "id": "darbe",
+   "prompt": "deep dark cinematic low braam impact with long decaying sub bass tail, film trailer, no melody",
+   "sure": 5,
+   "etki": 0.55
+  },
+  {
+   "id": "nefes",
+   "prompt": "man slowly breathing in and out, nervous, close microphone, silence around",
+   "sure": 4,
+   "etki": 0.55
+  },
+  {
+   "id": "duduk",
+   "prompt": "football referee whistle, one long blow, far away across a big stadium, reverb",
+   "sure": 2,
+   "etki": 0.55
+  },
+  {
+   "id": "deklansor",
+   "prompt": "burst of professional camera shutters from many press photographers, close, dry",
+   "sure": 3,
+   "etki": 0.55
+  }
+ ],
+ "muzik": {
+  "ms": 72000,
+  "prompt": "Original orchestral score for the opening of a prestige sports documentary film. No vocals, no drum kit, no electronic beat. 0:00-0:14 almost silence: a single low cello drone and distant felt piano notes. 0:14-0:30 tension, slow pulsing low strings, sparse. 0:30-0:34 fast rising string ostinato with taiko hits. 0:34-0:44 restrained tense strings, held breath. 0:44-0:58 emotional swell, full string orchestra with solo cello melody, majestic and melancholic, bittersweet. 0:58-1:12 one final deep low note and lonely piano, fading to silence. 72 bpm, D minor, intimate, cinematic, dark, restrained."
+ }
+}
