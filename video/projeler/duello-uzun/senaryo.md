@@ -13,7 +13,7 @@ Bu, Ronaldo ile Messi'nin hikâyesi.
 ## 1. İki çocuk
 [4] Madeira. Okyanusun ortasında bir ada. Ronaldo burada doğdu. On iki yaşında ailesinden ayrıldı ve tek başına Lizbon'a gitti. İlk günlerini ağlayarak geçirdi.
 [5] Rosario. Arjantin. Okyanusun öbür yakası. Messi'nin boyu uzamıyordu. Tedavisi pahalıydı. On üç yaşında Barselona'ya geldi.
-14 Aralık 2000. Kulüp hâlâ kararsızdı. [6] Barcelona'nın yöneticisi Rexach, masadaki kâğıt peçeteyi aldı. Ve sözünü ona yazdı. (…) Futbol tarihinin en değerli peçetesi.
+14 Aralık 2000. Kulüp hâlâ kararsızdı. [6] Barcelona'nın yöneticisi Rexach, masadaki kâğıt peçeteyi aldı. Ve sözünü ona yazdı. Peçetede bir cümle duruyor: Bazı karşı görüşlere rağmen. (…) Futbol tarihinin en değerli peçetesi.
 Biri okyanusun ortasından. Biri öbür ucundan. İkisi de evini çocukken bıraktı. Birbirlerinden haberleri yoktu.
 
 ## 2. Roma

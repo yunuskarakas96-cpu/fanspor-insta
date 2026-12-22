@@ -52,3 +52,5 @@ Fotoğrafı olmayan ve çizimle/başka görselle çözülecekler: 4-5 (gece hari
 Klip: 11, 12, 13, 23, 26a, 26b, 30.
 KULLANMA: XX-ronaldo-uluslar-ligi (2019 Uluslar Ligi kupası, Euro 2016 değil). 22b'de realmadrid.com filigranı, 32b tanınmış reklam fotoğrafı (hak riski yüksek).
 Klipler kısa ve işlenmiş kullanılacak, hak sahibi yayıncı.
+
+Ek (22:45): 4, 5, 5b, 5c, 6 (gerçek peçete), 7 geldi. Messi üçlü karesinin sağdaki parçası yapay zekâ üretimi, kullanılmıyor. Klip sesleri kullanılmaz (kullanıcı isteği). Euro 2016 fotoğrafı yok: o cümle yazı/ışıkla anlatılır.
