@@ -54,3 +54,5 @@ KULLANMA: XX-ronaldo-uluslar-ligi (2019 Uluslar Ligi kupası, Euro 2016 değil).
 Klipler kısa ve işlenmiş kullanılacak, hak sahibi yayıncı.
 
 Ek (22:45): 4, 5, 5b, 5c, 6 (gerçek peçete), 7 geldi. Messi üçlü karesinin sağdaki parçası yapay zekâ üretimi, kullanılmıyor. Klip sesleri kullanılmaz (kullanıcı isteği). Euro 2016 fotoğrafı yok: o cümle yazı/ışıkla anlatılır.
+
+Son ek: 19 (Euro 2016), 17 ve 17b (ödül töreni, 17 küçük: 612 px, ajans fotoğrafı olabilir), 25c geldi. LİSTE TAMAM.
