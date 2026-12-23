@@ -6,7 +6,7 @@ import { D, Duman, E, FPS, Flas, Foto, Goster, Kart as KartHam, Kat, KOYU, Klip,
 const BUZ = "#9FD3FF", ALTIN = "#E9C988", BORDO = "#E0527A", BANT = 138;
 type S = { t: number; d: number; x: string; w: [string, number][] };
 const ZZ = Z as unknown as Record<string, { sure: number; l: S[] }>;
-const W = (b: number, n: number, i: number) => ZZ[b].l[n - 1].w[i][1];
+export const W = (b: number, n: number, i: number) => ZZ[b].l[n - 1].w[i][1];
 const Sahne: React.FC<{ a: number; b: number; gir?: number; cik?: number; children: React.ReactNode }> = Goster;
 /* tam ekran klip (16:9 ya da 2.36) */
 export const Vid: React.FC<{ s: string; a: number; b: number; bas?: number; hiz?: number; k?: [number, number]; org?: string; f?: string; dy?: number }> = ({ s, a, b, bas = 0, hiz = 1, k = [1, 1.05], org = "50% 50%", dy = 0, f = "saturate(.72) contrast(1.12) brightness(.8)" }) => { const t = useT(); if (t < a - 1e-6 || t >= b) return null;

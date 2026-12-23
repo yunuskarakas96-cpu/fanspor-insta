@@ -2,7 +2,7 @@ import json,cv2,numpy as np
 K=json.load(open('kara.json'));T=cv2.imread('node_modules/three-globe/example/img/earth-blue-marble.jpg').astype(np.float32);TP=cv2.imread('node_modules/three-globe/example/img/earth-topology.png',0).astype(np.float32)
 P='/home/claude/fanspor-insta/video/remotion/public/duello/'
 def yap(ad,l0,l1,b0,b1,q):
-    c=np.cos(np.radians((b0+b1)/2)) if ad=='h_iber' else np.cos(np.radians(25));W=int((l1-l0)*q*c);H=int((b1-b0)*q)
+    c=np.cos(np.radians((b0+b1)/2)) if ad in('h_iber','h_roma') else np.cos(np.radians(25));W=int((l1-l0)*q*c);H=int((b1-b0)*q)
     X,Y=np.meshgrid(np.linspace(l0,l1,W),np.linspace(b1,b0,H));mx=((X+180)/360*4096-.5).astype(np.float32);my=((90-Y)/180*2048-.5).astype(np.float32)
     im=cv2.remap(T,mx,my,cv2.INTER_CUBIC);im=np.clip(im,0,255);tp=cv2.remap(TP,mx/2,my/2,cv2.INTER_CUBIC);tp=cv2.GaussianBlur(tp,(0,0),q/22)
     S=4;m=np.zeros((H,W),np.uint8)
@@ -23,3 +23,4 @@ def yap(ad,l0,l1,b0,b1,q):
     cv2.imwrite(P+ad+'.jpg',np.clip(o,0,255).astype(np.uint8),[1,93]);print(ad,W,H,'x=(lon-%g)/%g'%(l0,l1-l0),'y=(%g-lat)/%g'%(b1,b1-b0))
 yap('h_iber',-24,8,27,47,130)
 yap('h_atl',-78,22,-46,56,34)
+yap('h_roma',2,26,34,49,170)

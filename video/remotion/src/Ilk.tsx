@@ -6,7 +6,7 @@ import { Kart, Vid, Yari, Yaz } from "./Film";
 const BUZ = "#9FD3FF", BANT = 138, SURE = 82;
 const Isikli = "brightness(1.14) contrast(1.04) saturate(1.06)";
 /* gerçek Nou Camp fotoğrafı, kesintisiz kamera */
-const Nou: React.FC<{ a: number; b: number; k: [number, number]; p: [number, number]; q: [number, number]; f?: string; flas?: number }> = ({ a, b, k, p, q, f = "brightness(1.08) contrast(1.06)", flas = 0 }) => { const t = useT(); if (t < a - 1e-6 || t >= b) return null; const u = ip(t, a, b, 0, 1, E.sin), z = k[0] * Math.pow(k[1] / k[0], u), W = 2640 * z, H = 1199 * z;
+export const Nou: React.FC<{ a: number; b: number; k: [number, number]; p: [number, number]; q: [number, number]; f?: string; flas?: number }> = ({ a, b, k, p, q, f = "brightness(1.08) contrast(1.06)", flas = 0 }) => { const t = useT(); if (t < a - 1e-6 || t >= b) return null; const u = ip(t, a, b, 0, 1, E.sin), z = k[0] * Math.pow(k[1] / k[0], u), W = 2640 * z, H = 1199 * z;
   const x = Math.min(0, Math.max(1920 - W, 960 - (p[0] + (q[0] - p[0]) * u) * W)), y = Math.min(130, Math.max(950 - H, 540 - (p[1] + (q[1] - p[1]) * u) * H));
   return <AbsoluteFill style={{ background: "#000", overflow: "hidden" }}><Img src={D("nc.jpg")} style={{ position: "absolute", left: 0, top: 0, width: 2640, height: 1199, maxWidth: "none", transformOrigin: "0 0", transform: `translate(${x}px,${y}px) scale(${z})`, filter: f }} />{flas > 0 && <Flas n={flas} g={0.9} s={7} />}
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 85% 95% at 50% 48%, transparent 55%, rgba(2,4,9,.62) 100%)" }} /></AbsoluteFill>; };

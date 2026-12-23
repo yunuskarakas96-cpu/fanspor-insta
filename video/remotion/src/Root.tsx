@@ -5,6 +5,7 @@ import { DuelloComposition } from "./Duello";
 import { FilmCompositions } from "./Film";
 import { IlkComposition } from "./Ilk";
 import { Ilk2Composition } from "./Ilk2";
+import { Ilk3Compositions } from "./Ilk3";
 import { SaneComposition } from "./Sane";
 
 export const RemotionRoot: React.FC = () => {
@@ -17,6 +18,7 @@ export const RemotionRoot: React.FC = () => {
       <FilmCompositions />
       <IlkComposition />
       <Ilk2Composition />
+      <Ilk3Compositions />
       <SaneComposition />
     </>
   );
