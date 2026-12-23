@@ -1,6 +1,6 @@
 {
   "tarz": "remotion",
-  "durum": "ses üretiliyor - kurgu Remotion (onay bekleyecek)",
+  "durum": "taslak - kullanıcı onayı bekleniyor (Remotion kurgu hazır)",
   "baslik": "18 milyon euro, 7 gol | Leroy Sane'nin her golü Galatasaray'a 2,5 milyon euro",
   "kanca": "On sekiz milyon euro, yedi gol. Galatasaray'ın her biri için ne ödediğine inanmayacaksın.",
   "kanca_en": "18 million euros, 7 goals. You won't believe what Galatasaray paid for each one.",
@@ -60,12 +60,19 @@
     }
   ],
   "fotograf_istegi": [
-    "sane_portre: Leroy Sane Galatasaray formasıyla temiz yüz portre, üstünde yazı yok (kapak)",
-    "sane_imza: Sane'nin Galatasaray'a imza/tanıtım anı (Bayern'den gelişi)",
-    "sane_gol_sevinci: Sane'nin geçen sezon Galatasaray formasıyla gol sevinci",
-    "sane_uzgun: Sane bu sezon sahada başı önde/üzgün",
-    "okan_buruk_kenar: Okan Buruk saha kenarında düşünceli",
-    "klip: Sane'nin geçen sezon bir golü (2-4 sn, isteğe bağlı)"
+    "sane_portre: Leroy Sane Galatasaray formasıyla temiz yüz portre, üstünde yazı yok (kapak) (geldi)",
+    "sane_imza: Sane'nin Galatasaray'a imza/tanıtım anı (Bayern'den gelişi) (geldi)",
+    "sane_gol_sevinci: Sane'nin geçen sezon Galatasaray formasıyla gol sevinci (geldi)",
+    "sane_uzgun: Sane bu sezon sahada başı önde/üzgün (geldi)",
+    "okan_buruk_kenar: Okan Buruk saha kenarında düşünceli (geldi)",
+    "klip: Sane'nin geçen sezon bir golü (2-4 sn, isteğe bağlı) (geldi: Fenerbahçe golü)"
   ],
-  "kaynak": "Yıllık 9 milyon euro garanti ücret + 3 milyon euro sadakat primi, 1,5 sezonda ~18 milyon euro, ilk sezon ligde 7 gol 5 asist (tüm kulvarlarda 16 katkı), bu sezon ilk yarı gol ve asist yok, gol başına ~2,5 milyon euro: CNN Türk, Sözcü, Milliyet, Ajansspor, T24, tv100 (23 Aralık 2026). Ayrılık listesi: Türkiye Gazetesi (23 Aralık), Hürriyet (22 Aralık, Sane satışı). Not: 2,5 milyon hesabı yalnızca lig gollerine göre (18/7≈2,57)."
+  "kaynak": "Yıllık 9 milyon euro garanti ücret + 3 milyon euro sadakat primi, 1,5 sezonda ~18 milyon euro, ilk sezon ligde 7 gol 5 asist (tüm kulvarlarda 16 katkı), bu sezon ilk yarı gol ve asist yok, gol başına ~2,5 milyon euro: CNN Türk, Sözcü, Milliyet, Ajansspor, T24, tv100 (23 Aralık 2026). Ayrılık listesi: Türkiye Gazetesi (23 Aralık), Hürriyet (22 Aralık, Sane satışı). Not: 2,5 milyon hesabı yalnızca lig gollerine göre (18/7≈2,57).",
+  "kurgu": {
+    "kompozisyon": "video/remotion/src/Sane.tsx",
+    "katman": "video/remotion/araclar/sane_katman.py",
+    "ses": "video/remotion/araclar/sane_ses.py",
+    "render": "video/remotion/araclar/sane_render.mjs",
+    "sure": 27.6
+  }
 }

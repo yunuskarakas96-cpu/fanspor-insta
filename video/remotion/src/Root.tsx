@@ -3,6 +3,7 @@ import { V2Composition } from "./V2";
 import { UclComposition } from "./Ucl";
 import { DuelloComposition } from "./Duello";
 import { FilmCompositions } from "./Film";
+import { SaneComposition } from "./Sane";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -12,6 +13,7 @@ export const RemotionRoot: React.FC = () => {
       <UclComposition />
       <DuelloComposition />
       <FilmCompositions />
+      <SaneComposition />
     </>
   );
 };
