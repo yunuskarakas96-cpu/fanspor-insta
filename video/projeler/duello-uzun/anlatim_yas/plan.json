@@ -1,0 +1,31 @@
+{
+ "ses_ayar": {
+  "stability": 0.6
+ },
+ "parcalar": [
+  {
+   "id": "ya",
+   "metin": "Nou Kamp'ta iki genç adam ilk kez karşı karşıya geliyor.\n\nBiri, yirmi üç yaşında.\n\nÖteki, yirmi.\n\nMaçın hemen başında, penaltı.",
+   "adet": 3,
+   "ses_ayar": {
+    "speed": 0.78
+   }
+  },
+  {
+   "id": "yb",
+   "metin": "Nou Kamp'ta iki genç adam ilk kez karşı karşıya geliyor.\n\nBiri, yirmi üç yaşında.\n\nÖteki, yirmi.\n\nMaçın hemen başında, penaltı.",
+   "adet": 3,
+   "ses_ayar": {
+    "speed": 0.84
+   }
+  },
+  {
+   "id": "yc",
+   "metin": "Nou Kamp'ta iki genç adam ilk kez karşı karşıya geliyor.\n\nBiri yirmi üç yaşında.\n\nÖteki yirmi.\n\nMaçın hemen başında, penaltı.",
+   "adet": 3,
+   "ses_ayar": {
+    "speed": 0.76
+   }
+  }
+ ]
+}
