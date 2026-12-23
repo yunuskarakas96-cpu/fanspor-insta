@@ -1,5 +1,7 @@
 # Fan Spor video kuralları (her senaryoda uygulanır)
 
+**Dış sesli her videoda önce `video/ANLATIM.md` okunur ve uygulanır (metin dili, üretim sırası, fotoğraf listesi, seslendirme).**
+
 ## SHORTS STANDARDI (23 Aralık 2026, kullanıcı kesin talimatı: "bu saniyeden itibaren her shorts bu profesyonellikte")
 Referans video: Ronaldo 140 / Messi 129 (video/projeler/ronaldo-messi-ucl). Kaynak: video/remotion/src/Ucl.tsx, katman: video/remotion/araclar/ucl_katman.py, ses: ucl_ses.py, render: ucl_render.mjs. Sonraki videolar (eski `tarz: foto` / kurgu.py ile üretilenler) kullanıcıya göre "son derece kötü ve amatör" oldu. Bu yüzden:
 - Her yeni Shorts `tarz: "remotion"` olur. video.yml/isle.sh bu tarzda yalnız ses (tts.py) ve müzik (muzik.py) üretir; kurgu.py ile otomatik video ÜRETİLMEZ. `tarz: foto` yeni videoda kullanılmaz.

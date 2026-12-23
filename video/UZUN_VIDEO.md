@@ -16,7 +16,7 @@ Kullanıcı seçimleri: ağırbaşlı belgesel anlatım; fotoğraf + maç klibi 
 - Rakam sahnesi nesneyle anlatılır, halka ve çubuk yok.
 
 ## Ses
-- Kısa cümleler, önemli andan önce ve sonra 1-2 sn sessizlik. Ortam sesi (tribün, yağmur, ayak sesi) müzikten önce gelir.
+- Metin dili `video/ANLATIM.md` kurallarına uyar (24 Aralık 2026; eski "kısa cümleler" kuralı kalktı). Önemli andan önce ve sonra 1-2 sn sessizlik. Ortam sesi (tribün, yağmur, ayak sesi) müzikten önce gelir.
 - Müzik bölüme göre değişir, her cümlenin altında çalmaz.
 
 ## Klipler

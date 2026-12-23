@@ -59,6 +59,7 @@ Amaç: Yanlış tek bir bilgi bile yayına çıkmasın.
 
 ## 3. Script Writer (senaryo ve hook)
 Amaç: İlk saniyede durdurmak, sonuna kadar izletmek.
+- Dış sesli videoda konuşma metni `video/ANLATIM.md` kurallarıyla yazılır: olayın içine koyan, yorum ve betimleme katan sohbet dili. Aşağıdaki kısa yazı kuralları yalnız ekrandaki yazı içindir.
 - Hook formülleri (birini seç): şok rakam ("11 maçta 9 gol"), çatışma ("Bu derbiyi 2 hata yazdı"), soru ("Penaltı mı, devam mı?"), merak boşluğu ("Kimse bunu fark etmedi"). En fazla 5 kelime.
 - Reels yapısı (12-18 sn): Hook (1,5 sn) → Bağlam (2 sn) → 2-3 an/kanıt (her biri 3 sn) → Soru/tartışma (2 sn) → Takip et (2 sn).
 - Ekrandaki her yazı en fazla 4-5 kelime; cümle değil, vuruş.
