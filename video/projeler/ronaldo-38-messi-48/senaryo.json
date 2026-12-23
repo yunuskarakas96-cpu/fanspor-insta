@@ -1,0 +1,36 @@
+{
+  "tarz": "remotion",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Ronaldo 38. kupasını kaldırdı, Messi'de 48 var | 992. gol, bine 8 kaldı",
+  "kanca": "Ronaldo otuz sekizinci kupasını kaldırdı. Messi'de kırk sekiz var. Aradaki farka inanmayacaksın.",
+  "kanca_en": "Ronaldo just won trophy 38. Messi has 48. You won't believe the gap.",
+  "kanca_en_dosya": "video/projeler/ronaldo-38-messi-48/kanca_en.txt",
+  "kanca_puan": 78.0,
+  "metin": "Ronaldo otuz sekizinci kupasını kaldırdı. Messi'de kırk sekiz var. Aradaki farka inanmayacaksın. Dün gece Kuveyt'te {El Nasır|Al Nassr}, Suudi Süper Kupa finalinde {El Ehli'yi|Al Ahli'yi} üç-bir yendi. Ronaldo yetmiş ikinci dakikada penaltıdan attı. Kariyerinin dokuz yüz doksan ikinci golü. Bine sadece sekiz gol kaldı. Ama kupayı kaldırmadan önce sol uyluğunu tutarak oyundan çıktı. Kırk bir yaşında, hâlâ kazanıyor. Yine de Messi on kupa önde. Sence Ronaldo bu farkı kapatır mı? Yorumlara yaz.",
+  "aciklama": "Ronaldo 38. kupasını kazandı, Messi'de 48 var.\n\nAl Nassr, Kuveyt'te oynanan Suudi Süper Kupa finalinde Al Ahli'yi 3-1 yendi. Cristiano Ronaldo 72. dakikada penaltıdan attı: kariyerinin 992. golü, bine 8 gol kaldı. 41 yaşındaki yıldız maçın sonlarına doğru sol uyluğunda ağrıyla oyundan çıktı. Kupa sayısında Lionel Messi 48 ile tarihin en çok kupa kazanan futbolcusu.\n\nSence Ronaldo bu farkı kapatabilir mi? Yorumlara yaz.\n\n#ronaldo #messi #alnassr",
+  "etiketler": ["ronaldo", "ronaldo 992", "ronaldo 1000 gol", "ronaldo kupa", "messi kupa sayısı", "al nassr süper kupa", "cr7", "messi"],
+  "muzik": {
+    "prompt": "dark cinematic hybrid trap instrumental for a football documentary short, tense pulsing synth bass, big punchy drums, triumphant rise then a sudden drop, no vocals",
+    "ses": 0.22
+  },
+  "sahne_onerisi": [
+    {"kelime": "otuz sekizinci", "sahne": "Ronaldo kupayı kaldırıyor (kesilmiş, parallax); arkasında 38 küçük altın kupa rafa tek tek dizilir, sayaç kupalarla birlikte 38'e çıkar"},
+    {"kelime": "kırk sekiz", "sahne": "Ekran çapraz çizgiyle bölünür: yanda Messi rafı, 48 kupa; Ronaldo'nun rafında 10 boş yuva parlar (gerçek oran)"},
+    {"kelime": "üç-bir", "sahne": "Jaber Al-Ahmad Stadı fonu, skor tabelası 3-1 yaylı oturur"},
+    {"kelime": "penaltıdan", "sahne": "Ronaldo penaltı klibi (2-4 sn) ya da fotoğraf; top kameraya gelir, topun içinden geçilip gol sayacına çıkılır"},
+    {"kelime": "dokuz yüz doksan ikinci", "sahne": "Dev 992, 1000 yuvalık bilye ızgarası: 992 dolu, 8 boş yuva yanıp söner (kamera vuruşu 1)"},
+    {"kelime": "sol uyluğunu", "sahne": "Ronaldo oyundan çıkarken, gri ton, müzik susar"},
+    {"kelime": "on kupa önde", "sahne": "İki raf yan yana, Messi tarafında fark 10 kupa olarak öne çıkar (kamera vuruşu 2)"},
+    {"kelime": "Yorumlara", "sahne": "Kapanış: dev soru + beyaz 'Yorum yaz' kutusu"}
+  ],
+  "kapak": {"foto": "ronaldo_kupa.jpg", "ust": "RONALDO 38", "buyuk": "MESSİ 48", "rozet": "992", "rozet_alt": "GOL, BİNE 8 KALDI"},
+  "fotograf_istegi": [
+    "1) ronaldo_kupa: Ronaldo Suudi Süper Kupa'yı kaldırırken (23 Aralık 2026, Kuveyt), temiz kare (kapak)",
+    "2) ronaldo_penalti: Ronaldo Al Ahli'ye penaltı atarken ya da sevinç (klip olursa 2-4 sn)",
+    "3) ronaldo_cikis: Ronaldo sol uyluğunu tutarak oyundan çıkarken",
+    "4) messi_kupa: Messi Inter Miami formasıyla kupa kaldırırken, temiz portre",
+    "5) stadyum: Jaber Al-Ahmad Stadı (Kuveyt) final gecesi genel plan",
+    "6) ronaldo_messi: Ronaldo ve Messi aynı karede (eski El Clasico ya da ödül töreni)"
+  ],
+  "kaynak": "Al Nassr 3-1 Al Ahli, Ronaldo 72' penaltı, 992. gol, 8 gol kaldı, 38. kupa: Goal (23 Aralık 2026), Gulf News, Kicker, Reuters, ESPN, Sözcü, Star, Ajansspor. 72. dakika: World Soccer Talk. Sakatlık (kas sorunu, sol uyluk): Gulf News, Globo Esporte, Voetbal International; Goal 'ciddi görünmüyor' diyor. Messi 48 kupa: World Soccer Talk (23 Aralık 2026), MLSsoccer.com. Not: World Soccer Talk Ronaldo'yu 37 resmi kupada sayıyor, A Spor Eylül'de Messi'ye 49 demişti; sayımlar kaynağa göre değişiyor, videoda çoğunluk sayısı (38/48) kullanıldı."
+}
