@@ -1,0 +1,31 @@
+{
+ "ses_ayar": {
+  "speed": 0.9
+ },
+ "parcalar": [
+  {
+   "id": "a",
+   "metin": "Kafa ve gol.",
+   "adet": 3,
+   "ses_ayar": {
+    "stability": 0.85
+   }
+  },
+  {
+   "id": "b",
+   "metin": "Kafa, ve gol.",
+   "adet": 2,
+   "ses_ayar": {
+    "stability": 0.75
+   }
+  },
+  {
+   "id": "c",
+   "metin": "Maçın bitmesine yirmi dakika vardı.\n\nKafa ve gol.\n\nMaç böyle bitti.",
+   "adet": 3,
+   "ses_ayar": {
+    "stability": 0.9
+   }
+  }
+ ]
+}
