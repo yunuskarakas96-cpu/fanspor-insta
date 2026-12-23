@@ -24,7 +24,7 @@ const Doksan: React.FC = () => { const t = useT(), a = 42.35, b = 44.3; if (t < 
 const V = "saturate(.92) contrast(1.1) brightness(1.02)";
 const C = 57.55, G = 65.8; /* düello montajı */
 const GV0 = "contrast(1.05) brightness(1.12)";
-const GV = "contrast(1.06) brightness(1.24) saturate(1.05)";
+export const GV = "contrast(1.06) brightness(1.24) saturate(1.05)";
 const KES = [0, 0.75, 1.45, 2.1, 2.7, 3.3, 3.8, 4.25, 4.75];
 const Montaj: React.FC = () => { const c = (i: number) => ({ a: G + KES[i], b: G + KES[i + 1] }); return <>
   <Vid s="k_kafa.mp4" {...c(0)} bas={6.55} k={[1.04, 1.1]} org="50% 5%" dy={122} f={V} />
