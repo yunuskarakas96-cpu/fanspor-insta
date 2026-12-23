@@ -1,5 +1,22 @@
 # Fan Spor video kuralları (her senaryoda uygulanır)
 
+## SHORTS STANDARDI (23 Aralık 2026, kullanıcı kesin talimatı: "bu saniyeden itibaren her shorts bu profesyonellikte")
+Referans video: Ronaldo 140 / Messi 129 (video/projeler/ronaldo-messi-ucl). Kaynak: video/remotion/src/Ucl.tsx, katman: video/remotion/araclar/ucl_katman.py, ses: ucl_ses.py, render: ucl_render.mjs. Sonraki videolar (eski `tarz: foto` / kurgu.py ile üretilenler) kullanıcıya göre "son derece kötü ve amatör" oldu. Bu yüzden:
+- Her yeni Shorts `tarz: "remotion"` olur. video.yml/isle.sh bu tarzda yalnız ses (tts.py) ve müzik (muzik.py) üretir; kurgu.py ile otomatik video ÜRETİLMEZ. `tarz: foto` yeni videoda kullanılmaz.
+- Her video için Ucl.tsx örnek alınarak ayrı bir Remotion kompozisyonu yazılır (src/<Ad>.tsx + araclar/<ad>_katman.py + <ad>_ses.py). Şablon değil, o hikâyeye özel sahne tasarımı.
+- Süre 25-32 sn, 60 fps, 1080x1920. Metin kısa: ~60-70 kelime.
+- Fotoğraflar: oyuncu kesilir (alfa), kenar renk sızıntısı temizlenir, gerekirse süper çözünürlükle büyütülür, keskinleştirilir, renk derecelendirilir (kontrast, soğuk gölgeler) ve sahnenin rengiyle kenar ışığı (rim light) verilir. Arka plan: aynı fotoğraftan/stadyumdan bulanık, tonlanmış, grenli fon. Kesilen kişi fondan ayrı katmanda hareket eder (parallax).
+- Geçişler görüntüdeki nesneyle yapılır: oyuncu kameranın önünden geçip ekranı kapatır, topun içine girilip başka toptan çıkılır, kupa sabit kalıp dünya değişir, ekran çapraz çizgiyle ikiye bölünüp ayrılır. Aynı geçiş iki kez kullanılmaz. Flaş/kayma efekti geçişi yok.
+- Rakamlar nesneyle anlatılır ve gerçek oranlıdır: her top bir ödül, her bilye bir gol, boş yuvalar eksik olanı gösterir; toplar fizikle düşüp yığılır, sayaç nesneyle birlikte artar. Halka/çubuk grafik yok.
+- Yazı: Anton (dev rakam/başlık) + Barlow Condensed ExtraBold Italic (etiket). Kelimeler maskeden yükselerek girer, dev rakamlar yaylı oturur. Renk paleti hikâyeye göre 2 vurgu rengi + koyu zemin #05070D.
+- Atmosfer: kayan duman katmanları, uçuşan toz/ışık parçacıkları, vinyet, film greni (overlay ~0.2), yavaş sürekli kamera itmesi.
+- Tüm videoda en fazla 3 kamera vuruşu (sarsıntı + %1-2 zoom), en önemli rakamlarda.
+- Altyazı: Anton 70 px, 3 kelimelik sayfalar, söylenen kelime vurgu renginde, y=1600. Logo sol üst 110 px.
+- Kapanış: soru dev yazıyla + beyaz "Yorum yaz" kutusu (logo, yazılan metin animasyonu, mavi gönder tuşu).
+- Ses: seslendirme Doğal zinciri + kelime bazlı seviye eşitleme; müzik bölümleri kesilip vurgu anına hizalanır (ana patlama en önemli rakama), karanlık anda müzik susar; her geçişe sentezlenmiş whoosh, her nesneye ses (top: metal tını, bilye: tık, vuruş: boom), tribün sesi; konuşma altında sidechain kısma; -14 LUFS civarı, limiter.
+- Kullanıcının verdiği klipler dikey kırpılır (oyuncuyu takip eder), sesi kullanılmaz, 2-4 sn.
+- Render öncesi kareler tek tek kontrol edilir (kadraj, kesik yazı, kenar). Kullanıcı izleyip onaylamadan yayınlanmaz.
+
 - Skor seslendirmesi: önce yüksek sayı söylenir. 1-2 biten maç "iki-bir" okunur, "bir-iki" değil. Takım adıyla söylenirse ("Atletico beş, Betis altı") sıra serbesttir.
 - Uzatma dakikaları: 90+2 "doksan artı ikinci dakika" okunur, "doksan ikinci" değil. Ekranda "90+2'" yazılır. (İlk yarı uzatması da aynı: "kırk beş artı birinci dakika".)
 - Logo: video/marka/logo.png her videoda sol üst köşede küçük (120 px) durur, eski "FAN SPOR" yazısının yerinde.
