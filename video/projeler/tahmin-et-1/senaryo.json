@@ -1,0 +1,120 @@
+{
+  "tarz": "remotion",
+  "durum": "ses hazırlanıyor",
+  "baslik": "Futbolcuyu tahmin et: sonuncuyu bilen yok",
+  "metin": "Takımları söylüyorum, futbolcuyu sen bil! İlki kolay. Sporting... {Mançester Yunayted|Manchester United}... Real Madrid... {Yuventus|Juventus}... yine {Mançester Yunayted|Manchester United}... ve {El Nasır|Al Nassr}. Üç... iki... bir... {Kristiyano Ronaldo|Cristiano Ronaldo}! İkincisi tam bir gezgin. {Malmö|Malmö}... {Ayaks|Ajax}... {Yuventus|Juventus}... {İnter|Inter}... Barcelona... Milan... {Pari Sen Jermen|Paris Saint Germain}... {Mançester Yunayted|Manchester United}... {Los Anceles Galaksi|Los Angeles Galaxy}... ve yine Milan. Üç... iki... bir... Zlatan {İbrahimoviç|Ibrahimović}! Şimdi en zoru. {Benfika|Benfica}... {Atletiko|Atletico} Madrid... {Çelsi|Chelsea}... Barcelona... yine {Çelsi|Chelsea}... Milan... ve {El Nasır|Al Nassr}. Bu futbolcu kim? Cevabı yorumlara yaz!",
+  "oyuncular": [
+    {
+      "ad": "Cristiano Ronaldo",
+      "takimlar": [
+        [
+          "sporting",
+          2002
+        ],
+        [
+          "manchester-united",
+          2003
+        ],
+        [
+          "real-madrid",
+          2009
+        ],
+        [
+          "juventus",
+          2018
+        ],
+        [
+          "manchester-united",
+          2021
+        ],
+        [
+          "al-nassr",
+          2023
+        ]
+      ]
+    },
+    {
+      "ad": "Zlatan Ibrahimović",
+      "takimlar": [
+        [
+          "malmo",
+          1999
+        ],
+        [
+          "ajax",
+          2001
+        ],
+        [
+          "juventus",
+          2004
+        ],
+        [
+          "inter",
+          2006
+        ],
+        [
+          "barcelona",
+          2009
+        ],
+        [
+          "milan",
+          2010
+        ],
+        [
+          "psg",
+          2012
+        ],
+        [
+          "manchester-united",
+          2016
+        ],
+        [
+          "la-galaxy",
+          2018
+        ],
+        [
+          "milan",
+          2020
+        ]
+      ]
+    },
+    {
+      "ad": "João Félix (videoda söylenmez, cevap yorumlarda)",
+      "takimlar": [
+        [
+          "benfica",
+          2018
+        ],
+        [
+          "atletico-madrid",
+          2019
+        ],
+        [
+          "chelsea",
+          2023
+        ],
+        [
+          "barcelona",
+          2023
+        ],
+        [
+          "chelsea",
+          2024
+        ],
+        [
+          "milan",
+          2025
+        ],
+        [
+          "al-nassr",
+          2025
+        ]
+      ]
+    }
+  ],
+  "muzik": {
+    "prompt": "dark cinematic hybrid instrumental for a football guessing game short, pulsing synth bass, ticking clock tension, big punchy drums, stadium atmosphere, rising suspense, no vocals",
+    "ses": 0.22
+  },
+  "tema": "Gece Stadı (mavi), onaylandı 23 Aralık 2026"
+}
