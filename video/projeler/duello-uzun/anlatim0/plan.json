@@ -1,0 +1,68 @@
+{
+ "ses_ayar": {
+  "stability": 0.6,
+  "speed": 0.9
+ },
+ "parcalar": [
+  {
+   "id": "m1",
+   "metin": "Messi topu aldı. Ve durmadı."
+  },
+  {
+   "id": "m2",
+   "metin": "Messsi topu aldı. Ve durmadı."
+  },
+  {
+   "id": "m3",
+   "metin": "Mes-si topu aldı. Ve durmadı."
+  },
+  {
+   "id": "m4",
+   "metin": "Mesi topu aldı. Ve durmadı."
+  },
+  {
+   "id": "n1",
+   "metin": "Bir yıl sonra, Nou Camp. Ronaldo golü attı."
+  },
+  {
+   "id": "n2",
+   "metin": "Bir yıl sonra, Nou Kamp. Ronaldo golü attı."
+  },
+  {
+   "id": "n3",
+   "metin": "Bir yıl sonra, No-u Kamp. Ronaldo golü attı."
+  },
+  {
+   "id": "n4",
+   "metin": "Bir yıl sonra, Nu Kamp. Ronaldo golü attı."
+  },
+  {
+   "id": "n5",
+   "metin": "Bir yıl sonra, Noğu Kamp. Ronaldo golü attı."
+  },
+  {
+   "id": "k1",
+   "metin": "Barselona iki, Mençıstır Yunaytıd sıfır."
+  },
+  {
+   "id": "k2",
+   "metin": "Barselona iki, Manchester United sıfır."
+  },
+  {
+   "id": "k3",
+   "metin": "Barselona iki, Mençister Yunaytıd sıfır."
+  },
+  {
+   "id": "g1",
+   "metin": "Kafa. Ve gol."
+  },
+  {
+   "id": "g2",
+   "metin": "Kafa ve gol."
+  },
+  {
+   "id": "g3",
+   "metin": "Kafa... Ve gol."
+  }
+ ]
+}

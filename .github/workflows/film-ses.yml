@@ -1,0 +1,36 @@
+name: Fan Spor film anlatimi
+on:
+  push:
+    branches: [main]
+    paths: ["video/projeler/*/anlatim*/plan.json"]
+permissions:
+  contents: write
+concurrency:
+  group: film-ses
+  cancel-in-progress: false
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            video/*.py
+            video/projeler/duello-uzun/anlatim*
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Seslendir
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: for f in video/projeler/*/anlatim*/plan.json; do python video/film_tts.py "$f"; done
+      - name: Kaydet
+        if: always()
+        run: |
+          git config user.name "fanspor-bot"
+          git config user.email "fanspor-bot@users.noreply.github.com"
+          git add --sparse video/projeler/*/anlatim*
+          git diff --cached --quiet || (git commit -qm "film anlatimi" && git pull --rebase -q && git push -q)
