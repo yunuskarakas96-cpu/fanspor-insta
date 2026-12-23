@@ -1,0 +1,36 @@
+{
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Canlı yayında istifa | Barış Göktürk'ün itiraz ettiği 3 karar: Kartal, Talisca, Lukaku",
+  "kanca": "Fenerbahçe'nin iki numarası canlı yayında istifa etti. İtiraz ettiği üç karara inanmayacaksın.",
+  "kanca_en": "Fenerbahce's number two quit live on TV. You won't believe the 3 decisions he fought.",
+  "kanca_en_dosya": "video/projeler/gokturk-istifa/kanca_en.txt",
+  "kanca_puan": 76.6,
+  "metin": "Fenerbahçe'nin iki numarası canlı yayında istifa etti. İtiraz ettiği üç karara inanmayacaksın. Başkan Vekili Barış Göktürk bugün kameraların karşısına geçti: Bugün itibarıyla başkan vekilliği ve yönetim kurulundaki görevlerimden istifa ediyorum. Gerekçe: Aziz Yıldırım'la futbolda, iletişimde ve kulüp yönetiminde derin fikir ayrılıkları. Seçimde üç söz vermişlerdi: birlik, kulübün düşmanlarıyla mücadele ve profesyonellerden kurulu bir futbol aklı. Göktürk'e göre üçü de tutulmadı. Sonra o soru geldi: İsmail Kartal'ın gelişi, {Taliska|Talisca}'nın gönderilmesi, {Lukaku|Lukaku}'nun transferi. Cevabı tek cümleydi: Bu üç konuya en şiddetli itirazı yapan kişinin kim olduğu kamuoyunun malumudur. Ve ekledi: Fenerbahçe için hayallerimden vazgeçmiyorum. Sence haklı olan kim: Göktürk mü, Aziz Yıldırım mı? Yorumlara yaz.",
+  "aciklama": "Fenerbahçe Başkan Vekili Barış Göktürk canlı yayında istifa etti.\n\nGerekçe olarak Aziz Yıldırım'la futbol, iletişim ve kulüp yönetimindeki derin fikir ayrılıklarını gösterdi; seçimde verilen üç sözün tutulmadığını söyledi. İsmail Kartal'ın gelişi, Talisca'nın gönderilmesi ve Lukaku transferi sorulunca: \"Bu üç konuya en şiddetli itirazı yapan kişinin kim olduğu kamuoyunun malumudur.\"\n\nSence haklı olan kim: Göktürk mü, Aziz Yıldırım mı? Yorumlara yaz.\n\n#fenerbahçe #barışgöktürk #azizyıldırım",
+  "etiketler": ["barış göktürk", "fenerbahçe", "aziz yıldırım", "göktürk istifa", "fenerbahçe yönetim", "ismail kartal", "talisca", "lukaku"],
+  "muzik": {
+    "prompt": "tense dark cinematic underscore, slow heartbeat kick, low strings and muted piano stabs, press-conference suspense building to a dry cut, no vocals",
+    "ses": 0.22
+  },
+  "kapak": {
+    "foto": "gokturk_portre.jpg",
+    "ust": "CANLI YAYINDA",
+    "buyuk": "İSTİFA",
+    "rozet": "3",
+    "rozet_alt": "İTİRAZ: KARTAL, TALISCA, LUKAKU"
+  },
+  "grafik_onerisi": [
+    {"kelime": "üç söz", "not": "22 Aralık kuralı: halka/çubuk yok, rakam nesneyle anlatılır. Masaya üç seçim bildirisi kartı düşer (BİRLİK / MÜCADELE / FUTBOL AKLI); 'tutulmadı' kelimesinde üçüne sırayla 'TUTULMADI' damgası iner.", "grafik": {"tip": "kartlar", "adet": 3, "etiketler": ["BİRLİK", "MÜCADELE", "FUTBOL AKLI"], "damga": "TUTULMADI"}},
+    {"kelime": "üç konuya", "not": "Kıyas yerine üç dosya: Kartal, Talisca, Lukaku fotoğrafları dosya kartlarında yan yana; 'en şiddetli itirazı' cümlesinde üçünün üstüne 'İTİRAZ' damgası. Ekranda tam alıntı alt yazı olarak kalır.", "grafik": {"tip": "dosya", "sol": "KARTAL", "orta": "TALISCA", "sag": "LUKAKU", "damga": "İTİRAZ"}}
+  ],
+  "fotograf_istegi": [
+    "gokturk_portre: Barış Göktürk bugünkü istifa basın toplantısında, kürsüde/mikrofon önünde, temiz yüz, yazısız (kapak)",
+    "aziz_yildirim: Aziz Yıldırım portre, ciddi ifade",
+    "gokturk_yildirim_birlikte: Göktürk ve Aziz Yıldırım aynı karede (Mayıs 2026 birleşme/seçim dönemi)",
+    "ismail_kartal: İsmail Kartal Fenerbahçe saha kenarında",
+    "talisca_fb: Talisca Fenerbahçe formasıyla",
+    "lukaku_fb: Lukaku Fenerbahçe formasıyla (imza ya da gol sevinci)"
+  ],
+  "kaynak": "İstifa ve alıntılar ('Bugün itibarıyla... istifa ediyorum', 'hayallerimden vazgeçmiyorum'): Habertürk, A Spor, AA, Sözcü, CNN Türk (23 Aralık 2026). Üç söz ve Aziz Yıldırım'la futbol/iletişim/yönetim ayrılığı: Hürriyet. Kartal-Talisca-Lukaku sorusu ve 'kamuoyunun malumudur' cevabı: Ajansspor. Önder Özen, Selahattin Baki, Bülent Uygun: Yeni Şafak. Toplam 23 kaynak, 73 haber (haber/2026-12-23-16.md)."
+}
