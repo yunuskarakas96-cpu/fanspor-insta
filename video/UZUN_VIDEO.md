@@ -29,7 +29,7 @@ Kullanıcı seçimleri: ağırbaşlı belgesel anlatım; fotoğraf + maç klibi 
 ## Seslendirme kuralları (kullanıcı düzeltmeleri, 23 Aralık 2026)
 - Cümle kesimi sadece `araclar/kes.py` ile, gerçek sessizlikten. Kelime zamanına güvenme: komşu cümlenin ilk harfi sızıyor ya da son hece ("at-tı") kesiliyor. Bitince `anlatim_kontrol` ile geri dinleyip metinle karşılaştır.
 - Nefes efekti kullanma, duraklardaki nefesi kıs.
-- Okunuş: Messi -> "Mes-si", Nou Camp -> "Nou Kamp" (o duyulacak), Manchester United -> "Mençıstır Yunaytıd", Barcelona -> "Barselona" okunur ama ekranda her zaman BARCELONA yazılır.
+- Okunuş: Messi düz "Messi" yazılır, arkasına virgül konmaz ("Mes-si" yazınca ses "s"yi uzatıp vurguluyor, "Mesi" yazınca eksik çıkıyor); en doğal kayıt `araclar/messi.py` ile seçilir, Nou Camp -> "Nou Kamp" (o duyulacak), Manchester United -> "Mençıstır Yunaytıd", Barcelona -> "Barselona" okunur ama ekranda her zaman BARCELONA yazılır.
 - "Altın Top" deme: Ballon d'Or ("Balon dor").
 - Gol anlarını bağırarak değil, normal tonla söyle.
 - Klip kırparken konu (oyuncu, top) her zaman kadrajın ortasında ve başı görünür olacak.

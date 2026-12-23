@@ -4,7 +4,8 @@ import kes;from kes import *
 from scipy.io import wavfile
 K='/home/claude/fanspor-insta/video/projeler/duello-uzun/';R0='/home/claude/fanspor-insta/video/remotion/src/film_zaman.json';C='/tmp/claude-0/duello/satir/';os.makedirs(C,exist_ok=True)
 TAKE={0:2,1:1,2:2,3:1,4:1,5:2,6:2,7:2,8:1,9:1,10:1}
-OZEL={(2,7):('anlatim_kafa/c_1',1),(3,10):('anlatim_nou/n3a_2',1),(6,7):('anlatim_nou/n6b_2',1),(8,1):('anlatim_nou/n8b_1',0)}
+OZEL={(2,7):('anlatim_kafa/c_1',1),(3,10):('anlatim_nou/n3a_2',1),(6,7):('anlatim_nou/n6b_2',1),(8,1):('anlatim_nou/n8b_1',0),
+(0, 13): ('anlatim_messi/m00x13_3', 1), (0, 18): ('anlatim_messi/v00x18_1', 1), (0, 24): ('anlatim_messi/m00x24_1', 1), (1, 6): ('anlatim_messi/m01x06_3', 1), (3, 8): ('anlatim_messi/m03x08_2', 1), (4, 2): ('anlatim_messi/v04x02_2', 1), (5, 2): ('anlatim_messi/v05x02_3', 1), (5, 6): ('anlatim_messi/m05x06_4', 1), (5, 9): ('anlatim_messi/m05x09_1', 1), (5, 11): ('anlatim_messi/v05x11_1', 1), (7, 11): ('anlatim_messi/m07x11_1', 1), (8, 9): ('anlatim_messi/v08x09_1', 1), (9, 3): ('anlatim_messi/v09x03_3', 1), (9, 12): ('anlatim_messi/m09x12_1', 1), (10, 2): ('anlatim_messi/m10x02_1', 1), (10, 3): ('anlatim_messi/m10x03_3', 1), (10, 7): ('anlatim_messi/m10x07_3', 1), (10, 8): ('anlatim_messi/m10x08_1', 1)}
 def dosya(yol):
     """bağımsız mini kayıt: satırlar metinden (boş satırla ayrık)"""
     d=os.path.dirname(yol);ad=os.path.basename(yol);p=json.load(open(K+d+'/plan.json')) if 0 else None
@@ -44,7 +45,7 @@ if __name__=='__main__':
             y=nefes(X,ZZ,S_,Cs,Ce,r_);wavfile.write(C+f'{b}_{n}.wav',SR,y.astype(np.float32));d=len(y)/SR
             t=S_[r_['u']:r_['v']];ws=[r_['u']+q.start() for q in re.finditer(r'\S+',t)];ek=ekran(m).split();assert len(ws)==len(ek),(b,n,t,ek)
             if b==0:acilis.append([n,round(d,3),ekran(m)]);continue
-            E=eski[str(b)]['l'][n-1];T=E['t']+kay;l.append({'t':round(T,3),'d':round(d,3),'x':ekran(m),'w':[[k,round(T+max(0,Cs[i]-r_['t0']),3)] for k,i in zip(ek,ws)]})
+            E=eski[str(b)]['l'][n-1];T=E['t']+kay+{(9,12):-.27,(10,3):.2}.get((b,n),0);l.append({'t':round(T,3),'d':round(d,3),'x':ekran(m),'w':[[k,round(T+max(0,Cs[i]-r_['t0']),3)] for k,i in zip(ek,ws)]})
             son=eski[str(b)]['l'][n]['t']+kay if n<len(R) else eski[str(b)]['sure']+kay;bos=son-(T+d)
             if b==8 and n==2:kay=round((T+d+.95-son)*24)/24;bos+=kay
             if bos<.3:print('DAR',b,n,round(bos,2),ekran(m))
