@@ -1,0 +1,18 @@
+{
+ "ses_ayar": {
+  "stability": 0.55,
+  "speed": 0.88
+ },
+ "parcalar": [
+  {
+   "id": "ga",
+   "metin": "23 Nisan 2008. Barselona.\n\nNou Kamp'ta iki genç adam ilk kez karşı karşıya geliyor.\n\nBiri yirmi üç yaşında.",
+   "adet": 3
+  },
+  {
+   "id": "gb",
+   "metin": "23 Nisan 2008. Barselona.\n\nNo-u Kamp'ta iki genç adam ilk kez karşı karşıya geliyor.\n\nBiri yirmi üç yaşında.",
+   "adet": 4
+  }
+ ]
+}
