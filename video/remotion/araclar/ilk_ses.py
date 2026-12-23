@@ -6,7 +6,7 @@ R='/home/claude/fanspor-insta/video/projeler/';n1=lambda d,a:nz(yuk(R+f'{d}/ses/
 K1=yuk(R+'duello-k1/ses/muzik.mp3');K2=yuk(R+'duello-k2/ses/muzik.mp3');TR,PA,HA,AL,YU=[n1('duello-k1',a) for a in('tribun','patla','hayir','alt','yuksel')];VU,DB,RO=[n1('duello-k2',a) for a in('vurus','darbe2','rol')];AG=n1('duello-m1','ag')
 SURE=82
 # --- ses
-YER=[1.95,5.55,8.65,10.05,11.4,18.95,20.7,22.9,26.0,27.35,29.3,31.05,33.3,37.0,38.3,40.95,43.15,44.7,53.35,55.3,(60.7,'6_3'),63.6,70.65,73.5,76.45]
+YER=[1.95,5.4,8.88,10.17,11.4,18.95,20.7,22.9,26.0,27.35,29.3,31.05,33.3,37.0,38.3,40.95,43.15,44.7,53.35,55.3,(60.7,'6_3'),63.6,70.65,73.5,76.45]
 AF="highpass=f=75,equalizer=f=160:t=q:w=1:g=1.5,equalizer=f=350:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=1.5,acompressor=threshold=-22dB:ratio=2:attack=15:release=250"
 V=np.zeros((N+8*SR,2));VT=[]
 n0=0
@@ -43,7 +43,7 @@ Y=M[:N]*.55*(1-.55*o)+F[:N]*.55*(1-.5*o);gd=np.zeros(N//480+1)
 for a_,z in VT:
     u,v=int(a_*SR),int(z*SR);d=20*np.log10(np.sqrt((V[u:v]**2).mean())/(np.sqrt((Y[u:v]**2).mean())+1e-9));gd[max(0,u//480-10):v//480+8]=min(0,max(-11,d-9));print(round(a_,1),round(d,1),end=' | ')
 gd=np.convolve(gd,np.hanning(34)/np.hanning(34).sum(),'same');Y*=(10**(np.interp(np.arange(N),np.arange(len(gd))*480,gd)/20))[:,None]
-X=(V+Y)[:int(SURE*SR)];X=fade(X,.02,.8);wavfile.write('/tmp/claude-0/yunus/ham.wav',SR,(X/np.abs(X).max()).astype(np.float32))
+X=(V+Y)[:int(SURE*SR)];X=fade(X,.02,.8);wavfile.write('/tmp/claude-0/yunus/ham1.wav',SR,X.astype(np.float32));wavfile.write('/tmp/claude-0/yunus/ham.wav',SR,(X/np.abs(X).max()).astype(np.float32))
 r=20*np.log10(np.sqrt((X[:len(X)//SR*SR].reshape(-1,SR,2)**2).mean((1,2)))+1e-6);print('\nseviye',r.round().astype(int).tolist())
 z=subprocess.run(['ffmpeg','-hide_banner','-i','/tmp/claude-0/yunus/ham.wav','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr;g=-15-float(z.split('I:')[-1].split('LUFS')[0])
 subprocess.run(['ffmpeg','-v','error','-y','-i','/tmp/claude-0/yunus/ham.wav','-af',f'volume={g:.2f}dB,aresample=192000,alimiter=limit=0.84:level=0:attack=4:release=90,aresample=48000','-c:a','pcm_s16le','/tmp/claude-0/yunus/miks.wav'],check=True)

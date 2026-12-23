@@ -40,3 +40,4 @@ Kullanıcı seçimleri: ağırbaşlı belgesel anlatım; fotoğraf + maç klibi 
 - Kaçan penaltı: önceki filmdeki a ve b çekimleri; c (yeşil kaleci) istenmiyor. Son gol: kullanıcının gönderdiği gerçek 4K klip (klip/21-messi-500-gol-2017.mp4, araclar/film_gol2017.py). 500. gol yalnızca anlatımda geçer; ekrana dev rakam/sayaç KOYMA, abartma.
 - Yöntem: sahne sahne ilerliyoruz, kullanıcı söylüyor, ben değiştiriyorum.
 - Görüntü daha parlak, gren az; ses sessizlikle patlama arasında gerçekten oynasın (Ilk.tsx + ilk_ses.py örnek).
+- Sahne sahne yenileme durumu: 1. bölüm (Ilk.tsx, 82 sn) genel olarak beğenildi; 2. bölüm (Ilk2.tsx, "İki çocuk") onay bekliyor. Birleşik hali ilk_2_dakika.mp4. Sıradaki: Roma (Film.tsx B2). Yer anlatırken gerçek uydu haritası (harita/), belge anlatırken gerçek belge kullan.

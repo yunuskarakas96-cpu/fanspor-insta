@@ -4,7 +4,7 @@ import kes;from kes import *
 from scipy.io import wavfile
 K='/home/claude/fanspor-insta/video/projeler/duello-uzun/';R0='/home/claude/fanspor-insta/video/remotion/src/film_zaman.json';C='/tmp/claude-0/duello/satir/';os.makedirs(C,exist_ok=True)
 TAKE={0:2,1:1,2:2,3:1,4:1,5:2,6:2,7:2,8:1,9:1,10:1}
-OZEL={(2,7):('anlatim_kafa/c_1',1),(3,10):('anlatim_nou/n3a_2',1),(6,7):('anlatim_nou/n6b_2',1),(8,1):('anlatim_nou/n8b_1',0),
+OZEL={(0,2):('anlatim_gel/gb_3',1),(2,7):('anlatim_kafa/c_1',1),(3,10):('anlatim_nou/n3a_2',1),(6,7):('anlatim_nou/n6b_2',1),(8,1):('anlatim_nou/n8b_1',0),
 (0, 13): ('anlatim_messi/m00x13_3', 1), (0, 18): ('anlatim_messi/v00x18_1', 1), (0, 24): ('anlatim_messi/m00x24_1', 1), (1, 6): ('anlatim_messi/m01x06_3', 1), (3, 8): ('anlatim_messi/m03x08_2', 1), (4, 2): ('anlatim_messi/v04x02_2', 1), (5, 2): ('anlatim_messi/v05x02_3', 1), (5, 6): ('anlatim_messi/m05x06_4', 1), (5, 9): ('anlatim_messi/m05x09_1', 1), (5, 11): ('anlatim_messi/v05x11_1', 1), (7, 11): ('anlatim_messi/m07x11_1', 1), (8, 9): ('anlatim_messi/v08x09_1', 1), (9, 3): ('anlatim_messi/v09x03_3', 1), (9, 12): ('anlatim_messi/m09x12_1', 1), (10, 2): ('anlatim_messi/m10x02_1', 1), (10, 3): ('anlatim_messi/m10x03_3', 1), (10, 7): ('anlatim_messi/m10x07_3', 1), (10, 8): ('anlatim_messi/m10x08_1', 1)}
 def dosya(yol):
     """bağımsız mini kayıt: satırlar metinden (boş satırla ayrık)"""

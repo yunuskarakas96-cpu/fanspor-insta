@@ -11,11 +11,11 @@ const Nou: React.FC<{ a: number; b: number; k: [number, number]; p: [number, num
   return <AbsoluteFill style={{ background: "#000", overflow: "hidden" }}><Img src={D("nc.jpg")} style={{ position: "absolute", left: 0, top: 0, width: 2640, height: 1199, maxWidth: "none", transformOrigin: "0 0", transform: `translate(${x}px,${y}px) scale(${z})`, filter: f }} />{flas > 0 && <Flas n={flas} g={0.9} s={7} />}
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 85% 95% at 50% 48%, transparent 55%, rgba(2,4,9,.62) 100%)" }} /></AbsoluteFill>; };
 /* iki genç adam: gerçek 2008 fotoğrafları */
-const Ikili: React.FC = () => { const t = useT(), a = 5.3; if (t < a || t >= 11.15) return null; const u = t - a, r = ip(t, 8.5, 8.8, 0, 1) * (1 - ip(t, 9.95, 10.2, 0, 1)), m = ip(t, 9.95, 10.2, 0, 1), dr = 1 - 0.72 * m, dm = 1 - 0.72 * r;
+const Ikili: React.FC = () => { const t = useT(), a = 5.3; if (t < a || t >= 11.15) return null; const u = t - a, r = ip(t, 8.75, 9.0, 0, 1) * (1 - ip(t, 10.1, 10.3, 0, 1)), m = ip(t, 10.1, 10.3, 0, 1), dr = 1 - 0.72 * m, dm = 1 - 0.72 * r;
   return <><Yari a={a} b={11.15} ac={0.7} sol={<AbsoluteFill style={{ background: "#090606", filter: `brightness(${dr})` }}><Img src={D("f32.jpg")} style={{ position: "absolute", width: 1500, left: -200, top: -200, filter: "blur(10px) brightness(1.1) sepia(.35)" }} /><Kat s="r08" ax={620} ay={420} x={500 + u * 5} y={400} k={1.02 + u * 0.018} f="brightness(1.1)" /></AbsoluteFill>}
     sag={<AbsoluteFill style={{ background: "#05080f", filter: `brightness(${dm})` }}><Img src={D("f03.jpg")} style={{ position: "absolute", width: 2000, left: 300, top: -60, filter: "blur(12px) brightness(1.2)" }} /><Kat s="m08" ax={1130} ay={210} x={1440 - u * 5} y={430} k={1.12 + u * 0.018} f="brightness(1.12)" /></AbsoluteFill>} />
     <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 62%, rgba(2,4,9,.85) 90%)" }} />
-    <Yaz a={8.75} b={11.15} x={470} y={800} boy={150} kalin={300} harf={4}>23</Yaz><Yaz a={10.1} b={11.15} x={1450} y={800} boy={150} kalin={300} harf={4}>20</Yaz></>; };
+    <Yaz a={8.95} b={11.15} x={470} y={800} boy={150} kalin={300} harf={4}>23</Yaz><Yaz a={10.2} b={11.15} x={1450} y={800} boy={150} kalin={300} harf={4}>20</Yaz></>; };
 /* dirsek: aynı gerçek fotoğraf. Gözler, darbe, sonra ağzındaki peçete */
 const DAR = 32.44;
 const Sars: React.FC<{ children: React.ReactNode }> = ({ children }) => { const t = useT(), v = t - DAR, e = v < 0 || v > 1.2 ? 0 : Math.exp(-v * 6); return <AbsoluteFill style={{ transform: `translate(${e * 90 * Math.sin(v * 75)}px,${e * 46 * Math.cos(v * 61)}px) scale(${1 + e * 0.14})`, filter: `blur(${e * 16}px) brightness(${1 + e * 1.6})` }}>{children}</AbsoluteFill>; };
