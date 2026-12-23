@@ -28,8 +28,12 @@ def analiz(b,k):
             if q-pr>14:g.append((st,pr));st=q
             pr=q
         g.append((st,pr));at=[]
-        while len(g)>1 and (g[0][1]-g[0][0])<18 and w[g[0][0]:g[0][1]+1].max()<pk-12:at.append(('bas',g[0]));g=g[1:]
-        while len(g)>1 and (g[-1][1]-g[-1][0])<18 and w[g[-1][0]:g[-1][1]+1].max()<pk-16:at.append(('son',g[-1]));g=g[:-1]
+        # yazıdaki ilk/son harfin zamanı esas: ondan sonra gelen ayrık parça nefestir, önceki ise hecedir ("at-tı")
+        sh=max(q for q in range(u,v) if s[q].isalnum());ilk,sonu=(cs[u])/.005-A,(ce[sh])/.005-A
+        while len(g)>1 and g[-1][0]>sonu+6:at.append(('son',g[-1]));g=g[:-1]
+        while len(g)>1 and g[0][1]<ilk-6:at.append(('bas',g[0]));g=g[1:]
+        zayif=np.flatnonzero(w>pk-34);zayif=zayif[zayif<=sonu+10]
+        if len(zayif):g[-1]=(g[-1][0],max(g[-1][1],int(zayif[-1])))
         on,of=g[0][0],g[-1][1]
         while on>0 and w[on]>pk-40 and g[0][0]-on<14 and w[on-1]<=w[on]+1.5:on-=1
         while of<len(w)-1 and w[of]>pk-42 and of-g[-1][1]<30 and w[of+1]<=w[of]+1.5:of+=1

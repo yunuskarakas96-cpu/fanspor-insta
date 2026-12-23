@@ -7,6 +7,11 @@ from tts import API, AYAR, SES_ID, model_sec
 
 def main(yol):
     h = {"xi-api-key": os.environ["ELEVENLABS_API_KEY"]}; d = os.path.dirname(yol); p = json.load(open(yol, encoding="utf-8"))
+    for f in p.get("dinle", []):  # bitmiş kaydı geri dinle: metinle karşılaştırmak için yazıya dök
+        if os.path.exists(f"{d}/{f}.json"): continue
+        q = requests.post(f"{API}/speech-to-text", headers=h, data={"model_id": "scribe_v1", "language_code": "tr", "tag_audio_events": "true"}, files={"file": (f, open(f"{d}/{f}", "rb"), "audio/mpeg")}, timeout=600)
+        print(f, q.status_code); json.dump(q.json(), open(f"{d}/{f}.json", "w", encoding="utf-8"), ensure_ascii=False)
+    if not p.get("parcalar"): return
     modeller = model_sec(h); stt = True
     for x in p["parcalar"]:
         for k in range(1, x.get("adet", 1) + 1):

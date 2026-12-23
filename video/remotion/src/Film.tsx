@@ -127,10 +127,10 @@ const B7: React.FC = () => (<>
 const B8: React.FC = () => (<>
   <Sahne a={0} b={4.7} gir={0.8}><Vid s="y_pen2c.mp4" a={0} b={4.7} hiz={0.95} k={[1.5, 1.6]} org="50% 12%" f="saturate(.55) contrast(1.12) brightness(.62)" /><Bolum no="SEKİZ" ad="SON KARŞILAŞMA" /><Kart a={1.7} b={4.7} ust="8 ARALIK 2020" alt="NOU CAMP" y={735} /></Sahne>
   <Sahne a={4.7} b={7.5} cik={0.5}><NouCamp a={4.7} b={7.5} /></Sahne>
-  <Sahne a={7.5} b={11.7} gir={0.5}><Klip s="p_t.mp4" bas={0.2} a={7.5} b={11.7} k={[1, 1.05]} /></Sahne>
+  <Sahne a={7.5} b={11.7} gir={0.5}><Klip s="p_t.mp4" bas={0.2} a={7.5} b={11.7} k={[1.05, 1.1]} org="35% 65%" /></Sahne>
   <Foto s="selam" a={11.7} b={16.3583} p={[0.5, 0.15, 1.9]} q={[0.5, 0.215, 1.35]} d={0.02} e={E.sin} />
-  <Klip s="p_a.mp4" bas={0.5} a={16.3583} b={20.4583} k={[1.06, 1.14]} />
-  <Vid s="y_pen1.mp4" a={20.4583} b={27.5583} bas={0} k={[1.25, 1.62]} org="49% 42%" />
+  <Vid s="t_pen0.mp4" a={16.3583} b={20.4583} k={[1, 1.06]} />
+  <Vid s="y_pen1w.mp4" a={20.4583} b={27.5583} bas={0} k={[1.25, 1.62]} org="49% 42%" />
   <Vid s="y_pen2a.mp4" a={27.5583} b={29.7083} k={[1.08, 1.14]} /><Vid s="y_pen2d.mp4" a={29.7083} b={31.9083} k={[1.05, 1.1]} />
   <Foto s="ryuz" a={31.9083} b={35.0583} p={[0.3, 0.35, 1.2]} q={[0.3, 0.33, 1.36]} />
   <Vid s="k_pen2.mp4" a={37.1583} b={38.7083} bas={7.4} k={[1.2, 1.32]} org="50% 60%" /><Vid s="y_pen2b.mp4" a={35.0583} b={37.1583} k={[1.12, 1.24]} org="50% 45%" />
