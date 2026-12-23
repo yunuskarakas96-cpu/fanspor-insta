@@ -33,3 +33,9 @@ Kullanıcı seçimleri: ağırbaşlı belgesel anlatım; fotoğraf + maç klibi 
 - "Altın Top" deme: Ballon d'Or ("Balon dor").
 - Gol anlarını bağırarak değil, normal tonla söyle.
 - Klip kırparken konu (oyuncu, top) her zaman kadrajın ortasında ve başı görünür olacak.
+
+## Kullanıcı kararları (23 Aralık 2026, akşam)
+- Anlatım kullanıcının KENDİ kaydı (ses/yunus-kayit.m4a). Yapay ses kullanma; metni yaz, o okusun.
+- Yapay zekâ görüntüden kaçın: önce kullanıcının gönderdiği gerçek fotoğraf/klip. Yapay çekim yalnız elde gerçek karşılığı olmayan an için (ör. kaçan penaltı). Stat, tribün, kalabalık için ASLA.
+- Kaçan penaltı: önceki filmdeki a/b/c çekimleri beğenildi, aynısı kullanılır.
+- Görüntü daha parlak, gren az; ses sessizlikle patlama arasında gerçekten oynasın (Ilk.tsx + ilk_ses.py örnek).
