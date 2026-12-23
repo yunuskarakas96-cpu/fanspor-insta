@@ -162,7 +162,7 @@ const Baslik: React.FC = () => { const t = useT(), p = ip(t, 60.9, 63.6, 0, 1, E
       <div style={{ width: 520 * ip(t, 62.4, 64.2, 0, 1, E.out), height: 2, background: ALTIN, margin: "26px 0 30px" }} />
       <div style={{ fontWeight: 300, fontSize: 40, letterSpacing: 16, color: ALTIN, opacity: ip(t, 62.8, 64.2, 0, 1), marginRight: -16 }}>RONALDO VE MESSI'NİN HİKÂYESİ</div></AbsoluteFill></AbsoluteFill>); };
 
-const Kay: React.FC<{ s: number; children: React.ReactNode }> = ({ s, children }) => <Sequence from={Math.round(s * FPS)} layout="none">{children}</Sequence>;
+export const Kay: React.FC<{ s: number; children: React.ReactNode }> = ({ s, children }) => <Sequence from={Math.round(s * FPS)} layout="none">{children}</Sequence>;
 export const Acilis: React.FC<{ ses?: boolean }> = ({ ses }) => { const f = useCurrentFrame();
   return (<AbsoluteFill style={{ background: "#000", overflow: "hidden" }}>
     <Goster a={6.0} b={13.6} gir={0.9} cik={0.5}><Ikisi /></Goster><Goster a={0} b={6.6} cik={0.7}><Isiklar /></Goster>
