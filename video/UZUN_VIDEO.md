@@ -41,3 +41,4 @@ Kullanıcı seçimleri: ağırbaşlı belgesel anlatım; fotoğraf + maç klibi 
 - Yöntem: sahne sahne ilerliyoruz, kullanıcı söylüyor, ben değiştiriyorum.
 - Görüntü daha parlak, gren az; ses sessizlikle patlama arasında gerçekten oynasın (Ilk.tsx + ilk_ses.py örnek).
 - Sahne sahne yenileme durumu: ilk 4 dakika (Ilk.tsx, Ilk2.tsx, Ilk3.tsx) hazır, birleşik hali ilk_4_dakika.mp4. İlk 2 dakika onaylandı; Roma ve El Clásico onay bekliyor. Sıradaki: Rakamlar (Film.tsx B4) ve Cevap (B5). Yer anlatırken gerçek uydu haritası (harita/), belge anlatırken gerçek belge kullan.
+- "Sakin olun" (Ilk3.tsx): gerçek 2012 golü eklendi (klip/13b-ronaldo-calma-gol-2012.mp4). Seyirci 99 bin (Catalan News); 85 bin yanlış. birlestir.py yeniden çalışırsa ardından araclar/calma_zaman.py çalıştır.

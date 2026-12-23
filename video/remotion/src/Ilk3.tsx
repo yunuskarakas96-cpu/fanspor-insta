@@ -6,6 +6,7 @@ import { Bolum, Kart, Vid, W, Yari, Yaz } from "./Film";
 import { Nou } from "./Ilk";
 import { IB, Kam, Yer } from "./Ilk2";
 const BANT = 138, Isikli = "brightness(1.12) contrast(1.04) saturate(1.05)", V = "saturate(.95) contrast(1.08) brightness(1.08)", HAR = "brightness(.9) contrast(1.12) saturate(.85)";
+const CL = "contrast(1.04) brightness(1.32)";
 const RO = (lon: number, lat: number): [number, number] => [((lon - 2) / 24) * RW, ((49 - lat) / 15) * 2550], RW = 3058;
 const Karsi: React.FC<{ a: number; b: number }> = ({ a, b }) => { const t = useT(); if (t < a || t >= b) return null; const u = t - a;
   return <><Yari a={a} b={b} ac={0.6} sol={<Foto s="kupa08" a={a} b={b} p={[0.33, 0.34, 1.25]} q={[0.33, 0.33, 1.36]} px={490} f={Isikli} vin={0.35} />} sag={<AbsoluteFill style={{ background: "#05080f" }}><Img src={D("f03.jpg")} style={{ position: "absolute", width: 2000, left: 300, top: -60, filter: "blur(12px) brightness(1.3)" }} /><Kat s="m08" ax={1130} ay={210} x={1440 - u * 5} y={430} k={1.12 + u * 0.018} f="brightness(1.12)" /></AbsoluteFill>} /></>; };
@@ -31,12 +32,12 @@ const Clasico: React.FC = () => (<>
   <Vid s="y_sevk.mp4" a={23.05} b={26.2} k={[1.02, 1.08]} org="50% 5%" dy={122} f={V} />
   <Goster a={26.2} b={36}><Vid s="y_solo.mp4" a={26.2} b={30.35} k={[1.04, 1.12]} f={V} /><Vid s="k_solo.mp4" a={30.35} b={36} bas={2} k={[1.12, 1.34]} org="60% 45%" f={V} /><Kart a={26.4} b={30.2} ust="27 NİSAN 2011" alt="ŞAMPİYONLAR LİGİ YARI FİNALİ  ·  BERNABÉU" y={735} /></Goster>
   <Goster a={36} b={39.2} cik={0.5}><Vid s="y_hug.mp4" a={36} b={39.2} k={[1.05, 1.14]} f={V} /></Goster>
-  <Goster a={39.2} b={42.4} gir={0.3}><Nou a={39.2} b={42.4} k={[0.78, 0.95]} p={[0.5, 0.5]} q={[0.45, 0.52]} flas={20} /><Kart a={39.5} b={42.3} ust="21 NİSAN 2012" alt="NOU CAMP" y={735} /></Goster>
-  <Vid s="y_calma.mp4" a={42.4} b={49.1} k={[1.03, 1.2]} org="50% 6%" dy={122} f={V} />
-  <Vid s="k_kafa.mp4" a={49.1} b={W(3, 12, 2) - 0.05} bas={4.4} k={[1.2, 1.3]} f={V} /><Vid s="k_solo.mp4" a={W(3, 12, 2) - 0.05} b={W(3, 12, 4) - 0.05} bas={23.05} k={[1.02, 1.06]} org="50% 40%" dy={28} f={V} /><Vid s="k_kafa.mp4" a={W(3, 12, 4) - 0.05} b={W(3, 12, 6) - 0.05} bas={6.8} k={[1.02, 1.08]} org="50% 5%" dy={122} f={V} /><Vid s="k_solo.mp4" a={W(3, 12, 6) - 0.05} b={54.3} bas={24.0} k={[1.02, 1.08]} f={V} />
-  <Goster a={54.3} b={61.7} cik={1.3}><Foto s="tunel" a={54.3} b={61.7} p={[0.5, 0.565, 1.35]} q={[0.5, 0.505, 1.03]} d={0.05} e={E.sin} f={Isikli} vin={0.45} /></Goster></>);
+  <Goster a={39.2} b={41.3} gir={0.3}><Nou a={39.2} b={41.3} k={[0.8, 0.92]} p={[0.5, 0.5]} q={[0.46, 0.52]} flas={20} /><Kart a={39.35} b={41.3} ust="21 NİSAN 2012" alt="NOU CAMP" y={735} /></Goster>
+  <Vid s="cl_gol.mp4" a={41.3} b={46.75} k={[1, 1]} f={CL} /><Vid s="cl_kos.mp4" a={46.75} b={49.0417} k={[1, 1]} f={CL} /><Vid s="cl_calma.mp4" a={49.0417} b={56.8917} k={[1, 1]} f={CL} />
+  <Vid s="k_kafa.mp4" a={56.8917} b={W(3, 12, 2) - 0.05} bas={4.4} k={[1.2, 1.3]} f={V} /><Vid s="k_solo.mp4" a={W(3, 12, 2) - 0.05} b={W(3, 12, 4) - 0.05} bas={23.05} k={[1.02, 1.06]} org="50% 40%" dy={28} f={V} /><Vid s="k_kafa.mp4" a={W(3, 12, 4) - 0.05} b={W(3, 12, 6) - 0.05} bas={6.8} k={[1.02, 1.08]} org="50% 5%" dy={122} f={V} /><Vid s="k_solo.mp4" a={W(3, 12, 6) - 0.05} b={62.0917} bas={24.0} k={[1.02, 1.08]} f={V} />
+  <Goster a={62.0917} b={69.4917} cik={1.3}><Foto s="tunel" a={62.0917} b={69.4917} p={[0.5, 0.565, 1.35]} q={[0.5, 0.505, 1.03]} d={0.05} e={E.sin} f={Isikli} vin={0.45} /></Goster></>);
 const Kabuk: React.FC<{ no: number }> = ({ no }) => { const f = useCurrentFrame(); return (<AbsoluteFill style={{ background: "#000", overflow: "hidden" }}>{no === 3 ? <Roma /> : <Clasico />}
   <div style={{ position: "absolute", inset: -512, backgroundImage: `url(${D("gren.png")})`, backgroundPosition: `${Math.floor(rnd(f) * 512)}px ${Math.floor(rnd(f + 99) * 512)}px`, mixBlendMode: "overlay", opacity: 0.1 }} />
   <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: BANT, background: "#000" }} /><div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: BANT, background: "#000" }} /></AbsoluteFill>); };
 void ip;
-export const Ilk3Compositions = () => <><Composition id="Ilk3" component={Kabuk} durationInFrames={Math.round(45.5 * FPS)} fps={FPS} width={1920} height={1080} defaultProps={{ no: 3 }} /><Composition id="Ilk4" component={Kabuk} durationInFrames={Math.round(61.72 * FPS)} fps={FPS} width={1920} height={1080} defaultProps={{ no: 4 }} /></>;
+export const Ilk3Compositions = () => <><Composition id="Ilk3" component={Kabuk} durationInFrames={Math.round(45.5 * FPS)} fps={FPS} width={1920} height={1080} defaultProps={{ no: 3 }} /><Composition id="Ilk4" component={Kabuk} durationInFrames={Math.round((61.72 + 187 / 24) * FPS)} fps={FPS} width={1920} height={1080} defaultProps={{ no: 4 }} /></>;
