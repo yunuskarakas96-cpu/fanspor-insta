@@ -67,7 +67,7 @@ const Isiklar: React.FC = () => {
     {LAMBA.map(([x, y], i) => <div key={i} style={{ position: "absolute", left: x - 260, top: y - 260, width: 520, height: 520, background: "radial-gradient(circle, rgba(240,247,255,.95) 0%, rgba(170,208,255,.45) 7%, rgba(100,155,230,.16) 24%, transparent 60%)", mixBlendMode: "screen", opacity: ac(i < 3 ? 0 : i < 7 ? 1 : 2) }} />)}
   </div>
     <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 55%, rgba(3,6,12,.72) 92%), radial-gradient(ellipse 85% 90% at 50% 48%, transparent 50%, rgba(2,4,9,.8) 100%)" }} />
-    <Duman y={120} o={0.12 * ac(1)} hiz={26} /><Sis bas={1.5} o={0.22} y={300} k={1.5} /><Kart a={2.7} b={6.2} ust="23 NİSAN 2008" alt="NOU CAMP  ·  BARSELONA" y={735} /></AbsoluteFill>);
+    <Duman y={120} o={0.12 * ac(1)} hiz={26} /><Sis bas={1.5} o={0.22} y={300} k={1.5} /><Kart a={2.7} b={6.2} ust="23 NİSAN 2008" alt="NOU CAMP  ·  BARCELONA" y={735} /></AbsoluteFill>);
 };
 
 /* 6.1 – 13.5 : iki genç adam */

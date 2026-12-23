@@ -9,8 +9,8 @@ const ZZ = Z as unknown as Record<string, { sure: number; l: S[] }>;
 const W = (b: number, n: number, i: number) => ZZ[b].l[n - 1].w[i][1];
 const Sahne: React.FC<{ a: number; b: number; gir?: number; cik?: number; children: React.ReactNode }> = Goster;
 /* tam ekran klip (16:9 ya da 2.36) */
-const Vid: React.FC<{ s: string; a: number; b: number; bas?: number; hiz?: number; k?: [number, number]; org?: string; f?: string }> = ({ s, a, b, bas = 0, hiz = 1, k = [1, 1.05], org = "50% 50%", f = "saturate(.72) contrast(1.12) brightness(.8)" }) => { const t = useT(); if (t < a - 1e-6 || t >= b) return null;
-  return (<AbsoluteFill style={{ background: "#000", overflow: "hidden" }}><Sequence from={Math.round(a * FPS)} layout="none"><OffthreadVideo muted startFrom={Math.round(bas * FPS)} playbackRate={hiz} src={D(s)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", transformOrigin: org, transform: `scale(${ip(t, a, b, k[0], k[1], E.lin)})`, filter: f }} /></Sequence>
+const Vid: React.FC<{ s: string; a: number; b: number; bas?: number; hiz?: number; k?: [number, number]; org?: string; f?: string; dy?: number }> = ({ s, a, b, bas = 0, hiz = 1, k = [1, 1.05], org = "50% 50%", dy = 0, f = "saturate(.72) contrast(1.12) brightness(.8)" }) => { const t = useT(); if (t < a - 1e-6 || t >= b) return null;
+  return (<AbsoluteFill style={{ background: "#000", overflow: "hidden" }}><Sequence from={Math.round(a * FPS)} layout="none"><OffthreadVideo muted startFrom={Math.round(bas * FPS)} playbackRate={hiz} src={D(s)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", transformOrigin: org, transform: `translateY(${dy}px) scale(${ip(t, a, b, k[0], k[1], E.lin)})`, filter: f }} /></Sequence>
     <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(10,24,48,.28), rgba(6,12,26,.12) 50%, rgba(4,8,16,.45)), radial-gradient(ellipse 78% 88% at 50% 50%, transparent 45%, rgba(2,4,9,.72) 100%)" }} /></AbsoluteFill>); };
 const Kart: React.FC<React.ComponentProps<typeof KartHam>> = (q) => { const t = useT(), a = q.a as number, b = q.b as number; if (t < a || t > b) return null; const o = ip(t, a, a + 0.6, 0, 1) * (1 - ip(t, b - 0.5, b, 0, 1)); return <><AbsoluteFill style={{ opacity: o, background: `radial-gradient(ellipse 58% 46% at ${q.x ? 56 : 14}% 84%, rgba(2,4,9,.88), rgba(2,4,9,.5) 45%, transparent 75%)` }} /><KartHam {...q} /></>; };
 const Bolum: React.FC<{ no: string; ad: string; a?: number }> = ({ no, ad, a = 0.35 }) => { const t = useT(), b = a + 2.9; if (t < a || t > b) return null; const p = ip(t, a, a + 1.1, 0, 1, E.out), o = p * (1 - ip(t, b - 0.6, b, 0, 1));
@@ -38,7 +38,7 @@ const B1: React.FC = () => (<>
   <Sahne a={15} b={19.35} gir={0.6}><Vid s="k_cocuk.mp4" a={15} b={19.35} bas={0.6} k={[1.12, 1.2]} f="saturate(.55) sepia(.22) contrast(1.1) brightness(.68)" /><Kart a={15.3} b={19.3} ust="ROSARIO" alt="ARJANTİN" y={735} /></Sahne>
   <Foto s="mcocuk" a={19.35} b={23.15} p={[0.52, 0.25, 1.01]} q={[0.52, 0.235, 1.17]} />
   <Foto s="mgenc" a={23.15} b={27.3} p={[0.47, 0.46, 1.04]} q={[0.44, 0.43, 1.2]} />
-  <Sahne a={27.3} b={31.45}><Foto s="mnew" a={27.3} b={31.45} p={[0.5, 0.2, 0.74]} q={[0.5, 0.175, 0.86]} px={1330} f="brightness(.8)" /><Kart a={27.5} b={31.4} ust="14 ARALIK 2000" alt="BARSELONA" y={700} /></Sahne>
+  <Sahne a={27.3} b={31.45}><Foto s="mnew" a={27.3} b={31.45} p={[0.5, 0.2, 0.74]} q={[0.5, 0.175, 0.86]} px={1330} f="brightness(.8)" /><Kart a={27.5} b={31.4} ust="14 ARALIK 2000" alt="BARCELONA" y={700} /></Sahne>
   <Klip s="p_j.mp4" bas={0} a={31.45} b={37.3} k={[1.02, 1.14]} org="60% 55%" />
   <Foto s="pec" a={37.3} b={41.7} p={[0.493, 0.43, 1.75]} q={[0.493, 0.442, 2.45]} d={0} tek={false}><Cizgi /></Foto>
   <Foto s="pec" a={41.7} b={46.7} p={[0.49, 0.46, 1.36]} q={[0.5, 0.5, 1.04]} d={0} />
@@ -64,12 +64,12 @@ const B3: React.FC = () => (<>
   <Vid s="y_kafa0.mp4" a={12.7} b={15.85} k={[1.08, 1.16]} />
   <Sahne a={15.85} b={19.3}><Vid s="y_kafa2.mp4" a={15.85} b={19.3} k={[1.1, 1.22]} /><Kart a={16} b={19.2} ust="20 NİSAN 2011" alt="KRAL KUPASI FİNALİ  ·  UZATMALAR" y={735} /></Sahne>
   <Vid s="y_kafa1.mp4" a={19.3} b={23.05} k={[1.25, 1.5]} org="55% 45%" />
-  <Vid s="k_kafa.mp4" a={23.05} b={26.2} bas={5.9} hiz={0.95} k={[1.02, 1.1]} />
+  <Vid s="k_kafa.mp4" a={23.05} b={26.2} bas={5.9} hiz={0.95} k={[1.02, 1.08]} org="50% 5%" dy={122} />
   <Sahne a={26.2} b={36.0}><Vid s="y_solo.mp4" a={26.2} b={30.35} k={[1.04, 1.12]} /><Vid s="k_solo.mp4" a={30.35} b={36.0} bas={2.0} k={[1.12, 1.34]} org="60% 45%" /><Kart a={26.4} b={30.2} ust="27 NİSAN 2011" alt="ŞAMPİYONLAR LİGİ YARI FİNALİ  ·  BERNABÉU" y={735} /></Sahne>
   <Sahne a={36.0} b={39.2} cik={0.5}><Vid s="y_hug.mp4" a={36.0} b={39.2} k={[1.05, 1.14]} /></Sahne>
   <Sahne a={39.2} b={42.4} gir={0.4}><AbsoluteFill style={{ background: "#000" }}><NouCamp a={39.2} b={42.4} /></AbsoluteFill><Kart a={39.5} b={42.3} ust="21 NİSAN 2012" alt="NOU CAMP" y={735} /></Sahne>
-  <Vid s="y_calma.mp4" a={42.4} b={49.1} k={[1.04, 1.24]} org="50% 30%" />
-  <Vid s="k_kafa.mp4" a={49.1} b={W(3, 12, 2) - 0.05} bas={4.4} k={[1.2, 1.3]} /><Vid s="k_solo.mp4" a={W(3, 12, 2) - 0.05} b={W(3, 12, 4) - 0.05} bas={16.6} k={[1.05, 1.12]} /><Vid s="k_kafa.mp4" a={W(3, 12, 4) - 0.05} b={W(3, 12, 6) - 0.05} bas={6.8} k={[1.1, 1.2]} /><Vid s="k_solo.mp4" a={W(3, 12, 6) - 0.05} b={54.3} bas={22.15} k={[1.05, 1.12]} />
+  <Vid s="y_calma.mp4" a={42.4} b={49.1} k={[1.03, 1.2]} org="50% 6%" dy={122} />
+  <Vid s="k_kafa.mp4" a={49.1} b={W(3, 12, 2) - 0.05} bas={4.4} k={[1.2, 1.3]} /><Vid s="k_solo.mp4" a={W(3, 12, 2) - 0.05} b={W(3, 12, 4) - 0.05} bas={16.6} k={[1.05, 1.12]} /><Vid s="k_kafa.mp4" a={W(3, 12, 4) - 0.05} b={W(3, 12, 6) - 0.05} bas={6.8} k={[1.02, 1.08]} org="50% 5%" dy={122} /><Vid s="k_solo.mp4" a={W(3, 12, 6) - 0.05} b={54.3} bas={22.15} k={[1.05, 1.12]} />
   <Sahne a={54.3} b={61.7} cik={1.5}><Foto s="tunel" a={54.3} b={61.7} p={[0.5, 0.565, 1.35]} q={[0.5, 0.505, 1.03]} d={0.05} e={E.sin} /></Sahne></>);
 const NouCamp: React.FC<{ a: number; b: number }> = ({ a, b }) => { const t = useT(), k = ip(t, a, b, 0.8, 0.88, E.lin); return <><Img src={D("nc.jpg")} style={{ position: "absolute", left: 0, top: 0, width: 2640, height: 1199, maxWidth: "none", transformOrigin: "0 0", transform: `translate(${940 - 1115 * k}px, ${590 - 660 * k}px) scale(${k})`, filter: "brightness(.85)" }} /><AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 88% at 50% 48%, transparent 45%, rgba(2,4,9,.8) 100%)" }} /></>; };
 
@@ -114,9 +114,9 @@ const B6: React.FC = () => (<>
   <Sahne a={34.1} b={40.1} cik={1.6}><Yari a={34.1} b={40.1} sol={<Foto s="forma" a={34.1} b={40.1} p={[0.42, 0.42, 0.86]} q={[0.42, 0.42, 0.93]} px={430} />} sag={<Foto s="rforma" a={34.1} b={40.1} p={[0.52, 0.27, 0.66]} q={[0.52, 0.27, 0.72]} px={1430} />} /></Sahne></>);
 
 const B7: React.FC = () => (<>
-  <Sahne a={0} b={7.0} gir={0.6}><Vid s="k_rov.mp4" a={0} b={7.0} bas={8.9} k={[1.03, 1.12]} f="saturate(.7) contrast(1.15) brightness(.85)" /><Bolum no="YEDİ" ad="BOŞ KOLTUK" /><Kart a={1.7} b={6.5} ust="3 NİSAN 2018" alt="TORİNO" y={735} /></Sahne>
-  <Vid s="y_rov.mp4" a={7.0} b={13.1} bas={0.2} k={[1.12, 1.62]} org="57% 55%" f="saturate(.7) contrast(1.18) brightness(.88)" />
-  <Vid s="y_sev.mp4" a={13.1} b={15.4} k={[1.02, 1.08]} />
+  <Sahne a={0} b={8.25} gir={0.6}><Vid s="t_rov1.mp4" a={0} b={8.25} k={[1, 1]} f="saturate(.75) contrast(1.12) brightness(.95)" /><Bolum no="YEDİ" ad="BOŞ KOLTUK" /><Kart a={1.7} b={6.5} ust="3 NİSAN 2018" alt="TORİNO" y={735} /></Sahne>
+  <Vid s="t_rov2.mp4" a={8.25} b={13.1} k={[1, 1]} f="saturate(.8) contrast(1.12) brightness(1)" />
+  <Vid s="t_rov3.mp4" a={13.1} b={15.4} k={[1, 1]} f="saturate(.8) contrast(1.1) brightness(.95)" />
   <Klip s="p_r.mp4" bas={0} a={15.4} b={21.35} k={[1.02, 1.1]} org="60% 50%" />
   <Sahne a={21.35} b={26.5} cik={0.6}><Foto s="juve" a={21.35} b={26.5} p={[0.42, 0.62, 1.35]} q={[0.42, 0.36, 1.12]} e={E.sin} f="brightness(.9)" /></Sahne>
   <Sahne a={26.5} b={32.8} gir={0.6} cik={0.7}><Eksik a={26.5} b={32.8} giden="r" ne={W(7, 6, 2)} /></Sahne>
