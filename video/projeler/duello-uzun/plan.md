@@ -1,6 +1,6 @@
 # 23 Nisan: Ronaldo ve Messi (uzun video, plan)
 
-Durum: TAM FİLM BİTTİ (9:56, film.mp4 izleme kopyası). Kullanıcı onayı bekliyor, onaysız yayınlanmaz. Kurgu: video/remotion/src/Duello.tsx (açılış) + Film.tsx (bölüm 1-10), ses: araclar/duello_ses.py + film_ses.py, denetim: araclar/film_denet.py. Yayında yapay_zeka: true olmalı.
+Durum: TAM FİLM v2 BİTTİ (10:03; sesler yeniden, Ballon d’Or, röveşata kadrajı, film.mp4 izleme kopyası). Kullanıcı onayı bekliyor, onaysız yayınlanmaz. Kurgu: video/remotion/src/Duello.tsx (açılış) + Film.tsx (bölüm 1-10), ses: araclar/duello_ses.py + film_ses.py, denetim: araclar/film_denet.py. Yayında yapay_zeka: true olmalı.
 
 ## Doğrulananlar
 - 23 Nisan 2008, Camp Nou, Barcelona 0-0 Man United. İlk karşılaşma, Ronaldo maçın başında penaltı kaçırdı (UEFA, beIN).
