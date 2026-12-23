@@ -66,3 +66,8 @@ Kullanıcı eski videolarda geçişleri ve grafik animasyonlarını beğenmedi. 
 - Rakam nesneyle anlatılır: her top bir ödül, her bilye bir gol. Oran gerçek olur.
 - Tüm ekranı sarsan vuruş videoda en fazla 3 kez.
 - Kullanıcı izleyip onaylamadan video yayınlanmaz (senaryo durumu "taslak" kalır).
+
+## Futbolcuyu Tahmin Et serisi (23 Aralık 2026, kullanıcı onayladı ve yayınlattı)
+Referans: video/projeler/tahmin-et-1, kurgu video/remotion/src/Tahmin.tsx. Yeni bölümde src/tahmin_zaman.json (oyuncular, takımlar, yıllar) ve tahmin_katman.py (fotoğraflar) değişir.
+- Gece Stadı teması (mavi), başlık "FUTBOLCUYU TAHMİN ET". 3 futbolcu; sonuncunun cevabı videoda ve açıklamada verilmez, "Cevabı yoruma yaz" kutusuyla biter.
+- Dış ses YOK. Her hareketin kendi efekti olur (tahmin_ses.py): takım gelince vuruş, geri sayımda tık tak saat, süre bitince patlama/tribün, son oyuncuda korna. Müzik çok kısık.

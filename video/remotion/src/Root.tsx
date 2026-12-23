@@ -7,6 +7,7 @@ import { IlkComposition } from "./Ilk";
 import { Ilk2Composition } from "./Ilk2";
 import { Ilk3Compositions } from "./Ilk3";
 import { SaneComposition } from "./Sane";
+import { TahminComposition } from "./Tahmin";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -20,6 +21,7 @@ export const RemotionRoot: React.FC = () => {
       <Ilk2Composition />
       <Ilk3Compositions />
       <SaneComposition />
+      <TahminComposition />
     </>
   );
 };
