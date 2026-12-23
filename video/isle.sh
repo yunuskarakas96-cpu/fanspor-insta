@@ -3,6 +3,12 @@
 set -e
 p="$1"
 TARZ=$(python -c "import json,sys;print(json.load(open(sys.argv[1]+'/senaryo.json')).get('tarz',''))" "$p")
+if [ "$TARZ" = "remotion" ]; then
+  # Shorts standardı (KURALLAR.md): kurgu Remotion ile elde yapılır; burada yalnız ses ve müzik üretilir.
+  [ -f "$p/ses.mp3" ] || python video/tts.py "$p"
+  [ -f "$p/muzik.mp3" ] || python video/muzik.py "$p"
+  exit 0
+fi
 if [ "$TARZ" = "klip" ]; then
   python video/klip.py "$p"; python video/muzik.py "$p"; python video/klip_kurgu.py "$p"; exit 0
 fi
