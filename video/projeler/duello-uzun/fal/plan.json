@@ -107,6 +107,38 @@
    "gorsel": "A huge modern football stadium at night, completely empty, tens of thousands of empty folded dark red and blue plastic seats in endless rows filling the frame, not a single person anywhere, cold floodlight beams, light mist drifting, seen from inside the upper stand looking across the rows toward the bright green pitch.",
    "hareket": "Very slow lateral dolly along the empty seats, thin mist drifts through the floodlight beams, completely still and silent, nobody present. No cuts.",
    "sure": "5"
+  },
+  {
+   "id": "u",
+   "sec": "u_1.png",
+   "stil": "Cinematic film still, anamorphic 2.39:1, ARRI Alexa, natural film grain, deep blacks, shallow depth of field, photorealistic, no logos, no text, no letters, no recognizable faces. ",
+   "gorsel": "Aerial night view of a colossal open-air football stadium glowing like a bowl of light in the middle of a dark Mediterranean city, packed stands, bright green pitch, street lights spreading to the horizon, light haze.",
+   "hareket": "Slow majestic drone flight forward and slightly down toward the glowing stadium, haze and light beams, tiny camera flashes twinkle in the stands. No cuts.",
+   "sure": "5"
+  },
+  {
+   "id": "w",
+   "sec": "w_1.png",
+   "stil": "Cinematic film still, anamorphic 2.39:1, ARRI Alexa, natural film grain, deep blacks, shallow depth of field, photorealistic, no logos, no text, no letters, no recognizable faces. ",
+   "gorsel": "Low angle behind and beside a football goal at night, white goal post in sharp close-up in the centre, a white football flying just past the OUTSIDE of the post missing the goal, blurred dark crowd behind, floodlight flares, water droplets.",
+   "hareket": "Slow motion: the ball flies past the outside of the post and misses the goal, continues out of frame, the net does not move, the goal stays empty. One ball only. No cuts.",
+   "sure": "3"
+  },
+  {
+   "id": "x",
+   "sec": "x_1.png",
+   "stil": "Cinematic film still, anamorphic 2.39:1, ARRI Alexa, natural film grain, deep blacks, shallow depth of field, photorealistic, no logos, no text, no letters, no recognizable faces. ",
+   "gorsel": "Extreme close-up at chest height of two football players colliding at night, one in a plain white shirt swinging his elbow, the other in a plain dark red and blue striped shirt, faces completely out of frame, sweat and rain droplets frozen in the floodlight, blurred stadium behind.",
+   "hareket": "Slow motion violent impact: the elbow of the player in white swings into the other player, droplets explode in the floodlight, the camera jolts slightly. Faces never visible. No cuts.",
+   "sure": "3"
+  },
+  {
+   "id": "z",
+   "sec": "z_1.png",
+   "stil": "Cinematic film still, anamorphic 2.39:1, ARRI Alexa, natural film grain, deep blacks, shallow depth of field, photorealistic, no logos, no text, no letters, no recognizable faces. ",
+   "gorsel": "Ground level night shot from behind a football player's legs at the edge of the penalty area, plain dark red and blue socks, left foot about to strike a white football first time, the goal and goalkeeper far and out of focus ahead, wet grass, floodlights.",
+   "hareket": "Slow motion: the left foot strikes the ball cleanly with the inside of the boot, water sprays from the grass, the ball flies away toward the goal. One ball only. No cuts.",
+   "sure": "3"
   }
  ]
 }

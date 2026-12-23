@@ -1,0 +1,38 @@
+{
+ "efektler": [
+  {
+   "id": "tribun",
+   "prompt": "inside a huge packed football stadium at night, 90000 people murmuring and chanting far away, wide stereo ambience, no announcer, no music",
+   "sure": 14,
+   "etki": 0.6
+  },
+  {
+   "id": "patla",
+   "prompt": "massive football stadium crowd explodes in joy at a last minute goal, sudden huge roar, wide stereo, distorting with energy, no music",
+   "sure": 9,
+   "etki": 0.6
+  },
+  {
+   "id": "hayir",
+   "prompt": "large stadium crowd sudden collective gasp of disbelief as a shot misses, then disappointed groan, no music",
+   "sure": 4,
+   "etki": 0.6
+  },
+  {
+   "id": "alt",
+   "prompt": "deep cinematic sub bass impact, single hit, long dark tail, trailer quality, clean",
+   "sure": 4,
+   "etki": 0.6
+  },
+  {
+   "id": "yuksel",
+   "prompt": "cinematic riser, air and strings pulled backwards, builds for three seconds then stops dead",
+   "sure": 3,
+   "etki": 0.6
+  }
+ ],
+ "muzik": {
+  "ms": 32000,
+  "prompt": "Dark minimalist documentary tension cue. No vocals. Starts almost silent with a single low sub drone and a slow clock-like muted pulse, lonely high piano notes, then low strings and ticking rise steadily second by second, tighter and tighter, ending abruptly at full tension with no resolution. D minor, 80 bpm, cinematic, modern, restrained."
+ }
+}

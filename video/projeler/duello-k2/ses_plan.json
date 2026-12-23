@@ -1,0 +1,26 @@
+{
+ "efektler": [
+  {
+   "id": "vurus",
+   "prompt": "close-up football kick, heavy leather thump on wet grass, single, crisp, deep low end",
+   "sure": 1.5,
+   "etki": 0.6
+  },
+  {
+   "id": "darbe2",
+   "prompt": "brutal body impact, elbow hitting flesh and jaw in slow motion, deep thud with sub, single",
+   "sure": 2,
+   "etki": 0.6
+  },
+  {
+   "id": "rol",
+   "prompt": "film projector shutter flicker and camera flashes, rapid sequence accelerating",
+   "sure": 3,
+   "etki": 0.6
+  }
+ ],
+ "muzik": {
+  "ms": 45000,
+  "prompt": "Powerful emotional documentary main theme. No vocals. First five seconds: one lonely felt piano motif, very quiet. Then a full string orchestra swells quickly, deep drums and brass enter at eight seconds with a huge heartfelt climax that keeps soaring, epic but human, then at thirty-five seconds everything drops to a single sustained cello note and piano, fade. D minor to F major, 80 bpm, wide cinematic mix."
+ }
+}
