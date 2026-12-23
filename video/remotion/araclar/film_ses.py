@@ -1,17 +1,16 @@
 import json,re
-src=open('/tmp/claude-0/duello/ses.py').read();src=src.replace('D=83;','D=520;')
+src=open('/tmp/claude-0/duello/ses.py').read();src=src.replace('D=83;','D=530;')
 exec(src[:src.index('# --- anlatım')].replace("if len(sys.argv)>1:","if 0:"))
 R='/home/claude/fanspor-insta/video/';Z=json.load(open(R+'remotion/src/film_zaman.json'));B={};c=0
 for i in range(1,11):B[i]=c;c+=round(Z[str(i)]['sure']*24)/24
 TOP=c;print('film',TOP)
 for n,k in(('m1','muzik'),('m2','muzik'),('m3','muzik'),('m1','ag'),('m1','alkis'),('m1','dalga'),('m1','kalem'),('m2','bosstat'),('m2','fluor')):S[n if k=='muzik' else k]=yuk(R+f'projeler/duello-{n}/ses/{k}.mp3')
-AF="highpass=f=75,equalizer=f=160:t=q:w=1:g=1.5,equalizer=f=350:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=1.5,acompressor=threshold=-22dB:ratio=2.2:attack=15:release=180"
+AF="highpass=f=75,equalizer=f=160:t=q:w=1:g=1.5,equalizer=f=350:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=1.5,acompressor=threshold=-22dB:ratio=2:attack=15:release=250"
 V=np.zeros((N+8*SR,2));A=[]
 for i in range(1,11):
-    v=yuk(P+f'bolum{i:02d}/ses.mp3',AF)
-    for l in Z[str(i)]['l']:
-        a,b=l['s'],l['s']+l['d'];x=fade(v[int(max(0,a-.01)*SR):int((b+.03)*SR)],.012,.03);h=480;e=np.sort((x[:len(x)//h*h].reshape(-1,h,2)**2).mean((1,2)));q=10*np.log10(e[-max(5,len(e)//3):].mean())
-        koy(x*10**(np.clip(-17-q,-6,9)/20),B[i]+l['t'],1,V);A.append((i,l['t'],b-a,l['x'][:26]))
+    for n,l in enumerate(Z[str(i)]['l'],1):
+        x=yuk(f'/tmp/claude-0/duello/satir/{i}_{n}.wav',AF);h=480;e_=np.sort((x[:len(x)//h*h].reshape(-1,h,2)**2).mean((1,2)));q=10*np.log10(e_[-max(5,len(e_)//3):].mean())
+        koy(x*10**(np.clip(-17-q,-6,9)/20),B[i]+l['t'],1,V);A.append((i,l['t'],l['d'],l['x'][:26]))
 V=yanki(V[:N],.045)[:N]
 # --- efekt yardımcıları
 ug=nz(S['ugultu']);p=nz(S['patlama']);b=nz(S['darbe']);k=nz(S['kalp']);st=nz(S['sut']);ah=nz(S['ah']);sh=nz(S['deklansor']);al=nz(S['alkis'])
@@ -22,7 +21,7 @@ def e(i,t,s,g,yk=0,ses=None,x=.002,y=.15):
 def gol(i,t,g=.5,f=9000,sure=7,kis=3):e(i,t,lp(p,f),g,0,sure,.03,kis)
 def nabiz(i,a,z,g):koy(fade(np.concatenate([k]*4)[:int((z-a)*SR)],.6,.05),B[i]+a,g)
 def W(i,n,j):return Z[str(i)]['l'][n-1]['w'][j][1]
-nf=nz(S['nefes'])[int(2.4*SR):int(4*SR)];yg=nz(S['yagmur']);yg=np.concatenate([yg,yg[::-1]])
+yg=nz(S['yagmur']);yg=np.concatenate([yg,yg[::-1]])
 # 1
 e(1,0,nz(S['dalga'])[int(1.5*SR):],.34,0,7.6,1.2,2);e(1,7.4,nz(S['dalga'])[int(1.5*SR):],.4,0,7,1,2.4);e(1,31.5,nz(S['kalem']),.30,.12,4,.1,.4);e(1,35.3,nz(S['kalem']),.24,.12,2,.05,.4);e(1,46.7,b,.16)
 # 2
@@ -48,17 +47,19 @@ kal(6,0,5.4,.24,3000,.6,.02);e(6,5.35,b,.5);koy(fade(lp(b,500),.001,.2),B[6]+5.3
 kal(6,10.7,20.3,.12,500,.2,1);e(6,10.8,nz(S['kumas']),.4,.2);e(6,16.75,b,.4);e(6,16.8,sh,.09,0,2.5,.05,1)
 e(6,20.4,b,.2);gol(6,25.9,.34,5000,7,3);e(6,29.8,nz(S['kumas']),.42,.2);e(6,29.85,b,.42);e(6,29.9,sh,.09,0,2.5,.05,1);e(6,34.1,b,.25)
 # 7
-kal(7,0,7.0,.24,5000,.5,.3);kal(7,7.0,10.9,.16,420,.3,.02);nabiz(7,7.0,10.88,.75);e(7,10.87,st,.95,.4);gol(7,11.0,.5,9000,4.6,2);e(7,13.0,al,.34,0,8.5,1.6,2);e(7,17.0,al,.22,0,8,1.5,4)
-[e(7,q,sh[int((q%1)*2*SR):],.13,0,.3,.003,.1) for q in(21.5,22.1,22.4,23.3,24.4)];e(7,W(7,6,2),nf,.2,.3);e(7,32.8,al,.10,0,5,.8,2.5);kal(7,33,50,.035,1200,1,2)
+kal(7,0,8.25,.24,5000,.5,.3);kal(7,8.25,10.78,.16,420,.3,.02);nabiz(7,7.9,10.74,.75);e(7,10.72,st,.95,.4);gol(7,10.86,.5,9000,4.7,2);e(7,13.0,al,.34,0,8.5,1.6,2);e(7,17.0,al,.22,0,8,1.5,4)
+[e(7,q,sh[int((q%1)*2*SR):],.13,0,.3,.003,.1) for q in(21.5,22.1,22.4,23.3,24.4)];e(7,32.8,al,.10,0,5,.8,2.5);kal(7,33,50,.035,1200,1,2)
 # 8
-bs=np.concatenate([nz(lp(UZ,240))]);koy(fade(bs[:int(21*SR)],1,1),B[8],.10);e(8,.2,nz(S['duduk']),.12,.8);e(8,9.4,b,.2);e(8,13.0,nz(S['duduk']),.13,.9)
-nabiz(8,13.5,17.85,.7);e(8,17.85,st,.95,.55);e(8,18.5,nz(S['ag']),.4,.4);e(8,21.55,st,.75,.5);e(8,22.2,nz(S['ag']),.3,.4);e(8,24.95,b,.22);e(8,30.6,st,.6,.5);e(8,31.75,b,.2);[e(8,q,sh[int((q%1)*2*SR):],.08,0,.3,.003,.1) for q in(37.3,38.6,38.9,40.6)]
+K8=6.958333;kal(8,4.7,7.5,.16,3000,.3,.4)
+bs=np.concatenate([nz(lp(UZ,240))]);koy(fade(bs[:int((21+K8)*SR)],1,1),B[8],.10);e(8,.2,nz(S['duduk']),.12,.8);e(8,9.4+K8,b,.2);e(8,13+K8,nz(S['duduk']),.13,.9)
+nabiz(8,13.5+K8,17.85+K8,.7);e(8,17.85+K8,st,.95,.55);e(8,18.5+K8,nz(S['ag']),.4,.4);e(8,21.55+K8,st,.75,.5);e(8,22.2+K8,nz(S['ag']),.3,.4);e(8,24.95+K8,b,.22);e(8,30.6+K8,st,.6,.5);e(8,31.75+K8,b,.2);[e(8,q,sh[int((q%1)*2*SR):],.08,0,.3,.003,.1) for q in(37.3+K8,38.6+K8,38.9+K8,40.6+K8)]
 # 9
 kal(9,6,13.6,.14,380,.8,1.2);e(9,6.0,b,.2);gol(9,13.9,.5,9000,8,4.5);e(9,13.9,b,.45);kal(9,22.9,34.4,.17,2500,.6,.8);e(9,29.1,b,.2);kal(9,34.5,39.1,.09,420,.3,1);kal(9,39.2,45.3,.16,1800,.5,.8);e(9,45.4,b,.2);e(9,53.15,b,.45,.2)
 for q in(58.4,W(9,12,4)-.05,W(9,12,9)-.05):e(9,q,b,.24)
 kal(9,65.8,70,.13,900,.4,2)
 # 10
-e(10,4.4,nz(S['isik']),.2,.4,2.2);[e(10,q,b,.32,.15) for q in(8.9,W(10,3,4)-.05,W(10,3,7)-.05)];e(10,14.85,b,.2);e(10,28.6,nf,.2,.3);e(10,33.4,nf,.2,.3);e(10,37.6,yg,.055,0,9,1,2);e(10,45.6,b,.5,.3)
+e(10,4.4,nz(S['isik']),.2,.4,2.2);[e(10,q,b,.32,.15) for q in(8.9,W(10,3,4)-.05,W(10,3,7)-.05)];e(10,14.85,b,.2);e(10,37.6,yg,.055,0,9,1,2);e(10,45.6,b,.5,.3)
+kal(10,29,39,.035,420,2,1.5)
 # --- müzik
 M=np.zeros((N+8*SR,2))
 def agc(x):
@@ -79,7 +80,7 @@ parca('m3',5,146,f(9,53.15)-91.2,1.05,2,3)            # final: yükseliş "bu ke
 parca('muzik',56.5,71.5,TOP-14.6,1.3,1.5,2)
 def env(q):x,y=zip(*q);return np.interp(np.arange(len(M))/SR,x,y)[:,None]
 def cukur(a,z,g,h=.4):return[(a-h,1),(a,g),(z,g),(z+h,1)]
-M*=env([(0,1)]+cukur(f(3,45.4),f(3,49.0),.22)+cukur(f(8,13.4),f(8,17.9),.35)+cukur(f(9,19.8),f(9,22.6),.7)+[(D,1)])
+M*=env([(0,1)]+cukur(f(3,45.4),f(3,49.0),.22)+cukur(f(8,13.4+K8),f(8,17.9+K8),.35)+cukur(f(9,19.8),f(9,22.6),.7)+[(D,1)])
 a=np.clip(np.convolve(np.abs(V).max(1),np.ones(1440)/1440,'same')/.04,0,1);kk=np.exp(-1/(.35*SR));o=np.clip(np.maximum(a,lfilter([1-kk],[1,-kk],a)),0,1)[:,None]
 mm=M[:N]*(.085/.13)*.82;Y=mm*(1-.70*o)+F[:N]*.55*(1-.66*o)
 gd=np.zeros(N//480+1)

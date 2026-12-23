@@ -4,11 +4,11 @@ sys.path.insert(0,'/tmp/claude-0/duello')
 from anlatim_plan import B,oku,ekran
 from olc import yuk,s_sure
 from scipy.signal import butter,sosfiltfilt
-P='/home/claude/fanspor-insta/video/projeler/duello-uzun/anlatim/';SR=44100;H=int(.005*SR)
+P='/home/claude/fanspor-insta/video/projeler/duello-uzun/anlatim/';SR=44100;EK={2:'y',4:'y',10:'y'};H=int(.005*SR)
 def zarf(x):
     y=sosfiltfilt(butter(4,90,'high',fs=SR,output='sos'),x);n=len(y)//H;e=np.sqrt((y[:n*H].reshape(-1,H)**2).mean(1))+1e-7;return 20*np.log10(np.convolve(e,np.ones(3)/3,'same')+1e-7)
 def analiz(b,k):
-    x=yuk(P+f'b{b:02d}_{k}.mp3');j=json.load(open(P+f'b{b:02d}_{k}.json'));a=j['hiza'];s=''.join(a['characters']);cs=a['character_start_times_seconds'];ce=a['character_end_times_seconds'];z=zarf(x);out=[];i=0
+    x=yuk(P+f'b{b:02d}{EK.get(b,'')}_{k}.mp3');j=json.load(open(P+f'b{b:02d}{EK.get(b,'')}_{k}.json'));a=j['hiza'];s=''.join(a['characters']);cs=a['character_start_times_seconds'];ce=a['character_end_times_seconds'];z=zarf(x);out=[];i=0
     L=[oku(q) for q,_ in B[b]];sp=[]
     for l in L:
         u=s.index(l,i);i=u+len(l);sp.append((u,i))

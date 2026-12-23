@@ -22,14 +22,12 @@ def koy(x,t,g,H=None):
     H=F if H is None else H;i=int(t*SR);x=x[:len(H)-i];H[i:i+len(x)]+=x*g
 # --- anlatım: (dosya, bas, bit, film zamanı)
 X=15.4
-A=[('b',0,3.06,2.4),('b',3.08,6.2,6.3),('a',6.36,7.8,9.7),('a',7.88,9.1,11.6),('a',9.09,12.98,14.0),('a',13.02,13.72,22.4),('a',13.88,15.35,25.6),('a',15.56,17.95,27.3),('a',18.28,19.25,30.7),('a',19.48,20.62,34.5),('a',20.76,21.75,35.9),
-('b',10.2,11.58,38.3),('b',11.64,15.05,40.0),('b',15.16,16.45,44.1),('b',16.46,19.14,45.8),('b',19.16,20.6,49.0),('a',21.88,23.1,51.8),('a',23.16,25.55,53.0),
-('a',25.56,26.9,42.8+X),('a',26.9,29.0,45.4+X),('a',29.08,31.45,50.7+X),('a',31.64,34.2,53.8+X),('a',34.28,35.95,57.5+X),('a',36.04,38.55,60.6+X)]
-AF="highpass=f=75,equalizer=f=160:t=q:w=1:g=1.5,equalizer=f=350:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=1.5,acompressor=threshold=-22dB:ratio=2.2:attack=15:release=180"
-VK={'a':yuk(P+'bolum00/ses.mp3',AF),'b':yuk(P+'bolum00b/ses.mp3',AF)}
-V=np.zeros((N+8*SR,2))
-for k0,a,b,t in A:
-    x=fade(VK[k0][int(a*SR):int(b*SR)],.012,.03);h=480;e=np.sort((x[:len(x)//h*h].reshape(-1,h,2)**2).mean((1,2)));l=10*np.log10(e[-max(5,len(e)//3):].mean());koy(x*10**(np.clip(-17-l,-6,9)/20),t,1,V)
+AT=[2.4,6.3,9.7,11.6,14.0,22.4,25.6,27.3,30.7,34.5,35.9,38.3,40.0,44.1,45.8,49.0,51.8,53.0,42.8+X,45.4+X,50.7+X,53.8+X,57.5+X,60.6+X]
+AF="highpass=f=75,equalizer=f=160:t=q:w=1:g=1.5,equalizer=f=350:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=1.5,acompressor=threshold=-22dB:ratio=2:attack=15:release=250"
+V=np.zeros((N+8*SR,2));A=[]
+def ses_koy(b,n,t):
+    x=yuk(f'/tmp/claude-0/duello/satir/{b}_{n}.wav',AF);h=480;e=np.sort((x[:len(x)//h*h].reshape(-1,h,2)**2).mean((1,2)));l=10*np.log10(e[-max(5,len(e)//3):].mean());koy(x*10**(np.clip(-17-l,-6,9)/20),t,1,V);return len(x)/SR
+for n,t in enumerate(AT,1):d=ses_koy(0,n,t);A.append((0,0,d,t))
 V=yanki(V[:N],.045)[:N]
 # --- efektler
 u=lp(S['ugultu'],1500);u=np.concatenate([u,u[::-1]]);koy(fade(nz(u)[:int(13*SR)],2.5,1.5),.4,.20)
@@ -38,7 +36,6 @@ koy(fade(nz(S['yagmur']),1,2),4,.05)
 TC=19.72
 koy(fade(nz(u)[int(5*SR):int(11.5*SR)],.8,.02),13.2,.22)
 k=nz(S['kalp']);koy(fade(np.concatenate([k,k])[:int(4.0*SR)],.5,.02),15.72,.8)
-koy(fade(nz(S['nefes'])[int(2.4*SR):int(4*SR)],.15,.2),17.95,.16)
 koy(yanki(nz(S['sut']),.35),TC-.03,.95);b=nz(S['darbe']);koy(b,TC+.02,.34)
 koy(fade(nz(lp(S['ah'],3800)),.05,2.2),20.85,.24)
 koy(yanki(nz(S['duduk']),.6),24.9,.11);koy(b,25.62,.22)
@@ -51,7 +48,6 @@ TD=39.3;t_=np.arange(int(6*SR))/SR
 g1=np.sin(2*np.pi*np.cumsum(55+160*np.exp(-t_*30))/SR)*np.exp(-t_*7)+.6*rng.normal(0,1,len(t_))*np.exp(-t_*45);koy(yanki(nz(lp(np.stack([g1,g1],1),2600)),.25),TD,.95)
 c1=(np.sin(2*np.pi*3150*t_)+.4*np.sin(2*np.pi*3171*t_))*np.exp(-t_*.75)*np.minimum(1,t_/.08);koy(fade(nz(np.stack([c1,c1*.85],1)),.01,1),TD+.05,.085)
 koy(fade(lp(nz(u),320)[:int(11*SR)],.6,2),39.5,.5);koy(fade(np.concatenate([k,k])[:int(8*SR)],.6,1.5),40.6,.5)
-koy(fade(nz(S['nefes'])[int(2.4*SR):int(4*SR)],.15,.2),43.4,.16)
 koy(fade(nz(S['yagmur'])[:int(3.2*SR)],.6,1),48.4,.10)
 koy(fade(np.concatenate([k,k])[:int(3.5*SR)],.4,.05),51.6,.5);koy(fade(nz(u)[int(6*SR):int(9.6*SR)],1,.02),51.5,.2)
 p=nz(S['patlama']);koy(fade(nz(S['sut']),.001,.05),54.93,.5);koy(fade(nz(yuk('/home/claude/fanspor-insta/video/projeler/duello-m1/ses/ag.mp3')),.001,.3),55.0,.55)
