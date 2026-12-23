@@ -3,7 +3,7 @@ import React from "react";
 import { AbsoluteFill, Composition, Img, useCurrentFrame } from "remotion";
 import { D, E, FPS, Flas, Foto, Goster, Kat, Klip, Sis, Toz, ip, rnd, useT } from "./Duello";
 import { Kart, Vid, Yari, Yaz } from "./Film";
-const BUZ = "#9FD3FF", BANT = 138, SURE = 76;
+const BUZ = "#9FD3FF", BANT = 138, SURE = 82;
 const Isikli = "brightness(1.14) contrast(1.04) saturate(1.06)";
 /* gerçek Nou Camp fotoğrafı, kesintisiz kamera */
 const Nou: React.FC<{ a: number; b: number; k: [number, number]; p: [number, number]; q: [number, number]; f?: string; flas?: number }> = ({ a, b, k, p, q, f = "brightness(1.08) contrast(1.06)", flas = 0 }) => { const t = useT(); if (t < a - 1e-6 || t >= b) return null; const u = ip(t, a, b, 0, 1, E.sin), z = k[0] * Math.pow(k[1] / k[0], u), W = 2640 * z, H = 1199 * z;
@@ -22,7 +22,8 @@ const Sars: React.FC<{ children: React.ReactNode }> = ({ children }) => { const 
 const Doksan: React.FC = () => { const t = useT(), a = 42.35, b = 44.3; if (t < a || t >= b) return null; const nab = 1 + 0.05 * Math.exp(-((t - a) % 0.75) * 7);
   return <AbsoluteFill style={{ background: "#02040a" }}><AbsoluteFill style={{ background: "radial-gradient(ellipse 55% 60% at 50% 50%, rgba(60,105,175,.42), transparent 75%)", opacity: nab - 0.2 }} /><Toz n={24} seed={5} /><div style={{ position: "absolute", left: 0, right: 0, top: 400, textAlign: "center", fontFamily: "OswaldV", fontWeight: 200, fontSize: 250, lineHeight: 1.1, color: "white", transform: `scale(${nab + (t - a) * 0.03})`, opacity: ip(t, a, a + 0.2, 0, 1) }}>90<span style={{ color: BUZ }}>+2'</span></div></AbsoluteFill>; };
 const V = "saturate(.92) contrast(1.1) brightness(1.02)";
-const C = 54.55, G = 59.8; /* düello montajı */
+const C = 57.55, G = 65.8; /* düello montajı */
+const GV = "contrast(1.06) brightness(1.24) saturate(1.05)";
 const KES = [0, 0.75, 1.45, 2.1, 2.7, 3.3, 3.8, 4.25, 4.75];
 const Montaj: React.FC = () => { const c = (i: number) => ({ a: G + KES[i], b: G + KES[i + 1] }); return <>
   <Vid s="k_kafa.mp4" {...c(0)} bas={6.55} k={[1.04, 1.1]} org="50% 5%" dy={122} f={V} />
@@ -33,7 +34,7 @@ const Montaj: React.FC = () => { const c = (i: number) => ({ a: G + KES[i], b: G
   <Foto s="boat2" {...c(5)} p={[0.6, 0.38, 1.1]} q={[0.62, 0.37, 1.2]} f={Isikli} />
   <Foto s="rucl" {...c(6)} p={[0.5, 0.35, 1.15]} q={[0.52, 0.34, 1.05]} f={Isikli} />
   <Foto s="mkupa" {...c(7)} p={[0.44, 0.4, 1.12]} q={[0.45, 0.4, 1.03]} f={Isikli} /></>; };
-const Baslik: React.FC = () => { const t = useT(); if (t < 69.75) return null; const p = ip(t, 69.75, 71.3, 0, 1, E.out), o = p * (1 - ip(t, 74.9, 75.8, 0, 1)); return <AbsoluteFill style={{ background: "#000" }}><AbsoluteFill style={{ background: "radial-gradient(ellipse 50% 42% at 50% 50%, rgba(70,115,180,.34), transparent 75%)", opacity: o }} /><Sis bas={69.75} o={0.22 * o} k={1.5} y={160} />
+const Baslik: React.FC = () => { const t = useT(); if (t < 75.75) return null; const p = ip(t, 75.75, 77.3, 0, 1, E.out), o = p * (1 - ip(t, 80.9, 81.8, 0, 1)); return <AbsoluteFill style={{ background: "#000" }}><AbsoluteFill style={{ background: "radial-gradient(ellipse 50% 42% at 50% 50%, rgba(70,115,180,.34), transparent 75%)", opacity: o }} /><Sis bas={75.75} o={0.22 * o} k={1.5} y={160} />
   <div style={{ position: "absolute", left: 0, right: 0, top: 430, textAlign: "center", opacity: o, fontFamily: "OswaldV", color: "white" }}><div style={{ fontWeight: 500, fontSize: 172, letterSpacing: 26 + (1 - p) * 26, marginRight: -26, lineHeight: 1.1 }}>23 NİSAN</div><div style={{ height: 2, width: 420 * p, background: BUZ, margin: "20px auto", opacity: 0.6 }} /><div style={{ fontWeight: 300, fontSize: 38, letterSpacing: 13, marginRight: -13, color: "#D5E6F8" }}>RONALDO VE MESSI</div></div></AbsoluteFill>; };
 const Ilk: React.FC = () => { const f = useCurrentFrame(), t = f / FPS; return (<AbsoluteFill style={{ background: "#000", overflow: "hidden" }}>
   <Goster a={0} b={5.3} gir={1.3}><Nou a={0} b={5.3} k={[1.7, 0.76]} p={[0.42, 0.5]} q={[0.5, 0.5]} flas={26} /><Kart a={1.9} b={5.2} ust="23 NİSAN 2008" alt="NOU CAMP  ·  BARCELONA" y={735} /></Goster>
@@ -46,12 +47,15 @@ const Ilk: React.FC = () => { const f = useCurrentFrame(), t = f / FPS; return (
   <Sars><Foto s="pamuk" a={31.1} b={DAR} p={[0.36, 0.148, 2.5]} q={[0.36, 0.15, 2.75]} f="brightness(.95)" vin={0.8} /><Foto s="pamuk" a={DAR} b={36.65} p={[0.36, 0.2, 2.35]} q={[0.36, 0.2, 2.0]} f={Isikli} vin={0.6} /></Sars>
   <Foto s="pamuk" a={36.65} b={42.35} p={[0.45, 0.3, 1.02]} q={[0.42, 0.22, 1.3]} d={0.05} f={Isikli} vin={0.55} />
   <Doksan />
-  <Goster a={44.3} b={48}><Vid s="k_solo.mp4" a={44.3} b={48} bas={21.77} k={[1.0, 1.04]} org="50% 40%" dy={28} f="saturate(.9) contrast(1.12) brightness(1)" /><div style={{ position: "absolute", left: 150, top: 868, fontFamily: "OswaldV", fontWeight: 400, fontSize: 32, letterSpacing: 7, color: "white", textShadow: "0 0 14px #000, 0 0 4px #000", opacity: 0.85 }}>ARŞİV  ·  BERNABÉU 2011</div></Goster>
-  <Foto s="formag" a={48} b={51.6} p={[0.55, 0.42, 1.28]} q={[0.52, 0.46, 1.03]} d={0.03} f={Isikli} vin={0.5} /><Foto s="formag" a={51.6} b={C} p={[0.58, 0.23, 1.95]} q={[0.55, 0.23, 2.2]} d={0.02} f={Isikli} vin={0.5} />
-  <Foto s="forma" a={C} b={57.4} p={[0.6, 0.47, 1.3]} q={[0.52, 0.45, 1.08]} d={0.035} f={Isikli} vin={0.45} />
-  <Foto s="mucadele" a={57.4} b={G} p={[0.47, 0.29, 1.3]} q={[0.47, 0.3, 1.1]} d={0.04} f={Isikli} vin={0.5} />
+  <Vid s="g_gol.mp4" a={44.3} b={51} k={[1, 1]} f={GV} />
+  <Vid s="g_taraftar.mp4" a={51} b={52.7} k={[1, 1.02]} f={GV} />
+  <Vid s="g_cikar.mp4" a={52.7} b={55.2} k={[1, 1]} f={GV} />
+  <Vid s="g_kaldir.mp4" a={55.2} b={C} k={[1, 1]} f={GV} />
+  <Foto s="forma" a={C} b={60.15} p={[0.6, 0.47, 1.3]} q={[0.52, 0.45, 1.08]} d={0.035} f={Isikli} vin={0.45} />
+  <Foto s="formag" a={60.15} b={63.4} p={[0.58, 0.3, 1.5]} q={[0.54, 0.44, 1.05]} d={0.03} f={Isikli} vin={0.5} />
+  <Foto s="mucadele" a={63.4} b={G} p={[0.47, 0.29, 1.3]} q={[0.47, 0.3, 1.1]} d={0.04} f={Isikli} vin={0.5} />
   <Montaj />
-  <Vid s="y_r30a.mp4" a={64.55} b={67.1} bas={0.3} k={[1.06, 1.14]} org="62% 30%" f={V} /><Goster a={67.1} b={69.75} cik={0.5}><Foto s="m26d" a={67.1} b={69.75} p={[0.46, 0.33, 1.2]} q={[0.46, 0.32, 1.3]} f={Isikli} vin={0.5} /></Goster>
+  <Vid s="y_r30a.mp4" a={70.55} b={73.1} bas={0.3} k={[1.06, 1.14]} org="62% 30%" f={V} /><Goster a={73.1} b={75.75} cik={0.5}><Foto s="m26d" a={73.1} b={75.75} p={[0.46, 0.33, 1.2]} q={[0.46, 0.32, 1.3]} f={Isikli} vin={0.5} /></Goster>
   <Baslik />
   {t >= C && t < C + 0.25 && <AbsoluteFill style={{ background: "white", opacity: 0.75 * Math.exp(-(t - C) * 16) }} />}
   <div style={{ position: "absolute", inset: -512, backgroundImage: `url(${D("gren.png")})`, backgroundPosition: `${Math.floor(rnd(f) * 512)}px ${Math.floor(rnd(f + 99) * 512)}px`, mixBlendMode: "overlay", opacity: 0.1 }} />

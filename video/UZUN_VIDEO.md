@@ -37,6 +37,6 @@ Kullanıcı seçimleri: ağırbaşlı belgesel anlatım; fotoğraf + maç klibi 
 ## Kullanıcı kararları (23 Aralık 2026, akşam)
 - Anlatım: bitmiş filmdeki (v3) ElevenLabs sesi, satir/ klasöründe. Kullanıcı kendi ham kaydını (yunus-kayit.m4a) beğenmedi, KULLANMA; yeni ses de üretme, o istemedikçe.
 - Yapay zekâ görüntüden kaçın: önce kullanıcının gönderdiği gerçek fotoğraf/klip. Yapay çekim yalnız elde gerçek karşılığı olmayan an için (ör. kaçan penaltı). Stat, tribün, kalabalık için ASLA.
-- Kaçan penaltı: önceki filmdeki a ve b çekimleri; c (yeşil kaleci) istenmiyor. Son gol için yapay çekim yok: Bernabéu 2011 arşiv klibi (etiketli), gerçek 2017 golü gelince değişecek.
+- Kaçan penaltı: önceki filmdeki a ve b çekimleri; c (yeşil kaleci) istenmiyor. Son gol: kullanıcının gönderdiği gerçek 4K klip (klip/21-messi-500-gol-2017.mp4, araclar/film_gol2017.py). 500. gol yalnızca anlatımda geçer; ekrana dev rakam/sayaç KOYMA, abartma.
 - Yöntem: sahne sahne ilerliyoruz, kullanıcı söylüyor, ben değiştiriyorum.
 - Görüntü daha parlak, gren az; ses sessizlikle patlama arasında gerçekten oynasın (Ilk.tsx + ilk_ses.py örnek).
