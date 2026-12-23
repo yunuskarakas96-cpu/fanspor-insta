@@ -54,3 +54,4 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ru
 2026-12-23 03:34:28 | YAYINLANDI 2026-12-23_cancelo-gozluk.json -> 17876903562646805
 2026-12-23 03:35:07 | YAYINLANDI 2026-12-23_fb-buyu.json -> 17958986181343203
 2026-12-23 03:35:48 | YAYINLANDI 2026-12-23_gavi-70-milyon.json -> 18656626528037474
+2026-12-23 03:36:27 | YAYINLANDI 2026-12-23_trabzon-salah.json -> 17930601213200235
