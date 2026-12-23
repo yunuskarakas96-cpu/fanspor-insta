@@ -1,0 +1,37 @@
+{
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "18 milyon euro, 7 gol | Leroy Sane'nin her golü Galatasaray'a 2,5 milyon euro",
+  "kanca": "On sekiz milyon euro, yedi gol. Galatasaray'ın her biri için ne ödediğine inanmayacaksın.",
+  "kanca_en": "18 million euros, 7 goals. You won't believe what Galatasaray paid for each one.",
+  "kanca_en_dosya": "video/projeler/sane-gol-basina/kanca_en.txt",
+  "kanca_puan": 82.3,
+  "metin": "On sekiz milyon euro, yedi gol. Galatasaray'ın her biri için ne ödediğine inanmayacaksın. {Lerua Sane|Leroy Sane}, Bayern Münih'ten büyük umutlarla geldi. Yıllık garanti maaşı dokuz milyon euro, üstüne üç milyon euro sadakat primi. Yılda on iki milyon. Bir buçuk sezonda kasadan çıkan para yaklaşık on sekiz milyon euro. İlk sezonu fena değildi: ligde yedi gol, beş asist. Ama bu sezonun ilk yarısı? Sıfır gol, sıfır asist. Hesap basit: Sane'nin attığı her lig golü Galatasaray'a yaklaşık iki buçuk milyon euroya mal oldu. Şimdi adı devre arası ayrılık listesinde geçiyor. Sence Sane gönderilmeli mi, yoksa bir şans daha mı? Yorumlara yaz.",
+  "aciklama": "18 milyon euro, 7 gol: Leroy Sane'nin her lig golü Galatasaray'a yaklaşık 2,5 milyon euroya mal oldu.\n\nSane'nin yıllık garanti ücreti 9 milyon euro, sadakat primi 3 milyon euro. 1,5 sezonda kazancı yaklaşık 18 milyon euro. İlk sezonunda ligde 7 gol, 5 asist yaptı; bu sezonun ilk yarısında gol ve asisti yok. Adı ara transferde ayrılık listesinde konuşuluyor.\n\nSence Sane gönderilmeli mi, yoksa bir şans daha mı? Yorumlara yaz.\n\n#galatasaray #leroysane #superlig",
+  "etiketler": ["leroy sane", "galatasaray", "sane maaş", "sane gol", "galatasaray transfer", "süper lig", "okan buruk", "ara transfer"],
+  "muzik": {
+    "prompt": "tense cinematic football underscore, ticking cash-register pulse, deep synth bass and muted drums, building toward a reveal then a dry stop, no vocals",
+    "ses": 0.22
+  },
+  "kapak": {
+    "foto": "sane_portre.jpg",
+    "ust": "HER GOLÜ",
+    "buyuk": "2,5 MİLYON €",
+    "rozet": "7",
+    "rozet_alt": "GOL, 18 MİLYON €"
+  },
+  "grafik_onerisi": [
+    {"kelime": "on iki milyon", "not": "22 Aralık kuralı: halka/çubuk yok, rakam nesneyle anlatılır. Masaya 9 deste banknot düşer (maaş), arkasından 3 deste daha (prim); deste sayısı 12'de durur.", "grafik": {"tip": "deste", "adet": 12, "etiket": "YILDA 12 MİLYON €"}},
+    {"kelime": "sıfır asist", "not": "Geçen sezon / bu sezon kıyası: solda 7 top + 5 asist kartı, sağda boş masa; üstüne 'İLK YARI: 0' damgası iner. (Görev şablonundaki 'kiyas' grafiği yerine.)", "grafik": {"tip": "kiyas", "sol": "2025-26: 7 GOL 5 ASİST", "sag": "BU SEZON İLK YARI: 0 GOL 0 ASİST"}},
+    {"kelime": "iki buçuk milyon", "not": "18 milyonluk banknot yığını 7 topa bölünür; her topun üstünde '2,5 M€' etiketi belirir.", "grafik": {"tip": "bolme", "toplam": "18 M€", "parca": 7, "etiket": "GOL BAŞINA ~2,5 M€"}}
+  ],
+  "fotograf_istegi": [
+    "sane_portre: Leroy Sane Galatasaray formasıyla temiz yüz portre, üstünde yazı yok (kapak)",
+    "sane_imza: Sane'nin Galatasaray'a imza/tanıtım anı (Bayern'den gelişi)",
+    "sane_gol_sevinci: Sane'nin geçen sezon Galatasaray formasıyla gol sevinci",
+    "sane_uzgun: Sane bu sezon sahada başı önde/üzgün",
+    "okan_buruk_kenar: Okan Buruk saha kenarında düşünceli",
+    "klip: Sane'nin geçen sezon bir golü (2-4 sn, isteğe bağlı)"
+  ],
+  "kaynak": "Yıllık 9 milyon euro garanti ücret + 3 milyon euro sadakat primi, 1,5 sezonda ~18 milyon euro, ilk sezon ligde 7 gol 5 asist (tüm kulvarlarda 16 katkı), bu sezon ilk yarı gol ve asist yok, gol başına ~2,5 milyon euro: CNN Türk, Sözcü, Milliyet, Ajansspor, T24, tv100 (23 Aralık 2026). Ayrılık listesi: Türkiye Gazetesi (23 Aralık), Hürriyet (22 Aralık, Sane satışı). Not: 2,5 milyon hesabı yalnızca lig gollerine göre (18/7≈2,57)."
+}
