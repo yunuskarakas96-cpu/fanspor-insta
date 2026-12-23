@@ -8,7 +8,7 @@ Gönderirken dosya adını (örn. sane_portre) ya da numarayı yaz, doğru sahne
 3. **sane_gol_sevinci**: Sane geçen sezon Galatasaray formasıyla gol sevinci ([ara](https://www.google.com/search?tbm=isch&tbs=isz:l&q=Leroy+Sane+Galatasaray+goal+celebration))
 4. **sane_uzgun**: Sane bu sezon sahada başı önde / üzgün ([ara](https://www.google.com/search?tbm=isch&tbs=isz:l&q=Leroy+Sane+Galatasaray+disappointed))
 5. **okan_buruk_kenar**: Okan Buruk saha kenarında düşünceli ([ara](https://www.google.com/search?tbm=isch&tbs=isz:l&q=Okan+Buruk+touchline+thoughtful+Galatasaray))
-6. **klip_sane_gol**: (klip, isteğe bağlı) Sane'nin geçen sezon bir golü, 2-4 sn ([ara](https://www.google.com/search?tbm=isch&tbs=isz:l&q=Leroy+Sane+Galatasaray+gol+video))
+6. **klip_sane_gol**: (klip, isteğe bağlı) Sane'nin geçen sezon bir golü, 2-4 sn ([ara](https://www.youtube.com/results?search_query=Leroy+Sane+Galatasaray+gol))
 
 ## B) 448 kişiden 447'sine ceza (bahis-447-448)
 7. **ertugrul_dogan_portre**: Trabzonspor Başkanı Ertuğrul Doğan, temiz yüz, yazısız **(kapak)** ([ara](https://www.google.com/search?tbm=isch&tbs=isz:l&q=Ertu%C4%9Frul+Do%C4%9Fan+Trabzonspor+ba%C5%9Fkan))
@@ -62,7 +62,7 @@ Elde var: arda_portre, arda_sevinc, portekiz_portre.
 42. **arda_milli_portre**: Arda milli forma yakın plan, Euro 2024 ([ara](https://www.google.com/search?tbm=isch&tbs=isz:l&q=Arda+G%C3%BCler+T%C3%BCrkiye+Euro+2024+portrait))
 43. **arda_ronaldo**: Arda ve Ronaldo aynı karede, Türkiye-Portekiz 2024 ([ara](https://www.google.com/search?tbm=isch&tbs=isz:l&q=Arda+G%C3%BCler+Cristiano+Ronaldo+Turkey+Portugal+2024))
 44. **dortmund**: Signal Iduna Park, Türk taraftarlarla dolu tribün ([ara](https://www.google.com/search?tbm=isch&tbs=isz:l&q=Dortmund+Signal+Iduna+Park+Turkish+fans+Euro+2024))
-45. **klip_arda_gol**: (klip) Arda'nın Gürcistan golü, 2-4 sn ([ara](https://www.google.com/search?tbm=isch&tbs=isz:l&q=Arda+G%C3%BCler+G%C3%BCrcistan+gol%C3%BC+video))
+45. **klip_arda_gol**: (klip) Arda'nın Gürcistan golü, 2-4 sn ([ara](https://www.youtube.com/results?search_query=Arda+G%C3%BCler+G%C3%BCrcistan+gol%C3%BC))
 
 ## I) Pelé 17 yaşında finalde 2 gol (gündem 22 Aralık C)
 46. **pele_1958_portre**: 17 yaşındaki Pelé, 1958 Brezilya forması (siyah-beyaz olur) **(kapak)** ([ara](https://www.google.com/search?tbm=isch&tbs=isz:l&q=Pele+1958+portrait+Brazil+young))
