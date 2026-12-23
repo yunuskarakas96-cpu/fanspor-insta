@@ -1,53 +1,13 @@
 {
  "ses_ayar": {
-  "stability": 0.55,
+  "stability": 0.5,
   "speed": 0.9
  },
  "parcalar": [
   {
-   "id": "n3a",
-   "metin": "İki gol. Madrid sustu.\n\nBir yıl sonra, Nou Kamp. Ronaldo golü attı. Ve bütün stada tek bir hareket yaptı.\n\nSakin olun. Ben buradayım.",
-   "adet": 3
-  },
-  {
-   "id": "n3b",
+   "id": "n3b2",
    "metin": "İki gol. Madrid sustu.\n\nBir yıl sonra, Noou Kamp. Ronaldo golü attı. Ve bütün stada tek bir hareket yaptı.\n\nSakin olun. Ben buradayım.",
-   "adet": 3
-  },
-  {
-   "id": "n3c",
-   "metin": "İki gol. Madrid sustu.\n\nBir yıl sonra, Nooğu Kamp. Ronaldo golü attı. Ve bütün stada tek bir hareket yaptı.\n\nSakin olun. Ben buradayım.",
-   "adet": 3
-  },
-  {
-   "id": "n6a",
-   "metin": "Sadece adını gösterdi.\n\nDört ay sonra. Nou Kamp. Ronaldo golü attı.\n\nO da formasını çıkardı.",
-   "adet": 3
-  },
-  {
-   "id": "n6b",
-   "metin": "Sadece adını gösterdi.\n\nDört ay sonra. Noou Kamp. Ronaldo golü attı.\n\nO da formasını çıkardı.",
-   "adet": 3
-  },
-  {
-   "id": "n6c",
-   "metin": "Sadece adını gösterdi.\n\nDört ay sonra. Nooğu Kamp. Ronaldo golü attı.\n\nO da formasını çıkardı.",
-   "adet": 3
-  },
-  {
-   "id": "n8a",
-   "metin": "8 Aralık 2020. Nou Kamp.\n\nOn iki yıl önce başladıkları yerdeler.",
-   "adet": 3
-  },
-  {
-   "id": "n8b",
-   "metin": "8 Aralık 2020. Noou Kamp.\n\nOn iki yıl önce başladıkları yerdeler.",
-   "adet": 3
-  },
-  {
-   "id": "n8c",
-   "metin": "8 Aralık 2020. Nooğu Kamp.\n\nOn iki yıl önce başladıkları yerdeler.",
-   "adet": 3
+   "adet": 6
   }
  ]
 }
