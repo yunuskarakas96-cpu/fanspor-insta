@@ -6,7 +6,7 @@ R='/home/claude/fanspor-insta/video/projeler/';n1=lambda d,a:nz(yuk(R+f'{d}/ses/
 K1=yuk(R+'duello-k1/ses/muzik.mp3');K2=yuk(R+'duello-k2/ses/muzik.mp3');TR,PA,HA,AL,YU=[n1('duello-k1',a) for a in('tribun','patla','hayir','alt','yuksel')];VU,DB,RO=[n1('duello-k2',a) for a in('vurus','darbe2','rol')];AG=n1('duello-m1','ag')
 SURE=83.25;SH=lambda t:t+1.25 if t>=20 else t
 # --- ses
-YER=[1.95,5.4,(9.05,'0_3y'),(11.0,'0_4y'),12.65,18.95,20.7,22.9,26.0,27.35,29.3,31.05,33.3,37.0,38.3,40.95,43.15,44.7,53.35,55.3,(60.7,'6_3'),63.6,70.65,73.5,76.45]
+YER=[1.95,5.4,(9.05,'0_3y'),(11.0,'0_4y'),12.65,18.95,20.7,22.9,26.0,27.35,29.3,31.05,33.3,37.0,38.3,40.95,43.15,44.7,53.29,55.3,(60.7,'6_3'),63.6,70.65,73.5,76.45]
 AF="highpass=f=75,equalizer=f=160:t=q:w=1:g=1.5,equalizer=f=350:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=1.5,acompressor=threshold=-22dB:ratio=2:attack=15:release=250"
 V=np.zeros((N+8*SR,2));VT=[]
 n0=0

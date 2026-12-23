@@ -40,5 +40,5 @@ Kullanıcı seçimleri: ağırbaşlı belgesel anlatım; fotoğraf + maç klibi 
 - Kaçan penaltı: gerçek görüntü (klip/03-ronaldo-penalti-2008.mp4, araclar/film_penalti2008.py). İlk 4 dakikada hiç yapay görüntü yok, böyle kalacak.
 - Yöntem: sahne sahne ilerliyoruz, kullanıcı söylüyor, ben değiştiriyorum.
 - Görüntü daha parlak, gren az; ses sessizlikle patlama arasında gerçekten oynasın (Ilk.tsx + ilk_ses.py örnek).
-- Sahne sahne yenileme durumu: ilk 6 dakika hazır (Ilk, Ilk2, Ilk3, Ilk5.tsx; ilk_6_dakika.mp4, 6:24). 4:15 öncesi görüldü; Rakamlar, Cevap ve Forma (4:15-6:24) onay bekliyor. Sıradaki: Boş koltuk (Film.tsx B7), Son karşılaşma (B8), Aynı duvar (B9), Son söz (B10). Yer anlatırken gerçek uydu haritası (harita/), belge anlatırken gerçek belge kullan.
+- FİLM v4 TAMAM (24 Aralık 2026): Ilk, Ilk2, Ilk3, Ilk5, Ilk7.tsx; izleme kopyası film.mp4 (10:11), hiç yapay görüntü yok. 6:24 sonrası (Boş koltuk, Son karşılaşma, Aynı duvar, Son söz) kullanıcı onayı bekliyor. ONAYSIZ YAYINLAMA. Yer anlatırken gerçek uydu haritası (harita/), belge anlatırken gerçek belge kullan.
 - "Sakin olun" (Ilk3.tsx): gerçek 2012 golü eklendi (klip/13b-ronaldo-calma-gol-2012.mp4). Seyirci 99 bin (Catalan News); 85 bin yanlış. birlestir.py yeniden çalışırsa ardından araclar/calma_zaman.py çalıştır.
