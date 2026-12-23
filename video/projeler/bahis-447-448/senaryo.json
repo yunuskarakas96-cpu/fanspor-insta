@@ -1,0 +1,37 @@
+{
+  "tarz": "foto",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "448 kişi yargılandı, 447'si ceza aldı | Bahis dosyasında kurtulan tek isim",
+  "kanca": "Dört yüz kırk sekiz kişi yargılandı, dört yüz kırk yedisi ceza aldı. Kurtulan tek kişiye inanmayacaksın.",
+  "kanca_en": "448 charged, 447 banned. Only one man walked away, and you won't believe who.",
+  "kanca_en_dosya": "video/projeler/bahis-447-448/kanca_en.txt",
+  "kanca_puan": 82.3,
+  "metin": "Dört yüz kırk sekiz kişi yargılandı, dört yüz kırk yedisi ceza aldı. Kurtulan tek kişiye inanmayacaksın. Türk futbolundaki bahis dosyası Tahkim Kurulu'na geldi ve PFDK'nin kararları altüst oldu. PFDK, üç yüz bir kişiye hiç ceza vermemişti. Tahkim bunlardan üç yüzüne, kırk beş ile yetmiş beş gün arası hak mahrumiyeti verdi. Kırk beş gün alan yüz kırk yedi kişiden yetmiş dokuzunun cezası arttı. Trabzonspor Başkanı Ertuğrul Doğan: kırk beş günden yetmiş beş güne. Erzurumspor Başkanı Ahmet Dal: altmış gün. Bursaspor Başkanı Enes Çelik de kırk beş gün aldı. Peki dört yüz kırk sekiz kişiden kim kurtuldu? Ne bir başkan, ne bir futbolcu. Manisa FK'nin idarecisi Serkan İşyapan. Karara itiraz eden ise TFF'nin kendi hukuk müşavirliğiydi. Sence bu cezalar yeterli mi? Yorumlara yaz.",
+  "aciklama": "448 kişi yargılandı, 447'si ceza aldı. Kurtulan tek isim bir Manisa FK idarecisi.\n\nTFF Tahkim Kurulu, bahis dosyasında PFDK kararlarını değiştirdi: PFDK'nin ceza vermediği 301 kişiden 300'üne 45-75 gün hak mahrumiyeti verildi, 45 gün alan 147 kişiden 79'unun cezası artırıldı. Trabzonspor Başkanı Ertuğrul Doğan'ın cezası 45 günden 75 güne çıktı, Erzurumspor Başkanı Ahmet Dal 60 gün, Bursaspor Başkanı Enes Çelik 45 gün aldı. İtiraz TFF Hukuk Müşavirliği'nden geldi.\n\nSence bu cezalar yeterli mi? Yorumlara yaz.\n\n#tff #bahis #trabzonspor",
+  "etiketler": ["tff", "tahkim kurulu", "bahis soruşturması", "bahis cezası", "ertuğrul doğan", "trabzonspor", "pfdk", "türk futbolu"],
+  "muzik": {
+    "prompt": "tense investigative cinematic underscore for a football news short, ticking clock pulse, low synth bass and muted drums, rising suspense toward a reveal, no vocals",
+    "ses": 0.22
+  },
+  "kapak": {
+    "foto": "ertugrul_dogan_portre.jpg",
+    "ust": "448 KİŞİDEN",
+    "buyuk": "447 CEZA",
+    "rozet": "1",
+    "rozet_alt": "KİŞİ KURTULDU"
+  },
+  "grafik_onerisi": [
+    {"kelime": "kırk yedisi", "not": "22 Aralık kuralı: halka/çubuk yok, rakam nesneyle anlatılır. 448 küçük forma/kart ızgarası; 447'si sırayla kırmızıya döner, tek biri beyaz kalır ve kamera ona yaklaşır.", "grafik": {"tip": "izgara", "toplam": 448, "ceza": 447, "etiket": "448 KİŞİDEN 447'SİNE CEZA"}},
+    {"kelime": "üç yüzüne", "not": "PFDK'nin 'cezasız' damgalı 301 dosyası; 300'ünün üstüne TAHKİM damgası iner.", "grafik": {"tip": "damga", "metin": "301'DEN 300'Ü CEZA ALDI"}},
+    {"kelime": "yetmiş beş", "not": "Ertuğrul Doğan kartı: eski değerin (45 GÜN) üstü çizilir, yerine 75 GÜN oturur.", "grafik": {"tip": "kart", "ad": "ERTUĞRUL DOĞAN", "eski": "45 GÜN", "yeni": "75 GÜN"}}
+  ],
+  "fotograf_istegi": [
+    "ertugrul_dogan_portre: Trabzonspor Başkanı Ertuğrul Doğan, temiz yüz portre, üstünde yazı olmasın (kapak)",
+    "ahmet_dal: Erzurumspor FK Başkanı Ahmet Dal portre",
+    "enes_celik: Bursaspor Başkanı Enes Çelik portre",
+    "tff_riva: TFF binası ya da Riva tesisleri tabelası / TFF logosu",
+    "manisa_fk: Manisa FK logosu ya da stadı (Serkan İşyapan'ın fotoğrafı istenmez)",
+    "bahis_ekran: telefonda bahis kuponu/oran ekranı, yüz yok (yoksa AI ile üretilir)"
+  ],
+  "kaynak": "448 sevk, 447 ceza, tek cezasız Manisa FK idarecisi Serkan İşyapan: AA (Sondakika), Sporx, Ajansspor, A Spor, Sözcü, Sabah, Fanatik, Onedio (22-23 Aralık 2026). PFDK'nin cezasız bıraktığı 301 kişiden 300'üne 45-75 gün; 45 gün alan 147 kişiden 79'u arttı (60-135 gün), 68'i onandı: AA/Sondakika, Onedio, Haber61. Ertuğrul Doğan 45'ten 75 güne, Ahmet Dal 60 gün, Enes Çelik 45 gün: Onedio, Sondakika/AA, NTV Spor, Haber7. İtiraz TFF Hukuk Müşavirliği'nden: Sondakika/AA, Haber61."
+}
