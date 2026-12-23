@@ -1,0 +1,98 @@
+{
+ "ses_ayar": {
+  "stability": 0.6,
+  "speed": 0.9
+ },
+ "parcalar": [
+  {
+   "id": "m00x13",
+   "metin": "İlk yarıda bir dirsek.\n\nMarselo'nun dirseği, Messi'nin ağzını kan içinde bırakıyor.\n\nOyundan çıkmıyor...",
+   "adet": 4
+  },
+  {
+   "id": "m00x18",
+   "metin": "Uzatma dakikaları.\n\nMessi, Ronaldo'nun evinde golü atıyor.\n\nFormasını çıkarıyor.",
+   "adet": 4
+  },
+  {
+   "id": "m00x24",
+   "metin": "Her şeyin başladığı ülke.\n\nBu, Ronaldo ile Messi'nin hikâyesi.",
+   "adet": 4
+  },
+  {
+   "id": "m01x06",
+   "metin": "Rosaryo. Arjantin. Okyanusun öbür yakası.\n\nMessi'nin boyu uzamıyordu. Tedavisi pahalıydı.\n\nOn üç yaşında, denenmek için Barselona'ya geldi.",
+   "adet": 4
+  },
+  {
+   "id": "m03x08",
+   "metin": "Bir hafta sonra, Şampiyonlar Ligi. Yer Bernabeu.\n\nMessi topu aldı. Ve durmadı.\n\nİki gol. Madrid sustu.",
+   "adet": 4
+  },
+  {
+   "id": "m04x02",
+   "metin": "İyi bir forvet, yılda otuz gol atar.\n\nMessi, 2012'de doksan bir gol attı.\n\nDoksan bir.",
+   "adet": 4
+  },
+  {
+   "id": "m05x02",
+   "metin": "13 Temmuz 2014. Dünya Kupası finali. Arjantin kaybetti.\n\nMessi, kupanın yanından geçiyor. Bakıyor...\n\nDokunamıyor.",
+   "adet": 4
+  },
+  {
+   "id": "m05x06",
+   "metin": "Önündeki dev savunmacı dengesini kaybediyor. Ve yere düşüyor.\n\nMessi o sezonu üç kupayla kapattı.\n\nRonaldo'nun cevabı daha ağır oldu.",
+   "adet": 4
+  },
+  {
+   "id": "m05x09",
+   "metin": "2016. 2017. 2018. Üst üste üç Şampiyonlar Ligi.\n\nBu kupada yüz kırk gol attı. Messi yüz yirmi dokuzda kaldı.\n\nAma asıl kırılma, 2016 yazındaydı.",
+   "adet": 4
+  },
+  {
+   "id": "m05x11",
+   "metin": "Ama asıl kırılma, 2016 yazındaydı.\n\nMessi, Kopa Amerika finalinde penaltı kaçırdı. Ve millî takımı bıraktığını söyledi.\n\nİki hafta sonra Ronaldo, Avrupa şampiyonu oldu.",
+   "adet": 4
+  },
+  {
+   "id": "m07x11",
+   "metin": "Bu sahneyi on beş yıl paylaştık. Henüz birlikte yemek yemedik. Ama umarım ileride.\n\nSalon güldü. Messi de.",
+   "adet": 4
+  },
+  {
+   "id": "m08x09",
+   "metin": "O gece kimse bunun son olduğunu bilmiyordu.\n\nSekiz ay sonra Messi, Barselona'ya veda etti.\n\nİkisi de kendilerini efsane yapan yerden ayrılmıştı.",
+   "adet": 4
+  },
+  {
+   "id": "m09x03",
+   "metin": "Katar, 2022. Ronaldo çeyrek finalde elendi. Tünele ağlayarak girdi.\n\nSekiz gün sonra Messi, Dünya Kupası'nı kaldırdı.\n\nHikâye burada bitebilirdi. Bitmedi.",
+   "adet": 4
+  },
+  {
+   "id": "m09x12",
+   "metin": "Ama bu kez, onu bir kere kaldırmış biri olarak.\n\nRonaldo'nun penaltıyı kaçırdığı ülke. Messi'nin bir peçeteyle geldiği ülke. Birbirlerini büyüttükleri ülke.\n\nKapıyı da o kapattı.",
+   "adet": 4
+  },
+  {
+   "id": "m10x02",
+   "metin": "Peki, kim kazandı?\n\nOtuz altı maçın on altısını Messi kazandı. On birini Ronaldo.\n\nBalon dor'da Messi önde. Şampiyonlar Ligi'nde Ronaldo. Dünya Kupası Messi'de.",
+   "adet": 4
+  },
+  {
+   "id": "m10x03",
+   "metin": "Otuz altı maçın on altısını Messi kazandı. On birini Ronaldo.\n\nBalon dor'da Messi önde. Şampiyonlar Ligi'nde Ronaldo. Dünya Kupası Messi'de.\n\nHangi rakamı seçersen, kazanan o olur.",
+   "adet": 4
+  },
+  {
+   "id": "m10x07",
+   "metin": "Her zirveye çıktığında, karşı tepede onu gördü. Ve bir adım daha attı.\n\nRonaldo olmasaydı, Messi bu kadar Messi olur muydu?\n\nMessi olmasaydı, Ronaldo?",
+   "adet": 4
+  },
+  {
+   "id": "m10x08",
+   "metin": "Ronaldo olmasaydı, Messi bu kadar Messi olur muydu?\n\nMessi olmasaydı, Ronaldo?\n\nO yemeği yediler mi, bilmiyoruz.",
+   "adet": 4
+  }
+ ]
+}
