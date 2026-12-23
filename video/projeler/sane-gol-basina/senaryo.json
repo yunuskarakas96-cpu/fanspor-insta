@@ -1,7 +1,7 @@
 {
   "tarz": "remotion",
-  "durum": "taslak - kullanıcı onayı bekleniyor (Remotion kurgu hazır)",
-  "baslik": "18 milyon euro, 7 gol | Leroy Sane'nin her golü Galatasaray'a 2,5 milyon euro",
+  "durum": "hazır",
+  "baslik": "Sane'nin her golü 2,5 milyon euro: 18 milyon euro, 7 gol",
   "kanca": "On sekiz milyon euro, yedi gol. Galatasaray'ın her biri için ne ödediğine inanmayacaksın.",
   "kanca_en": "18 million euros, 7 goals. You won't believe what Galatasaray paid for each one.",
   "kanca_en_dosya": "video/projeler/sane-gol-basina/kanca_en.txt",
@@ -74,5 +74,8 @@
     "ses": "video/remotion/araclar/sane_ses.py",
     "render": "video/remotion/araclar/sane_render.mjs",
     "sure": 27.6
+  },
+  "yayin": {
+    "youtube": "2026-12-23 18:40"
   }
 }
