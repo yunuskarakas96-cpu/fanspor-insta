@@ -1,0 +1,18 @@
+{
+ "ses_ayar": {
+  "stability": 0.55,
+  "speed": 0.9
+ },
+ "parcalar": [
+  {
+   "id": "ca",
+   "metin": "Bir yıl sonra, Nou Kamp. Ronaldo golü attı. Ve bütün stada tek bir hareket yaptı.\n\nO an, doksan dokuz bin kişiye şunu söylüyordu: Sakin olun. Bekleyin. Ben buradayım.\n\nBiri vuruyor. Cevap geliyor.",
+   "adet": 4
+  },
+  {
+   "id": "cb",
+   "metin": "Bir yıl sonra, Nou Kamp. Ronaldo golü attı. Ve bütün stada tek bir hareket yaptı.\n\nO hareketle doksan dokuz bin kişiye şunu diyordu: Sakin olun... Bekleyin... Ben buradayım.\n\nBiri vuruyor. Cevap geliyor.",
+   "adet": 4
+  }
+ ]
+}
