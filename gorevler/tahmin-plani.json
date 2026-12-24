@@ -1,0 +1,305 @@
+{
+ "kural": "Her gün 1 bölüm. 1 ve 2 fotoğraflı, 3 gizli. Takım/yıllar üretimden önce doğrulanır; 7 takımı geçen değiştirilir. 7. bölümden sonra izlenmeye bakılıp formata karar verilir.",
+ "plan": [
+  [
+   "2026-12-25",
+   "Icardi",
+   "Mertens",
+   "Harry Kewell",
+   "Galatasaray'da oynadılar",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2026-12-26",
+   "Neymar",
+   "Cavani",
+   "Mathieu Valbuena",
+   "Fransa Ligi",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2026-12-27",
+   "Van Persie",
+   "Tadić",
+   "Dirk Kuyt",
+   "Fenerbahçe'de oynadılar",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2026-12-28",
+   "De Bruyne",
+   "Gündoğan",
+   "Gaël Clichy",
+   "Manchester City",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2026-12-29",
+   "Haaland",
+   "Nuri Şahin",
+   "Pablo Aimar",
+   "Karışık",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2026-12-30",
+   "Mesut Özil",
+   "Mario Gomez",
+   "Miroslav Klose",
+   "Alman yıldızlar",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2026-12-31",
+   "Kaká",
+   "Hagi",
+   "Gabriel Batistuta",
+   "Efsaneler",
+   "18:00",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-01",
+   "Ronaldo Nazário",
+   "Shevchenko",
+   "Pavel Nedvěd",
+   "Ballon d'Or kazananlar",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-02",
+   "Arda Turan",
+   "Hamit Altıntop",
+   "Nihat Kahveci",
+   "Türk yıldızlar",
+   "19:30",
+   "Arşivde 1 var",
+   "Planlandı"
+  ],
+  [
+   "2027-01-03",
+   "Mbappé",
+   "Škriniar",
+   "Claude Makélélé",
+   "PSG",
+   "19:30",
+   "Arşivde 1 var",
+   "Planlandı"
+  ],
+  [
+   "2027-01-04",
+   "Modrić",
+   "Casemiro",
+   "Esteban Cambiasso",
+   "Real Madrid",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-05",
+   "Hazard",
+   "Fàbregas",
+   "Ashley Cole",
+   "Chelsea",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-06",
+   "Mané",
+   "Hamšík",
+   "Rio Ferdinand",
+   "Karışık",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-07",
+   "Leroy Sané",
+   "Torreira",
+   "Emmanuel Eboué",
+   "Galatasaray'da oynadılar",
+   "19:30",
+   "Arşivde 1 var",
+   "Planlandı"
+  ],
+  [
+   "2027-01-08",
+   "Zidane",
+   "Pirlo",
+   "Patrick Vieira",
+   "Juventus",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-09",
+   "Fernando Torres",
+   "Michael Owen",
+   "Raul Meireles",
+   "Liverpool",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-10",
+   "Çalhanoğlu",
+   "Merih Demiral",
+   "Tugay Kerimoğlu",
+   "Türk yıldızlar",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-11",
+   "Lewandowski",
+   "Ballack",
+   "Cláudio Taffarel",
+   "Karışık",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-12",
+   "Beckham",
+   "Seedorf",
+   "Marcel Desailly",
+   "Milan",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-13",
+   "Toni Kroos",
+   "Luís Figo",
+   "Adriano Correia",
+   "İspanya Ligi",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-14",
+   "Griezmann",
+   "Çağlar Söyüncü",
+   "Tomáš Ujfaluši",
+   "Atletico Madrid",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-15",
+   "Benzema",
+   "Kanté",
+   "Juan Román Riquelme",
+   "Karışık",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-16",
+   "Thierry Henry",
+   "Van Nistelrooy",
+   "Marc Overmars",
+   "Premier Lig",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-17",
+   "Harry Kane",
+   "Asensio",
+   "Joaquín",
+   "Karışık",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-18",
+   "Agüero",
+   "Ederson",
+   "Javier Mascherano",
+   "Premier Lig",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-19",
+   "Pogba",
+   "Muslera",
+   "Patrick Kluivert",
+   "İtalya Ligi",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-20",
+   "Van Dijk",
+   "Onana",
+   "Daniel Sturridge",
+   "Premier Lig",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-21",
+   "Courtois",
+   "Talisca",
+   "Sofiane Feghouli",
+   "Karışık",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-22",
+   "Gareth Bale",
+   "Fred",
+   "Martin Škrtel",
+   "Premier Lig",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ],
+  [
+   "2027-01-23",
+   "Robben",
+   "Pepe",
+   "Xabi Alonso",
+   "Real Madrid",
+   "19:30",
+   "Bekleniyor",
+   "Planlandı"
+  ]
+ ]
+}
