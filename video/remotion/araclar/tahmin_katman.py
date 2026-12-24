@@ -21,7 +21,7 @@ def oyuncu(src,ad,gen,dx=0,sat=.95,con=1.14):
     yy=F@np.array([.114,.587,.299],np.float32);yy=yy[...,None];F=yy+(F-yy)*sat;F=np.clip((F-.5)*con+.49,0,1)+(1-yy)**3*np.array([.06,.025,0],np.float32)
     C=np.array((255,214,92),np.float32)/255
     rim=np.clip((A-blur(A,16))*2,0,1)[...,None]*(.35+.65*yy);R=1-(1-np.clip(F,0,1))*(1-rim*C*.85)
-    alt=np.clip((TOP+hh-25-np.arange(H))/560,0,1)[:,None].astype(np.float32);alt=alt*alt*(3-2*alt)
+    alt=np.clip((TOP+hh-15-np.arange(H))/min(560,hh*.24),0,1)[:,None].astype(np.float32);alt=alt*alt*(3-2*alt)
     # tuval kenarında kesilen omuzları yumuşat
     g=np.clip(blur(A,26)*.75+blur(A,7)*.55,0,1)*(1-A)
     def yaz(f,n):
@@ -29,8 +29,10 @@ def oyuncu(src,ad,gen,dx=0,sat=.95,con=1.14):
         cv2.imwrite(O+n+'.png',(np.dstack([col,al]).clip(0,1)*255).astype('uint8'))
     yaz(R,ad+'_renk');ic=np.clip((A-blur(A,5))*1.6,0,1)[...,None]*C*.55;yaz(np.full((H,W,3),(.05,.03,.02),np.float32)*.35+ic,ad+'_sil')
 B=P+'tahmin-et-2/kesim/'  # yeni bölümde burası değişir: genişlik ve yatay kaydırma
-if os.path.exists(B+'salah.png') and 'salah' in open(K+'video/remotion/src/tahmin_zaman.json').read():oyuncu(B+'salah.png','salah',1104,dx=150,sat=.95,con=1.06)
-if os.path.exists(B+'osimhen.png') and 'osimhen' in open(K+'video/remotion/src/tahmin_zaman.json').read():oyuncu(B+'osimhen.png','osimhen',985,sat=.95,con=1.1)
+# kullanıcının gönderdiği fotoğraflar: ad -> (kesim, genişlik, yatay kaydırma, doygunluk, kontrast). Burada olmayan oyuncuya tahmin_forma.py ile forma yapılır.
+FOTO={'salah':('tahmin-et-2/kesim/salah.png',1104,150,.95,1.06),'osimhen':('tahmin-et-2/kesim/osimhen.png',985,0,.95,1.1),'icardi':('tahmin-et-3/kesim/icardi.png',1420,30,.95,1.05)}
+for _t in json.load(open(K+'video/remotion/src/tahmin_zaman.json'))['turlar']:
+    if _t['g'] in FOTO:_f=FOTO[_t['g']];oyuncu(P+_f[0],_t['g'],_f[1],dx=_f[2],sat=_f[3],con=_f[4])
 # zemin: iki projektör ayrı katman (açılışta tek tek yanar)
 s=cv2.imread(P+'cancelo-gozluk/foto/stadyum.jpg');s=cv2.resize(s,(1200,int(1200*s.shape[0]/s.shape[1])),interpolation=cv2.INTER_AREA)[:2120].astype(np.float32)/255
 y=s.mean(2,keepdims=True);s=np.clip(y+(s-y)*1.25,0,1);cv2.imwrite(O+'bg.jpg',(np.clip(s*.95,0,1)*255).astype('uint8'),[1,95])
