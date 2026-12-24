@@ -1,0 +1,75 @@
+{
+  "tarz": "remotion",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Arda Turan Premier Lig'e mi gidiyor? 34 yılda ilk Türk hoca olabilir",
+  "kanca": "Otuz dört yıl, tek bir Türk hoca yok. İlkini Arda Turan'la görebilirsin.",
+  "kanca_en": "34 years, not one Turkish manager. You could see Arda Turan be the first.",
+  "kanca_en_dosya": "video/projeler/arda-turan-premier-lig/kanca_en.txt",
+  "kanca_puan": 82.3,
+  "metin": "Otuz dört yıl, tek bir Türk hoca yok. İlkini Arda Turan'la görebilirsin. Premier Lig, bin dokuz yüz doksan ikiden beri hiçbir Türk teknik direktörü kulübede görmedi. Türk basınına göre bir Premier Lig kulübü, otuz dokuz yaşındaki Arda'yı yakından izliyor ve nisanda teklif yapmaya hazırlanıyor. Sebebi rakamlarda: Arda, {Şahtar|Shakhtar}'ı ilk sezonunda on bir puan farkla şampiyon yaptı, yetmiş dört maçta maç başına iki virgül sıfır beş puan topladı. Sözleşmesi de haziranda bitiyor. Kulübün adı henüz yok. Sence Arda Premier Lig'de tutunur mu? Yorumlara yaz.",
+  "aciklama": "Arda Turan Premier Lig'e mi gidiyor?\n\nTürk basınındaki iddiaya göre bir Premier Lig kulübü 39 yaşındaki Arda Turan'ı takip ediyor ve nisanda teklif yapmaya hazırlanıyor. Kulübün adı verilmedi. Arda, Shakhtar Donetsk'i ilk sezonunda 11 puan farkla şampiyon yaptı, 74 maçta maç başı 2,05 puan topladı. Sözleşmesi haziranda bitiyor. Kabul ederse Premier Lig'de takım çalıştıran ilk Türk teknik direktör olacak.\n\nSence Arda Premier Lig'de tutunur mu? Yorumlara yaz.\n\n#ardaturan #premierlig #shakhtar",
+  "etiketler": [
+    "arda turan",
+    "arda turan premier lig",
+    "shakhtar donetsk",
+    "arda turan shakhtar",
+    "premier lig türk teknik direktör",
+    "türk hoca",
+    "arda turan teklif",
+    "ukrayna ligi"
+  ],
+  "muzik": {
+    "prompt": "epic cinematic hybrid trap instrumental, proud and hopeful, pounding drums, rising build then triumphant drop, no vocals",
+    "ses": 0.22
+  },
+  "sahne_onerisi": [
+    {
+      "kelime": "Otuz dört yıl",
+      "sahne": "Premier Lig kulübe sıraları, boş Türk bayraklı koltuk; 1992→2026 sayaç takvim yapraklarıyla akar, koltuk boş kalır (kamera vuruşu 1)"
+    },
+    {
+      "kelime": "Arda Turan'la",
+      "sahne": "Arda kesilmiş portre, kenarda takım elbiseyle alttan yaylanarak girer, boş koltuğun önüne gelir"
+    },
+    {
+      "kelime": "nisanda",
+      "sahne": "Takvimde NİSAN yaprağı, üzerinde 'TEKLİF?' damgası; kulüp logosu yerine bulanık soru işaretli arma"
+    },
+    {
+      "kelime": "on bir puan",
+      "sahne": "Lig tablosu nesneyle: Shakhtar'ın 66 bilyesi, rakibin 55 bilyesi iki tüpe düşer, 11 bilyelik fark parlar (kamera vuruşu 2)"
+    },
+    {
+      "kelime": "iki virgül sıfır beş",
+      "sahne": "74 küçük top ızgarası dolar, ortada dev 2.05 yaylı oturur"
+    },
+    {
+      "kelime": "haziranda",
+      "sahne": "Shakhtar sözleşmesi kâğıt; HAZİRAN 2027 tarihi, kâğıt yırtılıp Premier Lig stadına açılır (geçiş)"
+    },
+    {
+      "kelime": "Kulübün adı",
+      "sahne": "Bulanık arma; 'İDDİA' etiketi (kamera vuruşu 3 yok, sakin)"
+    },
+    {
+      "kelime": "Yorumlara",
+      "sahne": "Kapanış: kameraya işaret eden Arda + dev soru + beyaz 'Yorum yaz' kutusu"
+    }
+  ],
+  "kapak": {
+    "foto": "arda_portre.jpg",
+    "ust": "PREMIER LİG'DE",
+    "buyuk": "İLK TÜRK HOCA?",
+    "rozet": "2.05",
+    "rozet_alt": "PUAN / MAÇ"
+  },
+  "fotograf_istegi": [
+    "1) arda_portre: Arda Turan Shakhtar kenarında takım elbiseyle, temiz yüz, üstünde yazı yok (kapak)",
+    "2) arda_sampiyonluk: Arda Turan Shakhtar'la Ukrayna ligi şampiyonluk kutlaması (Mayıs 2026)",
+    "3) arda_kenar_isaret: Arda kenarda oyunculara talimat verirken / parmakla işaret ederken",
+    "4) arda_eyup: Arda Turan Eyüpspor teknik direktörüyken (Süper Lig'e çıkış)",
+    "5) premier_lig_kulube: Herhangi bir Premier Lig stadında boş teknik direktör kulübesi / teknik alan (yüzsüz)",
+    "6) klip_arda_sevinc: (isteğe bağlı klip, 2-4 sn) Arda'nın Shakhtar maçında gol sonrası kenar sevinci"
+  ],
+  "kaynak": "İddia: Türkiye Gazetesi, TGRT Haber, Sözcü (gazeteci Doğan Gündoğdu), Ajansspor, Yeni Şafak, NTV Spor, Sporx, T24, Fotospor, Memurlar.net (24 Aralık 2026) - kulüp adı yok, nisanda teklif bekleniyor; 39 yaş, Shakhtar sözleşmesi sezon sonu (haziran) bitiyor, 74 maç, maç başı 2,05 puan, kabul ederse Premier Lig'de takım çalıştıran ilk Türk teknik direktör. Şampiyonluk: beIN Sports TR (10 Mayıs 2026) - 27. hafta Poltava 4-0, 66 puan, en yakın rakibin 11 puan önünde, kulübün 16. şampiyonluğu. Not: 'hiçbir Türk hoca Premier Lig'de takım çalıştırmadı' bilgisi haberlerin çerçevesi; yayın öncesi geçici (caretaker) görevler dahil kontrol edilmeli."
+}
