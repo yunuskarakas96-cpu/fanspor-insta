@@ -1,6 +1,6 @@
 {
   "tarz": "remotion",
-  "durum": "kurguda",
+  "durum": "hazır",
   "baslik": "Simeone 15 yıldır aynı kulübede: 825 maç, 8 kupa | Türkiye'de görülür mü?",
   "kanca": "On beş yıl, sekiz yüz yirmi beş maç, tek kulüp. Bunu Türkiye'de asla göremezsin.",
   "kanca_en": "15 years, 825 games, one club. You'll never see this in Turkey.",
@@ -71,5 +71,16 @@
     "5) simeone_final_uzgun: Şampiyonlar Ligi finali sonrası üzgün Simeone (2014 Lizbon ya da 2016 Milano, Real Madrid'e karşı) (geldi)",
     "6) metropolitano: Metropolitano Stadı gece genel plan (fon için) (geldi)"
   ],
-  "kaynak": "Göreve geliş 23 Aralık 2011, 825 resmi maç, 8 kupa (2 LaLiga, 2 Avrupa Ligi, 2 UEFA Süper Kupa, 1 Kral Kupası, 1 İspanya Süper Kupası), 2014 ve 2016 Şampiyonlar Ligi finalleri: Atlético Madrid resmi sitesi (23 Aralık 2026), Foot Mercato, ceroacero. Not: Aralık 2026'da sözleşme geleceği tartışılıyor; bu yüzden 'kimse göndermeyi düşünmedi' cümlesi çıkarıldı. Fotoğraflar kullanıcıdan; Getty filigranlı 2012 Süper Kupa fotoğrafı kullanılmadı."
+  "kaynak": "Göreve geliş 23 Aralık 2011, 825 resmi maç, 8 kupa (2 LaLiga, 2 Avrupa Ligi, 2 UEFA Süper Kupa, 1 Kral Kupası, 1 İspanya Süper Kupası), 2014 ve 2016 Şampiyonlar Ligi finalleri: Atlético Madrid resmi sitesi (23 Aralık 2026), Foot Mercato, ceroacero. Not: Aralık 2026'da sözleşme geleceği tartışılıyor; bu yüzden 'kimse göndermeyi düşünmedi' cümlesi çıkarıldı. Fotoğraflar kullanıcıdan; Getty filigranlı 2012 Süper Kupa fotoğrafı kullanılmadı.",
+  "yayin": {
+    "youtube": "2026-12-24 16:44"
+  },
+  "not": "Kullanıcı 24 Aralık'ta 'videoyu hazırla ve yayınla' dedi (izleme onayı beklenmeden yayınlandı).",
+  "kurgu": {
+    "kompozisyon": "video/remotion/src/Simeone.tsx",
+    "katman": "video/remotion/araclar/simeone_katman.py",
+    "ses": "video/remotion/araclar/simeone_ses.py",
+    "render": "video/remotion/araclar/simeone_render.mjs",
+    "sure": 28.2
+  }
 }
