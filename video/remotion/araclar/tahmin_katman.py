@@ -29,8 +29,8 @@ def oyuncu(src,ad,gen,dx=0,sat=.95,con=1.14):
         cv2.imwrite(O+n+'.png',(np.dstack([col,al]).clip(0,1)*255).astype('uint8'))
     yaz(R,ad+'_renk');ic=np.clip((A-blur(A,5))*1.6,0,1)[...,None]*C*.55;yaz(np.full((H,W,3),(.05,.03,.02),np.float32)*.35+ic,ad+'_sil')
 B=P+'tahmin-et-2/kesim/'  # yeni bölümde burası değişir: genişlik ve yatay kaydırma
-oyuncu(B+'salah.png','salah',1104,dx=150,sat=.95,con=1.06)
-oyuncu(B+'osimhen.png','osimhen',985,sat=.95,con=1.1)
+if os.path.exists(B+'salah.png') and 'salah' in open(K+'video/remotion/src/tahmin_zaman.json').read():oyuncu(B+'salah.png','salah',1104,dx=150,sat=.95,con=1.06)
+if os.path.exists(B+'osimhen.png') and 'osimhen' in open(K+'video/remotion/src/tahmin_zaman.json').read():oyuncu(B+'osimhen.png','osimhen',985,sat=.95,con=1.1)
 # zemin: iki projektör ayrı katman (açılışta tek tek yanar)
 s=cv2.imread(P+'cancelo-gozluk/foto/stadyum.jpg');s=cv2.resize(s,(1200,int(1200*s.shape[0]/s.shape[1])),interpolation=cv2.INTER_AREA)[:2120].astype(np.float32)/255
 y=s.mean(2,keepdims=True);s=np.clip(y+(s-y)*1.25,0,1);cv2.imwrite(O+'bg.jpg',(np.clip(s*.95,0,1)*255).astype('uint8'),[1,95])

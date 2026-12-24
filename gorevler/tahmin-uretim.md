@@ -1,0 +1,21 @@
+# Futbolcuyu Tahmin Et: günlük üretim ve yayın
+
+Kullanıcı (24 Aralık 2026): seri her gün yapılsın, bitince **sormadan paylaşılsın**. Kullanıcı fotoğraf göndermiyor.
+Plan: `gorevler/tahmin-plani.json` (tarih, 1. oyuncu, 2. oyuncu, 3. gizli oyuncu, tema, saat). Kurallar: `video/KURALLAR.md` "Futbolcuyu Tahmin Et serisi".
+
+**Görsel kuralı:** İnternetten oyuncu fotoğrafı İNDİRİLMEZ, yapay zekâyla oyuncu yüzü üretilmez. Cevap, arkadan forma ile verilir (isim + numara; arma ve marka yok). Kullanıcı fotoğraf gönderirse `tahmin_katman.py` içindeki `oyuncu()` kullanılır.
+
+## Adımlar
+1. Depoyu `/home/claude/fanspor-insta` yoluna klonla (betikler bu yolu kullanır). `cd video/remotion && npm ci`. Python: opencv, pillow, scipy, playwright. Tarayıcı yolları farklıysa `tahmin_katman.py`, `tahmin_forma.py`, `tahmin_render.mjs` içinde düzelt.
+2. Bugünün satırını bul. Bugünkü bölüm `video/projeler/` altında zaten varsa ve `youtube.json` oluşmuşsa DUR (ikinci kez yayınlama).
+3. **Doğrula:** üç oyuncunun A takım kulüplerini ve geçiş yıllarını en az 2 kaynaktan kontrol et (güncel kulüp dahil). Kiralık dahil, sıra doğru. 7 kulübü geçen ya da bilgisi çelişen oyuncuyu benzer biriyle değiştir (plandaki 90 isimle ve Messi, Ronaldo, João Félix, Salah, Osimhen, Sneijder ile tekrar etmesin). Forma numarasını da doğrula: oyuncunun en tanındığı ya da Türkiye'deki kulübü.
+4. **Logolar:** `logolar/` içinde yoksa football-logos.cc kulüp sayfasındaki 700x700 PNG adresini WebFetch ile bul, tarayıcıda aç (pencere 1040x992), ekran görüntüsünü `python3 araclar/logo_kes.py ekran.jpg kulup-adi` ile kes, gözle kontrol et. Tarayıcı yoksa logosu eksik oyuncuyu, bütün logoları olan biriyle değiştir.
+5. `src/tahmin_zaman.json` yaz (örnek: `video/projeler/tahmin-et-2/zaman.json`). `g` = küçük harf ad; `yanSil` = 2. oyuncunun `<ad>_sil.png` dosyası. Tempo: ara 0,7-0,85 sn; `say` = son takım + yaklaşık 1,15 sn; `sayim` 5; `son` = say + 7,5; sonraki `bas` = önceki `son` - 0,3 (3. tur: - 0,2); `ilk` = bas + 0,7; `sure` = son say + 9,2. Toplam 38-43 sn.
+6. `python3 araclar/tahmin_katman.py`, sonra her iki oyuncu için `python3 araclar/tahmin_forma.py ad İSİM NO tür renk1 renk2 yazı kenar` (tür: yarim, duz, cubuk). Örnek: `icardi ICARDI 9 yarim '#F9B000' '#A3121F' '#FFFFFF' '#A3121F'`. İsim ve numara formada okunaklı olmalı.
+7. `python3 araclar/tahmin_ses.py`. Kareleri kontrol et: `OLC=0.35 node araclar/tahmin_render.mjs kare 1.2,6.5,...` (açılış, her turun KİM BU, sayaç, cevap ve son kutu). Yıllar, logolar, Türkçe harfler ve taşma temiz olmadan devam etme. **Gizli oyuncunun adı videoda, başlıkta, açıklamada, etikette geçmez.**
+8. Arka planda render: `nohup node araclar/tahmin_render.mjs video > /tmp/w/render.log &` (yaklaşık 12 dk). `ffmpeg -i /tmp/w/goruntu.mp4 -i /tmp/w/miks.wav -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 256k -movflags +faststart video.mp4`. Kapak: 1,2. saniye karesi `kapak.jpg`.
+9. `video/projeler/tahmin-et-N/` (N sıradaki numara): video.mp4, kapak.jpg, zaman.json, senaryo.json (örnek: tahmin-et-2; durum "hazır", `yayin.youtube` = bugün ve plandaki saat, gizli oyuncu yalnızca `not` alanında). Ana dala `[skip ci]` ile gönder.
+10. **Yayın:** GitHub zamanlayıcısı güvenilmez. Plandaki saatte (bekle ya da o saate send_later kur) `git pull`; `youtube.json` yoksa `gh workflow run youtube.yml --ref main`. Bitince `kuyruk/` içinde Reels dosyası varsa `gh workflow run yayinla.yml --ref main`. `youtube.json` ve `yayinlandi/` ile ikisini de doğrula. Hata olursa çift yayın yapmadan düzelt.
+11. Kullanıcıya kısa Türkçe mesaj: yayınlandı, YouTube bağlantısı, gizli oyuncunun adı. Değiştirilen oyuncu varsa söyle.
+
+7. bölümden sonra (31 Aralık) izlenme ve yorumları (`youtube.yml` test=1 kaydı) kanal ortalamasıyla karşılaştır, sonucu 3-4 satırda yaz. Plan 23 Ocak 2027'de biter: sonrasında üretme, kullanıcıya bittiğini söyle.
