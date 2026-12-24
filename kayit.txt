@@ -58,3 +58,4 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ru
 2026-12-23 18:46:40 | YAYINLANDI 2026-12-23_sane-gol-basina.json -> 18006472206042780
 2026-12-23 23:47:33 | YAYINLANDI 2026-12-23_tahmin-et-1.json -> 17984799834132399
 2026-12-24 16:51:48 | YAYINLANDI 2026-12-24_simeone-15-yil.json -> 18121558601015474
+2026-12-24 20:35:08 | YAYINLANDI 2026-12-24_tahmin-et-2.json -> 18174481228467432
