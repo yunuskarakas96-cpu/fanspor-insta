@@ -8,6 +8,8 @@ Plan: `gorevler/tahmin-plani.json` (tarih, 1. oyuncu, 2. oyuncu, 3. gizli oyuncu
 **Kullanıcı fotoğrafı:** Kullanıcı bazı günler fotoğraf gönderir. Bugünkü bölümün `video/projeler/tahmin-et-N/foto/` klasörü varsa bölüm başlamış demektir, aynı numarayı kullan. `tahmin_katman.py` içindeki `FOTO` listesinde olan oyuncu fotoğrafla, olmayan forma ile yapılır. Kesimi olmayan yeni fotoğrafta rembg (isnet-general-use) kullan; arka plandaki başka kişileri maskeyle ayır. Oyuncunun gövdesi (omuzdan omuza) 500 pikselden darsa fotoğrafı kullanma, forma yap.
 25 Aralık (tahmin-et-3): Icardi fotoğrafı hazır (FOTO listesinde, kulüpler: Sampdoria 2011, Inter 2013, PSG 2019, Galatasaray 2022). Mertens'in fotoğrafı çok küçük (gövde yaklaşık 130 piksel): foto klasöründe `mertens_buyuk` varsa onu kullan, yoksa forma yap (MERTENS 10).
 
+Fotoğrafı hazır bölümler (FOTO listesinde, kullanıcı 24 Aralık'ta gönderdi), `g` adları: 26 Aralık tahmin-et-4 `neymar`, `cavani`; 27 Aralık tahmin-et-5 `vanpersie`, `tadic`; 28 Aralık tahmin-et-6 `debruyne`, `gundogan`; 29 Aralık tahmin-et-7 `haaland`, `nurisahin`. Bu bölümlerde forma yapma, bu fotoğrafları kullan.
+
 ## Adımlar
 1. Depoyu `/home/claude/fanspor-insta` yoluna klonla (betikler bu yolu kullanır). `cd video/remotion && npm ci`. Python: opencv, pillow, scipy, playwright. Tarayıcı yolları farklıysa `tahmin_katman.py`, `tahmin_forma.py`, `tahmin_render.mjs` içinde düzelt.
 2. Bugünün satırını bul. Bugünkü bölüm `video/projeler/` altında zaten varsa ve `youtube.json` oluşmuşsa DUR (ikinci kez yayınlama).

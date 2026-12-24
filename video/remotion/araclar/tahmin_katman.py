@@ -15,6 +15,10 @@ def oyuncu(src,ad,gen,dx=0,sat=.95,con=1.14):
     core=cv2.erode((a>.95).astype(np.float32),np.ones((3,3)),iterations=2);num=cv2.GaussianBlur(b*core[...,None],(0,0),4);den=cv2.GaussianBlur(core,(0,0),4)[...,None]
     fill=np.where(den>1e-3,num/np.maximum(den,1e-3),b);m=(1-core)[...,None]*np.clip(den*4,0,1)*.85;b=b*(1-m)+fill*m
     k=gen/w;ip=cv2.INTER_AREA if k<1 else cv2.INTER_LANCZOS4;b=cv2.resize(b,None,fx=k,fy=k,interpolation=ip);a=np.clip(cv2.resize(a,(b.shape[1],b.shape[0]),interpolation=cv2.INTER_AREA if k<1 else cv2.INTER_CUBIC),0,1)
+    # fotoğrafın kenarında kesilen omuz yumuşar
+    rm=np.clip(np.arange(a.shape[1])/90,0,1)**1.5
+    if (a[:,2]>.5).sum()>25:a=a*rm[None,:].astype(np.float32)
+    if (a[:,-3]>.5).sum()>25:a=a*rm[None,::-1].astype(np.float32)
     b=np.clip(b*1.55-cv2.GaussianBlur(b,(0,0),1.6)*.55,0,255)/255
     A=np.zeros((H,W),np.float32);F=np.zeros((H,W,3),np.float32);hh=min(b.shape[0],H-TOP);x0=CX-b.shape[1]//2+dx
     A[TOP:TOP+hh,x0:x0+b.shape[1]]=a[:hh];F[TOP:TOP+hh,x0:x0+b.shape[1]]=b[:hh]
@@ -30,9 +34,13 @@ def oyuncu(src,ad,gen,dx=0,sat=.95,con=1.14):
     yaz(R,ad+'_renk');ic=np.clip((A-blur(A,5))*1.6,0,1)[...,None]*C*.55;yaz(np.full((H,W,3),(.05,.03,.02),np.float32)*.35+ic,ad+'_sil')
 B=P+'tahmin-et-2/kesim/'  # yeni bölümde burası değişir: genişlik ve yatay kaydırma
 # kullanıcının gönderdiği fotoğraflar: ad -> (kesim, genişlik, yatay kaydırma, doygunluk, kontrast). Burada olmayan oyuncuya tahmin_forma.py ile forma yapılır.
-FOTO={'salah':('tahmin-et-2/kesim/salah.png',1104,150,.95,1.06),'osimhen':('tahmin-et-2/kesim/osimhen.png',985,0,.95,1.1),'icardi':('tahmin-et-3/kesim/icardi.png',1420,30,.95,1.05)}
-for _t in json.load(open(K+'video/remotion/src/tahmin_zaman.json'))['turlar']:
+FOTO={'salah':('tahmin-et-2/kesim/salah.png',1104,150,.95,1.06),'osimhen':('tahmin-et-2/kesim/osimhen.png',985,0,.95,1.1),'icardi':('tahmin-et-3/kesim/icardi.png',1420,30,.95,1.05),
+ 'neymar':('tahmin-et-4/kesim/neymar.png',1130,0,.95,1.05),'cavani':('tahmin-et-4/kesim/cavani.png',1120,20,.95,1.06),'vanpersie':('tahmin-et-5/kesim/vanpersie.png',1200,0,.95,1.06),'tadic':('tahmin-et-5/kesim/tadic.png',1130,0,.95,1.05),
+ 'debruyne':('tahmin-et-6/kesim/debruyne.png',1000,0,.95,1.08),'gundogan':('tahmin-et-6/kesim/gundogan.png',1130,0,.95,1.05),'haaland':('tahmin-et-7/kesim/haaland.png',1060,0,.95,1.05),'nurisahin':('tahmin-et-7/kesim/nurisahin.png',1200,0,.92,1.04)}
+import sys
+for _t in ([{'g':x} for x in sys.argv[1:]] or json.load(open(K+'video/remotion/src/tahmin_zaman.json'))['turlar']):
     if _t['g'] in FOTO:_f=FOTO[_t['g']];oyuncu(P+_f[0],_t['g'],_f[1],dx=_f[2],sat=_f[3],con=_f[4])
+if len(sys.argv)>1:sys.exit()  # yalnız oyuncu denemesi
 # zemin: iki projektör ayrı katman (açılışta tek tek yanar)
 s=cv2.imread(P+'cancelo-gozluk/foto/stadyum.jpg');s=cv2.resize(s,(1200,int(1200*s.shape[0]/s.shape[1])),interpolation=cv2.INTER_AREA)[:2120].astype(np.float32)/255
 y=s.mean(2,keepdims=True);s=np.clip(y+(s-y)*1.25,0,1);cv2.imwrite(O+'bg.jpg',(np.clip(s*.95,0,1)*255).astype('uint8'),[1,95])
