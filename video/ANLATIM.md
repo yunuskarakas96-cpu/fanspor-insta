@@ -27,3 +27,13 @@ Dış sesli BÜTÜN Fan Spor videolarında geçerlidir (Shorts ve uzun video). K
 
 ## Seslendirme
 - Metin cümle cümle değil, paragraf halinde tek seferde seslendirilir; parçalar paragraf arasından birleştirilir.
+
+## Yunus'un anlatış tarzı (24 Aralık 2026, kendi ses kaydından çıkarıldı)
+Metinler bu ağızla yazılır. Kullanıcı bu kaydı kendisi "iyi oldu" diye onayladı.
+- Bilgiyi verdikten sonra kendi yorumuyla bir kez daha söyler: "Yani adamı daha maçta gören yok. Adamı bir maçta izlemeden almışlar." / "Adam Premier Lig'de sahaya çıkmış yani."
+- İsmi hemen söylemez, önce merak ettirir: "Takımın bir tane yıldızı var. Le Tissier. Sakatlanıyor."
+- Kişiyi izleyiciye hatırlatır: "Hani şu ... adam var ya, bu."
+- "bildiğin", "yani", "var ya", "bir tane" gibi günlük sözler doğal yerinde kullanılır, her cümleye konmaz.
+- "Yok diyecek haliniz yok" gibi izleyiciye dönük kısa cümleler kurar.
+- Doğal hızı duraklarla birlikte dakikada yaklaşık 155 kelime.
+- Kayıtta eklenen ama kaynağı olmayan bilgi metne alınmaz.
