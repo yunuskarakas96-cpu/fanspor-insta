@@ -1,0 +1,75 @@
+{
+  "tarz": "remotion",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Simeone 15 yıldır aynı kulübede: 825 maç, 8 kupa | Türkiye'de görülür mü?",
+  "kanca": "On beş yıl, sekiz yüz yirmi beş maç, tek kulüp. Bunu Türkiye'de asla göremezsin.",
+  "kanca_en": "15 years, 825 games, one club. You'll never see this in Turkey.",
+  "kanca_en_dosya": "video/projeler/simeone-15-yil/kanca_en.txt",
+  "kanca_puan": 83.0,
+  "metin": "On beş yıl, sekiz yüz yirmi beş maç, tek kulüp. Bunu Türkiye'de asla göremezsin. Simeone, iki bin on bir Aralık'ında {Atletiko|Atlético}'nun kulübesine oturdu ve o günden beri kalkmadı, kulübe iki lig ve iki Avrupa Ligi dahil sekiz kupa getirdi. İki Şampiyonlar Ligi finalini Real Madrid'e kaybetti, yine de kimse onu göndermeyi aklından geçirmedi. Bizde iki kötü maçta hoca gidiyor. Sence Süper Lig'de bir hoca on beş yıl kalabilir mi? Yorumlara yaz.",
+  "aciklama": "Simeone 15 yıldır Atlético Madrid'in kulübesinde.\n\n23 Aralık 2011'de göreve geldi, 825 maça çıktı, 2 LaLiga, 2 Avrupa Ligi dahil 8 kupa kazandı. İki Şampiyonlar Ligi finalini Real Madrid'e kaybetti ama kulüp ondan hiç vazgeçmedi.\n\nSence Süper Lig'de bir hoca 15 yıl kalabilir mi? Yorumlara yaz.\n\n#simeone #atleticomadrid #laliga",
+  "etiketler": [
+    "simeone",
+    "diego simeone",
+    "atletico madrid",
+    "simeone 15 yıl",
+    "cholo simeone",
+    "laliga",
+    "teknik direktör",
+    "süper lig hoca"
+  ],
+  "muzik": {
+    "prompt": "epic cinematic hybrid trap instrumental, gritty and proud, pounding drums, tense build then triumphant drop, no vocals",
+    "ses": 0.22
+  },
+  "sahne_onerisi": [
+    {
+      "kelime": "On beş yıl",
+      "sahne": "Simeone kesilmiş portre, kenarda kollar havada; arkasında 15 takvim yaprağı (2011→2026) tek tek koparak uçar"
+    },
+    {
+      "kelime": "sekiz yüz yirmi beş",
+      "sahne": "825 bilyelik ızgara dolar, sayaç bilyelerle birlikte 825'e çıkar (kamera vuruşu 1)"
+    },
+    {
+      "kelime": "Türkiye'de",
+      "sahne": "Dev yazı çakma: 'TÜRKİYE'DE ASLA' "
+    },
+    {
+      "kelime": "iki bin on bir",
+      "sahne": "2011 tanıtım fotoğrafı, eski tarih damgası; oyuncu/Simeone kameranın önünden geçip ekranı kapatır (geçiş)"
+    },
+    {
+      "kelime": "sekiz kupa",
+      "sahne": "Rafa 8 kupa yaylı düşer: 2 lig, 2 Avrupa Ligi, 2 UEFA Süper Kupa, 1 Kral Kupası, 1 İspanya Süper Kupası (kamera vuruşu 2)"
+    },
+    {
+      "kelime": "Real Madrid'e kaybetti",
+      "sahne": "İki boş Şampiyonlar Ligi kupası yuvası, gri ton, müzik susar; final sonrası üzgün Simeone"
+    },
+    {
+      "kelime": "iki kötü maçta",
+      "sahne": "Döner kulübe sandalyesi: koltuğa oturan siluetler hızla değişir (yüzsüz, AI siluet), 'GÖNDERİLDİ' damgası (kamera vuruşu 3)"
+    },
+    {
+      "kelime": "Yorumlara",
+      "sahne": "Kapanış: dev soru + beyaz 'Yorum yaz' kutusu"
+    }
+  ],
+  "kapak": {
+    "foto": "simeone_portre.jpg",
+    "ust": "15 YIL",
+    "buyuk": "TEK KULÜP",
+    "rozet": "825",
+    "rozet_alt": "MAÇ, 8 KUPA"
+  },
+  "fotograf_istegi": [
+    "1) simeone_portre: Simeone Atlético kenarında siyah takım elbiseyle, temiz yüz, üstünde yazı yok (kapak)",
+    "2) simeone_2011: Simeone'nin Aralık 2011'de Atlético'ya geldiği tanıtım/ilk antrenman anı",
+    "3) simeone_lig_2014: 2014 LaLiga şampiyonluğu kutlaması (Camp Nou, Mayıs 2014)",
+    "4) simeone_avrupa_ligi: Simeone Avrupa Ligi kupasıyla (2012 Bükreş ya da 2018 Lyon)",
+    "5) simeone_final_uzgun: Şampiyonlar Ligi finali sonrası üzgün Simeone (2014 Lizbon ya da 2016 Milano, Real Madrid'e karşı)",
+    "6) metropolitano: Metropolitano Stadı gece genel plan (fon için)"
+  ],
+  "kaynak": "15 yıl, 23 Aralık 2011, 825 maç: Foot Mercato (23 Aralık 2026); UEFA 'How brilliant is Diego Simeone' (göreve geliş 23 Aralık 2011, 2014 ve 2016 finalleri). Kupalar (2 LaLiga 2014/2021, Kral Kupası 2013, İspanya Süper Kupası 2014, Avrupa Ligi 2012/2018, UEFA Süper Kupa 2012/2018 = 8): Atlético Madrid resmi sitesi, 800. maç haberi (24 Mayıs 2026) ve UEFA. Finallerin ikisi de Real Madrid'e kaybedildi: UEFA ('Real Madrid defeat Atlético in final again'), Al Jazeera. Ayrıca beIN Sports, AS ve L'Équipe 15. yıl haberleri (tarama). Not: Mayıs 2026'dan sonra yeni kupa yok (2026-27 sezonunda henüz final oynanmadı varsayımı; kontrol edilmeli). 825 maç sayısı tek kaynakta (Foot Mercato); Atlético'nun Mayıs 2026'daki 800. maç haberiyle tutarlı."
+}
