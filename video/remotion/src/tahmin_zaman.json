@@ -1,4 +1,4 @@
-{"sure":40.2,"sayim":5,"acilis":1.75,"turlar":[
-{"ad":["LIONEL","MESSI"],"g":"messi","bas":1.75,"ilk":2.35,"ara":0.85,"say":5.15,"son":12.8,"t":[["barcelona",2004],["psg",2021],["inter-miami",2023]]},
-{"ad":["CRISTIANO","RONALDO"],"g":"ronaldo","bas":12.5,"ilk":13.2,"ara":0.7,"say":17.8,"son":25.4,"t":[["sporting",2002],["manchester-united",2003],["real-madrid",2009],["juventus",2018],["manchester-united",2021],["al-nassr",2023]]},
-{"ad":null,"g":null,"bas":25.2,"ilk":25.95,"ara":0.7,"say":31.25,"son":99,"t":[["benfica",2018],["atletico-madrid",2019],["chelsea",2023],["barcelona",2023],["chelsea",2024],["milan",2025],["al-nassr",2025]]}]}
+{"sure":41.4,"sayim":5,"acilis":1.75,"yanSil":"osimhen_sil.png","turlar":[
+{"ad":["MOHAMED","SALAH"],"g":"salah","bas":1.75,"ilk":2.3,"ara":0.7,"say":6.95,"son":14.5,"t":[["basel",2012],["chelsea",2014],["fiorentina",2015],["roma",2015],["liverpool",2017],["trabzonspor",2026]]},
+{"ad":["VICTOR","OSIMHEN"],"g":"osimhen","bas":14.2,"ilk":14.9,"ara":0.75,"say":19.05,"son":26.8,"t":[["wolfsburg",2017],["charleroi",2018],["lille",2019],["napoli",2020],["galatasaray",2024]]},
+{"ad":null,"g":null,"bas":26.6,"ilk":27.35,"ara":0.75,"say":32.25,"son":99,"t":[["ajax",2002],["real-madrid",2007],["inter",2009],["galatasaray",2013],["nice",2017],["al-gharafa",2018]]}]}

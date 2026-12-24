@@ -28,8 +28,9 @@ def oyuncu(src,ad,gen,dx=0,sat=.95,con=1.14):
         al=(A+g)*alt;col=(f*A[...,None]+C*g[...,None])/np.maximum(A+g,1e-4)[...,None]
         cv2.imwrite(O+n+'.png',(np.dstack([col,al]).clip(0,1)*255).astype('uint8'))
     yaz(R,ad+'_renk');ic=np.clip((A-blur(A,5))*1.6,0,1)[...,None]*C*.55;yaz(np.full((H,W,3),(.05,.03,.02),np.float32)*.35+ic,ad+'_sil')
-oyuncu(P+'ronaldo-messi-54/kesim/messi_portre.png','messi',1010,sat=.9)
-oyuncu(P+'ronaldo-989/kesim/real_portre.png','ronaldo',980,sat=.9)
+B=P+'tahmin-et-2/kesim/'  # yeni bölümde burası değişir: genişlik ve yatay kaydırma
+oyuncu(B+'salah.png','salah',1104,dx=150,sat=.95,con=1.06)
+oyuncu(B+'osimhen.png','osimhen',985,sat=.95,con=1.1)
 # zemin: iki projektör ayrı katman (açılışta tek tek yanar)
 s=cv2.imread(P+'cancelo-gozluk/foto/stadyum.jpg');s=cv2.resize(s,(1200,int(1200*s.shape[0]/s.shape[1])),interpolation=cv2.INTER_AREA)[:2120].astype(np.float32)/255
 y=s.mean(2,keepdims=True);s=np.clip(y+(s-y)*1.25,0,1);cv2.imwrite(O+'bg.jpg',(np.clip(s*.95,0,1)*255).astype('uint8'),[1,95])
@@ -67,7 +68,7 @@ for f in range(24):  # yuvarlanma: x ekseni etrafında tam tur
 # armalar + soru işareti: tarayıcıda çizilir
 b64=lambda p:'data:image/png;base64,'+base64.b64encode(open(p,'rb').read()).decode()
 from playwright.sync_api import sync_playwright
-arma=['barcelona','psg','inter-miami','sporting','manchester-united','real-madrid','juventus','al-nassr','benfica','atletico-madrid','chelsea','milan']
+arma=sorted({a for q in json.load(open(K+'video/remotion/src/tahmin_zaman.json'))['turlar'] for a,_ in q['t']})
 fnt='data:font/ttf;base64,'+base64.b64encode(open(O+'Anton-Regular.ttf','rb').read()).decode()
 with sync_playwright() as p:
     g=p.chromium.launch(executable_path='/usr/bin/google-chrome').new_page(viewport={'width':300,'height':300},device_scale_factor=1.5)
@@ -82,4 +83,4 @@ kes=(ust[1]+nk[0])//2
 for ek in('','_t'):
     i=cv2.imread(O+'soru'+ek+'.png',-1).astype(np.float32);i[...,3]*=np.clip((kes+30-np.arange(i.shape[0]))/60,0,1)[:,None];cv2.imwrite(O+'soru'+ek+'.png',i.astype('uint8'))
 F=lambda s,b:ImageFont.truetype(O+'Anton-Regular.ttf',b).getlength(s)
-json.dump({'soru':{'w':900*1.5 if im.shape[1]>1000 else 900,'im':[im.shape[1],im.shape[0]],'nokta':[float(xs.mean()),float(np.mean(nk))]},'t1':F('FUTBOLCUYU',100),'t2':F('TAHMİN ET',100),'bos':F(' ',100)},open(K+'video/remotion/src/tahmin_olcu.json','w'));print(open(K+'video/remotion/src/tahmin_olcu.json').read())
+json.dump({'soru':{'w':900*1.5 if im.shape[1]>1000 else 900,'im':[im.shape[1],im.shape[0]],'nokta':[float(xs.mean()),float(np.mean(nk))]},'t1':F('FUTBOLCUYU',100),'t2':F('TAHMİN ET',100),'bos':F(' ',100),'t3':F('KAÇINI',100),'t4':F('BİLİRSİN?',100)},open(K+'video/remotion/src/tahmin_olcu.json','w'));print(open(K+'video/remotion/src/tahmin_olcu.json').read())

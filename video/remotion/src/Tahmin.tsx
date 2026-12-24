@@ -133,8 +133,8 @@ const Tahmin: React.FC = () => {
   const kr = Z.turlar.reduce((m, T) => { const z = T.say + SN + 0.2; return t >= T.say && t < z ? (0.52 * Math.min(SN, Math.floor(t - T.say) + 1)) / SN : m; }, 0);
   const yan = (a: number) => (t < a ? 0 : [1, 0.25, 1, 0.5, 1][Math.min(4, Math.floor((t - a) * 24))]), sol = yan(0.03), sag = yan(0.27);
   // açılış başlığı tek satıra iner
-  const m = ip(t, 1.22, 1.66, 0, 1, E.io), m2 = ip(t, 1.4, 1.86, 0, 1, E.io), b = 96, top = ((O.t1 + O.bos + O.t2) * b) / 100, x1 = MX - top / 2 + (O.t1 * b) / 200, x2 = MX + top / 2 - (O.t2 * b) / 200, zA = A.say + SN + 0.2;
-  const sl = (a: number) => yay(t, a, 20, 0.62), cik = ip(t, zA, zA + 0.22, 0, 1, E.in);
+  const m = ip(t, 1.22, 1.66, 0, 1, E.io), zA = A.say + SN + 0.2;
+  const sl = (a: number) => yay(t, a, 20, 0.62);
   // 1→2: forma ekranı kaplar, çapraz ikiye ayrılır
   const ayr = ip(t, A.son - 0.13, A.son + 0.3, 0, 1, E.io), ilkT = t < A.son + 0.31, tp = C.bas + 0.02, topG = ip(t, tp - 0.6, tp, 0, 1, (x) => x ** 1.5), topK = ip(t, tp, tp + 0.5, 0, 1);
   const nokta: P2 = [MX - 450 + O.soru.nokta[0] / 1.5, MY - 620 + O.soru.nokta[1] / 1.5];
@@ -151,17 +151,18 @@ const Tahmin: React.FC = () => {
       {t >= B.bas && t < tp + 0.02 && <TurS t={t} T={B} no={1} />}
       {t >= C.bas && <TurS t={t} T={C} no={2} />}
       {/* açılışta yandaki gizli oyuncular */}
-      {t < 2 && <><Kat s="ronaldo_sil.png" k={0.5} x={-330 - m * 700 - (1 - ip(t, 0.05, 0.5, 0, 1)) * 200} y={-150} o={sol} />
+      {t < 2 && <><Kat s={Z.yanSil} k={0.5} x={-330 - m * 700 - (1 - ip(t, 0.05, 0.5, 0, 1)) * 200} y={-150} o={sol} />
         <Img src={S("soru.png")} style={{ position: "absolute", left: 640 + m * 700 + (1 - ip(t, 0.28, 0.7, 0, 1)) * 200, top: 320, width: 470, height: 679, opacity: sag }} />{t > 0.27 && <Yuvar t={t} x={640 + 470 * (O.soru.nokta[0] / 1350) + m * 700 + (1 - ip(t, 0.28, 0.7, 0, 1)) * 200} y={320 + 679 * (O.soru.nokta[1] / 1950)} d={90} />}</>}
       {ilkT && (t < A.son - 0.11 ? birinci : <>
         <AbsoluteFill style={{ clipPath: "polygon(0 0,1080px 0,1080px 800px,0 1120px)", transform: `translate(${ayr * 300}px,${-ayr * 1250}px)` }}>{birinci}</AbsoluteFill>
         <AbsoluteFill style={{ clipPath: "polygon(0 1120px,1080px 800px,1080px 1920px,0 1920px)", transform: `translate(${-ayr * 300}px,${ayr * 1250}px)` }}>{birinci}</AbsoluteFill></>)}
       {/* başlık: iki satırdan tek satıra */}
-      {cik < 1 && <>
-        <Yaz x={MX + (x1 - MX) * m} y={1190 + (302 - 1190) * m - cik * 90} b={b} st={{ transform: `translate(-50%,-50%) scale(${(2.13 - 1.13 * m) * (2.2 - 1.2 * sl(0.32))})`, opacity: ip(t, 0.32, 0.4, 0, 1) * (1 - cik) }}>FUTBOLCUYU</Yaz>
-        <Yaz x={MX + (x2 - MX) * m2} y={1430 + (302 - 1430) * m2 - cik * 90} b={b} renk={m2 < 1 ? `rgb(${92 + 163 * m2},${214 + 41 * m2},255)` : "white"} st={{ transform: `translate(-50%,-50%) scale(${(2.38 - 1.38 * m2) * (2.2 - 1.2 * sl(0.62))})`, opacity: ip(t, 0.62, 0.7, 0, 1) * (1 - cik) }}>TAHMİN ET</Yaz>
-        <Yaz x={MX} y={1610} b={66} aile="Barlow" renk="#dff6ff" st={{ opacity: ip(t, 0.9, 1.05, 0, 1) * (1 - ip(t, 1.3, 1.45, 0, 1)) }}>3 FUTBOLCU, SONUNCUSU ÇOK ZOR</Yaz></>}
-      <Patlama t={t} a={0.7} x={MX} y={1430} r={620} n={36} />
+      {t < 1.8 && <>
+        <Yaz x={MX} y={1050} b={92} aile="Barlow" renk="#dff6ff" st={{ transform: `translate(-50%,-50%) translateX(${(1 - ip(t, 0.05, 0.35, 0, 1)) * -900 + ip(t, 1.45, 1.7, 0, 1, E.in) * -1100}px)` }}>BU 3 FUTBOLCUDAN</Yaz>
+        <Yaz x={MX} y={1222} b={(840 / O.t3) * 100 > 250 ? 250 : (840 / O.t3) * 100} st={{ transform: `translate(-50%,-50%) translateY(${ip(t, 1.45, 1.72, 0, 1, E.in) * 900}px) scale(${2.2 - 1.2 * sl(0.32)})`, opacity: ip(t, 0.32, 0.4, 0, 1) }}>KAÇINI</Yaz>
+        <Yaz x={MX} y={1530} b={(840 / O.t4) * 100 > 230 ? 230 : (840 / O.t4) * 100} renk={BUZ} st={{ transform: `translate(-50%,-50%) translateY(${ip(t, 1.42, 1.69, 0, 1, E.in) * 900}px) scale(${2.2 - 1.2 * sl(0.62)})`, opacity: ip(t, 0.62, 0.7, 0, 1) }}>BİLİRSİN?</Yaz></>}
+      <Maske t={t} a={1.62} c={zA} x={MX} y={302} b={96} {...({ children: "FUTBOLCUYU TAHMİN ET" } as any)} />
+      <Patlama t={t} a={0.7} x={MX} y={1530} r={620} n={36} />
       {/* 2→3: top kameraya gelir, soru işaretinin noktası olur */}
       {t >= tp - 0.6 && t < tp + 0.5 && (t < tp ? <Yuvar t={t} x={1500 + (MX - 1500) * topG} y={300 + (MY - 300) * topG} d={60 + 2700 * topG ** 2.6} hiz={0.8} /> : <Yuvar t={t} x={MX + (nokta[0] - MX) * topK} y={MY + (nokta[1] - MY) * topK} d={2760 + (170 - 2760) * topK} hiz={0.8} />)}
       <Toz t={t} />
