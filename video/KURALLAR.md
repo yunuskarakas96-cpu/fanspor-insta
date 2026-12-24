@@ -73,3 +73,5 @@ Kullanıcı eski videolarda geçişleri ve grafik animasyonlarını beğenmedi. 
 Referans: video/projeler/tahmin-et-1, kurgu video/remotion/src/Tahmin.tsx. Yeni bölümde src/tahmin_zaman.json (oyuncular, takımlar, yıllar) ve tahmin_katman.py (fotoğraflar) değişir.
 - Gece Stadı teması (mavi), başlık "FUTBOLCUYU TAHMİN ET". 3 futbolcu; sonuncunun cevabı videoda ve açıklamada verilmez, "Cevabı yoruma yaz" kutusuyla biter.
 - Dış ses YOK. Her hareketin kendi efekti olur (tahmin_ses.py): takım gelince vuruş, geri sayımda tık tak saat, süre bitince patlama/tribün, son oyuncuda korna. Müzik çok kısık.
+- **Tempo (24 Aralık, kullanıcı 1. bölümü çok hızlı buldu, yeni örneği onayladı):** takımlar 0,7-0,85 sn arayla gelir; takımlar bitince yaklaşık 1 sn durulur ve "KİM BU?" yazar; sayaç ancak ondan sonra başlar ve 5 saniyedir (saat gerçek hızında tıklar). Toplam yaklaşık 40 sn. Oyuncu başına en fazla 7 takım; ilk oyuncu kolay.
+- Logo eksikse football-logos.cc sayfasındaki 700x700 görsel kullanılır, logolar/ klasörüne eklenir.
