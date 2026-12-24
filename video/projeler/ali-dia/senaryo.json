@@ -1,11 +1,20 @@
 {
  "tarz": "remotion",
- "durum": "müzik bekliyor, kurgu sürüyor",
- "baslik": "Tek telefonla Premier Lig'de sahaya çıkan adam: Ali Dia",
- "metin": "",
- "aciklama": "",
+ "durum": "taslak, kullanıcı onayı bekliyor",
+ "baslik": "Tek telefonla Premier Lig'de oynadı: Ali Dia 😳",
+ "metin": "Bu adam tek bir telefon sayesinde Premier Lig'de sahaya çıkıyor. (Yunus'un kendi kaydı, tam metin src/dia_kelimeler.json)",
+ "aciklama": "Dünyanın en iyi futbolcusu seni arasa, önerdiği oyuncuya \"yok\" diyebilir miydin?\n\n1996'da Southampton'ı biri aradı, kendini George Weah diye tanıttı ve kuzeni Ali Dia'yı önerdi. Bir aylık sözleşme, iptal olan bir deneme maçı ve Leeds karşısında 53 dakika... Arayanın kim olduğu hâlâ tartışılıyor.\n\nSence arayan kimdi? Yorumlara yaz.\n\n#alidia #premierlig #futbol",
  "muzik": {
   "prompt": "Instrumental cinematic heist caper score for a true football con story, 100 BPM, minor key, no vocals. 0-5s: hard punchy opening hit with driving pizzicato strings, deep sub bass and tight trap hi-hats. 5-12s: confident groove, muted brass stabs. 12-20s: mysterious sneaky section, plucked upright bass, ticking clock, tense strings. 20-30s: groove builds, layered percussion, playful spy guitar. 30-34s: tension rises with fast staccato strings. 34-37s: everything stops, only a low drone and slow heartbeat. 37s: massive orchestral trap drop, big drums, brass hits, stays energetic until 47s. 47-51s: stripped down mysterious plucks. 51-55s: final proud hit and quick ending. Modern sports documentary, premium, punchy, clean mix.",
   "ses": 0.22
- }
+ },
+ "etiketler": [
+  "ali dia",
+  "george weah",
+  "southampton",
+  "premier lig",
+  "graeme souness",
+  "le tissier",
+  "futbol hikayeleri"
+ ]
 }

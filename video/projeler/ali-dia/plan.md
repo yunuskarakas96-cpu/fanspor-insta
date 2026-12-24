@@ -1,7 +1,7 @@
 # Ali Dia (ilk "kendi anlatımı" denemesi, 24 Aralık 2026)
 
-Biçim: 16:9 yatay, ~1:23, uzun video tarzı. Ses: Yunus'un kendi kaydı (temizlenmiş). Kurallar: video/ANLATIM.md, video/UZUN_VIDEO.md.
-Durum: fotoğraf bekleniyor. Onaysız yayınlanmaz.
+Biçim: 9:16 Shorts/Reels, 52,5 sn (kullanıcı 24 Aralık: uzun değil). Kurgu: video/remotion/src/Dia.tsx, katman/ses/render: araclar/dia_*.
+Durum: ilk kurgu hazır, kullanıcı onayı bekliyor. Onaysız yayınlanmaz.
 Not: "Southampton'ı dolandıran" cümlesi (75.3-77.6) kurguda çıkarılacak; Souness kandırılmadıklarını söylüyor (Yahoo/FourFourTwo).
 
 ## Doğrulananlar
