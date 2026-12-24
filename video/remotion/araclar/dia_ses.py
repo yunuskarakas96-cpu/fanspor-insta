@@ -2,27 +2,28 @@
 import numpy as np,subprocess,json
 from scipy.signal import butter,sosfilt,lfilter
 from scipy.io import wavfile
-R='/home/claude/fanspor-insta/video/';P=R+'projeler/ali-dia/';SES='/tmp/d/s/ses.wav'
-SR=48000;D=52.5;N=int(SR*D);rng=np.random.default_rng(3);T=np.arange(N)/SR
+R='/home/claude/fanspor-insta/video/';P=R+'projeler/ali-dia/';SES='/tmp/d/s/ses3.wav'
+HAR=json.load(open(R+'remotion/src/dia_harita.json'));Z=lambda t:float(np.interp(t,HAR['e'],HAR['y']))  # kurgu zamani -> yayin zamani
+SR=48000;D=HAR['sure'];N=int(SR*D);rng=np.random.default_rng(3);T=np.arange(N)/SR
 def yuk(p,af=None):
     c=['ffmpeg','-v','error','-i',p]+(['-af',af] if af else [])+['-ac','2','-ar',str(SR),'-f','f32le','-'];return np.frombuffer(subprocess.run(c,capture_output=True,check=True).stdout,np.float32).reshape(-1,2).copy()
-v=yuk(SES,"aecho=0.88:0.5:23|41:0.07|0.04,loudnorm=I=-16:TP=-2:LRA=6");V=np.zeros((N,2),np.float32);V[:min(N,len(v))]=v[:N]
+v=yuk(SES);V=np.zeros((N,2),np.float32);V[:min(N,len(v))]=v[:N]
 # kelime seviyelerini esitle
 KEL=json.load(open(R+'remotion/src/dia_kelimeler.json'));gp=[(0,0.)]
 for w in KEL:
     i,j=int(w['s']*SR),int(w['e']*SR);x=V[i:j].mean(1);x=x[:len(x)//480*480].reshape(-1,480)
     if len(x)<4:continue
-    fr=(x**2).mean(1);l=10*np.log10(np.sort(fr)[-max(4,len(fr)//3):].mean()+1e-9);g=float(np.clip((-15.5-l)*.8,-3,7));gp+=[(w['s']+.01,g),(w['e']-.01,g)]
-xs,ys=zip(*sorted(gp));V*=(10**(np.interp(T,xs,ys)/20))[:,None].astype(np.float32);V=np.tanh(V).astype(np.float32)
+    fr=(x**2).mean(1);l=10*np.log10(np.sort(fr)[-max(4,len(fr)//3):].mean()+1e-9);g=float(np.clip((-15.5-l)*.6,-3,5));gp+=[(w['s']+.01,g),(w['e']-.01,g)]
+xs,ys=zip(*sorted(gp));V*=(10**(np.interp(T,xs,ys)/20))[:,None].astype(np.float32)
 # muzik: 100 bpm, olcu 2.4 sn; patlama (28.8) tam oyuncu degisikligine (37.17) oturur
 m=yuk(P+'muzik.mp3');M=np.zeros((N,2),np.float32)
 def koy(a,b,t,gir=.012,cik=.03,g=1.):
     x=m[int(a*SR):int(b*SR)].copy();n=len(x);e=np.minimum(1,np.minimum(np.arange(n)/(gir*SR+1),(n-np.arange(n))/(cik*SR)))[:,None];i=int(t*SR);x=x[:N-i];M[i:i+len(x)]+=(x*e[:len(x)]*g).astype(np.float32)
-koy(0,26.4,0);koy(19.2,26.32,26.4,cik=.12);koy(28.79,38.42,37.17,gir=.004,cik=.25);koy(50.39,52.2,50.76,gir=.004,cik=.12)
+X=Z(33.52);DR=Z(37.17);koy(0,26.4,0);koy(14.4,14.4+X-26.4,26.4,cik=.12);koy(28.79,28.79+Z(46.8)-DR,DR,gir=.004,cik=.25);koy(50.39,50.39+min(1.81,D-Z(50.76)),Z(50.76),gir=.004,cik=.12)
 S=np.zeros((N,2),np.float32)
 def bp(x,lo,hi):return sosfilt(butter(2,[lo,hi],'band',fs=SR,output='sos'),x,axis=0)
 def ekle(x,t,g,pan=0):
-    i=int(t*SR);x=x[:max(0,N-i)]
+    i=int(Z(t)*SR);x=x[:max(0,N-i)]
     if x.ndim==1:x=np.stack([x*(1-max(0,pan)),x*(1+min(0,pan))],1)
     if i<0:x=x[-i:];i=0
     S[i:i+len(x)]+=(x*g).astype(np.float32)
@@ -57,12 +58,12 @@ def kalp():
 def bip(f):
     t=np.arange(int(.13*SR))/SR;x=np.sin(2*np.pi*f*t)+.4*np.sin(4*np.pi*f*t);return x*np.minimum(1,np.minimum(t/.004,(.13-t)/.03))/1.4
 W=whoosh
-ekle(boom(1.6,44,1.),0,.5);ekle(W(.55,200,5000,.85,0,0),1.98,.5);ekle(boom(1.2,40,.7),2.44,.45)
+ekle(boom(1.6,44,.3),0,.3);ekle(W(.55,200,5000,.85,0,0),1.98,.5);ekle(boom(1.2,40,.7),2.44,.45)
 ekle(damga(),3.43,.3)
 ekle(boom(1.,50,.9),4.68,.42);ekle(W(.65,250,6000,.8,-.4,.4),5.65,.5);ekle(boom(.8,52,.6),6.2,.28)
 ekle(bp(rng.normal(0,1,int(.9*SR)),150,1400)*np.sin(np.linspace(0,np.pi,int(.9*SR)))**1.4*.35,7.58,.6,-.2);ekle(W(.8,150,1800,.5,-.9,.9),7.6,.6)
 ekle(damga(),10.8,.45);ekle(metal(240,.6),10.8,.1)
-ekle(zil(.48),12.02,.55);ekle(zil(.64),12.72,.55)
+ekle(zil(Z(12.5)-Z(12.02)),12.02,.55);ekle(zil(Z(13.36)-Z(12.72)),12.72,.55)
 ekle(kagit(.09),13.42,.6);ekle(metal(520,.25),13.44,.12);ekle(W(.4,300,1800,.4),13.42,.22);ekle(W(.42,200,3500,.9),14.8,.5)
 ekle(boom(1.3,46,.8),15.2,.42)
 for i in range(7):ekle(metal(1500*2**([0,2,4,7,9,12,16][i]/12),.5),15.3+i*.055,.07,(i-3)/4)
@@ -73,7 +74,7 @@ ekle(W(.35,300,4000,.7),22.92,.42);ekle(damga(),23.22,.5);ekle(kagit(.2),23.2,.4
 for i in range(6):ekle(kagit(.09),23.62+i*.06,.16,(i%3-1)*.4)
 ekle(W(.5,200,2600,.5),24.6,.36);ekle(kagit(.2),24.95,.3)
 # yagmur + gok gurultusu
-n=int(3.5*SR);y=np.stack([bp(rng.normal(0,1,n),500,9000) for _ in(0,1)],1);u=np.arange(n)/SR;y*=np.minimum(1,np.minimum(u/.5,(3.5-u)/.35))[:,None];ekle(y/np.abs(y).max(),26.15,.42)
+YS=Z(29.65)-Z(26.15);n=int(YS*SR);y=np.stack([bp(rng.normal(0,1,n),500,9000) for _ in(0,1)],1);u=np.arange(n)/SR;y*=np.minimum(1,np.minimum(u/.5,(YS-u)/.35))[:,None];ekle(y/np.abs(y).max(),26.15,.42)
 g=np.cumsum(rng.normal(0,1,int(1.8*SR)));g=bp(g,28,170);t=np.arange(len(g))/SR;g*=np.minimum(1,t/.05)*np.exp(-t*2.2);ekle(g/np.abs(g).max(),26.4,.5)
 ekle(damga(),27.22,.5);ekle(boom(1.2,42,.9),27.24,.4)
 ekle(boom(1.6,36,.5),28.05,.42);ekle(W(.45,250,5500,.6,-.9,.9),29.35,.48)
@@ -82,9 +83,9 @@ ekle(boom(.8,54,.9),31.15,.4);ekle(W(.45,300,5000,.5,.9,-.9),31.66,.45)
 for i in range(4):ekle(metal(1300*2**(i*4/12),.5),31.98+i*.06,.07)
 ekle(damga(),33.5,.65);x=W(1.0,3500,90,.12,0,0);ekle(x,33.45,.5);ekle(boom(2.4,34,.3),33.5,.5)
 # sessizlik: alcak drone + kalp
-t=np.arange(int(3.5*SR))/SR;dr=(np.sin(2*np.pi*41*t)+.6*np.sin(2*np.pi*61.5*t+np.sin(t*2)))*np.minimum(1,np.minimum(t/.8,(3.5-t)/.05));ekle(dr/1.6,33.67,.16)
+DS=DR-Z(33.67);t=np.arange(int(DS*SR))/SR;dr=(np.sin(2*np.pi*41*t)+.6*np.sin(2*np.pi*61.5*t+np.sin(t*2)))*np.minimum(1,np.minimum(t/.8,(DS-t)/.05));ekle(dr/1.6,33.67,.16)
 for a,gg in((34.55,.4),(35.45,.5),(36.3,.75),(36.75,.9)):ekle(kalp(),a,gg)
-ekle(riser(.85),36.32,.42)
+ekle(riser(DR-Z(36.32)),36.32,.42)
 ekle(boom(2.2,42,1.3),37.17,.9);ekle(bip(1180),37.2,.2);ekle(bip(1570),37.33,.2);ekle(W(.4,250,3000,.5),37.72,.35);ekle(W(.4,400,5000,.55,.9,-.9),38.42,.45)
 ekle(damga(),39.33,.25)
 for i in range(9):ekle(metal(1250*2**([0,4,7,12,16,19,24,19,24][i]/12),.5),40.84+i*.05,.085,(i-4)/5)
@@ -103,8 +104,8 @@ def trib(t,d,g):
 trib(0,2.5,.3);trib(8.0,3.9,.16);trib(29.55,4.0,.3);trib(37.17,1.7,.5);trib(43.8,3.2,.22);trib(50.76,1.74,.4)
 # konusma altinda kisma
 e=np.abs(V).max(1);w=int(.03*SR);e=np.convolve(e,np.ones(w)/w,'same');a=np.clip(e/.06,0,1);k=np.exp(-1/(.16*SR));o=np.clip(np.maximum(a,lfilter([1-k],[1,-k],a)),0,1)
-M*=.098/np.sqrt((M[int(38*SR):int(46*SR)]**2).mean())
-on=np.where((T<33.6),1.35,1.)[:,None];M*=on  # patlama oncesi bolum daha kisik kaydedilmis
+M*=.098/np.sqrt((M[int(Z(38)*SR):int(Z(46)*SR)]**2).mean())
+on=np.where((T<Z(33.6)),1.35,1.)[:,None];M*=on  # patlama oncesi bolum daha kisik kaydedilmis
 duckM=1-.72*o[:,None];duckS=1-.68*o[:,None]
 mix=V+M*duckM+S*.38*duckS
 son=o>.6;r=lambda x:20*np.log10(np.sqrt((x[son]**2).mean()));print('konusma-muzik dB',round(r(V)-r(M*duckM),1),'konusma-hepsi',round(r(V)-r(mix-V),1))

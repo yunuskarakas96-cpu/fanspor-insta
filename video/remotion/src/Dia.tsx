@@ -4,14 +4,16 @@ import { AbsoluteFill, Audio, Composition, Easing, Img, interpolate, staticFile,
 import { loadFont } from "@remotion/fonts";
 import KEL from "./dia_kelimeler.json";
 import OLCU from "./dia_olcu.json";
+import HAR from "./dia_harita.json"; // kurgu zamanı (e) -> yayın zamanı (y): sahneler konuşmanın doğal hızına uyar
 
 loadFont({ family: "Anton", url: staticFile("Anton-Regular.ttf") });
 loadFont({ family: "Barlow", url: staticFile("BarlowCondensed-ExtraBoldItalic.ttf") });
 loadFont({ family: "Kitabe", url: staticFile("PlayfairItalic.ttf") });
 
-const FPS = 60, SURE = 52.5, W = 1080, H = 1920;
+const FPS = 60, SURE = HAR.sure, W = 1080, H = 1920;
 const TUR = "#FF5A1F", KREM = "#F7F1E6", ALTIN = "#FFC857", ZEMIN = "#05070D", KIRMIZI = "#FF2E3F", YESIL = "#3DFF7A";
-const useT = () => useCurrentFrame() / FPS;
+const kurgu = (y: number) => { let a = 0, b = HAR.y.length - 1; if (y >= HAR.y[b]) return HAR.e[b] + y - HAR.y[b]; while (b - a > 1) { const m = (a + b) >> 1; if (HAR.y[m] <= y) a = m; else b = m; } return HAR.e[a] + ((y - HAR.y[a]) / (HAR.y[b] - HAR.y[a])) * (HAR.e[b] - HAR.e[a]); };
+const useT = () => kurgu(useCurrentFrame() / FPS);
 const E = { out: Easing.bezier(0.16, 1, 0.3, 1), in: Easing.bezier(0.7, 0, 0.84, 0), io: Easing.bezier(0.76, 0, 0.24, 1), lin: (x: number) => x };
 const ip = (t: number, a: number, b: number, x: number, y: number, e: (n: number) => number = E.out) => interpolate(t, [a, b], [x, y], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: e });
 const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
@@ -317,7 +319,7 @@ type K = { w: string; s: number; e: number };
 const SAYFA: K[][] = (() => { const o: K[][] = []; let c: K[] = []; (KEL as K[]).forEach((k) => { c.push(k); if (c.length >= 3 || /[.?!:,]$/.test(k.w)) { o.push(c); c = []; } }); if (c.length) o.push(c); return o; })();
 const BUYUK = (w: string) => w.replace(/[.,?!:]+$/g, "").toLocaleUpperCase("tr").replace("ALİ", "ALI").replace("DİA", "DIA").replace("PREMİER", "PREMIER").replace("LE TİSSİER", "LE TISSIER").replace("GRAEME", "GRAEME");
 const Altyazi: React.FC = () => {
-  const t = useT(), i = SAYFA.findIndex((p, j) => { const n = SAYFA[j + 1]?.[0].s ?? 99, son = p[p.length - 1].e; return t >= p[0].s - 0.04 && t < Math.min(n - 0.04, son + 0.35); });
+  const t = useCurrentFrame() / FPS, i = SAYFA.findIndex((p, j) => { const n = SAYFA[j + 1]?.[0].s ?? 99, son = p[p.length - 1].e; return t >= p[0].s - 0.04 && t < Math.min(n - 0.04, son + 0.35); });
   if (i < 0) return null;
   const p = SAYFA[i], g = ip(t, p[0].s - 0.04, p[0].s + 0.12, 0, 1), top = p.reduce((a, k) => a + k.w.length, 0), b = top > 22 ? 68 : 84;
   return <div style={{ position: "absolute", left: 0, right: 0, top: 1560, display: "flex", justifyContent: "center", gap: 20, transform: `translateY(${(1 - g) * 16}px) scale(${0.94 + 0.06 * g})` }}>
@@ -328,7 +330,7 @@ const Altyazi: React.FC = () => {
 const Cevir: React.FC<{ a: number; b: number; children: React.ReactNode }> = ({ a, b, children }) => { const t = useT(); return t >= a && t < b ? <AbsoluteFill>{children}</AbsoluteFill> : null; };
 const VURUS: [number, number][] = [[10.8, 9], [27.24, 13], [37.19, 24]]; // yalnız 3 kamera vuruşu
 export const Dia: React.FC<{ ses?: boolean }> = ({ ses = true }) => {
-  const f = useCurrentFrame(), t = f / FPS;
+  const f = useCurrentFrame(), t = kurgu(f / FPS);
   let x = 0, y = 0, z = 1; for (const [v, g] of VURUS) if (t >= v) { const d = t - v, e = Math.exp(-d * 11); x += Math.sin(d * 95) * g * e * 0.6; y += Math.cos(d * 80) * g * e; z += (g / 700) * e; }
   return (<AbsoluteFill style={{ background: ZEMIN, overflow: "hidden" }}>
     <AbsoluteFill style={{ transform: `translate(${x}px,${y}px) scale(${z + 0.004})` }}>

@@ -37,3 +37,10 @@ Metinler bu ağızla yazılır. Kullanıcı bu kaydı kendisi "iyi oldu" diye on
 - "Yok diyecek haliniz yok" gibi izleyiciye dönük kısa cümleler kurar.
 - Doğal hızı duraklarla birlikte dakikada yaklaşık 155 kelime.
 - Kayıtta eklenen ama kaynağı olmayan bilgi metne alınmaz.
+
+## Yunus'un ses kaydını keserken (24 Aralık 2026, kesik kelime hatasından sonra)
+
+- Cümle yalnızca gerçek sessizlikten kesilir. Kelime içinde de 0,06 sn'lik boşluk olur ("çık-ıyor"); 0,09 sn'den kısa boşluk kesim yeri değildir. Yazıya dökme zamanına bakılarak kesilmez.
+- Cümle sonunda en az 0,1 sn pay kalır; ilk ve son hece kırpılmaz.
+- Göndermeden önce BİTMİŞ videodaki her cümle tek tek yazıya dökülür; son kelimesi tam değilse video gönderilmez. Her cümlede ses olduğu da ölçülür.
+- Ses hızlandırılmaz, yankı ve sert sıkıştırma eklenmez. Telefon kaydı önce onarılır (remotion/araclar/dia_onar.py), sonra kalınlar kısılır, inceler açılır (dia_ton.sh). Hedef: yumuşak, anlaşılır, mikrofonun dibinde gibi olmayan ses.
