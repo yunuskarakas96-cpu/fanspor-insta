@@ -1,0 +1,68 @@
+{
+  "tarz": "remotion",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Rafael Leão babasına 2 milyon euroluk dava açtı",
+  "kanca": "Kendi babasına iki milyon euroluk dava açtı. Nedenine inanmayacaksın.",
+  "kanca_en": "He sued his own father for 2 million euros. You won't believe why.",
+  "kanca_en_dosya": "video/projeler/leao-babasina-dava/kanca_en.txt",
+  "kanca_puan": 78.0,
+  "metin": "Kendi babasına iki milyon euroluk dava açtı. Nedenine inanmayacaksın. Hani Galatasaray'ın sakat yıldızı {Rafael Leao|Rafael Leão} var ya, işte o. Portekiz basınına göre {Leao|Leão}, daha {Sporting|Sporting} ve {Lil|Lille} yıllarındaki ilk sözleşmelerinden gelen paranın, kendisinin haberi bile olmadan hesaplarından çekildiğini söylüyor ve davayı babasıyla eski bir menajerine açıyor. Babası {Frank|Frank} ise susmamış, bir dergiye konuşmuş: kalbim acıyor ama borcu olmayan korkmaz. Yani baba da o iki milyon nereye gitti, mahkeme bulsun diyor. Sence haklı olan kim, {Leao|Leão} mu babası mı? Yorumlara yaz.",
+  "aciklama": "Galatasaray'ın yıldızı Rafael Leão, babası Frank Leão ve eski bir menajerine 2 milyon euroluk dava açtı.\n\nPortekiz basınına göre dava, Sporting ve Lille dönemindeki ilk sözleşmelerinden gelen paranın izni olmadan hesaplarından çekildiği iddiasına dayanıyor. Babası TV 7 Dias'a \"Kalbim acıyor ama borcu olmayan korkmaz\" dedi ve paranın nereye gittiğini mahkemenin bulmasını istediğini söyledi.\n\nSence haklı olan kim? Yorumlara yaz.\n\n#galatasaray #rafaelleao #futbol",
+  "etiketler": [
+    "rafael leao",
+    "leao",
+    "galatasaray",
+    "leao babası",
+    "frank leao",
+    "leao dava",
+    "süper lig",
+    "futbol gündem"
+  ],
+  "muzik": {
+    "prompt": "dark courtroom drama, tense low strings, ticking pulse, heavy piano hits, suspenseful and emotional, no vocals",
+    "ses": 0.22
+  },
+  "sahne_onerisi": [
+    {
+      "kelime": "iki milyon euroluk",
+      "sahne": "Mahkeme tokmağı iner (kamera vuruşu 1); masaya 2 kalın euro destesi düşer, her deste 1 milyon"
+    },
+    {
+      "kelime": "Galatasaray'ın sakat yıldızı",
+      "sahne": "Leão Galatasaray formasıyla kesik portre, parallax; geçiş: Leão kameranın önünden geçip ekranı kapatır"
+    },
+    {
+      "kelime": "Sporting ve Lille",
+      "sahne": "Sporting ve Lille dönemi fotoğrafları kart olarak yan yana, üstlerinde 'İLK SÖZLEŞMELER' etiketi"
+    },
+    {
+      "kelime": "haberi bile olmadan",
+      "sahne": "Banka kasası açık; 2 deste para tek tek kasadan dışarı süzülür, boş yuvalar kalır (vuruş 2)"
+    },
+    {
+      "kelime": "kalbim acıyor",
+      "sahne": "Frank Leão fotoğrafı gri tonda, söz dev yazıyla: 'BORCU OLMAYAN KORKMAZ'"
+    },
+    {
+      "kelime": "Sence",
+      "sahne": "Ekran çapraz çizgiyle ikiye bölünür: solda Leão, sağda babası; dev soru + beyaz 'Yorum yaz' kutusu"
+    }
+  ],
+  "kapak": {
+    "foto": "leao_portre.jpg",
+    "ust": "BABASINA",
+    "buyuk": "DAVA AÇTI",
+    "rozet": "2 M€",
+    "rozet_alt": "RAFAEL LEÃO"
+  },
+  "fotograf_istegi": [
+    "1) leao_portre: Rafael Leão Galatasaray formasıyla temiz yüz portresi, yazısız (kapak)",
+    "2) leao_galatasaray_sevinc: Leão Galatasaray'da gol sevinci (2026-27 sezonu)",
+    "3) leao_sporting: Leão Sporting formasıyla (2017-18, genç hali)",
+    "4) leao_lille: Leão Lille formasıyla (2018-19)",
+    "5) frank_leao: Babası Frank Leão portre (röportaj ya da Leão ile birlikte, net yüz)",
+    "6) leao_baba_birlikte: Leão ve babası birlikte eski bir fotoğraf (varsa; klip de olur, 2-4 sn)"
+  ],
+  "not": "KURALLAR.md (23 Aralık) gereği tarz 'remotion' kullanıldı (görev metni 'foto' diyor ama yeni videoda kullanılmıyor). Dava haberi Frank Leão'nun TV 7 Dias röportajına dayanıyor; Leão tarafından resmi açıklama yok. Eski menajerin adı verilmedi. 'İzinsiz hesaplardan çekme' ayrıntısı Terra/Jogada10'da, 'Sporting ve Lille' bağlantısı Terra'da; O Jogo/Sapo/zerozero başlıkları 'baba ve eski menajer, 2 milyon euro' diyor. Metinde 'iddia' çerçevesi korunur.",
+  "kaynak": "Voetbal International (24.12.2026), O Jogo, Sapo, zerozero (başlık: baba ve eski menajere 2 milyon euro dava), Terra/Jogada10 (Sporting-Lille sözleşmeleri, izinsiz para çekme, Ağustos 2026'da Milan'dan Galatasaray'a), Dioguinho (TV 7 Dias röportajı, 'dor no coração', 'quem não deve não teme')."
+}
