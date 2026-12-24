@@ -1,0 +1,64 @@
+{
+  "tarz": "remotion",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "60 milyon sterlinlik Richarlison 12 taksitle Trabzonspor'da",
+  "kanca": "Tottenham ona altmış milyon sterlin ödedi. Trabzonspor'un on iki taksitle aldığına inanmayacaksın.",
+  "kanca_en": "Tottenham paid 60 million pounds for him. You won't believe Trabzonspor got him in 12 installments.",
+  "kanca_en_dosya": "video/projeler/richarlison-12-taksit/kanca_en.txt",
+  "kanca_puan": 70.9,
+  "metin": "Tottenham ona altmış milyon sterlin ödedi. Trabzonspor'un on iki taksitle aldığına inanmayacaksın. {Riçarlison|Richarlison} artık resmen {Muhammed|Mohamed} Salah'ın takım arkadaşı. Bonservisi sekiz milyon euro, üstelik ödemesi tam altı yıla yayılmış. Peki dünya yıldızı bu fiyata nasıl düştü? Geçen sezon ligde on bir gol attı ama ayrılmak isteyince Tottenham onu kadroya bile yazmadı, bu sezon ligde sadece altmış yedi dakika oynadı. Sence Salah'la {Riçarlison|Richarlison} Trabzon'u şampiyon yapar mı? Yorumlara yaz.",
+  "aciklama": "Tottenham'ın 60 milyon sterline aldığı Richarlison, 8 milyon euroya Trabzonspor'da.\n\nBonservis 12 taksitte, 6 yıla yayılarak ödenecek (şarta bağlı bonuslar hariç). Sözleşme 2,5+1 yıl, yıllık garanti ücret 6 milyon euro. Geçen sezon Premier Lig'de 11 gol atan Brezilyalı, bu sezon ligde sadece 67 dakika oynadı.\n\nSalah ve Richarlison, Trabzonspor'u şampiyon yapar mı? Yorumlara yaz.\n\n#trabzonspor #richarlison #superlig",
+  "etiketler": [
+    "richarlison",
+    "trabzonspor",
+    "richarlison trabzonspor",
+    "mohamed salah",
+    "tottenham",
+    "süper lig",
+    "transfer",
+    "ara transfer"
+  ],
+  "muzik": {
+    "prompt": "big transfer reveal, energetic cinematic hip-hop beat, rising synth stabs, stadium crowd swell, confident and triumphant, no vocals",
+    "ses": 0.22
+  },
+  "sahne_onerisi": [
+    {
+      "kelime": "altmış milyon",
+      "sahne": "60 altın külçe duvar gibi yığılır, önünde Richarlison (kamera vuruşu 1)"
+    },
+    {
+      "kelime": "on iki taksitle",
+      "sahne": "Dev kredi kartı slipi yazıcıdan akar, üstüne 12 taksit kutusu tek tek damgalanır (vuruş 2)"
+    },
+    {
+      "kelime": "sekiz milyon",
+      "sahne": "grafik (kıyas, nesneyle): solda 60 külçe, sağda 8 külçe; para birimleri farklı olduğu için £ ve € etiketi açık yazılır"
+    },
+    {
+      "kelime": "on bir gol",
+      "sahne": "11 top fileye dolar, sonra saha ışığı söner, 67 dakikada duran saat"
+    },
+    {
+      "kelime": "Sence",
+      "sahne": "Salah ve Richarlison yan yana, dev soru + 'Yorum yaz' kutusu"
+    }
+  ],
+  "kapak": {
+    "foto": "richarlison_portre.jpg",
+    "ust": "12 TAKSİTLE",
+    "buyuk": "TRABZON'DA",
+    "rozet": "8 M€",
+    "rozet_alt": "6 YILA YAYILDI"
+  },
+  "fotograf_istegi": [
+    "1) richarlison_portre: Richarlison temiz yüz portre, tercihen Trabzonspor atkısı/formasıyla (kapak)",
+    "2) richarlison_tottenham: Tottenham formasıyla gol sevinci (geçen sezon)",
+    "3) richarlison_imza_2022: Temmuz 2022 Tottenham tanıtımı",
+    "4) richarlison_uzgun: Tottenham'da yedek kulübesinde ya da üzgün",
+    "5) salah_trabzonspor: Mohamed Salah Trabzonspor formasıyla",
+    "6) papara_park: Trabzonspor stadı gece, dolu tribün"
+  ],
+  "not": "Eski richarlison-trabzon taslağının (prensip anlaşması) yerine geçer; transfer 24 Aralık'ta resmileşti. Rakamlar farklı veriliyor: KAP'a göre 8 milyon euro + şarta bağlı bonus; İngiliz/Fransız basını 10 milyon sterlin / bonusla 12 milyon euro. Ekranda '8 M€ + bonus' yazılmalı. Thierry Henry'nin 'bir sıfırı sildiler mi diye iki kez kontrol ettim' sözü yalnız Ajansspor'da bulundu, metne alınmadı.",
+  "kaynak": "Transfer, 8 milyon euro, 12 taksit, ücretler: Trabzonspor KAP bildirimi (Milliyet, Habertürk, Takvim, Yeni Şafak; 24 Aralık 2026). Taksitlerin 6 yıla yayılması: Milliyet. 60 milyon sterlin (Temmuz 2022, Everton): ESPN, The False 9. Geçen sezon 11 lig golü: The False 9, Ajansspor. Bu sezon tek lig maçı (Brentford, 67 dk) ve Premier Lig listesine yazılmaması: The False 9, ESPN, The National. Resmi açıklama: L'Équipe, Voetbal International, Transfermarkt."
+}
