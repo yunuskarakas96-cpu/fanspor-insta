@@ -7,7 +7,7 @@ import O from "./tahmin_olcu.json";
 
 loadFont({ family: "Anton", url: staticFile("tahmin/Anton-Regular.ttf") });
 loadFont({ family: "Barlow", url: staticFile("tahmin/BarlowCondensed-ExtraBoldItalic.ttf") });
-const FPS = 60, W = 1080, H = 1920, BUZ = "#5CD6FF", ATES = "#FF541E";
+const SN = Z.sayim, FPS = 60, W = 1080, H = 1920, BUZ = "#5CD6FF", ATES = "#FF541E";
 const S = (n: string) => staticFile(`tahmin/${n}`);
 const E = { out: Easing.bezier(0.16, 1, 0.3, 1), in: Easing.bezier(0.7, 0, 0.84, 0), io: Easing.bezier(0.76, 0, 0.24, 1), lin: (x: number) => x };
 const ip = (t: number, a: number, b: number, x: number, y: number, e: (n: number) => number = E.out) => interpolate(t, [a, b], [x, y], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: e });
@@ -51,8 +51,8 @@ const Maske: React.FC<{ t: number; a: number; c?: number; x: number; y: number; 
 
 /* ---- bir tur ---- */
 const TurS: React.FC<{ t: number; T: Tur; no: number }> = ({ t, T, no }) => {
-  const N = T.t.length, P = yer(N), z = T.say + 3, vur = z + 0.2, son = !T.g, ses = (i: number) => T.ilk + i * T.ara;
-  const s = (t - T.say) / 3, sayim = t >= T.say && t < z;
+  const N = T.t.length, P = yer(N), z = T.say + SN, vur = z + 0.2, son = !T.g, ses = (i: number) => T.ilk + i * T.ara, son0 = T.ilk + (N - 1) * T.ara;
+  const s = (t - T.say) / SN, sayim = t >= T.say && t < z;
   const nokta: P2 = [MX - 450 + O.soru.nokta[0] / 1.5, MY - 620 + O.soru.nokta[1] / 1.5];
   const hedef: P2 = son ? nokta : [MX, MY + 40];
   const acik = !son && t >= vur;
@@ -92,7 +92,7 @@ const TurS: React.FC<{ t: number; T: Tur; no: number }> = ({ t, T, no }) => {
           <path d="M-20 -21L16 0L-20 21L-10 0Z" fill={yan >= 1 ? "#FFB08A" : "white"} transform={`translate(${uc[0]} ${uc[1]}) rotate(${an})`} /></g>; })}
     </svg>
     {/* armalar */}
-    {T.t.map(([ad, yil], i) => { const a = ses(i); if (t < a - 0.16) return null; const in1 = ip(t, a - 0.16, a, 0, 1, E.in), otur = 0.16 * dar(t, a, 10) * Math.cos((t - a) * 34), gz = T.say + (3 * i) / (N - 1), gecti = t >= gz && t < 900, vr = 0.2 * dar(t, gz, 8);
+    {T.t.map(([ad, yil], i) => { const a = ses(i); if (t < a - 0.16) return null; const in1 = ip(t, a - 0.16, a, 0, 1, E.in), otur = 0.16 * dar(t, a, 10) * Math.cos((t - a) * 34), gz = T.say + (SN * i) / (N - 1), gecti = t >= gz && t < 900, vr = 0.2 * dar(t, gz, 8) + 0.12 * dar(t, son0 + 0.3, 8);
       const q = acik ? ip(t, vur + 0.12 + i * 0.045, vur + 0.62 + i * 0.045, 0, 1, E.io) : 0, hx = MX + (i - (N - 1) / 2) * 138, x = P[i][0] + (hx - P[i][0]) * q, y = P[i][1] + (1690 - P[i][1]) * q - Math.sin(q * Math.PI) * 60;
       const k = (3.2 - 2.2 * in1 - (t >= a ? otur : 0) + vr) * (1 - 0.42 * q), sal = Math.sin(t * 1.7 + i * 1.3) * 5 * (1 - q), yl = yay(t, a + 0.1, 22, 0.55);
       return <div key={i} style={{ position: "absolute", left: x - 150, top: y - 150 + sal, width: 300, height: 300, transform: `scale(${k})`, opacity: in1 * (1 - (no === 0 ? ip(t, T.son - 0.62, T.son - 0.4, 0, 1) : 0)) }}>
@@ -103,10 +103,11 @@ const TurS: React.FC<{ t: number; T: Tur; no: number }> = ({ t, T, no }) => {
     {sayim && [5, 4, 3, 2, 1].map((j) => { const q = topYol(P, s - j * 0.008 * (4 / N)); return s - j * 0.008 > 0 ? <div key={j} style={{ position: "absolute", left: q[0] - 40, top: q[1] - 40, width: 80, height: 80, borderRadius: 80, background: ATES, opacity: 0.32 - j * 0.05 }} /> : null; })}
     {bo > 0 && <Yuvar t={t} x={bx} y={by} d={bd} o={son ? ip(t, T.bas, T.bas + 0.05, 0, 1) : 1} hiz={son && t > vur + 0.9 ? 0.25 : 1.1} />}
     {/* takımlar gelirken alt yazı */}
-    {t > T.ilk - 0.35 && t < T.say && <Yaz x={MX} y={1620} b={78} aile="Barlow" renk={BUZ} st={{ transform: `translate(-50%,-50%) translateX(${(1 - yay(t, T.ilk - 0.35, 16, 0.65)) * -900 + ip(t, T.say - 0.25, T.say, 0, 1, E.in) * 1000}px)` }}>{no + 1}. FUTBOLCU {t >= T.ilk && <span style={{ color: "white" }}>· {Math.min(N, Math.floor((t - T.ilk) / T.ara) + 1)} TAKIM</span>}</Yaz>}
+    {t > son0 + 0.3 && t < T.say && <Yaz x={MX} y={1620} b={150} st={{ transform: `translate(-50%,-50%) scale(${(2 - yay(t, son0 + 0.3, 20, 0.6)) * (1 - ip(t, T.say - 0.14, T.say, 0, 1, E.in))})`, opacity: ip(t, son0 + 0.3, son0 + 0.38, 0, 1) }}>KİM BU?</Yaz>}
+    {t > T.ilk - 0.35 && t < son0 + 0.3 && <Yaz x={MX} y={1620} b={78} aile="Barlow" renk={BUZ} st={{ transform: `translate(-50%,-50%) translateX(${(1 - yay(t, T.ilk - 0.35, 16, 0.65)) * -900 + ip(t, son0 + 0.1, son0 + 0.3, 0, 1, E.in) * 1000}px)` }}>{no + 1}. FUTBOLCU {t >= T.ilk && <span style={{ color: "white" }}>· {Math.min(N, Math.floor((t - T.ilk) / T.ara) + 1)} TAKIM</span>}</Yaz>}
     {/* sayaç */}
     {sayim && <><Yaz x={MX} y={1545} b={54} aile="Barlow" renk="#bfeeff">SÜREN DOLUYOR</Yaz>
-      <Yaz x={MX} y={1675} b={210} renk={geri === 1 ? ATES : "white"} st={{ transform: `translate(-50%,-50%) scale(${1 + 0.75 * Math.exp(-sp * 13)}) rotate(${(geri % 2 ? 1 : -1) * 5 * Math.exp(-sp * 9)}deg)`, opacity: Math.min(1, sp * 14 + 0.2) }}>{geri}</Yaz></>}
+      <Yaz x={MX} y={1675} b={210} renk={geri <= 2 ? ATES : "white"} st={{ transform: `translate(-50%,-50%) scale(${1 + 0.75 * Math.exp(-sp * 13)}) rotate(${(geri % 2 ? 1 : -1) * 5 * Math.exp(-sp * 9)}deg)`, opacity: Math.min(1, sp * 14 + 0.2) }}>{geri}</Yaz></>}
     {/* cevap */}
     <Patlama t={t} a={vur} x={hedef[0]} y={hedef[1]} r={son ? 620 : 1050} n={son ? 40 : 80} renk={son ? ATES : BUZ} />
     {T.ad && acik && icer < 0.5 && <>
@@ -127,15 +128,15 @@ const Kutu: React.FC<{ t: number; a: number }> = ({ t, a }) => { const p = yay(t
 const Tahmin: React.FC = () => {
   const t = useCurrentFrame() / FPS, [A, B, C] = Z.turlar;
   // kamera: yalnız üç büyük anda sarsıntı
-  const hits = [A.say + 3.2, B.say + 3.2, C.say + 3.2], h = hits.reduce((s, a) => s + dar(t, a, 8), 0), sx = Math.sin(t * 95) * 11 * h, sy = Math.cos(t * 81) * 11 * h;
+  const hits = [A.say + SN + 0.2, B.say + SN + 0.2, C.say + SN + 0.2], h = hits.reduce((s, a) => s + dar(t, a, 8), 0), sx = Math.sin(t * 95) * 11 * h, sy = Math.cos(t * 81) * 11 * h;
   // projektörler: 0.05 sol, 0.30 sağ; geri sayımda her saniye biraz kararır, vuruşta geri gelir
-  const kr = Z.turlar.reduce((m, T) => { const z = T.say + 3.2; return t >= T.say && t < z ? Math.min(1, Math.floor(t - T.say + 1)) * 0.17 * Math.min(3, Math.floor(t - T.say) + 1) : m; }, 0);
+  const kr = Z.turlar.reduce((m, T) => { const z = T.say + SN + 0.2; return t >= T.say && t < z ? (0.52 * Math.min(SN, Math.floor(t - T.say) + 1)) / SN : m; }, 0);
   const yan = (a: number) => (t < a ? 0 : [1, 0.25, 1, 0.5, 1][Math.min(4, Math.floor((t - a) * 24))]), sol = yan(0.03), sag = yan(0.27);
   // açılış başlığı tek satıra iner
-  const m = ip(t, 1.22, 1.66, 0, 1, E.io), m2 = ip(t, 1.4, 1.86, 0, 1, E.io), b = 96, top = ((O.t1 + O.bos + O.t2) * b) / 100, x1 = MX - top / 2 + (O.t1 * b) / 200, x2 = MX + top / 2 - (O.t2 * b) / 200, zA = A.say + 3.2;
+  const m = ip(t, 1.22, 1.66, 0, 1, E.io), m2 = ip(t, 1.4, 1.86, 0, 1, E.io), b = 96, top = ((O.t1 + O.bos + O.t2) * b) / 100, x1 = MX - top / 2 + (O.t1 * b) / 200, x2 = MX + top / 2 - (O.t2 * b) / 200, zA = A.say + SN + 0.2;
   const sl = (a: number) => yay(t, a, 20, 0.62), cik = ip(t, zA, zA + 0.22, 0, 1, E.in);
   // 1→2: forma ekranı kaplar, çapraz ikiye ayrılır
-  const ayr = ip(t, 9.62, 10.05, 0, 1, E.io), ilkT = t < 10.06, topG = ip(t, 17.4, 18.0, 0, 1, (x) => x ** 1.5), topK = ip(t, 18.0, 18.5, 0, 1);
+  const ayr = ip(t, A.son - 0.13, A.son + 0.3, 0, 1, E.io), ilkT = t < A.son + 0.31, tp = C.bas + 0.02, topG = ip(t, tp - 0.6, tp, 0, 1, (x) => x ** 1.5), topK = ip(t, tp, tp + 0.5, 0, 1);
   const nokta: P2 = [MX - 450 + O.soru.nokta[0] / 1.5, MY - 620 + O.soru.nokta[1] / 1.5];
   const zemin = (<><Img src={S("bg_kapali.jpg")} style={{ position: "absolute", left: -60, top: -90, width: 1200, height: 2120 }} />
     <Img src={S("bg.jpg")} style={{ position: "absolute", left: -60, top: -90, width: 1200, height: 2120, opacity: sol * (1 - kr), clipPath: "inset(0 50% 0 0)" }} />
@@ -147,12 +148,12 @@ const Tahmin: React.FC = () => {
   return (<AbsoluteFill style={{ backgroundColor: "#05070D", overflow: "hidden" }}>
     <AbsoluteFill style={{ transform: `translate(${sx}px,${sy}px) scale(${1.012 + 0.022 * h})` }}>
       <AbsoluteFill style={{ transform: `scale(${1.02 + 0.02 * Math.sin(t * 0.35)})` }}>{zemin}</AbsoluteFill>
-      {t >= 9.45 && t < 18.02 && <TurS t={t} T={B} no={1} />}
-      {t >= 17.98 && <TurS t={t} T={C} no={2} />}
+      {t >= B.bas && t < tp + 0.02 && <TurS t={t} T={B} no={1} />}
+      {t >= C.bas && <TurS t={t} T={C} no={2} />}
       {/* açılışta yandaki gizli oyuncular */}
       {t < 2 && <><Kat s="ronaldo_sil.png" k={0.5} x={-330 - m * 700 - (1 - ip(t, 0.05, 0.5, 0, 1)) * 200} y={-150} o={sol} />
         <Img src={S("soru.png")} style={{ position: "absolute", left: 640 + m * 700 + (1 - ip(t, 0.28, 0.7, 0, 1)) * 200, top: 320, width: 470, height: 679, opacity: sag }} />{t > 0.27 && <Yuvar t={t} x={640 + 470 * (O.soru.nokta[0] / 1350) + m * 700 + (1 - ip(t, 0.28, 0.7, 0, 1)) * 200} y={320 + 679 * (O.soru.nokta[1] / 1950)} d={90} />}</>}
-      {ilkT && (t < 9.64 ? birinci : <>
+      {ilkT && (t < A.son - 0.11 ? birinci : <>
         <AbsoluteFill style={{ clipPath: "polygon(0 0,1080px 0,1080px 800px,0 1120px)", transform: `translate(${ayr * 300}px,${-ayr * 1250}px)` }}>{birinci}</AbsoluteFill>
         <AbsoluteFill style={{ clipPath: "polygon(0 1120px,1080px 800px,1080px 1920px,0 1920px)", transform: `translate(${-ayr * 300}px,${ayr * 1250}px)` }}>{birinci}</AbsoluteFill></>)}
       {/* başlık: iki satırdan tek satıra */}
@@ -162,11 +163,11 @@ const Tahmin: React.FC = () => {
         <Yaz x={MX} y={1610} b={66} aile="Barlow" renk="#dff6ff" st={{ opacity: ip(t, 0.9, 1.05, 0, 1) * (1 - ip(t, 1.3, 1.45, 0, 1)) }}>3 FUTBOLCU, SONUNCUSU ÇOK ZOR</Yaz></>}
       <Patlama t={t} a={0.7} x={MX} y={1430} r={620} n={36} />
       {/* 2→3: top kameraya gelir, soru işaretinin noktası olur */}
-      {t >= 17.4 && t < 18.5 && (t < 18 ? <Yuvar t={t} x={1500 + (MX - 1500) * topG} y={300 + (MY - 300) * topG} d={60 + 2700 * topG ** 2.6} hiz={0.8} /> : <Yuvar t={t} x={MX + (nokta[0] - MX) * topK} y={MY + (nokta[1] - MY) * topK} d={2760 + (170 - 2760) * topK} hiz={0.8} />)}
+      {t >= tp - 0.6 && t < tp + 0.5 && (t < tp ? <Yuvar t={t} x={1500 + (MX - 1500) * topG} y={300 + (MY - 300) * topG} d={60 + 2700 * topG ** 2.6} hiz={0.8} /> : <Yuvar t={t} x={MX + (nokta[0] - MX) * topK} y={MY + (nokta[1] - MY) * topK} d={2760 + (170 - 2760) * topK} hiz={0.8} />)}
       <Toz t={t} />
     </AbsoluteFill>
     {/* tur göstergesi */}
-    {[0, 1, 2].map((i) => { const ak = t < 9.75 ? 0 : t < 18 ? 1 : 2; return <div key={i} style={{ position: "absolute", left: MX - 135 + i * 96, top: 134, width: 78, height: 12, borderRadius: 6, background: i <= ak ? BUZ : "rgba(255,255,255,.25)", boxShadow: i === ak ? `0 0 24px ${BUZ}` : undefined, opacity: ip(t, 1.5, 1.8, 0, 1) }} />; })}
+    {[0, 1, 2].map((i) => { const ak = t < A.son ? 0 : t < tp ? 1 : 2; return <div key={i} style={{ position: "absolute", left: MX - 135 + i * 96, top: 134, width: 78, height: 12, borderRadius: 6, background: i <= ak ? BUZ : "rgba(255,255,255,.25)", boxShadow: i === ak ? `0 0 24px ${BUZ}` : undefined, opacity: ip(t, 1.5, 1.8, 0, 1) }} />; })}
     <Img src={S("logo.png")} style={{ position: "absolute", left: 65, top: 84, width: 110 }} />
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 48%, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%)" }} />
     <Img src={S("gren.png")} style={{ position: "absolute", left: -(rnd(Math.floor(t * 30)) * 200), top: -(rnd(Math.floor(t * 30) + 50) * 200), width: 1400, height: 2200, mixBlendMode: "overlay", opacity: 0.17 }} />

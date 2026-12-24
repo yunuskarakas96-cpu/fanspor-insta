@@ -50,20 +50,21 @@ trb=yuk(K+'video/sfx/tribun.mp3')
 def tribun(t,g,cik=1.6):
     b=trb.copy();n=len(b);b*=np.minimum(1,np.minimum(np.arange(n)/(.08*SR),(n-np.arange(n))/(cik*SR)))[:,None];ekle(b,t,g/np.abs(b).max())
 for no,q in enumerate(Z['turlar']):
-    n=len(q['t']);say=q['say'];z=say+3;vur=z+.2
+    n=len(q['t']);say=q['say'];SN=Z['sayim'];z=say+SN;sb=q['ilk']+(n-1)*q['ara']+.3
+    ekle(whoosh(.3,300,2500,.8,0,0),sb-.25,.3);ekle(boom(.8,55,.9),sb,.6);z=say+SN;vur=z+.2
     ekle(whoosh(.35,400,3000,.6,-.7,.3),q['ilk']-.4,.22)
     for i in range(n):
         a=q['ilk']+i*q['ara'];pan=-.55 if i%2==0 else .55
         if i:ekle(whoosh(.32,700,7000,.85,-pan,pan),a-.32,.34)          # ok çizilir
         ekle(boom(.5,64,1.0),a-.005,.62,pan*.5);ekle(metal(440*2**(R2[i]/12),.55),a,.36,pan);ekle(tik(2400),a+.1,.22,pan)
     ekle(whoosh(.45,300,2600,.6,.4,-.6),say-.42,.4);ekle(sek(),say-.02,.4,-.5)
-    for i in range(12):                                                    # saat: son saniye iki kat hızlı
+    for i in range(SN*4):                                                    # saat: son saniye iki kat hızlı
         dt=i*.25
-        if dt<2 and i%2:continue
-        g=.62+.1*dt;ekle(saat((i//(2 if dt<2 else 1))%2==0),say+dt,g,-.15 if i%4 else .15)
-    for i in range(3):ekle(boom(.6,52,.35),say+i,.5+.12*i)
-    for i in range(6):ekle(kalp(),say+i*.5+.02,.16+.05*i)
-    for i in range(1,n):ekle(metal(600*2**(R2[min(i,6)]/12),.3),say+3*i/(n-1),.16,-.5 if i%2==0 else .5)
+        if dt<SN-1 and i%2:continue
+        g=.6+.35*dt/SN;ekle(saat((i//(2 if dt<SN-1 else 1))%2==0),say+dt,g,-.15 if i%4 else .15)
+    for i in range(SN):ekle(boom(.6,52,.35),say+i,.45+.3*i/SN)
+    for i in range(SN*2):ekle(kalp(),say+i*.5+.02,.16+.25*i/(SN*2))
+    for i in range(1,n):ekle(metal(600*2**(R2[min(i,6)]/12),.3),say+SN*i/(n-1),.16,-.5 if i%2==0 else .5)
     ekle(riser(1.5),z-1.3,.42);ekle(whoosh(.24,500,8000,.9,0,0),z-.02,.5)
     if no<2:
         ekle(boom(2.4,40,1.5),vur,1.05);ekle(zil(1318),vur+.02,.3);ekle(zil(1976,1.3),vur+.12,.2);ekle(whoosh(1.0,8000,500,.04,0,0),vur,.3);tribun(vur+.05,.62)
@@ -79,12 +80,13 @@ for no,q in enumerate(Z['turlar']):
         for x in(g,g+.9):ekle(zil(1568,.8),x,.26);ekle(tik(1100),x,.3)
         for k in range(1,4):ekle(kalp(),vur+k*.9,.4)
 # geçişler
-ekle(whoosh(.62,200,3500,.85,0,0),9.12,.6);ekle(boom(.8,58,.9),9.62,.55);ekle(whoosh(.5,5000,500,.2,-.8,.8),9.62,.5)
-ekle(whoosh(.62,150,6000,.93,.9,0),17.4,.75);ekle(boom(1.0,50,1.0),17.98,.75);ekle(whoosh(.5,4000,400,.1,0,-.2),18.0,.4);ekle(sek(),18.42,.4)
+X=Z['turlar'][0]['son'];Y=Z['turlar'][2]['bas']
+ekle(whoosh(.62,200,3500,.85,0,0),X-.63,.6);ekle(boom(.8,58,.9),X-.13,.55);ekle(whoosh(.5,5000,500,.2,-.8,.8),X-.13,.5)
+ekle(whoosh(.62,150,6000,.93,.9,0),Y-.58,.75);ekle(boom(1.0,50,1.0),Y,.75);ekle(whoosh(.5,4000,400,.1,0,-.2),Y+.02,.4);ekle(sek(),Y+.44,.4)
 # müzik: geride; geri sayımda neredeyse susar, saat duyulur
-m=yuk(K+'video/projeler/tahmin-et-1/muzik.mp3');M=np.zeros((N,2),np.float32);i0=int(1.0*SR);M[:min(N,len(m)-i0)]=m[i0:i0+N]
+m=yuk(K+'video/projeler/tahmin-et-1/muzik.mp3');m=np.concatenate([m,m[int(8*SR):]]);M=np.zeros((N,2),np.float32);i0=int(1.0*SR);M[:min(N,len(m)-i0)]=m[i0:i0+N]
 p=[(0,0),(.7,1)]
-for no,q in enumerate(Z['turlar']):p+=[(q['say']-.3,1),(q['say'],.16),(q['say']+3.15,.10),(q['say']+3.25,1.25)]
+for no,q in enumerate(Z['turlar']):p+=[(q['say']-.3,1),(q['say'],.16),(q['say']+Z['sayim']+.15,.10),(q['say']+Z['sayim']+.25,1.25)]
 p+=[(D-1,.9),(D,0)];M*=np.interp(T,*zip(*p))[:,None].astype(np.float32);M*=.11/np.sqrt((M[int(1.5*SR):int(4*SR)]**2).mean())
 e=np.convolve(np.abs(S).max(1),np.ones(960)/960,'same');M*=(1-.5*np.clip(e/.25,0,1))[:,None].astype(np.float32)
 mix=np.tanh((S*.62+M)*1.05);mix[-int(.15*SR):]*=np.linspace(1,0,int(.15*SR))[:,None]
