@@ -1,6 +1,6 @@
 {
  "tarz": "remotion",
- "durum": "taslak, kullanıcı onayı bekliyor",
+ "durum": "hazır",
  "baslik": "Tek telefonla Premier Lig'de oynadı: Ali Dia 😳",
  "metin": "Bu adam tek bir telefon sayesinde Premier Lig'de sahaya çıkıyor. (Yunus'un kendi kaydı, tam metin src/dia_kelimeler.json)",
  "aciklama": "Dünyanın en iyi futbolcusu seni arasa, önerdiği oyuncuya \"yok\" diyebilir miydin?\n\n1996'da Southampton'ı biri aradı, kendini George Weah diye tanıttı ve kuzeni Ali Dia'yı önerdi. Bir aylık sözleşme, iptal olan bir deneme maçı ve Leeds karşısında 53 dakika... Arayanın kim olduğu hâlâ tartışılıyor.\n\nSence arayan kimdi? Yorumlara yaz.\n\n#alidia #premierlig #futbol",
@@ -16,5 +16,8 @@
   "graeme souness",
   "le tissier",
   "futbol hikayeleri"
- ]
+ ],
+ "yayin": {
+  "youtube": "2026-12-24 22:50"
+ }
 }
