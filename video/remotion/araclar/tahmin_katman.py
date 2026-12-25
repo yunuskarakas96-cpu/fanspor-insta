@@ -34,7 +34,7 @@ def oyuncu(src,ad,gen,dx=0,sat=.95,con=1.14):
     yaz(R,ad+'_renk');ic=np.clip((A-blur(A,5))*1.6,0,1)[...,None]*C*.55;yaz(np.full((H,W,3),(.05,.03,.02),np.float32)*.35+ic,ad+'_sil')
 B=P+'tahmin-et-2/kesim/'  # yeni bölümde burası değişir: genişlik ve yatay kaydırma
 # kullanıcının gönderdiği fotoğraflar: ad -> (kesim, genişlik, yatay kaydırma, doygunluk, kontrast). Burada olmayan oyuncuya tahmin_forma.py ile forma yapılır.
-FOTO={'salah':('tahmin-et-2/kesim/salah.png',1104,150,.95,1.06),'osimhen':('tahmin-et-2/kesim/osimhen.png',985,0,.95,1.1),'icardi':('tahmin-et-3/kesim/icardi.png',1420,30,.95,1.05),
+FOTO={'salah':('tahmin-et-2/kesim/salah.png',1104,150,.95,1.06),'osimhen':('tahmin-et-2/kesim/osimhen.png',985,0,.95,1.1),'emrecan':('tahmin-et-3/kesim/emrecan.png',1290,-60,.95,1.05),'icardi':('tahmin-et-3/kesim/icardi.png',1420,30,.95,1.05),
  'neymar':('tahmin-et-4/kesim/neymar.png',1130,0,.95,1.05),'cavani':('tahmin-et-4/kesim/cavani.png',1120,20,.95,1.06),'vanpersie':('tahmin-et-5/kesim/vanpersie.png',1200,0,.95,1.06),'tadic':('tahmin-et-5/kesim/tadic.png',1130,0,.95,1.05),
  'debruyne':('tahmin-et-6/kesim/debruyne.png',1000,0,.95,1.08),'gundogan':('tahmin-et-6/kesim/gundogan.png',1130,0,.95,1.05),'haaland':('tahmin-et-7/kesim/haaland.png',1060,0,.95,1.05),'nurisahin':('tahmin-et-7/kesim/nurisahin.png',1200,0,.92,1.04)}
 import sys
