@@ -1,6 +1,6 @@
 {
   "tarz": "remotion",
-  "durum": "taslak - fotoğraf bekleniyor",
+  "durum": "beklemede - avukat yalanladı, metin güncellenmeli",
   "baslik": "Rafael Leão babasına 2 milyon euroluk dava açtı",
   "kanca": "Kendi babasına iki milyon euroluk dava açtı. Nedenine inanmayacaksın.",
   "kanca_en": "He sued his own father for 2 million euros. You won't believe why.",
@@ -63,6 +63,6 @@
     "5) frank_leao: Babası Frank Leão portre (röportaj ya da Leão ile birlikte, net yüz)",
     "6) leao_baba_birlikte: Leão ve babası birlikte eski bir fotoğraf (varsa; klip de olur, 2-4 sn)"
   ],
-  "not": "KURALLAR.md (23 Aralık) gereği tarz 'remotion' kullanıldı (görev metni 'foto' diyor ama yeni videoda kullanılmıyor). Dava haberi Frank Leão'nun TV 7 Dias röportajına dayanıyor; Leão tarafından resmi açıklama yok. Eski menajerin adı verilmedi. 'İzinsiz hesaplardan çekme' ayrıntısı Terra/Jogada10'da, 'Sporting ve Lille' bağlantısı Terra'da; O Jogo/Sapo/zerozero başlıkları 'baba ve eski menajer, 2 milyon euro' diyor. Metinde 'iddia' çerçevesi korunur.",
+  "not": "KURALLAR.md (23 Aralık) gereği tarz 'remotion' kullanıldı (görev metni 'foto' diyor ama yeni videoda kullanılmıyor). Dava haberi Frank Leão'nun TV 7 Dias röportajına dayanıyor; Leão tarafından resmi açıklama yok. Eski menajerin adı verilmedi. 'İzinsiz hesaplardan çekme' ayrıntısı Terra/Jogada10'da, 'Sporting ve Lille' bağlantısı Terra'da; O Jogo/Sapo/zerozero başlıkları 'baba ve eski menajer, 2 milyon euro' diyor. Metinde 'iddia' çerçevesi korunur. GÜNCELLEME 25.12.2026: Leão'nun avukatı dava açılmadığını, şikâyet ya da suç duyurusu olmadığını açıkladı (NTV Spor, Star, Sabah, Ajansspor, Sporx). Bu haliyle yayınlanmaz.",
   "kaynak": "Voetbal International (24.12.2026), O Jogo, Sapo, zerozero (başlık: baba ve eski menajere 2 milyon euro dava), Terra/Jogada10 (Sporting-Lille sözleşmeleri, izinsiz para çekme, Ağustos 2026'da Milan'dan Galatasaray'a), Dioguinho (TV 7 Dias röportajı, 'dor no coração', 'quem não deve não teme')."
 }

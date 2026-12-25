@@ -1,0 +1,42 @@
+{
+  "tarz": "remotion",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Raphinha, Messi'nin 50 gollük sezonundan hızlı: 17 maçta 24 gol",
+  "kanca": "On yedi maçta yirmi dört gol. Elli gol atan Messi'yi bile bu kadar hızlı başlarken görmedin.",
+  "kanca_en": "24 goals in 17 games. You never saw 50-goal Messi start this fast.",
+  "kanca_en_dosya": "video/projeler/raphinha-messi-50/kanca_en.txt",
+  "kanca_puan": 81.6,
+  "metin": "On yedi maçta yirmi dört gol. Elli gol atan {Mesi|Messi}'yi bile bu kadar hızlı başlarken görmedin. Kimden bahsediyorum? Barcelona'nın kaptanı {Rafinya|Raphinha}. Hani o efsane iki bin on bir, on iki sezonu var ya, {Mesi|Messi} o sezonda bu noktada yirmi golde kalmıştı ve sezonu elli golle bitirdi. Yani {Rafinya|Raphinha} şu an ondan dört gol önde. Kendisi de diyor ki, böyle devam edersem çılgınca değil, ama elli gol normal bir şey değil. Sence bu rekor kırılır mı? Yorumlara yaz.",
+  "aciklama": "Raphinha bu sezon La Liga'da 17 maçta 24 gol attı. Messi, 50 golle bitirdiği 2011-12 sezonunda aynı noktada 20 goldeydi.\n\nBarcelona kaptanı Mundo Deportivo'ya \"Böyle devam edersem çılgınca değil ama 50 gol normal bir şey değil\" dedi.\n\nSence Messi'nin rekoru kırılır mı? Yorumlara yaz.\n\n#raphinha #messi #barcelona",
+  "etiketler": ["raphinha", "messi", "messi 50 gol", "barcelona", "la liga", "raphinha messi", "gol rekoru", "futbol gündem"],
+  "muzik": {
+    "prompt": "epic cinematic build, pulsing drums, rising strings, triumphant brass hit, modern sports trailer, no vocals",
+    "ses": 0.22
+  },
+  "sahne_onerisi": [
+    {"kelime": "yirmi dört gol", "sahne": "Karanlık rafa 24 bilye tek tek düşer (tık sesleri), sayaç bilyelerle birlikte 24'e çıkar (kamera vuruşu 1)"},
+    {"kelime": "Barcelona'nın kaptanı", "sahne": "Raphinha kaptan bandıyla kesik portre, parallax; geçiş: Raphinha kameranın önünden geçip ekranı kapatır"},
+    {"kelime": "yirmi golde kalmıştı", "sahne": "Alt rafa Messi'nin 20 bilyesi düşer, üstte Raphinha'nın 24'ü; fark 4 bilye ışıkla yanar"},
+    {"kelime": "elli golle bitirdi", "sahne": "Messi'nin rafı 50 yuvaya uzar, 30 yuva boş kalır, kalan 30 bilye yağmur gibi dolar (vuruş 2)"},
+    {"kelime": "dört gol önde", "sahne": "Raphinha'nın rafında 26 boş yuva yanıp söner: '50'YE 26 GOL'"},
+    {"kelime": "normal bir şey değil", "sahne": "Raphinha sözü dev yazıyla: 'ELLİ GOL NORMAL DEĞİL'"},
+    {"kelime": "Sence", "sahne": "Ekran çapraz çizgiyle ikiye bölünür: solda Raphinha, sağda 2012 Messi; dev soru + beyaz 'Yorum yaz' kutusu (vuruş 3)"}
+  ],
+  "kapak": {
+    "foto": "raphinha_portre.jpg",
+    "ust": "MESSİ'DEN",
+    "buyuk": "HIZLI",
+    "rozet": "24 GOL",
+    "rozet_alt": "17 MAÇTA"
+  },
+  "fotograf_istegi": [
+    "1) raphinha_portre: Raphinha Barcelona formasıyla, kaptan bandı, temiz yüz portresi, yazısız (kapak)",
+    "2) raphinha_sevinc: Raphinha 2026-27 sezonundan bir gol sevinci (La Liga)",
+    "3) messi_2012_sevinc: Messi 2011-12 sezonunda Barcelona formasıyla gol sevinci",
+    "4) messi_altin_ayakkabi: Messi, 50 gollük sezonun Altın Ayakkabı ödülüyle (Kasım 2012)",
+    "5) raphinha_messi_karsi: Raphinha (Brezilya) ve Messi (Arjantin) aynı karede, Brezilya-Arjantin maçından",
+    "6) klip (isteğe bağlı): Raphinha'nın bu sezonki bir golü, 2-4 sn"
+  ],
+  "not": "KURALLAR.md (23 Aralık) gereği tarz 'remotion', süre ~30 sn (~65 kelime), rakam halka değil bilye ile anlatılır (görev metni 'foto' ve 'grafik halka' diyor ama yeni videoda kullanılmıyor). Rakamlar: Raphinha 24 lig golü (Goal, Yahoo/Barça Universal); 17 maçta ve Messi 2011-12'de ilk 17 maçta 20 gol, sezon sonu 37 maçta 50 (365Scores, 21.12.2026). Söz Mundo Deportivo röportajından (Goal, Yahoo). 'Bu kadar hızlı' kıyası yalnız 2011-12 sezonuyla yapılır; Messi'nin diğer sezonlarıyla karşılaştırılmaz.",
+  "kaynak": "Goal (24.12.2026, Mundo Deportivo röportajı), Yahoo/Barça Universal (24.12.2026), World Soccer Talk, 365Scores (21.12.2026: 17 maçta 24 gol, Messi aynı noktada 20)."
+}
