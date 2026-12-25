@@ -1,0 +1,43 @@
+{
+  "tarz": "remotion",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Merih Demiral'a Fenerbahçe'ye kiralık soruldu: Kadıköy'de top toplayıcıydı",
+  "kanca": "Merih Demiral'ı Fenerbahçe'ye kiralık gelmekten alıkoyan tek bir şey var. Ve bu para değil.",
+  "kanca_en": "Only one thing stops Demiral joining Fenerbahce. And it is not money.",
+  "kanca_en_dosya": "video/projeler/merih-demiral-fenerbahce/kanca_en.txt",
+  "kanca_puan": 64.8,
+  "metin": "Merih Demiral'ı Fenerbahçe'ye kiralık gelmekten alıkoyan tek bir şey var. Ve bu para değil. Çocukken Kadıköy'de top toplayıcıydı. Şampiyonlar Ligi gecelerinde çizginin dışında durup hep o çimde oynamayı hayal etti. Fenerbahçe altyapısında yetişti ama A takımda tek maça bile çıkmadı. Bu akşam ona sordular: bir yıllığına Fenerbahçe'ye kiralık gelir misin? Cevabı: {El Ehli|Al-Ahli} taraftarı bana çok kızar. Ama kapıyı kapatmadı. Kısmet olmadı, şu an mutluyum dedi. Sence Merih bir gün o formayı giyer mi? Yorumlara yaz.",
+  "aciklama": "Merih Demiral'a HT Spor'daki röportajında Fenerbahçe'ye bir yıllığına kiralık gelip gelmeyeceği soruldu. Cevabı: \"Al-Ahli taraftarı bana çok kızar.\"\n\nÇocukken Şükrü Saraçoğlu'nda top toplayıcıydı, Şampiyonlar Ligi maçlarında çizginin dışındaydı. Fenerbahçe altyapısında yetişti ama A takımda oynamadı. \"Kısmet olmadı, şu an mutluyum\" dedi, Türkiye'ye dönüş kapısını kapatmadı.\n\nSence Merih bir gün Fenerbahçe forması giyer mi? Yorumlara yaz.\n\n#merihdemiral #fenerbahçe #alahli",
+  "etiketler": ["merih demiral", "fenerbahçe", "merih demiral fenerbahçe", "al ahli", "kiralık transfer", "milli takım", "süper lig transfer", "futbol gündem"],
+  "muzik": {
+    "prompt": "emotional cinematic piano and soft strings, nostalgic, slow build to a warm swell, stadium night atmosphere, no vocals",
+    "ses": 0.22
+  },
+  "sahne_onerisi": [
+    {"kelime": "para değil", "sahne": "Masaya para destesi düşer, üstüne kırmızı çarpı damgası: 'PARA DEĞİL' (kamera vuruşu 1)"},
+    {"kelime": "top toplayıcıydı", "sahne": "Gece Kadıköy, çizgi dışında top tutan çocuk silueti (yüzsüz, arkadan); kamera çocuktan sahaya kayar"},
+    {"kelime": "o çimde", "sahne": "Top çocuğun elinden sahaya yuvarlanır; topun içine girilip Al-Ahli maçındaki toptan çıkılır (geçiş)"},
+    {"kelime": "tek maça bile", "sahne": "Fenerbahçe A takım maç sayacı: boş forma üstünde dev '0' yaylı oturur"},
+    {"kelime": "kiralık gelir misin", "sahne": "Demiral kesik portre (Al-Ahli forması) parallax; mikrofon ve soru dev yazıyla"},
+    {"kelime": "çok kızar", "sahne": "Al-Ahli tribünü yeşil ışıkla kabarır, söz dev yazı: 'TARAFTAR ÇOK KIZAR' (vuruş 2)"},
+    {"kelime": "Kısmet olmadı", "sahne": "Ekran çapraz çizgiyle bölünür: solda Al-Ahli Demiral, sağda Fenerbahçe stadı; aradaki kapı aralık kalır"},
+    {"kelime": "Sence", "sahne": "Dev soru 'O FORMAYI GİYER Mİ?' + beyaz 'Yorum yaz' kutusu (vuruş 3)"}
+  ],
+  "kapak": {
+    "foto": "demiral_portre.jpg",
+    "ust": "FENERBAHÇE'YE",
+    "buyuk": "KİRALIK?",
+    "rozet": "TEK ENGEL",
+    "rozet_alt": "PARA DEĞİL"
+  },
+  "fotograf_istegi": [
+    "1) demiral_portre: Merih Demiral Al-Ahli formasıyla, temiz yüz portresi, yazısız (kapak)",
+    "2) demiral_milli: Merih Demiral A Milli Takım formasıyla sevinç (ör. EURO 2024 Avusturya maçı)",
+    "3) kadikoy_gece: Şükrü Saraçoğlu Stadı, gece Avrupa maçı, dolu tribün geniş açı",
+    "4) demiral_genc: Merih Demiral'ın Fenerbahçe altyapı yıllarından bir fotoğrafı (varsa)",
+    "5) alahli_tribun: Al-Ahli taraftarı tribün koreografisi / dolu tribün",
+    "6) klip (isteğe bağlı): Demiral'ın Al-Ahli'de bir gol ya da müdahale anı, 2-4 sn"
+  ],
+  "not": "KURALLAR.md (23 Aralık) gereği tarz 'remotion', ~30 sn (~75 kelime); görev metni 'foto' diyor ama yeni videoda kullanılmıyor. Rakam olmadığı için halka/kıyas sahnesi yok, '0 maç' nesneyle anlatılır. Sözler HT Spor röportajından (25.12.2026): 'Al-Ahli taraftarı bana çok kızar' (Fanatik, Milliyet başlıkları), top toplayıcılık, 'kısmet olmadı', 'şu an mutluyum' (NTV Spor). 'Tek engel' kancadaki yorumdur; Demiral'ın kendi gösterdiği gerekçe taraftardır, başka engel söylenmedi.",
+  "kaynak": "HT Spor röportajı (25.12.2026); NTV Spor (ntvspor.net, 25.12.2026 20:01), Fanatik, Yeni Şafak, Hürriyet, Sözcü, Sporx, Milliyet (14 kaynak, 27 haber)."
+}
