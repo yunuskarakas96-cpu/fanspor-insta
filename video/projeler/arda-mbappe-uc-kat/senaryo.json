@@ -1,0 +1,44 @@
+{
+  "tarz": "remotion",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Arda Güler, Mbappé'nin üç katı: Real Madrid'in fırsat makinesi",
+  "kanca": "Mbappé'nin tam üç katı. Arda Güler'in açtığı pozisyonları kimse beklemiyor.",
+  "kanca_en": "3x Mbappé. Arda Güler creates chances you never see coming.",
+  "kanca_en_dosya": "video/projeler/arda-mbappe-uc-kat/kanca_en.txt",
+  "kanca_puan": 84.4,
+  "metin": "{Mbape|Mbappé}'nin tam üç katı. Arda Güler'in açtığı pozisyonları kimse beklemiyor. Real Madrid'de maç başına yaratılan gol fırsatına bir bakın: {Mbape|Mbappé} yarım, {Vinisiyus|Vinicius} bile yarımın altında, Arda ise bir virgül dört iki. Yani adam her maç arkadaşlarının önüne neredeyse bir buçuk gol pozisyonu koyuyor. Aralıkta La Liga'da en çok asisti o yaptı, dört tane, {Radyo Marka|Radio Marca} da onu ayın en iyi on birine aldı. Sezonda on iki asisti var. Sence Real Madrid'in asıl yıldızı artık Arda mı? Yorumlara yaz.",
+  "aciklama": "Arda Güler, Real Madrid'de maç başına 1,42 gol fırsatı yaratıyor. Mbappé'de bu rakam 0,5, Vinicius'ta 0,47.\n\nAralıkta La Liga'nın en çok asist yapan oyuncusu oldu (4) ve Radio Marca'nın ayın 11'ine girdi.\n\nSence Real Madrid'in asıl yıldızı artık Arda mı? Yorumlara yaz.\n\n#ardagüler #realmadrid #laliga",
+  "etiketler": ["arda güler", "real madrid", "mbappe", "arda güler mbappe", "arda güler asist", "la liga", "radio marca", "milli takım", "futbol gündem"],
+  "muzik": {
+    "prompt": "confident modern sports trailer, warm rising synths, punchy drums, triumphant brass hit, uplifting, no vocals",
+    "ses": 0.22
+  },
+  "sahne_onerisi": [
+    {"kelime": "Mbappé'nin tam üç katı", "sahne": "Karanlık rafa Mbappé tarafına yarım top, Arda tarafına bir buçuk top (üç yarım) düşer, metal tını; kamera vuruşu 1"},
+    {"kelime": "kimse beklemiyor", "sahne": "Arda kesik portre, Real Madrid beyazı, parallax; Bernabéu bulanık fon"},
+    {"kelime": "Mbappé yarım", "sahne": "Üç kişilik raf: Mbappé 0,5 / Vinicius 0,47 / Arda 1,42 bilye yığını, gerçek oranlı; Arda yığını buz mavisi parlar"},
+    {"kelime": "bir virgül dört iki", "sahne": "Dev '1,42' Anton yazısı yaylı oturur (vuruş 2)"},
+    {"kelime": "dört tane", "sahne": "Aralık takvimi, 4 asist anı tek tek pas çizgisiyle çizilir; geçiş: Arda kameranın önünden geçer"},
+    {"kelime": "ayın en iyi on birine", "sahne": "Taktik tahtası 11 nokta, Arda'nın noktası parlar"},
+    {"kelime": "on iki asisti", "sahne": "12 top raf yuvalarına dizilir, sayaç toplarla 12'ye çıkar"},
+    {"kelime": "Sence", "sahne": "Dev soru 'ASIL YILDIZ ARDA MI?' + beyaz 'Yorum yaz' kutusu (vuruş 3)"}
+  ],
+  "grafik_onerisi": "KURALLAR (22-23 Aralık) gereği halka/çubuk yok: maç başına fırsat nesneyle (top/bilye yığını) gerçek oranlı 0,5 / 0,47 / 1,42; sezon 12 asist 12 topla.",
+  "kapak": {
+    "foto": "arda_portre.jpg",
+    "ust": "MBAPPÉ'NİN",
+    "buyuk": "3 KATI",
+    "rozet": "1,42",
+    "rozet_alt": "MAÇ BAŞI FIRSAT"
+  },
+  "fotograf_istegi": [
+    "1) arda_portre: Arda Güler Real Madrid formasıyla temiz yüz portresi, yazısız (kapak)",
+    "2) arda_pas: Arda Güler Real Madrid'de pas/asist anı, 2026-27 sezonu, yatay geniş kare",
+    "3) mbappe: Mbappé Real Madrid formasıyla, nötr ya da hayal kırıklığı yüzü",
+    "4) vinicius: Vinicius Jr Real Madrid formasıyla, tek kişi",
+    "5) arda_sevinc: Arda Güler takım arkadaşıyla asist sonrası sevinç (aralık maçlarından biri)",
+    "6) klip (isteğe bağlı): Arda'nın aralıktaki 4 asistinden birinin pası, 2-4 sn"
+  ],
+  "not": "KURALLAR.md (23 Aralık) gereği tarz 'remotion', ~32 sn (~80 kelime); görev metni 'foto' ve 35-55 sn diyor ama yeni videoda kullanılmıyor. 1,42 / 0,5 / 0,47 maç başına gol fırsatı: Fanatik verisi, Hürriyet ve Egetelgraf (15.12.2026, Osasuna maçı sonrası). Aralık 4 asist, 6 net gol fırsatı, 87 hücum bölgesi isabetli pas, Radio Marca La Pizarra ayın 11'i: Ajansspor, Sözcü, Cumhuriyet, Sabah (25.12.2026). Sezon 6 gol 12 asist: Sözcü (Sport karnesi, 25.12) ve Hürriyet (15.12). Sport karnesinde ayrı not verilmediği için 'Mbappé'den yüksek not' denmedi.",
+  "kaynak": "Hürriyet (15.12.2026, Fanatik verisi), Egetelgraf, Ajansspor, Sözcü, Cumhuriyet, Sabah (25.12.2026)."
+}
