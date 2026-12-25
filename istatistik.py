@@ -24,7 +24,12 @@ def main(force=False):
     if not (P.IG and P.TOKEN):
         print("IG bilgileri yok, atlandı.")
         return
-    if not force and os.path.exists(OUT) and time.time() - os.path.getmtime(OUT) < 3 * 3600:
+    try:  # dosya tarihi değil içindeki saat: GitHub her çalıştırmada dosyayı yeni tarihle indirir
+        son = datetime.strptime(json.load(open(OUT, encoding="utf-8"))["alinma"], "%Y-%m-%d %H:%M").replace(tzinfo=TR)
+        yeni = (datetime.now(TR) - son) < timedelta(hours=3)
+    except Exception:
+        yeni = False
+    if not force and yeni:
         print("İstatistik yakın zamanda alındı, atlandı.")
         return
     g = P.GRAPH
