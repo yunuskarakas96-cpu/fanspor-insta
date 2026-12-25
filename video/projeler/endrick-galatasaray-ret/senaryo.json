@@ -1,0 +1,43 @@
+{
+  "tarz": "remotion",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Endrick, Galatasaray'ın kiralık teklifini reddetti: Aklı Milan'da",
+  "kanca": "On bir maçta bir gol, ve Endrick yine de Galatasaray'a hayır dedi. Nedenine inanamayacaksın.",
+  "kanca_en": "1 goal in 11 games, and Endrick still said no to Galatasaray. You won't believe why.",
+  "kanca_en_dosya": "video/projeler/endrick-galatasaray-ret/kanca_en.txt",
+  "kanca_puan": 70.9,
+  "metin": "On bir maçta bir gol, ve {Endrik|Endrick} yine de Galatasaray'a hayır dedi. Nedenine inanamayacaksın. Real Madrid'in yirmi yaşındaki golcüsü süre alamıyor ve ayrılmak istiyor. Galatasaray onu kiralık istedi. Ama İtalyan basınına göre {Endrik|Endrick} teklifi düşünmeden geri çevirdi. Çünkü Milan onu bonservisiyle almak istiyor. Piyasa değeri kırk milyon euro. Sence {Endrik|Endrick} doğru mu yaptı? Yorumlara yaz.",
+  "aciklama": "Endrick, Galatasaray'ın kiralık teklifini geri çevirdi. Tuttosport'a göre Brezilyalı golcünün tercihi, onu bonservisiyle almak isteyen Milan.\n\n20 yaşındaki oyuncu bu sezon Real Madrid'de 11 maçta 1 gol attı.\n\nSence Endrick doğru mu yaptı? Yorumlara yaz.\n\n#endrick #galatasaray #realmadrid",
+  "etiketler": ["endrick", "galatasaray", "endrick galatasaray", "real madrid", "milan", "galatasaray transfer", "ara transfer", "futbol gündem"],
+  "muzik": {
+    "prompt": "dark tense cinematic build, deep pulsing bass, ticking percussion, sudden brass stab, modern sports trailer, no vocals",
+    "ses": 0.22
+  },
+  "sahne_onerisi": [
+    {"kelime": "On bir maçta bir gol", "sahne": "Karanlık rafa 11 yuva dizilir, yalnız 1'ine top düşer (metal tını), 10 boş yuva soluk yanar (kamera vuruşu 1)"},
+    {"kelime": "hayır dedi", "sahne": "Galatasaray teklif zarfı ekrana kayar, üstüne kırmızı 'RET' damgası iner"},
+    {"kelime": "yirmi yaşındaki golcüsü", "sahne": "Endrick Real Madrid formasıyla kesik portre, yedek kulübesi fonu, gri ton; parallax"},
+    {"kelime": "kiralık istedi", "sahne": "Galatasaray tarafı: sarı-kırmızı ışık, 'KİRALIK' etiketi; geçiş: Endrick kameranın önünden geçip ekranı kapatır"},
+    {"kelime": "bonservisiyle", "sahne": "Ekran çapraz çizgiyle ikiye bölünür: sol 'GALATASARAY: KİRALIK', sağ 'MİLAN: BONSERVİS'; Milan tarafı parlar (vuruş 2)"},
+    {"kelime": "kırk milyon euro", "sahne": "40 deste para (her deste 1 milyon) rafa düşüp yığılır, sayaç destelerle 40'a çıkar"},
+    {"kelime": "Sence", "sahne": "Dev soru 'DOĞRU MU YAPTI?' + beyaz 'Yorum yaz' kutusu (vuruş 3)"}
+  ],
+  "grafik_onerisi": "Rakam sahnesi KURALLAR (22-23 Aralık) gereği halka yerine nesneyle: 11 yuvalı raf, 1 top (11 maç 1 gol). İkinci kıyas: bölünmüş ekran kiralık vs bonservis.",
+  "kapak": {
+    "foto": "endrick_portre.jpg",
+    "ust": "GALATASARAY'A",
+    "buyuk": "HAYIR",
+    "rozet": "1 GOL",
+    "rozet_alt": "11 MAÇTA"
+  },
+  "fotograf_istegi": [
+    "1) endrick_portre: Endrick Real Madrid formasıyla, temiz yüz portresi, yazısız (kapak)",
+    "2) endrick_kulube: Endrick Real Madrid yedek kulübesinde oturuyor (2026-27 sezonu)",
+    "3) endrick_gol: Endrick'in Real Madrid formasıyla gol sevinci",
+    "4) okan_buruk: Okan Buruk kenar çizgisinde, Galatasaray (2026-27)",
+    "5) milan_sansiro: San Siro tribünü ya da Milan forması/logosu, geniş kare",
+    "6) klip (isteğe bağlı): Endrick'in bir golü ya da ısınma anı, 2-4 sn"
+  ],
+  "not": "KURALLAR.md (23 Aralık) gereği tarz 'remotion', ~30 sn (~65 kelime); görev metni 'foto' ve 35-55 sn diyor ama yeni videoda kullanılmıyor. Ret haberi Tuttosport kaynaklı (Sözcü, Cumhuriyet, T24, NTV Spor, İşçi Haber); Galatasaray'dan resmi açıklama yok, metinde 'İtalyan basınına göre' denir. 11 maç 1 gol 2 asist, 20 yaş, 40 milyon euro piyasa değeri: Sözcü (25.12.2026). Milan'ın oyuncuyla anlaştığı iddiası metne kesin bilgi olarak konmadı.",
+  "kaynak": "Sözcü (25.12.2026, Tuttosport'a dayanarak), Cumhuriyet, NTV Spor, T24, Star, Hürriyet, Fanatik (Gardi devrede/kiralık teklif), Sporx."
+}
