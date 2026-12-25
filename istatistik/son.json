@@ -1,6 +1,6 @@
 {
- "alinma": "2026-12-25 16:00",
- "gonderi_sayisi": 30,
+ "alinma": "2026-12-25 20:15",
+ "gonderi_sayisi": 31,
  "eksik": [
   "ig_reels_avg_watch_time: (#10) Application does not have permission for this action",
   "reach: (#10) Application does not have permission for this action",
@@ -10,6 +10,22 @@
   "views: (#10) Application does not have permission for this action"
  ],
  "gonderiler": [
+  {
+   "id": "17891674299691735",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-25T17:13:47+0000",
+   "permalink": "https://www.instagram.com/reel/DhYSZR0Arcp/",
+   "like_count": 0,
+   "comments_count": 0,
+   "ilk_satir": "3 futbolcu, 5'er saniye. Sadece giydikleri formalara bakarak kaçını bildin?",
+   "reach": null,
+   "views": null,
+   "saved": null,
+   "shares": null,
+   "total_interactions": null,
+   "ig_reels_avg_watch_time": null
+  },
   {
    "id": "18078455615777669",
    "media_type": "VIDEO",
