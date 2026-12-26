@@ -1,32 +1,18 @@
-import torch,numpy as np,transformers,sys,json
+import torch,numpy as np,transformers,json,sys
 from scipy.io import wavfile
-torch.set_num_threads(2);K='/home/claude/fanspor-insta/video/projeler/barbados-grenada/anlatim/'
-P=transformers.SeamlessM4TFeatureExtractor.from_pretrained("facebook/w2v-bert-2.0")
+torch.set_num_threads(2);P=transformers.SeamlessM4TFeatureExtractor.from_pretrained("facebook/w2v-bert-2.0")
 fe=torch.jit.load('/tmp/sidon/feature_extractor_cpu.pt',map_location='cpu');de=torch.jit.load('/tmp/sidon/decoder_cpu.pt',map_location='cpu')
-for a in('a_1','a_2'):
-    x=np.load(f'/tmp/d/s/{a}_16.npy');SR=16000;H=json.load(open(K+a+'.json'))['hiza'];c=''.join(H['characters']);b,e=H['character_start_times_seconds'],H['character_end_times_seconds']
-    # paragraf sinirlari: sessizligin ortasi
-    r=lambda t:float((x[int(t*SR):int((t+.02)*SR)]**2).mean())
-    def es(u,v):
-        t=np.arange(max(0,u-.15),v+.15,.01);d=np.array([r(q) for q in t]);z=d<np.max(x**2)*10**(-4.6)*.5;best=(0,None);i=0
-        while i<len(z):
-            if z[i]:
-                j=i
-                while j<len(z) and z[j]:j+=1
-                if j-i>best[0]:best=(j-i,(t[i]+t[j-1]+.02)/2)
-                i=j
-            else:i+=1
-        return best
-    kes=[];i=0
-    while (i:=c.find('\n\n',i))>=0:
-        q=es(e[i-1]-.05,b[i+2]+.05);kes.append((q[1],.22 if 'İki iki.' not in c[i-9:i] else .55));print(a,'es',round(q[0]/100,2),repr(c[i-12:i]),q[1]);i+=2
-    i=c.find('bitireceksin?');
-    S=[0]+[k[0] for k in kes]+[len(x)/SR];cik=[]
+EK={'İki iki.':.5,'bitireceksin?':.28,'kim var?':.22,'yapmamışlar.':.25,'süre de bitiyor.':.12,'millî maç bu.':.12,'tur onların.':.12}
+for a in('m_1',):
+    x=np.load(a+'_16.npy');B=json.load(open(a+'_es.json'));C=json.load(open(a+'_ag.json'))['c'];k=[]
+    for (s,m,_),(u,v,t) in zip(B,C):
+        for w,g in EK.items():
+            if t.endswith(w) and 'üç iki' not in t:k.append((m,g))
+    S=[0]+[q[0] for q in k]+[len(x)/16000];o=[];T=0;Z=[]
     for n,(u,v) in enumerate(zip(S[:-1],S[1:])):
-        y=x[int(u*SR):int(v*SR)].astype(np.float32);L=len(y);y=np.pad(y,(0,24000))
-        with torch.inference_mode():
-            f=P(np.pad(y,(160,160)),return_tensors='pt',sampling_rate=16000)['input_features'];o=de(fe(f)['last_hidden_state'].transpose(1,2)).view(-1).numpy()[:L*3]
-        assert len(o)>=L*3-960,(len(o),L*3)
-        g=int(.008*48000);o=o.copy();o[:g]*=np.linspace(0,1,g);o[-g:]*=np.linspace(1,0,g);cik+=[o,np.zeros(int((kes[n][1] if n<len(kes) else .2)*48000),np.float32)]
-        u2=np.sqrt((y[:L]**2).mean());print('  par',n,'ham/onarim enerji dB',round(20*np.log10(np.sqrt((o**2).mean())/u2),1),flush=True)
-    o=np.concatenate(cik);wavfile.write(f'{a}_s.wav',48000,o/np.abs(o).max()*.9)
+        y=x[int(u*16000):int(v*16000)].astype(np.float32);L=len(y);y=np.pad(y,(0,24000))
+        with torch.inference_mode():r=de(fe(P(np.pad(y,(160,160)),return_tensors='pt',sampling_rate=16000)['input_features'])['last_hidden_state'].transpose(1,2)).view(-1).numpy()[:L*3].copy()
+        g=int(.008*48000);r[:g]*=np.linspace(0,1,g);r[-g:]*=np.linspace(1,0,g);bos=k[n][1] if n<len(k) else .25;Z.append((u,T));o+=[r,np.zeros(int(bos*48000),np.float32)];T+=len(r)/48000+int(bos*48000)/48000
+    o=np.concatenate(o);wavfile.write(a+'_s.wav',48000,o/np.abs(o).max()*.9)
+    f=lambda t:t-[z for z in Z if z[0]<=t+1e-6][-1][0]+[z for z in Z if z[0]<=t+1e-6][-1][1]
+    json.dump([(f(u),f(v),t) for u,v,t in C],open(a+'_son.json','w'),ensure_ascii=False);print(a,round(len(o)/48000,1),len(k))

@@ -1,0 +1,1 @@
+ffmpeg -v error -y -i $1_s.wav -af "highpass=f=75,lowshelf=g=-3.5:f=190:w=0.8:t=q,equalizer=f=320:t=q:w=1:g=-1.5,equalizer=f=1900:t=q:w=1.1:g=0.5,equalizer=f=3600:t=q:w=0.9:g=0.5,highshelf=g=-1:f=7500:t=q:w=0.7,deesser=i=0.35:f=0.45,acompressor=threshold=-24dB:ratio=1.5:attack=25:release=250:makeup=1.5,loudnorm=I=-16:TP=-2:LRA=9" -ar 48000 -c:a pcm_s16le $1_t.wav
