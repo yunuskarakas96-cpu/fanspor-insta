@@ -18,6 +18,8 @@ Kullanıcı logoları ve fotoğrafları göndermişti ama depoya kaydedilmedi; e
 - Bir logoyu istemeden önce depoda (bütün dallarda) VE kullanıcının bilgisayarındaki arşivde aranır: Belgeler/Fanspor-arşiv/logolar (cihaz bağlıysa mcp__remote-devices ile, salt okunur). 26 Aralık'ta "eksik" denen dört logonun hepsi oradaydı; oradaki logolar artık `logolar/` içinde.
 - Fotoğrafı gelmiş oyuncu ASLA başka oyuncuyla değiştirilmez.
 
+27 Aralık logoları tam: Van Persie (feyenoord, arsenal, manchester-united, fenerbahce, feyenoord), Tadić (vojvodina, groningen, twente, southampton, ajax, fenerbahce, al-wahda), Kuyt (utrecht, feyenoord, liverpool, fenerbahce, feyenoord). Yılları yine doğrula. 28 Aralık için Cannes, 29 Aralık için Aimar'ın kulüpleri kontrol edilecek (football-logos.cc + logo_kes.py ile kendin al).
+
 ## Adımlar
 1. Depoyu `/home/claude/fanspor-insta` yoluna klonla (betikler bu yolu kullanır). `cd video/remotion && npm ci`. Python: opencv, pillow, scipy, playwright. Tarayıcı yolları farklıysa `tahmin_katman.py`, `tahmin_forma.py`, `tahmin_render.mjs` içinde düzelt.
 2. Bugünün satırını bul. Bugünkü bölüm `video/projeler/` altında zaten varsa ve `youtube.json` oluşmuşsa DUR (ikinci kez yayınlama).
