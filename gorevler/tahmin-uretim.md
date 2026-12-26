@@ -10,6 +10,13 @@ Plan: `gorevler/tahmin-plani.json` (tarih, 1. oyuncu, 2. oyuncu, 3. gizli oyuncu
 
 Fotoğrafı hazır bölümler (FOTO listesinde, kullanıcı 24 Aralık'ta gönderdi), `g` adları: 26 Aralık tahmin-et-4 `neymar`, `cavani`; 27 Aralık tahmin-et-5 `vanpersie`, `tadic`; 28 Aralık tahmin-et-6 `debruyne`, `gundogan`; 29 Aralık tahmin-et-7 `haaland`, `nurisahin`. Bu bölümlerde forma yapma, bu fotoğrafları kullan.
 
+## Eksik malzeme kontrolü (26 Aralık 2026, HER GÜN zorunlu)
+Kullanıcı logoları ve fotoğrafları göndermişti ama depoya kaydedilmedi; eksikler de önceden söylenmedi. Tekrarlanmayacak:
+- Kullanıcının herhangi bir sohbette gönderdiği logo aynı anda `logolar/kulup-adi.png` olarak, fotoğraf `video/projeler/tahmin-et-N/foto/` içine kaydedilip ana dala gönderilir.
+- Her gün bölüm bitince sonraki 3 günün oyuncularının kulüpleri doğrulanır ve `logolar/` ile karşılaştırılır. Eksik logo ve fotoğraflar kullanıcıya son mesajda ve bildirimde tek listede, gün gün yazılır.
+- Kullanıcı fotoğrafını gönderdiği oyuncu, logo eksikse sessizce değiştirilmez: önce eksik logo istenir. Yayın saatine kadar cevap gelmezse değiştirilir ve bu ilk cümlede söylenir.
+- Bir logoyu istemeden önce depoda (bütün dallarda) aranır.
+
 ## Adımlar
 1. Depoyu `/home/claude/fanspor-insta` yoluna klonla (betikler bu yolu kullanır). `cd video/remotion && npm ci`. Python: opencv, pillow, scipy, playwright. Tarayıcı yolları farklıysa `tahmin_katman.py`, `tahmin_forma.py`, `tahmin_render.mjs` içinde düzelt.
 2. Bugünün satırını bul. Bugünkü bölüm `video/projeler/` altında zaten varsa ve `youtube.json` oluşmuşsa DUR (ikinci kez yayınlama).
