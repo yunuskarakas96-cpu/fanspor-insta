@@ -112,7 +112,7 @@ const TurS: React.FC<{ t: number; T: Tur; no: number }> = ({ t, T, no }) => {
     <Patlama t={t} a={vur} x={hedef[0]} y={hedef[1]} r={son ? 620 : 1050} n={son ? 40 : 80} renk={son ? ATES : BUZ} />
     {T.ad && acik && icer < 0.5 && <>
       <Maske t={t} a={vur + 0.22} c={no === 0 ? T.son - 0.7 : 99} x={MX} y={1345} b={110} {...({ children: T.ad[0] } as any)} />
-      <Yaz x={MX} y={1505} b={212} renk={BUZ} st={{ transform: `translate(-50%,-50%) scale(${2.4 - 1.4 * yay(t, vur + 0.36, 20, 0.65)})`, opacity: ip(t, vur + 0.36, vur + 0.44, 0, 1) * (1 - (no === 0 ? ip(t, T.son - 0.62, T.son - 0.45, 0, 1) : 0)) }}>{T.ad[1]}</Yaz></>}
+      <Yaz x={MX} y={1505} b={Math.min(212, 1650 / T.ad[1].length)} renk={BUZ} st={{ transform: `translate(-50%,-50%) scale(${2.4 - 1.4 * yay(t, vur + 0.36, 20, 0.65)})`, opacity: ip(t, vur + 0.36, vur + 0.44, 0, 1) * (1 - (no === 0 ? ip(t, T.son - 0.62, T.son - 0.45, 0, 1) : 0)) }}>{T.ad[1]}</Yaz></>}
     {/* başlık */}
     {no === 1 && <Maske t={t} a={T.bas + 0.3} c={vur} x={MX} y={302} b={96} {...({ children: "FUTBOLCUYU TAHMİN ET" } as any)} />}
     {son && <Maske t={t} a={T.bas + 0.3} x={MX} y={302} b={96} {...({ children: "SON FUTBOLCU: EN ZORU" } as any)} />}

@@ -1,4 +1,4 @@
-{"sure":39.7,"sayim":5,"acilis":1.75,"yanSil":"emrecan_sil.png","turlar":[
-{"ad":["MAURO","ICARDI"],"g":"icardi","bas":1.75,"ilk":2.3,"ara":0.8,"say":5.85,"son":13.35,"t":[["sampdoria",2011],["inter",2013],["psg",2019],["galatasaray",2022]]},
-{"ad":["EMRE","CAN"],"g":"emrecan","bas":13.05,"ilk":13.75,"ara":0.8,"say":18.1,"son":25.6,"t":[["bayern",2012],["leverkusen",2013],["liverpool",2014],["juventus",2018],["dortmund",2020]]},
-{"ad":null,"g":null,"bas":25.4,"ilk":26.15,"ara":0.8,"say":30.5,"son":99,"t":[["galatasaray",1991],["inter",2001],["besiktas",2004],["galatasaray",2006],["basaksehir",2008]]}]}
+{"sure":38.15,"sayim":5,"acilis":1.75,"yanSil":"lucas_sil.png","turlar":[
+{"ad":["GIANLUIGI","DONNARUMMA"],"g":"donnarumma","bas":1.75,"ilk":2.3,"ara":0.85,"say":5.15,"son":12.65,"t":[["milan",2015],["psg",2021],["manchester-city",2025]]},
+{"ad":["LUCAS","MOURA"],"g":"lucas","bas":12.35,"ilk":13.05,"ara":0.8,"say":16.6,"son":24.1,"t":[["sao-paulo",2010],["psg",2013],["tottenham-beyaz",2018],["sao-paulo",2023]]},
+{"ad":null,"g":null,"bas":23.9,"ilk":24.6,"ara":0.8,"say":28.95,"son":99,"t":[["psg",2018],["celtic",2019],["lille",2019],["juventus",2023],["marsilya",2025]]}]}
