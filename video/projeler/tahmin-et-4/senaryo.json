@@ -1,6 +1,6 @@
 {
  "tarz": "remotion",
- "durum": "beklemede",
+ "durum": "hazır",
  "baslik": "Bu 3 futbolcudan kaçını bilirsin? Hepsi Fransa'da oynadı",
  "aciklama": "3 futbolcu, 5'er saniye. Üçü de Fransa Ligi'nde oynadı. Sadece giydikleri formalara bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: PSG, Celtic, Lille, Juventus ve Marsilya. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #futbolquiz",
  "etiketler": [
@@ -9,35 +9,51 @@
   "futbol quiz",
   "futbol bilgi yarışması",
   "transfer geçmişi",
-  "donnarumma",
-  "lucas moura",
+  "neymar",
+  "cavani",
   "psg",
   "fransa ligi"
  ],
- "not": "BEKLEMEDE 26 Aralık: kullanıcı Neymar ve Cavani istiyor, bu sürüm YAYINLANMAYACAK; yeniden yapılıyor. Dış ses yok. Son oyuncu Timothy Weah (cevap yorumlarda). Plandaki Neymar (Al-Hilal logosu yok), Cavani (Danubio, Palermo, Valencia logoları yok) ve Valbuena (7'den fazla kulüp) değiştirildi. Neymar ve Cavani fotoğrafları bu klasörde duruyor, kullanılmadı.",
+ "not": "Dış ses yok. Son oyuncu Timothy Weah (cevap yorumlarda). Kullanıcının isteğiyle Donnarumma/Lucas sürümü iptal edildi, Neymar ve Cavani kendi fotoğraflarıyla yapıldı; logolar kullanıcının arşivinden.",
  "oyuncular": [
   {
-   "ad": "GIANLUIGI DONNARUMMA",
+   "ad": "NEYMAR",
    "takimlar": [
     [
-     "milan",
-     2015
+     "santos",
+     2009
+    ],
+    [
+     "barcelona",
+     2013
     ],
     [
      "psg",
-     2021
+     2017
     ],
     [
-     "manchester-city",
+     "al-hilal",
+     2023
+    ],
+    [
+     "santos",
      2025
     ]
    ]
   },
   {
-   "ad": "LUCAS MOURA",
+   "ad": "EDINSON CAVANI",
    "takimlar": [
     [
-     "sao-paulo",
+     "danubio",
+     2005
+    ],
+    [
+     "palermo",
+     2007
+    ],
+    [
+     "napoli",
      2010
     ],
     [
@@ -45,11 +61,15 @@
      2013
     ],
     [
-     "tottenham-beyaz",
-     2018
+     "manchester-united",
+     2020
     ],
     [
-     "sao-paulo",
+     "valencia",
+     2022
+    ],
+    [
+     "boca-juniors",
      2023
     ]
    ]
@@ -82,10 +102,10 @@
  ],
  "kurgu": {
   "kompozisyon": "video/remotion/src/Tahmin.tsx",
-  "sure": 38.15
+  "sure": 41.05
  },
  "yayin": {
-  "youtube_plan": "2026-12-26 19:30"
+  "youtube": "2026-12-26 19:55"
  },
  "kapak": {
   "kesim": "tahmin-et-4/kesim/neymar.png",

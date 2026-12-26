@@ -1,4 +1,4 @@
-{"sure":38.15,"sayim":5,"acilis":1.75,"yanSil":"lucas_sil.png","turlar":[
-{"ad":["GIANLUIGI","DONNARUMMA"],"g":"donnarumma","bas":1.75,"ilk":2.3,"ara":0.85,"say":5.15,"son":12.65,"t":[["milan",2015],["psg",2021],["manchester-city",2025]]},
-{"ad":["LUCAS","MOURA"],"g":"lucas","bas":12.35,"ilk":13.05,"ara":0.8,"say":16.6,"son":24.1,"t":[["sao-paulo",2010],["psg",2013],["tottenham-beyaz",2018],["sao-paulo",2023]]},
-{"ad":null,"g":null,"bas":23.9,"ilk":24.6,"ara":0.8,"say":28.95,"son":99,"t":[["psg",2018],["celtic",2019],["lille",2019],["juventus",2023],["marsilya",2025]]}]}
+{"sure":41.05,"sayim":5,"acilis":1.75,"yanSil":"cavani_sil.png","turlar":[
+{"ad":["","NEYMAR"],"g":"neymar","bas":1.75,"ilk":2.3,"ara":0.75,"say":6.45,"son":13.95,"t":[["santos",2009],["barcelona",2013],["psg",2017],["al-hilal",2023],["santos",2025]]},
+{"ad":["EDINSON","CAVANI"],"g":"cavani","bas":13.65,"ilk":14.35,"ara":0.7,"say":19.7,"son":27.2,"t":[["danubio",2005],["palermo",2007],["napoli",2010],["psg",2013],["manchester-united",2020],["valencia",2022],["boca-juniors",2023]]},
+{"ad":null,"g":null,"bas":27.0,"ilk":27.7,"ara":0.75,"say":31.85,"son":99,"t":[["psg",2018],["celtic",2019],["lille",2019],["juventus",2023],["marsilya",2025]]}]}

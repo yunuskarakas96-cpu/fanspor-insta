@@ -15,7 +15,8 @@ Kullanıcı logoları ve fotoğrafları göndermişti ama depoya kaydedilmedi; e
 - Kullanıcının herhangi bir sohbette gönderdiği logo aynı anda `logolar/kulup-adi.png` olarak, fotoğraf `video/projeler/tahmin-et-N/foto/` içine kaydedilip ana dala gönderilir.
 - Her gün bölüm bitince sonraki 3 günün oyuncularının kulüpleri doğrulanır ve `logolar/` ile karşılaştırılır. Eksik logo ve fotoğraflar kullanıcıya son mesajda ve bildirimde tek listede, gün gün yazılır.
 - Kullanıcı fotoğrafını gönderdiği oyuncu, logo eksikse sessizce değiştirilmez: önce eksik logo istenir. Yayın saatine kadar cevap gelmezse değiştirilir ve bu ilk cümlede söylenir.
-- Bir logoyu istemeden önce depoda (bütün dallarda) aranır.
+- Bir logoyu istemeden önce depoda (bütün dallarda) VE kullanıcının bilgisayarındaki arşivde aranır: Belgeler/Fanspor-arşiv/logolar (cihaz bağlıysa mcp__remote-devices ile, salt okunur). 26 Aralık'ta "eksik" denen dört logonun hepsi oradaydı; oradaki logolar artık `logolar/` içinde.
+- Fotoğrafı gelmiş oyuncu ASLA başka oyuncuyla değiştirilmez.
 
 ## Adımlar
 1. Depoyu `/home/claude/fanspor-insta` yoluna klonla (betikler bu yolu kullanır). `cd video/remotion && npm ci`. Python: opencv, pillow, scipy, playwright. Tarayıcı yolları farklıysa `tahmin_katman.py`, `tahmin_forma.py`, `tahmin_render.mjs` içinde düzelt.
