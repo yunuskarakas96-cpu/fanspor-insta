@@ -1,0 +1,43 @@
+{
+  "tarz": "remotion",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Monaco'nun golcüsü Balogun, Galatasaray formasıyla antrenmana çıktı",
+  "kanca": "Galatasaray forması, dört numara. Kimin giydiğine inanamayacaksın.",
+  "kanca_en": "Galatasaray shirt, number 4. You won't believe who wore it.",
+  "kanca_en_dosya": "video/projeler/balogun-galatasaray-forma/kanca_en.txt",
+  "kanca_puan": 84.4,
+  "metin": "Galatasaray forması, dört numara. Kimin giydiğine inanamayacaksın. Monaco'nun Amerikalı golcüsü {Folarin Balogun|Folarin Balogun}. Noel'de idman fotoğraflarını paylaştı ve üstünde sarı kırmızı forma vardı. Sırtında da Galatasaray'da {İsmail Yakobs|Ismail Jakobs}'un giydiği dört numara. Yorumlar bir anda doldu: Galatasaray'a gel. Geçen sezon otuz lig maçında on üç gol attı, bu sezon on maçta dört golü var. {Mançestır Yunayted|Manchester United}, Juventus ve Milan da peşinde. Ocakta pazar açılıyor. Sence Balogun, Osimhen'in yanına gelmeli mi? Yorumlara yaz.",
+  "aciklama": "Monaco'nun ABD'li golcüsü Folarin Balogun, Noel'de Galatasaray formasıyla antrenman yaptığı fotoğrafları paylaştı. Formanın sırtında Galatasaray'da Ismail Jakobs'un giydiği 4 numara vardı. Paylaşımın altı \"Come to Galatasaray\" yorumlarıyla doldu.\n\nBalogun geçen sezon Monaco'da 30 lig maçında 13 gol attı, bu sezon 10 maçta 4 golü var. Manchester United, Juventus ve Milan'ın da ilgilendiği yazılıyor. Galatasaray'dan resmi bir adım yok.\n\nSence Balogun Galatasaray'a gelmeli mi? Yorumlara yaz.\n\n#galatasaray #balogun #transfer",
+  "etiketler": ["folarin balogun", "galatasaray", "balogun galatasaray", "monaco", "galatasaray transfer", "ismail jakobs", "osimhen", "süper lig transfer"],
+  "muzik": {
+    "prompt": "tense modern trap beat with dark synth bass, mysterious build, short drop, stadium crowd hint, no vocals",
+    "ses": 0.22
+  },
+  "sahne_onerisi": [
+    {"kelime": "dört numara", "sahne": "Karanlıkta askıda sarı-kırmızı forma arkadan döner; sırttaki dev '4' yaylı oturur (kamera vuruşu 1)"},
+    {"kelime": "Folarin Balogun", "sahne": "Forma önden döner, içinden Balogun kesik portre (Monaco) çıkar; parallax, kırmızı-sarı kenar ışığı"},
+    {"kelime": "idman fotoğraflarını", "sahne": "Telefon ekranında Instagram gönderisi çerçevesi, Balogun GS formasıyla idman fotoğrafı içeri kayar"},
+    {"kelime": "Yakobs", "sahne": "Ekran çapraz çizgiyle bölünür: solda Jakobs GS formasıyla 4 numara, sağda Balogun aynı forma"},
+    {"kelime": "Galatasaray'a gel", "sahne": "Yorum balonları alttan yağmur gibi yükselir, ekranı doldurur: 'Come to Galatasaray'"},
+    {"kelime": "on üç gol", "sahne": "Rakam nesneyle: 30 boş yuvalı raf, 13 top fizikle düşer (geçen sezon); yanında 10 yuva, 4 top (bu sezon) (kamera vuruşu 2)"},
+    {"kelime": "Juventus ve Milan", "sahne": "Üç kulüp arması masaya düşer, ortada Galatasaray arması ışıkla kalkar"},
+    {"kelime": "Sence", "sahne": "Osimhen ve Balogun yan yana kesik portre, dev soru 'OSİMHEN'İN YANINA?' + beyaz 'Yorum yaz' kutusu (vuruş 3)"}
+  ],
+  "kapak": {
+    "foto": "balogun_portre.jpg",
+    "ust": "GALATASARAY",
+    "buyuk": "FORMASIYLA",
+    "rozet": "4",
+    "rozet_alt": "NUMARA"
+  },
+  "fotograf_istegi": [
+    "1) balogun_portre: Folarin Balogun Monaco formasıyla temiz yüz portresi, yazısız (kapak)",
+    "2) balogun_gs_idman: Balogun'un paylaştığı Galatasaray formalı idman fotoğrafı (Instagram gönderisinin ekran görüntüsü olur)",
+    "3) jakobs_gs: Ismail Jakobs Galatasaray formasıyla, sırtı 4 numara görünürse en iyisi",
+    "4) balogun_gol: Balogun Monaco'da gol sevinci (2025-26 ya da bu sezon)",
+    "5) osimhen_gs: Osimhen Galatasaray formasıyla sevinç (kapanış sorusu için)",
+    "6) klip (isteğe bağlı): Balogun'un bir gol anı, 2-4 sn"
+  ],
+  "not": "KURALLAR.md (23 Aralık) gereği tarz 'remotion', ~33 sn (~80 kelime); görev metni 'foto' ve 'grafik (halka/kıyas)' diyor ama yeni videoda kullanılmıyor, rakam toplarla anlatılır. Formayı neden giydiği hiçbir kaynakta açıklanmıyor; videoda sebep iddia edilmez, transfer görüşmesi de yok denir. 4 numara ve Jakobs bilgisi Fanatik'ten. İstatistikler (30 maç 13 gol, bu sezon 10 maç 4 gol) Fanatik'ten; Manchester United ilgisi Fanatik (L'Equipe kaynaklı) ve Romano/Ekrem Konur haberlerinde, Juventus/Milan yalnız Fanatik'te.",
+  "kaynak": "Fanatik (fanatik.com.tr/galatasaray/...-2649621, 26.12.2026), Sözcü, A Spor, Ajansspor, Sporx, NTV Spor, Star, Akşam, Haber 7, Fotomaç (son.json 26.12.2026 01:17 UTC taraması, 11 kaynak)."
+}
