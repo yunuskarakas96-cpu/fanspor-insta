@@ -1,6 +1,6 @@
 {
- "alinma": "2026-12-26 19:32",
- "gonderi_sayisi": 31,
+ "alinma": "2026-12-27 01:03",
+ "gonderi_sayisi": 32,
  "eksik": [
   "ig_reels_avg_watch_time: (#10) Application does not have permission for this action",
   "reach: (#10) Application does not have permission for this action",
@@ -10,6 +10,22 @@
   "views: (#10) Application does not have permission for this action"
  ],
  "gonderiler": [
+  {
+   "id": "18137903353809006",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-26T17:14:16+0000",
+   "permalink": "https://www.instagram.com/reel/Dha3OGPOynl/",
+   "like_count": 2,
+   "comments_count": 0,
+   "ilk_satir": "3 futbolcu, 5'er saniye. Üçü de Fransa Ligi'nde oynadı. Sadece giydikleri formalara bakarak kaçını bildin?",
+   "reach": null,
+   "views": null,
+   "saved": null,
+   "shares": null,
+   "total_interactions": null,
+   "ig_reels_avg_watch_time": null
+  },
   {
    "id": "17891674299691735",
    "media_type": "VIDEO",
