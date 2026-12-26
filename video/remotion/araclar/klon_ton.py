@@ -10,8 +10,8 @@ for a in('m_1',):
             if t.endswith(w) and 'üç iki' not in t:k.append((m,g))
     S=[0]+[q[0] for q in k]+[len(x)/16000];o=[];T=0;Z=[]
     for n,(u,v) in enumerate(zip(S[:-1],S[1:])):
-        y=x[int(u*16000):int(v*16000)].astype(np.float32);L=len(y);y=np.pad(y,(0,24000))
-        with torch.inference_mode():r=de(fe(P(np.pad(y,(160,160)),return_tensors='pt',sampling_rate=16000)['input_features'])['last_hidden_state'].transpose(1,2)).view(-1).numpy()[:L*3].copy()
+        BG=3.0;u0=max(0,u-BG);v0=min(len(x)/16000,v+BG);y=x[int(u0*16000):int(v0*16000)].astype(np.float32);L=int(v*16000)-int(u*16000);sol=int(u*16000)-int(u0*16000);y=np.pad(y,(8000,24000))  # iki yanda 3 sn baglam: sinirda bozulma olmasin
+        with torch.inference_mode():r=de(fe(P(np.pad(y,(160,160)),return_tensors='pt',sampling_rate=16000)['input_features'])['last_hidden_state'].transpose(1,2)).view(-1).numpy()[(sol+8000)*3:(sol+8000+L)*3].copy()
         g=int(.008*48000);r[:g]*=np.linspace(0,1,g);r[-g:]*=np.linspace(1,0,g);bos=k[n][1] if n<len(k) else .25;Z.append((u,T));o+=[r,np.zeros(int(bos*48000),np.float32)];T+=len(r)/48000+int(bos*48000)/48000
     o=np.concatenate(o);wavfile.write(a+'_s.wav',48000,o/np.abs(o).max()*.9)
     f=lambda t:t-[z for z in Z if z[0]<=t+1e-6][-1][0]+[z for z in Z if z[0]<=t+1e-6][-1][1]

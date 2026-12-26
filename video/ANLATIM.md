@@ -45,8 +45,10 @@ Metinler bu ağızla yazılır. Kullanıcı bu kaydı kendisi "iyi oldu" diye on
 - Göndermeden önce BİTMİŞ videodaki her cümle tek tek yazıya dökülür; son kelimesi tam değilse video gönderilmez. Her cümlede ses olduğu da ölçülür.
 - Ses hızlandırılmaz, yankı ve sert sıkıştırma eklenmez. Telefon kaydı önce onarılır (remotion/araclar/dia_onar.py), sonra kalınlar kısılır, inceler açılır (dia_ton.sh). Hedef: yumuşak, anlaşılır, mikrofonun dibinde gibi olmayan ses.
 
-## ElevenLabs sesi yapay durmasın (26 Aralık 2026; DENENİYOR, kullanıcı onayı bekliyor)
+## ElevenLabs sesi yapay durmasın (26 Aralık 2026; ton ve konuşma şekli beğenildi, robotlaşma düzeltmesi onay bekliyor)
 - Kullanıcının teşhisi: okuma fazla düzgün. Netleştirme ve yumuşatma iyi, biraz daha yumuşak olabilir.
 - Metin seslendirmeye konuşma ağzıyla verilir ("bi gol", "diyo ki", "var ya"); altyazı normal yazılır.
 - Yunus'un gerçek ölçüsü: saniyede ~18 harf, cümle içi tonlama ~8 yarım ton. eleven_v4 15-16 harf ve 11-12 yarım ton okuyor, "speed" ayarı etki etmiyor. klon_agiz.py ikisini de gerçeğe yaklaştırır, klon_ton.py onarır, klon_yumusak.sh tonu verir.
 - Hızlandırma cümle başına en çok %18; fazlası kelime yutuyor. Vurucu cümleler yavaş kalır.
+- Kullanıcı 2. sürümün tonunu ve konuşma şeklini beğendi, bazı yerlerde robotlaşma duydu. Perde/süre PSOLA ile YENİDEN ÜRETİLMEZ (kaliteyi en çok düşüren adım buydu). klon_agiz.py: perde yavaş kaydırma, süre WSOLA.
+- Netleştirme modeli (Sidon) yapay sese gerekmeyebilir, bazı kısa cümleleri bozuyor; ton klon_esle.py ile EQ'dan verilir. Kullanılırsa parçalara 3 sn bağlam eklenir.
