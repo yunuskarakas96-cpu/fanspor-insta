@@ -1,0 +1,43 @@
+{
+  "tarz": "remotion",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Fenerbahçe'nin milli savunmacısı Mert Müldür Galatasaray'a bedavaya mı gidiyor?",
+  "kanca": "Fenerbahçe'nin savunmacısı Galatasaray'a sıfır euroya gidebilir. İnanamayacaksın.",
+  "kanca_en": "Fenerbahce's defender could join Galatasaray for 0 euros. You won't believe it.",
+  "kanca_en_dosya": "video/projeler/mert-muldur-galatasaray/kanca_en.txt",
+  "kanca_puan": 79.4,
+  "metin": "Fenerbahçe'nin savunmacısı Galatasaray'a sıfır euroya gidebilir. İnanamayacaksın. Mert Müldür'ün sözleşmesi otuz Haziran'da bitiyor ve yeni sözleşme görüşmesi henüz başlamadı. Ocak ayından itibaren başka kulüplerle görüşebilecek. Yabancı kuralı yüzünden yerli oyuncu arayan Galatasaray onu listesine aldı. Mert'in de Galatasaray'dan haber beklediği yazılıyor. Yirmi yedi yaşında, milli oyuncu ve bonservis bedeli yok. Sence Mert Müldür Galatasaray'a gitmeli mi? Yorumlara yaz.",
+  "aciklama": "Fenerbahçe ile sözleşmesi 30 Haziran 2027'de bitecek Mert Müldür için Galatasaray iddiası. Yabancı kuralı nedeniyle yerli oyuncu arayan sarı-kırmızılıların milli savunmacıyı listesine aldığı, oyuncunun da Galatasaray'dan haber beklediği yazılıyor. Fenerbahçe ile yeni sözleşme görüşmesi henüz başlamadı.\n\nSence Mert Müldür Galatasaray'a gitmeli mi? Yorumlara yaz.\n\n#galatasaray #fenerbahçe #mertmüldür",
+  "etiketler": ["mert müldür", "galatasaray", "fenerbahçe", "mert müldür galatasaray", "galatasaray transfer", "fenerbahçe transfer", "bonservissiz transfer", "süper lig"],
+  "muzik": {
+    "prompt": "tense dark modern trap beat, derby rivalry tension, ticking clock texture, deep sub bass drop on the zero euro reveal, stadium crowd hint, no vocals",
+    "ses": 0.22
+  },
+  "sahne_onerisi": [
+    {"kelime": "sıfır euroya", "sahne": "Karanlık zeminde fiyat etiketi; rakamlar hızla düşüp dev '0 €' yaylı oturur (kamera vuruşu 1)"},
+    {"kelime": "Mert Müldür'ün", "sahne": "Mert Müldür kesik portre (Fenerbahçe forması) alttan yükselir, sarı-lacivert kenar ışığı, parallax"},
+    {"kelime": "otuz Haziran'da", "sahne": "Takvim sayfaları rüzgârla kopar, 30 HAZİRAN 2027'de durur; sözleşme kağıdı ortadan yırtılır"},
+    {"kelime": "Ocak ayından", "sahne": "Telefon nesnesi çalar, ekranda 'OCAK' yazısı; telefonun içine girilip başka sahneden çıkılır"},
+    {"kelime": "Yabancı kuralı", "sahne": "Galatasaray soyunma odası/arması; yabancı kontenjan yuvaları dolu, tek boş yuva 'YERLİ' etiketiyle parlar"},
+    {"kelime": "haber beklediği", "sahne": "Ekran çapraz çizgiyle bölünür: solda Fenerbahçe forması gri tonda, sağda Galatasaray arması ışıkla kalkar (vuruş 2)"},
+    {"kelime": "bonservis bedeli yok", "sahne": "Boş transfer kasası açılır, içi boş; '0 € BONSERVİS' damgası"},
+    {"kelime": "Sence", "sahne": "Mert Müldür kameraya bakan portre, dev soru 'GALATASARAY'A MI?' + beyaz 'Yorum yaz' kutusu (vuruş 3)"}
+  ],
+  "kapak": {
+    "foto": "muldur_portre.jpg",
+    "ust": "BEDAVAYA",
+    "buyuk": "GALATASARAY'A?",
+    "rozet": "0 €",
+    "rozet_alt": "BONSERVİS"
+  },
+  "fotograf_istegi": [
+    "1) muldur_portre: Mert Müldür temiz yüz portresi, yazısız (kapak)",
+    "2) muldur_fb: Mert Müldür Fenerbahçe formasıyla maç içi, belden yukarı",
+    "3) muldur_milli: Mert Müldür Türkiye Milli Takım formasıyla",
+    "4) gs_arma_rams: RAMS Park tribünü ya da Galatasaray arması büyük boy",
+    "5) muldur_kamera: Mert Müldür kameraya dönük ya da sevinç anı (kapanış)",
+    "6) klip (isteğe bağlı): Mert Müldür'ün bir müdahale ya da gol anı, 2-4 sn"
+  ],
+  "not": "KURALLAR.md (23 Aralık) gereği tarz 'remotion' (görev metni 'foto' diyor, yeni videoda kullanılmıyor), rakam nesneyle anlatılır. Sözleşme bitişi 30 Haziran 2027 ve yeni sözleşme görüşmesinin başlamadığı Mynet (23.12.2026); Galatasaray'ın listesine aldığı ve oyuncunun haber beklediği Takvim, Sözcü, A Spor, Fanatik, Milliyet, Haber Global (26.12.2026). Bu bir iddia: videoda 'gidebilir', 'yazılıyor' denir, anlaşma var denmez. Sezon istatistikleri kaynaklarda çelişkili (Mynet 11 maç 358 dk, beIN/Dongqiudi 14 maç, Haber Global '5 gol 13 asist' büyük ihtimalle Fenerbahçe kariyeri), bu yüzden metinde kullanılmadı. Ocakta görüşme hakkı Mynet'e dayanıyor.",
+  "kaynak": "Takvim (26.12.2026), Sözcü (sozcu.com.tr/...-p393853, 26.12.2026), A Spor, Fanatik, Milliyet, Haber Global, Sabah (son.json 26.12.2026 13:18 UTC taraması, 6 kaynak); Mynet 23.12.2026 (sözleşme ve görüşme bilgisi)."
+}
