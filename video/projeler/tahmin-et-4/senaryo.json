@@ -1,6 +1,6 @@
 {
  "tarz": "remotion",
- "durum": "hazır",
+ "durum": "beklemede",
  "baslik": "Bu 3 futbolcudan kaçını bilirsin? Hepsi Fransa'da oynadı",
  "aciklama": "3 futbolcu, 5'er saniye. Üçü de Fransa Ligi'nde oynadı. Sadece giydikleri formalara bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: PSG, Celtic, Lille, Juventus ve Marsilya. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #futbolquiz",
  "etiketler": [
@@ -14,7 +14,7 @@
   "psg",
   "fransa ligi"
  ],
- "not": "Dış ses yok. Son oyuncu Timothy Weah (cevap yorumlarda). Plandaki Neymar (Al-Hilal logosu yok), Cavani (Danubio, Palermo, Valencia logoları yok) ve Valbuena (7'den fazla kulüp) değiştirildi. Neymar ve Cavani fotoğrafları bu klasörde duruyor, kullanılmadı.",
+ "not": "BEKLEMEDE 26 Aralık: kullanıcı Neymar ve Cavani istiyor, bu sürüm YAYINLANMAYACAK; yeniden yapılıyor. Dış ses yok. Son oyuncu Timothy Weah (cevap yorumlarda). Plandaki Neymar (Al-Hilal logosu yok), Cavani (Danubio, Palermo, Valencia logoları yok) ve Valbuena (7'den fazla kulüp) değiştirildi. Neymar ve Cavani fotoğrafları bu klasörde duruyor, kullanılmadı.",
  "oyuncular": [
   {
    "ad": "GIANLUIGI DONNARUMMA",
@@ -85,7 +85,7 @@
   "sure": 38.15
  },
  "yayin": {
-  "youtube": "2026-12-26 19:30"
+  "youtube_plan": "2026-12-26 19:30"
  },
  "kapak": {
   "kesim": "tahmin-et-4/kesim/neymar.png",
