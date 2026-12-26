@@ -1,0 +1,43 @@
+{
+  "tarz": "remotion",
+  "durum": "taslak - fotoğraf bekleniyor",
+  "baslik": "Fenerbahçe, Galatasaray'ın alamadığı Can Uzun için yeniden masada: 35 milyon euro",
+  "kanca": "Fiyatı otuz beş milyona düştü. Fenerbahçe'nin kimin peşinde olduğuna inanamayacaksın.",
+  "kanca_en": "Price cut to 35 million. You won't believe who Fenerbahce is chasing.",
+  "kanca_en_dosya": "video/projeler/can-uzun-fenerbahce/kanca_en.txt",
+  "kanca_puan": 93.8,
+  "metin": "Fiyatı otuz beş milyona düştü. Fenerbahçe'nin kimin peşinde olduğuna inanamayacaksın. Milli yıldız Can Uzun. {Frankfırt|Frankfurt} yazın elli milyonun altına inmiyordu, şimdi otuz beş milyon euro istiyor. Yazın Galatasaray da onu istedi ama alamadı. Yirmi bir yaşında, bu sezon on dört maçta dört gol, sekiz asist. Teknik direktörü {Adi Hütır|Adi Hütter} ise onu eleştirdi. Emre Belözoğlu oyuncuyla bizzat görüşecek. Sence Can Uzun Fenerbahçe'ye gelmeli mi? Yorumlara yaz.",
+  "aciklama": "Eintracht Frankfurt, Can Uzun için bonservis beklentisini 35 milyon euroya indirdi. Fenerbahçe yeniden harekete geçti; kulüpler arasında ilerleme olursa Emre Belözoğlu oyuncuyla bizzat görüşecek. Galatasaray da yazın oyuncuyu istemiş ama Frankfurt'la anlaşamamıştı.\n\n21 yaşındaki milli futbolcu bu sezon 14 maçta 4 gol 8 asist yaptı.\n\nSence Can Uzun Fenerbahçe'ye gelmeli mi? Yorumlara yaz.\n\n#fenerbahçe #canuzun #transfer",
+  "etiketler": ["can uzun", "fenerbahçe", "can uzun fenerbahçe", "eintracht frankfurt", "emre belözoğlu", "fenerbahçe transfer", "galatasaray", "milli takım"],
+  "muzik": {
+    "prompt": "tense modern trap beat with deep synth bass, negotiation tension build, sharp drop on the price reveal, stadium crowd hint, no vocals",
+    "ses": 0.22
+  },
+  "sahne_onerisi": [
+    {"kelime": "otuz beş milyona", "sahne": "Karanlık zeminde fiyat etiketi: '50 MİLYON €' üstü çizilir, altına dev '35' yaylı oturur (kamera vuruşu 1)"},
+    {"kelime": "Can Uzun", "sahne": "Etiketin arkasından Can Uzun kesik portre (Milli Takım forması) yükselir, kırmızı kenar ışığı, parallax"},
+    {"kelime": "elli milyonun", "sahne": "Transfer kartı: Frankfurt arması, '60 → 50 → 35' rakamları sırayla düşer, eskilerin üstü çizilir"},
+    {"kelime": "Galatasaray da", "sahne": "Ekran çapraz çizgiyle bölünür: solda Galatasaray arması gri tonda ve 'ALAMADI' damgası, sağda Fenerbahçe arması ışıkla kalkar"},
+    {"kelime": "dört gol, sekiz asist", "sahne": "14 yuvalı raf; 4 top (gol) fizikle düşer, ardından 8 bilye (asist) tıklayarak yığılır (kamera vuruşu 2)"},
+    {"kelime": "eleştirdi", "sahne": "Hütter kesik portre gri tonda, Can Uzun Frankfurt formasıyla yedek kulübesinde bulanık arka planda"},
+    {"kelime": "Emre Belözoğlu", "sahne": "Belözoğlu kesik portre soldan yaylanır, Can Uzun sağdan; ortada masa ve kalem nesnesi"},
+    {"kelime": "Sence", "sahne": "Can Uzun kameraya bakan portre, dev soru 'FENERBAHÇE'YE Mİ?' + beyaz 'Yorum yaz' kutusu (vuruş 3)"}
+  ],
+  "kapak": {
+    "foto": "canuzun_portre.jpg",
+    "ust": "FENERBAHÇE",
+    "buyuk": "CAN UZUN",
+    "rozet": "35M €",
+    "rozet_alt": "YENİ FİYAT"
+  },
+  "fotograf_istegi": [
+    "1) canuzun_portre: Can Uzun Türkiye Milli Takım formasıyla temiz yüz portresi, yazısız (kapak)",
+    "2) canuzun_frankfurt: Can Uzun Eintracht Frankfurt formasıyla maç içi ya da gol sevinci",
+    "3) belozoglu_fb: Emre Belözoğlu Fenerbahçe kulübesinde, belden yukarı",
+    "4) hutter_frankfurt: Adi Hütter Frankfurt kenarında (eleştiri sahnesi, gri tona alınacak)",
+    "5) canuzun_milli_sevinc: Can Uzun milli maçta sevinç, kameraya dönük (kapanış)",
+    "6) klip (isteğe bağlı): Can Uzun'un bu sezonki bir gol ya da asist anı, 2-4 sn"
+  ],
+  "not": "KURALLAR.md (23 Aralık) gereği tarz 'remotion', ~30 sn (~70 kelime); görev metni 'foto' ve 'grafik (halka/kıyas)' diyor ama yeni videoda kullanılmıyor, rakam toplarla anlatılır. 35 milyon euro yeni talep: Sözcü, Patronlar Dünyası, Hürriyet (indirim), Fanatik/BILD (16 Aralık). Eski talep kaynaklarda 50 (Sözcü) ve 60'tan 50'ye (Patronlar Dünyası) olarak geçiyor; videoda 'elli milyonun altına inmiyordu' denir, ikisiyle de uyumlu. 14 maç 4 gol 8 asist Sözcü ve Patronlar Dünyası'ndan (Fanatik 16 Aralık'ta 13 maç 4 gol 7 asist demişti). Belözoğlu'nun görüşmesi şartlı: 'kulüpler arasında ilerleme olursa'. Oyuncunun Avrupa'da kalmak istediği yazılıyor; videoda anlaşma var denmez.",
+  "kaynak": "Sözcü (sozcu.com.tr/...-p393783, 26.12.2026), Patronlar Dünyası (26.12.2026 08:32), Hürriyet, Fanatik (2 haber), Ajansspor, A Spor, Mynet, Dünya (son.json 26.12.2026 06:48 UTC taraması, 7 kaynak)."
+}
