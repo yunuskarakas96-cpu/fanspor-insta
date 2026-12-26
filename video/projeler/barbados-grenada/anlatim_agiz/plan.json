@@ -1,0 +1,43 @@
+{
+ "parcalar": [
+  {
+   "id": "g",
+   "metin": "Bu takım var ya, kendi kalesine bilerek gol attığı için turu geçiyor. Şaka değil, millî maç bu.\n\nSene bin dokuz yüz doksan dört. Barbados, Grenada'yı iki farkla yenmek zorunda, yoksa eleniyo. Seksen üçüncü dakikaya kadar da iki sıfır öndeler, yani iş tamam gibi... derken Grenada bi gol buluyor, oluyo iki bir. Şimdi Barbados'a bi gol daha lazım, ama süre de bitiyor.\n\nYalnız turnuvanın acayip bi kuralı var. Uzatmada attığın altın gol, iki gol sayılıyor! Yani maç berabere biterse, uzatmada tek gol yetiyo adamlara. E iyi de, öndesin... nasıl berabere bitireceksin?\n\nDakika seksen yedi. Barbadoslu defans kalecisiyle paslaşıyor, paslaşıyor... sonra bi dönüyor, topu bildiğin kendi kalesine atıyor. İki iki.\n\nGrenada önce bi anlamıyor ne olduğunu. Sonra uyanıyorlar, çünkü üç iki yenilseler bile tur onların. Bu sefer onlar koşuyor kendi kalesine! Ama orada kim var? Barbadoslular! Adamlar rakibin kalesini savunuyor ya. Grenada iki kaleye birden saldırıyor, Barbados iki kaleyi birden koruyor.\n\nMaç uzatmaya gidiyor, golü de Barbados atıyor. Dört iki, tur onların.\n\nGrenada'nın hocası maçtan sonra diyo ki, bu kuralı koyan adam tımarhanelik. Barbados'a ceza da yok, çünkü kurala aykırı bi şey yapmamışlar.\n\nSence bu zekâ mı, hile mi?",
+   "adet": 3,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 0.4,
+    "similarity_boost": 0.85,
+    "style": 0,
+    "speed": 1.0,
+    "use_speaker_boost": false
+   }
+  },
+  {
+   "id": "h",
+   "metin": "Bu takım var ya, kendi kalesine bilerek gol attığı için turu geçiyor. Şaka değil, millî maç bu.\n\nSene bin dokuz yüz doksan dört. Barbados, Grenada'yı iki farkla yenmek zorunda, yoksa eleniyo. Seksen üçüncü dakikaya kadar da iki sıfır öndeler, yani iş tamam gibi... derken Grenada bi gol buluyor, oluyo iki bir. Şimdi Barbados'a bi gol daha lazım, ama süre de bitiyor.\n\nYalnız turnuvanın acayip bi kuralı var. Uzatmada attığın altın gol, iki gol sayılıyor! Yani maç berabere biterse, uzatmada tek gol yetiyo adamlara. E iyi de, öndesin... nasıl berabere bitireceksin?\n\nDakika seksen yedi. Barbadoslu defans kalecisiyle paslaşıyor, paslaşıyor... sonra bi dönüyor, topu bildiğin kendi kalesine atıyor. İki iki.\n\nGrenada önce bi anlamıyor ne olduğunu. Sonra uyanıyorlar, çünkü üç iki yenilseler bile tur onların. Bu sefer onlar koşuyor kendi kalesine! Ama orada kim var? Barbadoslular! Adamlar rakibin kalesini savunuyor ya. Grenada iki kaleye birden saldırıyor, Barbados iki kaleyi birden koruyor.\n\nMaç uzatmaya gidiyor, golü de Barbados atıyor. Dört iki, tur onların.\n\nGrenada'nın hocası maçtan sonra diyo ki, bu kuralı koyan adam tımarhanelik. Barbados'a ceza da yok, çünkü kurala aykırı bi şey yapmamışlar.\n\nSence bu zekâ mı, hile mi?",
+   "adet": 2,
+   "model": "eleven_v3",
+   "ses_ayar": {
+    "stability": 0.5,
+    "similarity_boost": 0.85,
+    "style": 0,
+    "speed": 1.0,
+    "use_speaker_boost": false
+   }
+  },
+  {
+   "id": "k",
+   "metin": "Bu takım var ya, kendi kalesine bilerek gol attığı için turu geçiyor. Şaka değil, millî maç bu.\n\nSene bin dokuz yüz doksan dört. Barbados, Grenada'yı iki farkla yenmek zorunda, yoksa eleniyo. Seksen üçüncü dakikaya kadar da iki sıfır öndeler, yani iş tamam gibi... derken Grenada bi gol buluyor, oluyo iki bir. Şimdi Barbados'a bi gol daha lazım, ama süre de bitiyor.\n\nYalnız turnuvanın acayip bi kuralı var. Uzatmada attığın altın gol, iki gol sayılıyor! Yani maç berabere biterse, uzatmada tek gol yetiyo adamlara. E iyi de, öndesin... nasıl berabere bitireceksin?\n\nDakika seksen yedi. Barbadoslu defans kalecisiyle paslaşıyor, paslaşıyor... sonra bi dönüyor, topu bildiğin kendi kalesine atıyor. İki iki.\n\nGrenada önce bi anlamıyor ne olduğunu. Sonra uyanıyorlar, çünkü üç iki yenilseler bile tur onların. Bu sefer onlar koşuyor kendi kalesine! Ama orada kim var? Barbadoslular! Adamlar rakibin kalesini savunuyor ya. Grenada iki kaleye birden saldırıyor, Barbados iki kaleyi birden koruyor.\n\nMaç uzatmaya gidiyor, golü de Barbados atıyor. Dört iki, tur onların.\n\nGrenada'nın hocası maçtan sonra diyo ki, bu kuralı koyan adam tımarhanelik. Barbados'a ceza da yok, çünkü kurala aykırı bi şey yapmamışlar.\n\nSence bu zekâ mı, hile mi?",
+   "adet": 1,
+   "model": "eleven_v3",
+   "ses_ayar": {
+    "stability": 0.0,
+    "similarity_boost": 0.85,
+    "style": 0,
+    "speed": 1.0,
+    "use_speaker_boost": false
+   }
+  }
+ ]
+}
