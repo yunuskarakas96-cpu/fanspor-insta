@@ -17,7 +17,7 @@ jobs:
         with:
           sparse-checkout: |
             video/*.py
-            video/projeler/duello-uzun/anlatim*
+            video/projeler/*/anlatim*
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
