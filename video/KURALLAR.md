@@ -34,10 +34,12 @@ Referans video: Ronaldo 140 / Messi 129 (video/projeler/ronaldo-messi-ucl). Kayn
 - Sayaç dönerken tık sesi, dolunca vuruş sesi + parlama otomatik.
 - Fotoğraflar giriş, hikâye ve kapanış sahnelerinde kalır. Referans tarz: pip.simule (Okan Buruk reels).
 
-## Kapak (15 Aralık 2026)
-- Her videoya `kapak` tanımı yazılır; video/kapak.py 1080x1920 kapak.jpg üretir (render sonrası otomatik).
-- Kural: tek büyük yüz (temiz portre kesimi, grafik/yazılı fotoğraf değil), en fazla 3-4 kelime dev yazı (üst beyaz + büyük turuncu), tek sarı rakam rozeti + kısa alt yazı. Yazılar ortada.
-- YouTube: video işlendikten sonra thumbnails.set ile konur (saatlik iş tekrar dener). Instagram: Reels cover_url olarak gider.
+## Kapak (26 Aralık 2026, tek ortak kalıp)
+- Kullanıcı bütün Shorts kapaklarının AYNI tema ve görünüşte olmasını istedi. Tek kalıp video/kapak.py: koyu zemin + turuncu-kırmızı ışık, sol üstte logo, iki satır yazı (üst beyaz, alt #FF541E), altında tek büyük oyuncu. Rozet, sarı kutu, başka renk, kareden kapak YOK.
+- Her senaryoya yazılır: `"kapak": {"foto": "x.jpg", "ust": "HER GOLÜ", "buyuk": "2,5 MİLYON €"}` (toplam 2-4 kelime). İki kişilik kıyasta `foto2`. Ayrıntılı seçenekler dosyanın başında. Üret: `python3 video/kapak.py video/projeler/AD`, sonra kapağı açıp bak (yüz ortada mı, yazı saça değiyor mu).
+- Fotoğraf: kullanıcının gönderdiği gerçek, temiz yüz. Yoksa bir gün önceden istenir.
+- "Futbolcuyu tahmin et": `"siluet": true`, `ust` FUTBOLCUYU, `buyuk` TAHMİN ET, `kesim` ilk ya da ikinci oyuncunun kesimi (gizli oyuncu asla).
+- YouTube Shorts sayfası API ile konan kapağı GÖSTERMEZ, videodan kare seçer. Shorts sayfasındaki kapak yalnız bilgisayardan YouTube Studio > İçerik > Shorts > video > Küçük resim > Dosya yükle ile değişir. API kapağı sadece arama sonuçlarında görünür. Instagram: Reels cover_url olarak gider.
 
 ## Ses ayarı (16 Aralık 2026)
 - Seslendirme "Doğal" ayarla işlenir: yumuşak EQ, hafif sıkıştırma, çok hafif oda havası. Eski sert ayar (yüksek tiz ve netlik, ağır sıkıştırma) "mikrofonun dibinde" gibi duyuluyordu, kullanılmaz.

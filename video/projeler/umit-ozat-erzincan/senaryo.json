@@ -1,125 +1,124 @@
 {
-  "baslik": "\"Hiçbir başarınız yok\" dediler: Ümit Özat'ın cevabı ve Fenerbahçe maçı",
-  "tarz": "foto",
-  "durum": "yayında",
-  "metin": "\"Hiçbir başarınız yok.\" Bunu bir Fenerbahçe efsanesinin yüzüne söylediler. Ümit Özat, beş yıl aradan sonra teknik direktörlüğe döndü. Yeni takımı 2. Lig'den Erzincanspor, sözleşmesi bir buçuk yıllık. Ama daha imza töreninde bir gazeteci söz aldı: \"Altı kulüp çalıştırdınız, araştırmamıza göre hiçbir başarınız yok.\" Özat'ın cevabı tek cümle oldu: \"Öyle mi? Doğru araştırmamışsınız.\" Asıl ilginç kısım şu: Özat'ın Erzincanspor'la ikinci maçı, yirmi iki Aralık'ta Türkiye Kupası'nda Fenerbahçe'ye karşı. Yani kaptanlığını yaptığı, üç şampiyonluk yaşadığı kulübün karşısına bu kez rakip olarak çıkacak. Sence Ümit Özat, Fenerbahçe'ye çelme takabilir mi? Yorumlara yaz.",
-  "kanca": "\"Hiçbir başarınız yok.\" Bunu bir Fenerbahçe efsanesinin yüzüne söylediler.",
-  "kanca_puan": 79.4,
-  "kanca_en": "\"You never won anything.\" They told a Fenerbahce legend to his face.",
-  "aciklama": "\"Hiçbir başarınız yok\" dediler, cevabı tek cümle oldu.\n\nÜmit Özat 5 yıl sonra kulübeye döndü: Erzincanspor ile 1,5 yıllık imza. İmza töreninde bir gazeteci \"6 kulüp çalıştırdınız, hiçbir başarınız yok\" dedi. Özat: \"Öyle mi? Doğru araştırmamışsınız.\" İkinci maçı 22 Aralık'ta Türkiye Kupası'nda Fenerbahçe'ye karşı.\n\nSence Ümit Özat, Fenerbahçe'ye çelme takabilir mi? Yorumlara yaz.\n\n#ümitözat #fenerbahçe #türkiyekupası",
-  "etiketler": [
-    "ümit özat",
-    "erzincanspor",
-    "fenerbahçe",
-    "türkiye kupası",
-    "2. lig"
-  ],
-  "kareler": [
-    {
-      "kelime": "Bunu",
-      "foto": "ozat-kulube.jpg",
-      "hook": [
-        "\"HİÇBİR",
-        "BAŞARINIZ YOK\""
-      ]
-    },
-    {
-      "kelime": "beş",
-      "grafik": {
-        "tip": "halka",
-        "deger": 5,
-        "max": 6,
-        "kicker": "KULÜBEYE DÖNÜŞ",
-        "baslik": "ÜMİT ÖZAT",
-        "alt_baslik": "YIL ARA",
-        "etiket": "SON GÖREV: 2021"
-      }
-    },
-    {
-      "kelime": "Erzincanspor",
-      "foto": "ozat-imza.jpg",
-      "odak_x": 0.3,
-      "etiket": "ERZİNCANSPOR · 1,5 YIL"
-    },
-    {
-      "kelime": "gazeteci",
-      "foto": "ozat-studyo.jpg",
-      "odak_x": 0.6,
-      "etiket": "İMZA TÖRENİNDE GAZETECİ"
-    },
-    {
-      "kelime": "araştırmamıza",
-      "foto": "ozat-kulube.jpg",
-      "etiket": "\"6 KULÜP, HİÇBİR BAŞARI\""
-    },
-    {
-      "kelime": "Öyle",
-      "foto": "ozat-studyo.jpg",
-      "odak_x": 0.6,
-      "etiket": "\"DOĞRU ARAŞTIRMAMIŞSINIZ\""
-    },
-    {
-      "kelime": "Asıl",
-      "foto": "ozat-kenar.jpg",
-      "odak_x": 0.37,
-      "etiket": "ASIL OLAY"
-    },
-    {
-      "kelime": "ikinci",
-      "foto": "ozat-imza.jpg",
-      "odak_x": 0.3,
-      "etiket": "2. MAÇ: FENERBAHÇE"
-    },
-    {
-      "kelime": "Fenerbahçe'ye",
-      "foto": "ozat-fb-kaptan.jpg",
-      "odak_x": 0.55,
-      "etiket": "22 ARALIK · TÜRKİYE KUPASI"
-    },
-    {
-      "kelime": "üç",
-      "grafik": {
-        "tip": "halka",
-        "deger": 3,
-        "max": 3,
-        "kicker": "FENERBAHÇE KAPTANI",
-        "baslik": "ÜMİT ÖZAT",
-        "alt_baslik": "ŞAMPİYONLUK",
-        "etiket": "ŞİMDİ RAKİP"
-      }
-    },
-    {
-      "kelime": "rakip",
-      "foto": "ozat-kulube.jpg",
-      "etiket": "ŞİMDİ RAKİP"
-    },
-    {
-      "kelime": "Sence",
-      "foto": "ozat-kenar.jpg",
-      "odak_x": 0.37,
-      "son": [
-        "ÇELME",
-        "TAKAR MI?"
-      ]
-    }
-  ],
-  "kapak": {
-    "foto": "ozat-kulube.jpg",
-    "ust": "HİÇBİR",
-    "rozet": "22.12",
-    "rozet_alt": "FENERBAHÇE'YE KARŞI",
-    "buyuk": "BAŞARIN YOK?"
+ "baslik": "\"Hiçbir başarınız yok\" dediler: Ümit Özat'ın cevabı ve Fenerbahçe maçı",
+ "tarz": "foto",
+ "durum": "yayında",
+ "metin": "\"Hiçbir başarınız yok.\" Bunu bir Fenerbahçe efsanesinin yüzüne söylediler. Ümit Özat, beş yıl aradan sonra teknik direktörlüğe döndü. Yeni takımı 2. Lig'den Erzincanspor, sözleşmesi bir buçuk yıllık. Ama daha imza töreninde bir gazeteci söz aldı: \"Altı kulüp çalıştırdınız, araştırmamıza göre hiçbir başarınız yok.\" Özat'ın cevabı tek cümle oldu: \"Öyle mi? Doğru araştırmamışsınız.\" Asıl ilginç kısım şu: Özat'ın Erzincanspor'la ikinci maçı, yirmi iki Aralık'ta Türkiye Kupası'nda Fenerbahçe'ye karşı. Yani kaptanlığını yaptığı, üç şampiyonluk yaşadığı kulübün karşısına bu kez rakip olarak çıkacak. Sence Ümit Özat, Fenerbahçe'ye çelme takabilir mi? Yorumlara yaz.",
+ "kanca": "\"Hiçbir başarınız yok.\" Bunu bir Fenerbahçe efsanesinin yüzüne söylediler.",
+ "kanca_puan": 79.4,
+ "kanca_en": "\"You never won anything.\" They told a Fenerbahce legend to his face.",
+ "aciklama": "\"Hiçbir başarınız yok\" dediler, cevabı tek cümle oldu.\n\nÜmit Özat 5 yıl sonra kulübeye döndü: Erzincanspor ile 1,5 yıllık imza. İmza töreninde bir gazeteci \"6 kulüp çalıştırdınız, hiçbir başarınız yok\" dedi. Özat: \"Öyle mi? Doğru araştırmamışsınız.\" İkinci maçı 22 Aralık'ta Türkiye Kupası'nda Fenerbahçe'ye karşı.\n\nSence Ümit Özat, Fenerbahçe'ye çelme takabilir mi? Yorumlara yaz.\n\n#ümitözat #fenerbahçe #türkiyekupası",
+ "etiketler": [
+  "ümit özat",
+  "erzincanspor",
+  "fenerbahçe",
+  "türkiye kupası",
+  "2. lig"
+ ],
+ "kareler": [
+  {
+   "kelime": "Bunu",
+   "foto": "ozat-kulube.jpg",
+   "hook": [
+    "\"HİÇBİR",
+    "BAŞARINIZ YOK\""
+   ]
   },
-  "fotograf_istegi": [
-    "tamam: kullanıcı 5 fotoğraf gönderdi (klip yok)"
-  ],
-  "muzik": {
-    "prompt": "tense dramatic sports documentary beat, deep bass, punchy drums, rising strings, no vocals",
-    "ses": 0.22
+  {
+   "kelime": "beş",
+   "grafik": {
+    "tip": "halka",
+    "deger": 5,
+    "max": 6,
+    "kicker": "KULÜBEYE DÖNÜŞ",
+    "baslik": "ÜMİT ÖZAT",
+    "alt_baslik": "YIL ARA",
+    "etiket": "SON GÖREV: 2021"
+   }
   },
-  "kaynak": "NTV Spor, Sözcü, Haberler.com, Habertürk, TRT Spor, Haber7 (16 Aralık 2026)",
-  "duzenleme_notu": "ozat-imza: Chobani paneli kaldırıldı, yerine özgün basın odası zemini (elle çizildi, yapay zekâ yok). ozat-kenar: kullanıcı isteğiyle orijinal haliyle kullanıldı.",
-  "yayin": {
-    "youtube": "2026-12-16 23:05"
+  {
+   "kelime": "Erzincanspor",
+   "foto": "ozat-imza.jpg",
+   "odak_x": 0.3,
+   "etiket": "ERZİNCANSPOR · 1,5 YIL"
+  },
+  {
+   "kelime": "gazeteci",
+   "foto": "ozat-studyo.jpg",
+   "odak_x": 0.6,
+   "etiket": "İMZA TÖRENİNDE GAZETECİ"
+  },
+  {
+   "kelime": "araştırmamıza",
+   "foto": "ozat-kulube.jpg",
+   "etiket": "\"6 KULÜP, HİÇBİR BAŞARI\""
+  },
+  {
+   "kelime": "Öyle",
+   "foto": "ozat-studyo.jpg",
+   "odak_x": 0.6,
+   "etiket": "\"DOĞRU ARAŞTIRMAMIŞSINIZ\""
+  },
+  {
+   "kelime": "Asıl",
+   "foto": "ozat-kenar.jpg",
+   "odak_x": 0.37,
+   "etiket": "ASIL OLAY"
+  },
+  {
+   "kelime": "ikinci",
+   "foto": "ozat-imza.jpg",
+   "odak_x": 0.3,
+   "etiket": "2. MAÇ: FENERBAHÇE"
+  },
+  {
+   "kelime": "Fenerbahçe'ye",
+   "foto": "ozat-fb-kaptan.jpg",
+   "odak_x": 0.55,
+   "etiket": "22 ARALIK · TÜRKİYE KUPASI"
+  },
+  {
+   "kelime": "üç",
+   "grafik": {
+    "tip": "halka",
+    "deger": 3,
+    "max": 3,
+    "kicker": "FENERBAHÇE KAPTANI",
+    "baslik": "ÜMİT ÖZAT",
+    "alt_baslik": "ŞAMPİYONLUK",
+    "etiket": "ŞİMDİ RAKİP"
+   }
+  },
+  {
+   "kelime": "rakip",
+   "foto": "ozat-kulube.jpg",
+   "etiket": "ŞİMDİ RAKİP"
+  },
+  {
+   "kelime": "Sence",
+   "foto": "ozat-kenar.jpg",
+   "odak_x": 0.37,
+   "son": [
+    "ÇELME",
+    "TAKAR MI?"
+   ]
   }
+ ],
+ "kapak": {
+  "kesim": "umit-ozat-erzincan/kesim/ozat-kulube.png",
+  "boy": 1.15,
+  "ust": "HİÇBİR",
+  "buyuk": "BAŞARIN YOK"
+ },
+ "fotograf_istegi": [
+  "tamam: kullanıcı 5 fotoğraf gönderdi (klip yok)"
+ ],
+ "muzik": {
+  "prompt": "tense dramatic sports documentary beat, deep bass, punchy drums, rising strings, no vocals",
+  "ses": 0.22
+ },
+ "kaynak": "NTV Spor, Sözcü, Haberler.com, Habertürk, TRT Spor, Haber7 (16 Aralık 2026)",
+ "duzenleme_notu": "ozat-imza: Chobani paneli kaldırıldı, yerine özgün basın odası zemini (elle çizildi, yapay zekâ yok). ozat-kenar: kullanıcı isteğiyle orijinal haliyle kullanıldı.",
+ "yayin": {
+  "youtube": "2026-12-16 23:05"
+ }
 }

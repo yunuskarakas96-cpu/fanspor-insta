@@ -1,163 +1,160 @@
 {
-  "tarz": "foto",
-  "baslik": "Ya Arda Güler'in adı Gülerinho olsaydı? | Arda vs Vinicius ilk 3 sezon",
-  "aciklama": "Ya Arda Güler'in adı Arda Gülerinho olsaydı?\n\nİlk 3 sezon: Vinicius 14 gol 16 asist, Arda 18 gol 25 asist. Hem de daha az maçta. Vinicius 4. sezonunda patladı, Arda şu an 4. sezonunda.\n\nSence Arda hak ettiği değeri görüyor mu? Yorumlara yaz.\n\n#ardagüler #realmadrid #vinicius",
-  "etiketler": [
-    "arda güler",
-    "gülerinho",
-    "vinicius",
-    "real madrid",
-    "karşılaştırma"
-  ],
-  "metin": "Arda Güler Brezilyalı olsaydı, adı Arda {Gülerinyo|Gülerinho} olurdu. Ve bugün herkes ona dünya yıldızı derdi. Çünkü rakamlar ortada. {Vinisius|Vinicius}'un Real Madrid'deki ilk üç sezonu: on dört gol, on altı asist. Arda'nın ilk üç sezonu: on sekiz gol, yirmi beş asist. Üstelik daha az maçta. O yıllarda {Vinisius|Vinicius}'a herkes geleceğin yıldızı dedi. Dördüncü sezonunda patladı, Altın Top'a aday oldu. Arda şu an tam olarak dördüncü sezonunda. Fark rakamlarda değil. Belki sadece isminde. Sence Arda hak ettiği değeri görüyor mu? Yorumlara yaz.",
-  "muzik": {
-    "prompt": "epic rising cinematic hybrid trap, confident, building tension, no vocals",
-    "ses": 0.22
+ "tarz": "foto",
+ "baslik": "Ya Arda Güler'in adı Gülerinho olsaydı? | Arda vs Vinicius ilk 3 sezon",
+ "aciklama": "Ya Arda Güler'in adı Arda Gülerinho olsaydı?\n\nİlk 3 sezon: Vinicius 14 gol 16 asist, Arda 18 gol 25 asist. Hem de daha az maçta. Vinicius 4. sezonunda patladı, Arda şu an 4. sezonunda.\n\nSence Arda hak ettiği değeri görüyor mu? Yorumlara yaz.\n\n#ardagüler #realmadrid #vinicius",
+ "etiketler": [
+  "arda güler",
+  "gülerinho",
+  "vinicius",
+  "real madrid",
+  "karşılaştırma"
+ ],
+ "metin": "Arda Güler Brezilyalı olsaydı, adı Arda {Gülerinyo|Gülerinho} olurdu. Ve bugün herkes ona dünya yıldızı derdi. Çünkü rakamlar ortada. {Vinisius|Vinicius}'un Real Madrid'deki ilk üç sezonu: on dört gol, on altı asist. Arda'nın ilk üç sezonu: on sekiz gol, yirmi beş asist. Üstelik daha az maçta. O yıllarda {Vinisius|Vinicius}'a herkes geleceğin yıldızı dedi. Dördüncü sezonunda patladı, Altın Top'a aday oldu. Arda şu an tam olarak dördüncü sezonunda. Fark rakamlarda değil. Belki sadece isminde. Sence Arda hak ettiği değeri görüyor mu? Yorumlara yaz.",
+ "muzik": {
+  "prompt": "epic rising cinematic hybrid trap, confident, building tension, no vocals",
+  "ses": 0.22
+ },
+ "kaynak": "Arda: therealchamps.com (23/24 12m 6G 0A; 24/25 49m 6G 11A; 25/26 51m 6G 14A). Vinicius: flashscore (18/19 31m 3G 9A; 19/20 38m 5G 3A; 20/21 49m 6G 4A; 21/22 52m 22G 16A)",
+ "kareler": [
+  {
+   "kelime": "Arda",
+   "foto": "arda_portre.jpg",
+   "kesim": true,
+   "hook": [
+    "ARDA GÜLERİNHO",
+    "OLSAYDI?"
+   ]
   },
-  "kaynak": "Arda: therealchamps.com (23/24 12m 6G 0A; 24/25 49m 6G 11A; 25/26 51m 6G 14A). Vinicius: flashscore (18/19 31m 3G 9A; 19/20 38m 5G 3A; 20/21 49m 6G 4A; 21/22 52m 22G 16A)",
-  "kareler": [
-    {
-      "kelime": "Arda",
-      "foto": "arda_portre.jpg",
-      "kesim": true,
-      "hook": [
-        "ARDA GÜLERİNHO",
-        "OLSAYDI?"
-      ]
-    },
-    {
-      "kelime": "Ve",
-      "foto": "arda_2032.jpg",
-      "etiket": "DÜNYA YILDIZI DERDİK"
-    },
-    {
-      "kelime": "Çünkü",
-      "foto": "birlikte.jpg",
-      "kesim": true,
-      "etiket": "ARDA vs VINICIUS"
-    },
-    {
-      "kelime": "Real",
-      "foto": "vini_tanitim.jpg",
-      "etiket": "VINICIUS · İLK 3 SEZON"
-    },
-    {
-      "kelime": "on",
-      "grafik": {
-        "tip": "halka",
-        "deger": 14,
-        "max": 25,
-        "kicker": "İLK 3 SEZON",
-        "baslik": "VINICIUS",
-        "alt_baslik": "GOL",
-        "etiket": "118 MAÇ"
-      }
-    },
-    {
-      "kelime": "altı",
-      "grafik": {
-        "tip": "halka",
-        "deger": 16,
-        "max": 25,
-        "kicker": "İLK 3 SEZON",
-        "baslik": "VINICIUS",
-        "alt_baslik": "ASİST",
-        "etiket": "TOPLAM 30 KATKI"
-      }
-    },
-    {
-      "kelime": "Arda'nın",
-      "foto": "arda_tanitim.jpg",
-      "etiket": "ARDA · İLK 3 SEZON"
-    },
-    {
-      "kelime": "on",
-      "grafik": {
-        "tip": "halka",
-        "deger": 18,
-        "max": 25,
-        "kicker": "İLK 3 SEZON",
-        "baslik": "ARDA GÜLER",
-        "alt_baslik": "GOL",
-        "etiket": "112 MAÇ"
-      }
-    },
-    {
-      "kelime": "yirmi",
-      "grafik": {
-        "tip": "halka",
-        "deger": 25,
-        "max": 25,
-        "kicker": "İLK 3 SEZON",
-        "baslik": "ARDA GÜLER",
-        "alt_baslik": "ASİST",
-        "etiket": "TOPLAM 43 KATKI"
-      }
-    },
-    {
-      "kelime": "Üstelik",
-      "grafik": {
-        "tip": "kiyas",
-        "kicker": "İLK 3 SEZON",
-        "baslik": "GOL + ASİST",
-        "satirlar": [
-          {
-            "ad": "VINICIUS",
-            "deger": 30,
-            "not": "118 MAÇ"
-          },
-          {
-            "ad": "ARDA",
-            "deger": 43,
-            "not": "112 MAÇ"
-          }
-        ],
-        "rozet": "+13 ARDA"
-      }
-    },
-    {
-      "kelime": "yıllarda",
-      "foto": "vini_sevinc.jpg",
-      "kesim": true,
-      "etiket": "GELECEĞİN YILDIZI"
-    },
-    {
-      "kelime": "Dördüncü",
-      "foto": "vini_sevinc.jpg",
-      "kesim": true,
-      "etiket": "4. SEZON: 22 GOL · 16 ASİST"
-    },
-    {
-      "kelime": "Arda",
-      "foto": "arda_2032.jpg",
-      "etiket": "ARDA ŞU AN 4. SEZONUNDA"
-    },
-    {
-      "kelime": "Fark",
-      "foto": "birlikte.jpg",
-      "kesim": true,
-      "etiket": "BELKİ SADECE İSİM"
-    },
-    {
-      "kelime": "Sence",
-      "foto": "arda_portre.jpg",
-      "sadece_zemin": true,
-      "son": [
-        "GÜLERİNHO",
-        "DEĞERİ BİLİNİYOR MU?"
-      ]
-    }
-  ],
-  "yayin": {
-    "youtube": "2026-12-14 23:00"
+  {
+   "kelime": "Ve",
+   "foto": "arda_2032.jpg",
+   "etiket": "DÜNYA YILDIZI DERDİK"
   },
-  "instagram": false,
-  "kapak": {
-    "foto": "arda_portre.jpg",
-    "ust": "ARDA",
-    "buyuk": "GÜLERİNHO?",
-    "rozet": "43 > 30",
-    "rozet_alt": "VINICIUS'TAN İYİ",
-    "boy": 0.66
+  {
+   "kelime": "Çünkü",
+   "foto": "birlikte.jpg",
+   "kesim": true,
+   "etiket": "ARDA vs VINICIUS"
+  },
+  {
+   "kelime": "Real",
+   "foto": "vini_tanitim.jpg",
+   "etiket": "VINICIUS · İLK 3 SEZON"
+  },
+  {
+   "kelime": "on",
+   "grafik": {
+    "tip": "halka",
+    "deger": 14,
+    "max": 25,
+    "kicker": "İLK 3 SEZON",
+    "baslik": "VINICIUS",
+    "alt_baslik": "GOL",
+    "etiket": "118 MAÇ"
+   }
+  },
+  {
+   "kelime": "altı",
+   "grafik": {
+    "tip": "halka",
+    "deger": 16,
+    "max": 25,
+    "kicker": "İLK 3 SEZON",
+    "baslik": "VINICIUS",
+    "alt_baslik": "ASİST",
+    "etiket": "TOPLAM 30 KATKI"
+   }
+  },
+  {
+   "kelime": "Arda'nın",
+   "foto": "arda_tanitim.jpg",
+   "etiket": "ARDA · İLK 3 SEZON"
+  },
+  {
+   "kelime": "on",
+   "grafik": {
+    "tip": "halka",
+    "deger": 18,
+    "max": 25,
+    "kicker": "İLK 3 SEZON",
+    "baslik": "ARDA GÜLER",
+    "alt_baslik": "GOL",
+    "etiket": "112 MAÇ"
+   }
+  },
+  {
+   "kelime": "yirmi",
+   "grafik": {
+    "tip": "halka",
+    "deger": 25,
+    "max": 25,
+    "kicker": "İLK 3 SEZON",
+    "baslik": "ARDA GÜLER",
+    "alt_baslik": "ASİST",
+    "etiket": "TOPLAM 43 KATKI"
+   }
+  },
+  {
+   "kelime": "Üstelik",
+   "grafik": {
+    "tip": "kiyas",
+    "kicker": "İLK 3 SEZON",
+    "baslik": "GOL + ASİST",
+    "satirlar": [
+     {
+      "ad": "VINICIUS",
+      "deger": 30,
+      "not": "118 MAÇ"
+     },
+     {
+      "ad": "ARDA",
+      "deger": 43,
+      "not": "112 MAÇ"
+     }
+    ],
+    "rozet": "+13 ARDA"
+   }
+  },
+  {
+   "kelime": "yıllarda",
+   "foto": "vini_sevinc.jpg",
+   "kesim": true,
+   "etiket": "GELECEĞİN YILDIZI"
+  },
+  {
+   "kelime": "Dördüncü",
+   "foto": "vini_sevinc.jpg",
+   "kesim": true,
+   "etiket": "4. SEZON: 22 GOL · 16 ASİST"
+  },
+  {
+   "kelime": "Arda",
+   "foto": "arda_2032.jpg",
+   "etiket": "ARDA ŞU AN 4. SEZONUNDA"
+  },
+  {
+   "kelime": "Fark",
+   "foto": "birlikte.jpg",
+   "kesim": true,
+   "etiket": "BELKİ SADECE İSİM"
+  },
+  {
+   "kelime": "Sence",
+   "foto": "arda_portre.jpg",
+   "sadece_zemin": true,
+   "son": [
+    "GÜLERİNHO",
+    "DEĞERİ BİLİNİYOR MU?"
+   ]
   }
+ ],
+ "yayin": {
+  "youtube": "2026-12-14 23:00"
+ },
+ "instagram": false,
+ "kapak": {
+  "kesim": "arda-gulerinho/kesim/arda_portre.png",
+  "ust": "ARDA",
+  "buyuk": "GÜLERİNHO?"
+ }
 }

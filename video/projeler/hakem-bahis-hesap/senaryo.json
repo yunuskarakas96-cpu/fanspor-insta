@@ -1,134 +1,132 @@
 {
-  "baslik": "Yasin Kol derbiye bahis mi oynadı? Hakemler dosyasında 6 gözaltı",
-  "tarz": "foto",
-  "durum": "yayında",
-  "metin": "İddiaya göre Yasin Kol, Beşiktaş-Fenerbahçe derbisine bahis oynamış olabilir. Nasıl yaptığına inanmayacaksın. Hakemler dosyasında bugün yeni operasyon yapıldı. Tutuklu hakem Yasin Kol'un telefonundan çıkan veriler incelendi ve altı kişi gözaltına alındı. Aralarında eski futbolcular Okan ve Orhan Terzi ile eski hakem Mustafa Kamil Abitoğlu var. İddiaya göre Kol, adı çıkmasın diye Orhan Terzi adına kayıtlı bir bahis hesabını kullandı. Basına yansıyan bilgiye göre savcılığın özel incelediği sekiz maçtan biri Fenerbahçe-Beşiktaş derbisi. MASAK raporuna göre Kol'un hesaplarında beş bin dokuz yüz yetmiş sekiz işlem var, toplam yüz otuz beş milyon lira. Kol suçlamaları reddediyor, soruşturma sürüyor ve gözaltındakiler hakkında henüz karar yok. Sence o derbi yeniden incelenmeli mi? Yorumlara yaz.",
-  "kanca": "İddiaya göre Yasin Kol, Beşiktaş-Fenerbahçe derbisine bahis oynamış olabilir. Nasıl yaptığına inanmayacaksın.",
-  "kanca_puan": 62.4,
-  "kanca_en": "Yasin Kol may have bet on the Besiktas-Fenerbahce derby. You won't believe how.",
-  "kanca_en_dosya": "video/projeler/hakem-bahis-hesap/kanca_en.txt",
-  "aciklama": "Yasin Kol derbiye bahis mi oynadı?\n\nHakemler dosyasında yeni dalga: Tutuklu hakem Yasin Kol'un dijital materyalleri üzerine yapılan incelemede eski futbolcular Okan ve Orhan Terzi, eski hakem Mustafa Kamil Abitoğlu dahil 6 kişi gözaltına alındı. İddiaya göre Kol, Orhan Terzi adına kayıtlı bir bahis hesabını kullandı. Basına göre savcılığın özel incelediği 8 maçtan biri Fenerbahçe-Beşiktaş derbisi. MASAK raporunda 5.978 işlem, 135 milyon TL. Kol suçlamaları reddediyor, soruşturma sürüyor, kimse hakkında karar yok.\n\nSence o derbi yeniden incelenmeli mi? Yorumlara yaz.\n\n#hakem #süperlig #bahis",
-  "etiketler": [
-    "hakemler dosyası",
-    "yasin kol",
-    "okan terzi",
-    "orhan terzi",
-    "mustafa kamil abitoğlu",
-    "yasa dışı bahis",
-    "mhk soruşturması",
-    "fenerbahçe beşiktaş",
-    "süper lig"
-  ],
-  "fotograf_istegi": [
-    "tamam: kullanıcı 7 fotoğraf gönderdi, Parma formalı fotoğraf konuyla ilgisiz olduğu için kullanılmadı (klip yok)"
-  ],
-  "not": "6 gözaltı ve isimler: Yeni Şafak, Habertürk, Sözcü, Fotospor, A Spor, Takvim, NTV, BirGün, Karar (18 Aralık 2026). Orhan Terzi adına hesap iddiası: Sözcü, Takvim ('gölge hesap'), Karar ('gizli hesap'). 135 milyon TL / 5.978 işlem MASAK raporu: NTV, Evrensel, Cumhuriyet (5 Ekim 2026). Fenerbahçe-Beşiktaş derbisinin 8 maç içinde olduğu: Sözcü ve Yaşam Gazetesi (iddia, metinde 'basına yansıyan'). Müstehcen görüntü/şantaj detayı bilerek kullanılmadı. Masumiyet karinesi: 'karar yok' ile kapanıyor. Yasin Kol Ekim 2026'da tutuklandı, suçlamaları reddediyor. Kullanıcı isteğiyle açılış derbi iddiasına çevrildi ('olabilir' ve 'iddiaya göre' ile). Terzi fotoğraflarında kimin kim olduğu doğrulanamadığı için isim yerine 'eski futbolcu' etiketi kullanıldı.",
-  "muzik": {
-    "prompt": "dark tense investigative news bed, low pulsing synth, ticking clock percussion, ominous strings, no vocals",
-    "ses": 0.22
+ "baslik": "Yasin Kol derbiye bahis mi oynadı? Hakemler dosyasında 6 gözaltı",
+ "tarz": "foto",
+ "durum": "yayında",
+ "metin": "İddiaya göre Yasin Kol, Beşiktaş-Fenerbahçe derbisine bahis oynamış olabilir. Nasıl yaptığına inanmayacaksın. Hakemler dosyasında bugün yeni operasyon yapıldı. Tutuklu hakem Yasin Kol'un telefonundan çıkan veriler incelendi ve altı kişi gözaltına alındı. Aralarında eski futbolcular Okan ve Orhan Terzi ile eski hakem Mustafa Kamil Abitoğlu var. İddiaya göre Kol, adı çıkmasın diye Orhan Terzi adına kayıtlı bir bahis hesabını kullandı. Basına yansıyan bilgiye göre savcılığın özel incelediği sekiz maçtan biri Fenerbahçe-Beşiktaş derbisi. MASAK raporuna göre Kol'un hesaplarında beş bin dokuz yüz yetmiş sekiz işlem var, toplam yüz otuz beş milyon lira. Kol suçlamaları reddediyor, soruşturma sürüyor ve gözaltındakiler hakkında henüz karar yok. Sence o derbi yeniden incelenmeli mi? Yorumlara yaz.",
+ "kanca": "İddiaya göre Yasin Kol, Beşiktaş-Fenerbahçe derbisine bahis oynamış olabilir. Nasıl yaptığına inanmayacaksın.",
+ "kanca_puan": 62.4,
+ "kanca_en": "Yasin Kol may have bet on the Besiktas-Fenerbahce derby. You won't believe how.",
+ "kanca_en_dosya": "video/projeler/hakem-bahis-hesap/kanca_en.txt",
+ "aciklama": "Yasin Kol derbiye bahis mi oynadı?\n\nHakemler dosyasında yeni dalga: Tutuklu hakem Yasin Kol'un dijital materyalleri üzerine yapılan incelemede eski futbolcular Okan ve Orhan Terzi, eski hakem Mustafa Kamil Abitoğlu dahil 6 kişi gözaltına alındı. İddiaya göre Kol, Orhan Terzi adına kayıtlı bir bahis hesabını kullandı. Basına göre savcılığın özel incelediği 8 maçtan biri Fenerbahçe-Beşiktaş derbisi. MASAK raporunda 5.978 işlem, 135 milyon TL. Kol suçlamaları reddediyor, soruşturma sürüyor, kimse hakkında karar yok.\n\nSence o derbi yeniden incelenmeli mi? Yorumlara yaz.\n\n#hakem #süperlig #bahis",
+ "etiketler": [
+  "hakemler dosyası",
+  "yasin kol",
+  "okan terzi",
+  "orhan terzi",
+  "mustafa kamil abitoğlu",
+  "yasa dışı bahis",
+  "mhk soruşturması",
+  "fenerbahçe beşiktaş",
+  "süper lig"
+ ],
+ "fotograf_istegi": [
+  "tamam: kullanıcı 7 fotoğraf gönderdi, Parma formalı fotoğraf konuyla ilgisiz olduğu için kullanılmadı (klip yok)"
+ ],
+ "not": "6 gözaltı ve isimler: Yeni Şafak, Habertürk, Sözcü, Fotospor, A Spor, Takvim, NTV, BirGün, Karar (18 Aralık 2026). Orhan Terzi adına hesap iddiası: Sözcü, Takvim ('gölge hesap'), Karar ('gizli hesap'). 135 milyon TL / 5.978 işlem MASAK raporu: NTV, Evrensel, Cumhuriyet (5 Ekim 2026). Fenerbahçe-Beşiktaş derbisinin 8 maç içinde olduğu: Sözcü ve Yaşam Gazetesi (iddia, metinde 'basına yansıyan'). Müstehcen görüntü/şantaj detayı bilerek kullanılmadı. Masumiyet karinesi: 'karar yok' ile kapanıyor. Yasin Kol Ekim 2026'da tutuklandı, suçlamaları reddediyor. Kullanıcı isteğiyle açılış derbi iddiasına çevrildi ('olabilir' ve 'iddiaya göre' ile). Terzi fotoğraflarında kimin kim olduğu doğrulanamadığı için isim yerine 'eski futbolcu' etiketi kullanıldı.",
+ "muzik": {
+  "prompt": "dark tense investigative news bed, low pulsing synth, ticking clock percussion, ominous strings, no vocals",
+  "ses": 0.22
+ },
+ "kaynak": "Sözcü, Habertürk, Yeni Şafak, NTV, Takvim, Fotospor, A Spor, Evrensel (18 Aralık / 5 Ekim 2026). https://sozcu.com.tr/son-dakika-veya-mhk-sorusturmasinda-yeni-gelisme-uc-eski-futbolcu-ve-uc-eski-hakem-gozaltinda-p390658 ; https://www.yenisafak.com/spor/mhk-sorusturmasinda-sicak-gelisme-flas-gozaltilar-var-4883873 ; https://www.ntv.com.tr/turkiye/yasin-kol-hakkindaki-masak-raporu-ortaya-cikti-1744904",
+ "kareler": [
+  {
+   "kelime": "İddiaya",
+   "foto": "kol-derbi.jpg",
+   "odak_x": 0.4,
+   "hook": [
+    "DERBİYE",
+    "BAHİS Mİ?"
+   ]
   },
-  "kaynak": "Sözcü, Habertürk, Yeni Şafak, NTV, Takvim, Fotospor, A Spor, Evrensel (18 Aralık / 5 Ekim 2026). https://sozcu.com.tr/son-dakika-veya-mhk-sorusturmasinda-yeni-gelisme-uc-eski-futbolcu-ve-uc-eski-hakem-gozaltinda-p390658 ; https://www.yenisafak.com/spor/mhk-sorusturmasinda-sicak-gelisme-flas-gozaltilar-var-4883873 ; https://www.ntv.com.tr/turkiye/yasin-kol-hakkindaki-masak-raporu-ortaya-cikti-1744904",
-  "kareler": [
-    {
-      "kelime": "İddiaya",
-      "foto": "kol-derbi.jpg",
-      "odak_x": 0.4,
-      "hook": [
-        "DERBİYE",
-        "BAHİS Mİ?"
-      ]
-    },
-    {
-      "kelime": "Hakemler",
-      "foto": "adliye.jpg",
-      "etiket": "HAKEMLER DOSYASI"
-    },
-    {
-      "kelime": "Tutuklu",
-      "foto": "kol-portre.jpg",
-      "etiket": "TUTUKLU HAKEM YASİN KOL"
-    },
-    {
-      "kelime": "altı",
-      "grafik": {
-        "tip": "halka",
-        "deger": 6,
-        "max": 6,
-        "kicker": "YENİ OPERASYON",
-        "baslik": "HAKEMLER DOSYASI",
-        "alt_baslik": "GÖZALTI",
-        "etiket": "3 ESKİ FUTBOLCU · 3 HAKEM"
-      }
-    },
-    {
-      "kelime": "futbolcular",
-      "foto": "terzi-1.jpg",
-      "odak_x": 0.5,
-      "etiket": "ESKİ FUTBOLCU · GÖZALTINDA"
-    },
-    {
-      "kelime": "Orhan",
-      "foto": "terzi-2.jpg",
-      "odak_x": 0.35,
-      "etiket": "ESKİ FUTBOLCU · GÖZALTINDA"
-    },
-    {
-      "kelime": "Abitoğlu",
-      "foto": "abitoglu.jpg",
-      "etiket": "ESKİ HAKEM · GÖZALTINDA"
-    },
-    {
-      "kelime": "adı",
-      "foto": "kol-portre.jpg",
-      "etiket": "BAŞKASI ADINA HESAP İDDİASI"
-    },
-    {
-      "kelime": "sekiz",
-      "grafik": {
-        "tip": "halka",
-        "deger": 1,
-        "max": 8,
-        "kicker": "ÖZEL İNCELEME",
-        "baslik": "8 MAÇTAN BİRİ",
-        "alt_baslik": "DERBİ",
-        "etiket": "FB-BJK DERBİSİ (İDDİA)"
-      }
-    },
-    {
-      "kelime": "MASAK",
-      "grafik": {
-        "tip": "halka",
-        "deger": 135,
-        "max": 135,
-        "kicker": "MASAK RAPORU",
-        "baslik": "YASİN KOL",
-        "alt_baslik": "MİLYON TL",
-        "etiket": "5.978 İŞLEM"
-      }
-    },
-    {
-      "kelime": "reddediyor",
-      "foto": "kol-derbi.jpg",
-      "odak_x": 0.4,
-      "etiket": "KOL SUÇLAMALARI REDDEDİYOR"
-    },
-    {
-      "kelime": "Sence",
-      "foto": "kol-portre.jpg",
-      "son": [
-        "DERBİ",
-        "İNCELENSİN Mİ?"
-      ]
-    }
-  ],
-  "kapak": {
-    "foto": "kol-portre.jpg",
-    "ust": "DERBİYE",
-    "buyuk": "BAHİS Mİ?",
-    "rozet": "135 MİLYON TL",
-    "rozet_alt": "MASAK RAPORU"
+  {
+   "kelime": "Hakemler",
+   "foto": "adliye.jpg",
+   "etiket": "HAKEMLER DOSYASI"
   },
-  "yayin": {
-    "youtube": "2026-12-18 16:43"
+  {
+   "kelime": "Tutuklu",
+   "foto": "kol-portre.jpg",
+   "etiket": "TUTUKLU HAKEM YASİN KOL"
+  },
+  {
+   "kelime": "altı",
+   "grafik": {
+    "tip": "halka",
+    "deger": 6,
+    "max": 6,
+    "kicker": "YENİ OPERASYON",
+    "baslik": "HAKEMLER DOSYASI",
+    "alt_baslik": "GÖZALTI",
+    "etiket": "3 ESKİ FUTBOLCU · 3 HAKEM"
+   }
+  },
+  {
+   "kelime": "futbolcular",
+   "foto": "terzi-1.jpg",
+   "odak_x": 0.5,
+   "etiket": "ESKİ FUTBOLCU · GÖZALTINDA"
+  },
+  {
+   "kelime": "Orhan",
+   "foto": "terzi-2.jpg",
+   "odak_x": 0.35,
+   "etiket": "ESKİ FUTBOLCU · GÖZALTINDA"
+  },
+  {
+   "kelime": "Abitoğlu",
+   "foto": "abitoglu.jpg",
+   "etiket": "ESKİ HAKEM · GÖZALTINDA"
+  },
+  {
+   "kelime": "adı",
+   "foto": "kol-portre.jpg",
+   "etiket": "BAŞKASI ADINA HESAP İDDİASI"
+  },
+  {
+   "kelime": "sekiz",
+   "grafik": {
+    "tip": "halka",
+    "deger": 1,
+    "max": 8,
+    "kicker": "ÖZEL İNCELEME",
+    "baslik": "8 MAÇTAN BİRİ",
+    "alt_baslik": "DERBİ",
+    "etiket": "FB-BJK DERBİSİ (İDDİA)"
+   }
+  },
+  {
+   "kelime": "MASAK",
+   "grafik": {
+    "tip": "halka",
+    "deger": 135,
+    "max": 135,
+    "kicker": "MASAK RAPORU",
+    "baslik": "YASİN KOL",
+    "alt_baslik": "MİLYON TL",
+    "etiket": "5.978 İŞLEM"
+   }
+  },
+  {
+   "kelime": "reddediyor",
+   "foto": "kol-derbi.jpg",
+   "odak_x": 0.4,
+   "etiket": "KOL SUÇLAMALARI REDDEDİYOR"
+  },
+  {
+   "kelime": "Sence",
+   "foto": "kol-portre.jpg",
+   "son": [
+    "DERBİ",
+    "İNCELENSİN Mİ?"
+   ]
   }
+ ],
+ "kapak": {
+  "kesim": "hakem-bahis-hesap/kesim/kol-portre.png",
+  "ust": "DERBİYE",
+  "buyuk": "BAHİS Mİ?"
+ },
+ "yayin": {
+  "youtube": "2026-12-18 16:43"
+ }
 }

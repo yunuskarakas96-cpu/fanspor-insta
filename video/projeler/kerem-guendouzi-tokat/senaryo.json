@@ -1,124 +1,122 @@
 {
-  "baslik": "Devre arasında Mattéo Guendouzi, Kerem Aktürkoğlu'na tokat attı iddiası",
-  "tarz": "foto",
-  "durum": "yayında",
-  "metin": "Devre arasında tek bir tokat. Fenerbahçe'nin cevabına inanmayacaksın. Gazeteci Haluk Yürekli canlı yayında iddia etti: {Liyon|Lyon}'la İstanbul'da oynanan maçın devre arasında, soyunma odasında {Mateo Gendüzi|Mattéo Guendouzi}, Kerem Aktürkoğlu'na tokat attı. Yürekli'ye göre takım arkadaşları araya girdi, olay büyümeden kapatıldı. Orada olmadığını ama birden fazla kaynaktan doğruladığını söylüyor. Fenerbahçe aynı gece sert bir açıklama yaptı: iddialar tamamen asılsız, amaç soyunma odamıza nifak sokmak. Üstelik Kerem'e Suudi ekibi {Neom|NEOM} talip, ama Kerem gitmek istemiyor. Sence kim haklı, Yürekli mi Fenerbahçe mi? Yorumlara yaz.",
-  "kanca": "Devre arasında tek bir tokat. Fenerbahçe'nin cevabına inanmayacaksın.",
-  "kanca_puan": 79.4,
-  "kanca_en": "One slap at half-time. You won't believe what Fenerbahce said.",
-  "kanca_en_dosya": "video/projeler/kerem-guendouzi-tokat/kanca_en.txt",
-  "aciklama": "Devre arasında tokat mı atıldı?\n\nGazeteci Haluk Yürekli, Lyon maçının devre arasında Mattéo Guendouzi'nin Kerem Aktürkoğlu'na tokat attığını iddia etti. Fenerbahçe ise aynı gece yalanladı: \"Tamamen asılsız, soyunma odamıza nifak sokmaya yönelik.\"\n\nSence kim haklı, Yürekli mi Fenerbahçe mi? Yorumlara yaz.\n\n#fenerbahçe #keremaktürkoğlu #guendouzi",
-  "etiketler": [
-    "fenerbahçe",
-    "kerem aktürkoğlu",
-    "guendouzi",
-    "tokat",
-    "soyunma odası",
-    "haluk yürekli",
-    "lyon",
-    "neom",
-    "süper lig"
-  ],
-  "fotograf_istegi": [
-    "tamam: kullanıcı 6 fotoğraf gönderdi (klip yok; Kerem-Guendouzi aynı karede foto yok)"
-  ],
-  "not": "İddia tek kaynaklı (Haluk Yürekli, 17 Aralık akşamı canlı yayın). Fenerbahçe 18 Aralık gecesi resmen yalanladı: 'tamamen asılsız', 'soyunma odamıza nifak sokmaya yönelik' (Fanatik ve 11 kaynak, 18 Aralık 04:00 bülteni). Başlık ve metin 'iddia' çizgisinde kalmalı; kulübün yalanlamasına rağmen olay kesin bilgi gibi yazılırsa yanıltıcı olur. NEOM bilgisi: A Spor + 8 kaynak (17 Aralık).",
-  "muzik": {
-    "prompt": "tense dark cinematic suspense beat, low pulsing synth, ticking percussion, dramatic hits, no vocals",
-    "ses": 0.22
+ "baslik": "Devre arasında Mattéo Guendouzi, Kerem Aktürkoğlu'na tokat attı iddiası",
+ "tarz": "foto",
+ "durum": "yayında",
+ "metin": "Devre arasında tek bir tokat. Fenerbahçe'nin cevabına inanmayacaksın. Gazeteci Haluk Yürekli canlı yayında iddia etti: {Liyon|Lyon}'la İstanbul'da oynanan maçın devre arasında, soyunma odasında {Mateo Gendüzi|Mattéo Guendouzi}, Kerem Aktürkoğlu'na tokat attı. Yürekli'ye göre takım arkadaşları araya girdi, olay büyümeden kapatıldı. Orada olmadığını ama birden fazla kaynaktan doğruladığını söylüyor. Fenerbahçe aynı gece sert bir açıklama yaptı: iddialar tamamen asılsız, amaç soyunma odamıza nifak sokmak. Üstelik Kerem'e Suudi ekibi {Neom|NEOM} talip, ama Kerem gitmek istemiyor. Sence kim haklı, Yürekli mi Fenerbahçe mi? Yorumlara yaz.",
+ "kanca": "Devre arasında tek bir tokat. Fenerbahçe'nin cevabına inanmayacaksın.",
+ "kanca_puan": 79.4,
+ "kanca_en": "One slap at half-time. You won't believe what Fenerbahce said.",
+ "kanca_en_dosya": "video/projeler/kerem-guendouzi-tokat/kanca_en.txt",
+ "aciklama": "Devre arasında tokat mı atıldı?\n\nGazeteci Haluk Yürekli, Lyon maçının devre arasında Mattéo Guendouzi'nin Kerem Aktürkoğlu'na tokat attığını iddia etti. Fenerbahçe ise aynı gece yalanladı: \"Tamamen asılsız, soyunma odamıza nifak sokmaya yönelik.\"\n\nSence kim haklı, Yürekli mi Fenerbahçe mi? Yorumlara yaz.\n\n#fenerbahçe #keremaktürkoğlu #guendouzi",
+ "etiketler": [
+  "fenerbahçe",
+  "kerem aktürkoğlu",
+  "guendouzi",
+  "tokat",
+  "soyunma odası",
+  "haluk yürekli",
+  "lyon",
+  "neom",
+  "süper lig"
+ ],
+ "fotograf_istegi": [
+  "tamam: kullanıcı 6 fotoğraf gönderdi (klip yok; Kerem-Guendouzi aynı karede foto yok)"
+ ],
+ "not": "İddia tek kaynaklı (Haluk Yürekli, 17 Aralık akşamı canlı yayın). Fenerbahçe 18 Aralık gecesi resmen yalanladı: 'tamamen asılsız', 'soyunma odamıza nifak sokmaya yönelik' (Fanatik ve 11 kaynak, 18 Aralık 04:00 bülteni). Başlık ve metin 'iddia' çizgisinde kalmalı; kulübün yalanlamasına rağmen olay kesin bilgi gibi yazılırsa yanıltıcı olur. NEOM bilgisi: A Spor + 8 kaynak (17 Aralık).",
+ "muzik": {
+  "prompt": "tense dark cinematic suspense beat, low pulsing synth, ticking percussion, dramatic hits, no vocals",
+  "ses": 0.22
+ },
+ "kaynak": "Yeni Şafak, TGRT Haber, Süper Haber, Evrensel, Haber Global, Memurlar.net, 12punto, ABC Gazetesi (17 Aralık 2026). https://www.tgrthaber.com/spor/fenerbahcede-tokat-krizi-guendouzi-ile-kerem-akturkoglu-birbirine-girdi-gundem-yarata-3377829 ; NEOM: https://www.aspor.com.tr/fenerbahce/2026/12/17/kerem-akturkoglu-fenerbahceden-ayrilacak-mi-verdigi-karar-belli-oldu ; Yalanlama: https://www.fanatik.com.tr/fenerbahce/son-dakika-fenerbahceden-kerem-akturkoglu-aciklamasi-guendouzi-ile-kavga-iddialarina-yanit-2648539",
+ "kareler": [
+  {
+   "kelime": "Devre",
+   "foto": "tunel.jpg",
+   "hook": [
+    "DEVRE ARASINDA",
+    "TOKAT?"
+   ]
   },
-  "kaynak": "Yeni Şafak, TGRT Haber, Süper Haber, Evrensel, Haber Global, Memurlar.net, 12punto, ABC Gazetesi (17 Aralık 2026). https://www.tgrthaber.com/spor/fenerbahcede-tokat-krizi-guendouzi-ile-kerem-akturkoglu-birbirine-girdi-gundem-yarata-3377829 ; NEOM: https://www.aspor.com.tr/fenerbahce/2026/12/17/kerem-akturkoglu-fenerbahceden-ayrilacak-mi-verdigi-karar-belli-oldu ; Yalanlama: https://www.fanatik.com.tr/fenerbahce/son-dakika-fenerbahceden-kerem-akturkoglu-aciklamasi-guendouzi-ile-kavga-iddialarina-yanit-2648539",
-  "kareler": [
-    {
-      "kelime": "Devre",
-      "foto": "tunel.jpg",
-      "hook": [
-        "DEVRE ARASINDA",
-        "TOKAT?"
-      ]
-    },
-    {
-      "kelime": "cevabına",
-      "foto": "soyunma.jpg",
-      "etiket": "FENERBAHÇE'NİN CEVABI"
-    },
-    {
-      "kelime": "Gazeteci",
-      "foto": "yurekli.jpg",
-      "odak_x": 0.43,
-      "etiket": "HALUK YÜREKLİ"
-    },
-    {
-      "kelime": "iddia",
-      "foto": "yurekli.jpg",
-      "odak_x": 0.43,
-      "etiket": "CANLI YAYINDA İDDİA"
-    },
-    {
-      "kelime": "oynanan",
-      "foto": "guendouzi-lyon.jpg",
-      "odak_x": 0.65,
-      "etiket": "FENERBAHÇE - LYON"
-    },
-    {
-      "kelime": "soyunma",
-      "foto": "soyunma.jpg",
-      "etiket": "DEVRE ARASI · SOYUNMA ODASI"
-    },
-    {
-      "kelime": "odasında",
-      "foto": "guendouzi-bagiris.jpg",
-      "etiket": "MATTÉO GUENDOUZI"
-    },
-    {
-      "kelime": "tokat",
-      "foto": "kerem.jpg",
-      "etiket": "KEREM AKTÜRKOĞLU"
-    },
-    {
-      "kelime": "takım",
-      "foto": "guendouzi-lyon.jpg",
-      "odak_x": 0.65,
-      "etiket": "ARAYA GİRİLDİ (İDDİA)"
-    },
-    {
-      "kelime": "Orada",
-      "foto": "yurekli.jpg",
-      "odak_x": 0.43,
-      "etiket": "\"BİRDEN FAZLA KAYNAK\""
-    },
-    {
-      "kelime": "aynı",
-      "foto": "soyunma.jpg",
-      "etiket": "FENERBAHÇE: \"TAMAMEN ASILSIZ\""
-    },
-    {
-      "kelime": "amaç",
-      "foto": "tunel.jpg",
-      "etiket": "\"NİFAK SOKMAYA YÖNELİK\""
-    },
-    {
-      "kelime": "Üstelik",
-      "foto": "kerem.jpg",
-      "etiket": "NEOM TALİP · KEREM GİTMEK İSTEMİYOR"
-    },
-    {
-      "kelime": "Sence",
-      "foto": "guendouzi-bagiris.jpg",
-      "son": [
-        "KİM",
-        "HAKLI?"
-      ]
-    }
-  ],
-  "kapak": {
-    "foto": "kerem.jpg",
-    "ust": "DEVRE ARASI",
-    "buyuk": "TOKAT?",
-    "rozet": "YALANLADI",
-    "rozet_alt": "FENERBAHÇE"
+  {
+   "kelime": "cevabına",
+   "foto": "soyunma.jpg",
+   "etiket": "FENERBAHÇE'NİN CEVABI"
   },
-  "yayin": {
-    "youtube": "2026-12-18 15:50"
+  {
+   "kelime": "Gazeteci",
+   "foto": "yurekli.jpg",
+   "odak_x": 0.43,
+   "etiket": "HALUK YÜREKLİ"
+  },
+  {
+   "kelime": "iddia",
+   "foto": "yurekli.jpg",
+   "odak_x": 0.43,
+   "etiket": "CANLI YAYINDA İDDİA"
+  },
+  {
+   "kelime": "oynanan",
+   "foto": "guendouzi-lyon.jpg",
+   "odak_x": 0.65,
+   "etiket": "FENERBAHÇE - LYON"
+  },
+  {
+   "kelime": "soyunma",
+   "foto": "soyunma.jpg",
+   "etiket": "DEVRE ARASI · SOYUNMA ODASI"
+  },
+  {
+   "kelime": "odasında",
+   "foto": "guendouzi-bagiris.jpg",
+   "etiket": "MATTÉO GUENDOUZI"
+  },
+  {
+   "kelime": "tokat",
+   "foto": "kerem.jpg",
+   "etiket": "KEREM AKTÜRKOĞLU"
+  },
+  {
+   "kelime": "takım",
+   "foto": "guendouzi-lyon.jpg",
+   "odak_x": 0.65,
+   "etiket": "ARAYA GİRİLDİ (İDDİA)"
+  },
+  {
+   "kelime": "Orada",
+   "foto": "yurekli.jpg",
+   "odak_x": 0.43,
+   "etiket": "\"BİRDEN FAZLA KAYNAK\""
+  },
+  {
+   "kelime": "aynı",
+   "foto": "soyunma.jpg",
+   "etiket": "FENERBAHÇE: \"TAMAMEN ASILSIZ\""
+  },
+  {
+   "kelime": "amaç",
+   "foto": "tunel.jpg",
+   "etiket": "\"NİFAK SOKMAYA YÖNELİK\""
+  },
+  {
+   "kelime": "Üstelik",
+   "foto": "kerem.jpg",
+   "etiket": "NEOM TALİP · KEREM GİTMEK İSTEMİYOR"
+  },
+  {
+   "kelime": "Sence",
+   "foto": "guendouzi-bagiris.jpg",
+   "son": [
+    "KİM",
+    "HAKLI?"
+   ]
   }
+ ],
+ "kapak": {
+  "kesim": "kerem-guendouzi-tokat/kesim/kerem.png",
+  "ust": "DEVRE ARASI",
+  "buyuk": "TOKAT MI?"
+ },
+ "yayin": {
+  "youtube": "2026-12-18 15:50"
+ }
 }

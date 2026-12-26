@@ -1,106 +1,111 @@
 {
-  "tarz": "foto",
-  "baslik": "Tarihin en yeteneklisi mi? | Ronaldinho",
-  "aciklama": "Belki en büyük futbolcu olamadı ama birçoğu için tarihin en yeteneklisi oydu. 2002 Dünya Kupası, 2005 Ballon d'Or, Bernabéu'da ayakta alkış.\n\nSence tarihin en yetenekli futbolcusu kim? Yorumlara yaz.\n\n#ronaldinho #barcelona #futbol",
-  "etiketler": [
-    "ronaldinho",
-    "barcelona",
-    "ballon d'or",
-    "bernabeu",
-    "futbol efsaneleri"
-  ],
-  "metin": "Belki en büyük futbolcu olamadı. Ama birçoğu için tarihin en yeteneklisi oydu. Ronaldinho. Futbolu bir iş gibi değil, bir oyun gibi oynadı. Yirmi iki yaşında Dünya Kupası'nı kazandı. Barcelona'ya geldiğinde kulüp zor günlerdeydi. İki yıl sonra {Balon dor|Ballon d'Or} onun ellerindeydi. On dokuz Kasım iki bin beş, {Bernabeu.|Bernabéu.} Rakip taraftar ayağa kalktı ve onu alkışladı. Bunu ondan önce yaşayan tek Barcelona oyuncusu Maradona'ydı. Ertesi yıl Şampiyonlar Ligi geldi. Sonra form düştü ve veda erken geldi. Zirvede kaldığı süre kısaydı. Ama o yıllarda futbol hiç bu kadar eğlenceli olmamıştı. Sence tarihin en yetenekli futbolcusu kim? Yorumlara yaz.",
-  "muzik": {
-    "prompt": "nostalgic emotional cinematic piano with samba percussion, uplifting, warm, no vocals",
-    "ses": 0.22
+ "tarz": "foto",
+ "baslik": "Tarihin en yeteneklisi mi? | Ronaldinho",
+ "aciklama": "Belki en büyük futbolcu olamadı ama birçoğu için tarihin en yeteneklisi oydu. 2002 Dünya Kupası, 2005 Ballon d'Or, Bernabéu'da ayakta alkış.\n\nSence tarihin en yetenekli futbolcusu kim? Yorumlara yaz.\n\n#ronaldinho #barcelona #futbol",
+ "etiketler": [
+  "ronaldinho",
+  "barcelona",
+  "ballon d'or",
+  "bernabeu",
+  "futbol efsaneleri"
+ ],
+ "metin": "Belki en büyük futbolcu olamadı. Ama birçoğu için tarihin en yeteneklisi oydu. Ronaldinho. Futbolu bir iş gibi değil, bir oyun gibi oynadı. Yirmi iki yaşında Dünya Kupası'nı kazandı. Barcelona'ya geldiğinde kulüp zor günlerdeydi. İki yıl sonra {Balon dor|Ballon d'Or} onun ellerindeydi. On dokuz Kasım iki bin beş, {Bernabeu.|Bernabéu.} Rakip taraftar ayağa kalktı ve onu alkışladı. Bunu ondan önce yaşayan tek Barcelona oyuncusu Maradona'ydı. Ertesi yıl Şampiyonlar Ligi geldi. Sonra form düştü ve veda erken geldi. Zirvede kaldığı süre kısaydı. Ama o yıllarda futbol hiç bu kadar eğlenceli olmamıştı. Sence tarihin en yetenekli futbolcusu kim? Yorumlara yaz.",
+ "muzik": {
+  "prompt": "nostalgic emotional cinematic piano with samba percussion, uplifting, warm, no vocals",
+  "ses": 0.22
+ },
+ "kareler": [
+  {
+   "kelime": "Belki",
+   "foto": "barca_gulus.jpg",
+   "kesim": true,
+   "hook": [
+    "BELKİ EN BÜYÜĞÜ DEĞİL",
+    "EN YETENEKLİ"
+   ]
   },
-  "kareler": [
-    {
-      "kelime": "Belki",
-      "foto": "barca_gulus.jpg",
-      "kesim": true,
-      "hook": [
-        "BELKİ EN BÜYÜĞÜ DEĞİL",
-        "EN YETENEKLİ"
-      ]
-    },
-    {
-      "kelime": "Ronaldinho.",
-      "video": "performans.mp4",
-      "bas": 5.4,
-      "etiket": "RONALDINHO"
-    },
-    {
-      "kelime": "Futbolu",
-      "video": "rovasata.mp4",
-      "bas": 0.0
-    },
-    {
-      "kelime": "Yirmi",
-      "foto": "dk2002.jpg",
-      "kesim": true,
-      "etiket": "2002 DÜNYA KUPASI"
-    },
-    {
-      "kelime": "Barcelona'ya",
-      "video": "performans.mp4",
-      "bas": 0.0,
-      "etiket": "2003 · BARCELONA"
-    },
-    {
-      "kelime": "İki",
-      "foto": "barca_gulus.jpg",
-      "sadece_zemin": true,
-      "sayac": 2005,
-      "sayac_sabit": true,
-      "sayac_alt": "BALLON D'OR"
-    },
-    {
-      "kelime": "On",
-      "video": "bernabeu.mp4",
-      "bas": 0.0,
-      "etiket": "19 KASIM 2005 · BERNABÉU"
-    },
-    {
-      "kelime": "Rakip",
-      "video": "bernabeu.mp4",
-      "bas": 11.8,
-      "etiket": "RAKİP TARAFTAR AYAKTA"
-    },
-    {
-      "kelime": "Bunu",
-      "video": "bernabeu.mp4",
-      "bas": 14.6,
-      "etiket": "ONDAN ÖNCE SADECE MARADONA"
-    },
-    {
-      "kelime": "Ertesi",
-      "video": "performans.mp4",
-      "bas": 3.0,
-      "etiket": "2006 ŞAMPİYONLAR LİGİ"
-    },
-    {
-      "kelime": "Sonra",
-      "video": "performans.mp4",
-      "bas": 6.8,
-      "etiket": "2008 · VEDA"
-    },
-    {
-      "kelime": "Ama",
-      "video": "bernabeu.mp4",
-      "bas": 8.3
-    },
-    {
-      "kelime": "Sence",
-      "foto": "barca_gulus.jpg",
-      "sadece_zemin": true,
-      "son": [
-        "RONALDINHO",
-        "EN YETENEKLİ KİM?"
-      ]
-    }
-  ],
-  "yayin": {
-    "youtube": "2026-12-14 11:00"
+  {
+   "kelime": "Ronaldinho.",
+   "video": "performans.mp4",
+   "bas": 5.4,
+   "etiket": "RONALDINHO"
+  },
+  {
+   "kelime": "Futbolu",
+   "video": "rovasata.mp4",
+   "bas": 0.0
+  },
+  {
+   "kelime": "Yirmi",
+   "foto": "dk2002.jpg",
+   "kesim": true,
+   "etiket": "2002 DÜNYA KUPASI"
+  },
+  {
+   "kelime": "Barcelona'ya",
+   "video": "performans.mp4",
+   "bas": 0.0,
+   "etiket": "2003 · BARCELONA"
+  },
+  {
+   "kelime": "İki",
+   "foto": "barca_gulus.jpg",
+   "sadece_zemin": true,
+   "sayac": 2005,
+   "sayac_sabit": true,
+   "sayac_alt": "BALLON D'OR"
+  },
+  {
+   "kelime": "On",
+   "video": "bernabeu.mp4",
+   "bas": 0.0,
+   "etiket": "19 KASIM 2005 · BERNABÉU"
+  },
+  {
+   "kelime": "Rakip",
+   "video": "bernabeu.mp4",
+   "bas": 11.8,
+   "etiket": "RAKİP TARAFTAR AYAKTA"
+  },
+  {
+   "kelime": "Bunu",
+   "video": "bernabeu.mp4",
+   "bas": 14.6,
+   "etiket": "ONDAN ÖNCE SADECE MARADONA"
+  },
+  {
+   "kelime": "Ertesi",
+   "video": "performans.mp4",
+   "bas": 3.0,
+   "etiket": "2006 ŞAMPİYONLAR LİGİ"
+  },
+  {
+   "kelime": "Sonra",
+   "video": "performans.mp4",
+   "bas": 6.8,
+   "etiket": "2008 · VEDA"
+  },
+  {
+   "kelime": "Ama",
+   "video": "bernabeu.mp4",
+   "bas": 8.3
+  },
+  {
+   "kelime": "Sence",
+   "foto": "barca_gulus.jpg",
+   "sadece_zemin": true,
+   "son": [
+    "RONALDINHO",
+    "EN YETENEKLİ KİM?"
+   ]
   }
+ ],
+ "yayin": {
+  "youtube": "2026-12-14 11:00"
+ },
+ "kapak": {
+  "kesim": "ronaldinho/kesim/barca_gulus.png",
+  "ust": "TARİHİN",
+  "buyuk": "EN YETENEKLİSİ"
+ }
 }

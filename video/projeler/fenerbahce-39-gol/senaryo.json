@@ -1,176 +1,174 @@
 {
-  "baslik": "Fenerbahçe 39 gol attı, yine de 5. sırada | Son 40 sezonda ilk",
-  "tarz": "foto",
-  "durum": "hazır",
-  "metin": "Fenerbahçe: otuz dokuz gol, artı yirmi dört averaj, yine de beşinci. Kırk yıllık istatistiğe inanmayacaksın. Fenerbahçe ligde on altı maçta otuz dokuz gol attı, sadece on beş gol yedi. Ama puan tablosu başka bir şey söylüyor: sekiz galibiyet, dört beraberlik, dört yenilgi, yirmi sekiz puan. Lider Galatasaray'ın on bir puan gerisinde, beşinci sırada. Son kırk sezonda Fenerbahçe bu noktada on kez otuz dokuz ve üstü gol attı. Dokuzunda en az otuz puanla ilk dörtteydi. Otuz puanın altında kalan tek sezon bu. Emre Belözoğlu ne diyor? Bitiricilik sorununu aşıp takviye yaparsak daha iyi olacağız. Ama ara transferin ilk imzası olarak beklenen Arsenal'in stoperi {Kristiyan Moskera|Cristhian Mosquera} de gelmiyor. İtalyan gazeteci {Mateo Moretto|Matteo Moretto}, oyuncunun ocakta ayrılmak istemediğini duyurdu. Sence Fenerbahçe'nin sorunu ne: forvet mi, savunma mı, hoca mı? Yorumlara yaz.",
-  "kanca": "Fenerbahçe: otuz dokuz gol, artı yirmi dört averaj, yine de beşinci. Kırk yıllık istatistiğe inanmayacaksın.",
-  "kanca_puan": 93.8,
-  "kanca_en": "Fenerbahce: 39 goals, +24, still 5th. You won't believe the 40-year stat.",
-  "kanca_en_dosya": "video/projeler/fenerbahce-39-gol/kanca_en.txt",
-  "aciklama": "Fenerbahçe 16 maçta 39 gol attı, averajı +24. Yine de 28 puanla 5. sırada, lider Galatasaray'ın 11 puan gerisinde.\n\nSon 40 sezonda bu noktada 39 ve üstü gol atılan 10 sezonun 9'unda Fenerbahçe en az 30 puanla ilk dörtteydi. 30 puanın altında kalınan tek sezon bu. Üstüne ara transferin ilk imzası olarak beklenen Mosquera da Arsenal'den ayrılmıyor.\n\nSence sorun ne: forvet mi, savunma mı, hoca mı? Yorumlara yaz.\n\n#fenerbahçe #süperlig #emrebelözoğlu",
-  "etiketler": [
-    "fenerbahçe",
-    "fenerbahçe 39 gol",
-    "fenerbahçe puan durumu",
-    "fenerbahçe 5. sıra",
-    "emre belözoğlu",
-    "mosquera",
-    "fenerbahçe transfer",
-    "süper lig",
-    "son 40 sezon",
-    "fenerbahçe kriz"
-  ],
-  "fotograf_istegi": [
-    "tamam: kullanıcı 7 fotoğraf + 1 klip gönderdi (21 Aralık). fb-uzgun yerine kasimpasa/kasimpasa2 kullanıldı; klip FB-Trabzonspor gol ve sevinç (fb-gol.mp4)."
-  ],
-  "not": "Rakamlar: Sporx 'Son 40 sezonda böyle bir Fenerbahçe yok' (21 Aralık 2026): 16 hafta, 8G 4B 4M, 28 puan, 5. sıra, 39 attı 15 yedi (+24); Galatasaray 39, Beşiktaş 35, Trabzonspor 34, Amedspor 33. 39+ gollü 10 sezonun 9'u 30+ puan ve ilk dört; bu sezon tek istisna. Makale 39/40 sezon ifadesini karışık kullanıyor; metinde başlıktaki 'son kırk sezon' kullanıldı. Emre sözü: Sporx 'Emre Belözoğlu'ndan transfer mesajı' (ekibiyle toplantıda söylediği bildirildi). Mosquera: Matteo Moretto haberi; Ajansspor, Sözcü, NTV Spor, Evrensel, yorumla.net (5 kaynak). Fenerbahçe yarın Türkiye Kupası'nda Erzincanspor ile oynuyor; maç sonucu videodan önce gelirse güncelle.",
-  "muzik": {
-    "prompt": "tense dramatic cinematic underscore, ticking pulse, low strings, building drums, debate mood, no vocals",
-    "ses": 0.22
+ "baslik": "Fenerbahçe 39 gol attı, yine de 5. sırada | Son 40 sezonda ilk",
+ "tarz": "foto",
+ "durum": "hazır",
+ "metin": "Fenerbahçe: otuz dokuz gol, artı yirmi dört averaj, yine de beşinci. Kırk yıllık istatistiğe inanmayacaksın. Fenerbahçe ligde on altı maçta otuz dokuz gol attı, sadece on beş gol yedi. Ama puan tablosu başka bir şey söylüyor: sekiz galibiyet, dört beraberlik, dört yenilgi, yirmi sekiz puan. Lider Galatasaray'ın on bir puan gerisinde, beşinci sırada. Son kırk sezonda Fenerbahçe bu noktada on kez otuz dokuz ve üstü gol attı. Dokuzunda en az otuz puanla ilk dörtteydi. Otuz puanın altında kalan tek sezon bu. Emre Belözoğlu ne diyor? Bitiricilik sorununu aşıp takviye yaparsak daha iyi olacağız. Ama ara transferin ilk imzası olarak beklenen Arsenal'in stoperi {Kristiyan Moskera|Cristhian Mosquera} de gelmiyor. İtalyan gazeteci {Mateo Moretto|Matteo Moretto}, oyuncunun ocakta ayrılmak istemediğini duyurdu. Sence Fenerbahçe'nin sorunu ne: forvet mi, savunma mı, hoca mı? Yorumlara yaz.",
+ "kanca": "Fenerbahçe: otuz dokuz gol, artı yirmi dört averaj, yine de beşinci. Kırk yıllık istatistiğe inanmayacaksın.",
+ "kanca_puan": 93.8,
+ "kanca_en": "Fenerbahce: 39 goals, +24, still 5th. You won't believe the 40-year stat.",
+ "kanca_en_dosya": "video/projeler/fenerbahce-39-gol/kanca_en.txt",
+ "aciklama": "Fenerbahçe 16 maçta 39 gol attı, averajı +24. Yine de 28 puanla 5. sırada, lider Galatasaray'ın 11 puan gerisinde.\n\nSon 40 sezonda bu noktada 39 ve üstü gol atılan 10 sezonun 9'unda Fenerbahçe en az 30 puanla ilk dörtteydi. 30 puanın altında kalınan tek sezon bu. Üstüne ara transferin ilk imzası olarak beklenen Mosquera da Arsenal'den ayrılmıyor.\n\nSence sorun ne: forvet mi, savunma mı, hoca mı? Yorumlara yaz.\n\n#fenerbahçe #süperlig #emrebelözoğlu",
+ "etiketler": [
+  "fenerbahçe",
+  "fenerbahçe 39 gol",
+  "fenerbahçe puan durumu",
+  "fenerbahçe 5. sıra",
+  "emre belözoğlu",
+  "mosquera",
+  "fenerbahçe transfer",
+  "süper lig",
+  "son 40 sezon",
+  "fenerbahçe kriz"
+ ],
+ "fotograf_istegi": [
+  "tamam: kullanıcı 7 fotoğraf + 1 klip gönderdi (21 Aralık). fb-uzgun yerine kasimpasa/kasimpasa2 kullanıldı; klip FB-Trabzonspor gol ve sevinç (fb-gol.mp4)."
+ ],
+ "not": "Rakamlar: Sporx 'Son 40 sezonda böyle bir Fenerbahçe yok' (21 Aralık 2026): 16 hafta, 8G 4B 4M, 28 puan, 5. sıra, 39 attı 15 yedi (+24); Galatasaray 39, Beşiktaş 35, Trabzonspor 34, Amedspor 33. 39+ gollü 10 sezonun 9'u 30+ puan ve ilk dört; bu sezon tek istisna. Makale 39/40 sezon ifadesini karışık kullanıyor; metinde başlıktaki 'son kırk sezon' kullanıldı. Emre sözü: Sporx 'Emre Belözoğlu'ndan transfer mesajı' (ekibiyle toplantıda söylediği bildirildi). Mosquera: Matteo Moretto haberi; Ajansspor, Sözcü, NTV Spor, Evrensel, yorumla.net (5 kaynak). Fenerbahçe yarın Türkiye Kupası'nda Erzincanspor ile oynuyor; maç sonucu videodan önce gelirse güncelle.",
+ "muzik": {
+  "prompt": "tense dramatic cinematic underscore, ticking pulse, low strings, building drums, debate mood, no vocals",
+  "ses": 0.22
+ },
+ "kaynak": "Sporx (21 Aralık 2026) https://www.sporx.com/son-40-sezonda-boyle-bir-fenerbahce-yok-SXHBQ1187462SXQ ; Ajansspor https://ajansspor.com/haber/fenerbahceye-transferde-sok-haber-istanbula-gelmesi-bekleniyordu-741437 ; https://www.yorumla.net/spor/futbol/fenerbahce-nin-anlastigi-iddia-edilen-mosquera-arsenal-den-ayrilmiyor/144498 ; https://www.sozcu.com.tr/fenerbahce-yi-transferde-yikan-haber-istanbul-a-gelmesi-bekleniyordu-p392357",
+ "kareler": [
+  {
+   "kelime": "Fenerbahçe:",
+   "foto": "emre-uzgun.jpg",
+   "hook": [
+    "39 GOL",
+    "YİNE DE 5."
+   ]
   },
-  "kaynak": "Sporx (21 Aralık 2026) https://www.sporx.com/son-40-sezonda-boyle-bir-fenerbahce-yok-SXHBQ1187462SXQ ; Ajansspor https://ajansspor.com/haber/fenerbahceye-transferde-sok-haber-istanbula-gelmesi-bekleniyordu-741437 ; https://www.yorumla.net/spor/futbol/fenerbahce-nin-anlastigi-iddia-edilen-mosquera-arsenal-den-ayrilmiyor/144498 ; https://www.sozcu.com.tr/fenerbahce-yi-transferde-yikan-haber-istanbul-a-gelmesi-bekleniyordu-p392357",
-  "kareler": [
-    {
-      "kelime": "Fenerbahçe:",
-      "foto": "emre-uzgun.jpg",
-      "hook": [
-        "39 GOL",
-        "YİNE DE 5."
-      ]
-    },
-    {
-      "kelime": "Kırk",
-      "foto": "kadikoy.jpg",
-      "etiket": "40 YILLIK İSTATİSTİK"
-    },
-    {
-      "kelime": "ligde",
-      "grafik": {
-        "tip": "halka",
-        "deger": 39,
-        "max": 48,
-        "kicker": "16 MAÇ",
-        "baslik": "FENERBAHÇE",
-        "alt_baslik": "GOL",
-        "etiket": "AVERAJ +24"
-      }
-    },
-    {
-      "kelime": "attı,",
-      "video": "fb-gol.mp4",
-      "bas": 2.0,
-      "etiket": "BU SEZON 39 GOL"
-    },
-    {
-      "kelime": "sadece",
-      "foto": "kasimpasa2.jpg",
-      "etiket": "SADECE 15 GOL YEDİ"
-    },
-    {
-      "kelime": "Ama",
-      "video": "fb-gol.mp4",
-      "bas": 9.0,
-      "etiket": "GOL VAR, PUAN YOK"
-    },
-    {
-      "kelime": "sekiz",
-      "foto": "kasimpasa.jpg",
-      "odak_x": 0.55,
-      "etiket": "8G · 4B · 4M · 28 PUAN"
-    },
-    {
-      "kelime": "Lider",
-      "grafik": {
-        "tip": "kiyas",
-        "kicker": "16. HAFTA",
-        "baslik": "PUAN",
-        "satirlar": [
-          {
-            "ad": "GALATASARAY",
-            "deger": 39
-          },
-          {
-            "ad": "FENERBAHÇE",
-            "deger": 28
-          }
-        ],
-        "rozet": "-11 PUAN"
-      }
-    },
-    {
-      "kelime": "beşinci",
-      "foto": "gs-sevinc.jpg",
-      "etiket": "LİDER GALATASARAY · 39"
-    },
-    {
-      "kelime": "Son",
-      "grafik": {
-        "tip": "halka",
-        "deger": 9,
-        "max": 10,
-        "kicker": "39+ GOLLÜ 10 SEZON",
-        "baslik": "FENERBAHÇE",
-        "alt_baslik": "İLK DÖRT",
-        "etiket": "TEK İSTİSNA: BU SEZON"
-      }
-    },
-    {
-      "kelime": "Dokuzunda",
-      "foto": "fb-sevinc.jpg",
-      "etiket": "9'UNDA İLK DÖRT"
-    },
-    {
-      "kelime": "tek",
-      "foto": "kasimpasa2.jpg",
-      "etiket": "30 PUAN ALTINDA TEK SEZON"
-    },
-    {
-      "kelime": "Emre",
-      "foto": "emre-uzgun.jpg",
-      "kesim": true,
-      "etiket": "\"BİTİRİCİLİK SORUNU\""
-    },
-    {
-      "kelime": "transferin",
-      "foto": "kasimpasa.jpg",
-      "odak_x": 0.55,
-      "etiket": "ARA TRANSFER"
-    },
-    {
-      "kelime": "Cristhian",
-      "foto": "mosquera.jpg",
-      "kesim": true,
-      "etiket": "OCAKTA GELMİYOR"
-    },
-    {
-      "kelime": "İtalyan",
-      "foto": "kadikoy.jpg",
-      "etiket": "MATTEO MORETTO DUYURDU"
-    },
-    {
-      "kelime": "oyuncunun",
-      "foto": "mosquera.jpg",
-      "kesim": true,
-      "etiket": "OCAKTA AYRILMIYOR"
-    },
-    {
-      "kelime": "Sence",
-      "foto": "fb-sevinc.jpg",
-      "son": [
-        "SORUN NE?",
-        "YORUMLARA YAZ"
-      ]
-    }
-  ],
-  "kapak": {
-    "foto": "emre-kapak.jpg",
-    "ust": "39 GOL",
-    "buyuk": "YİNE 5.",
-    "rozet": "40",
-    "rozet_alt": "SEZONDA İLK",
-    "boy": 0.85
+  {
+   "kelime": "Kırk",
+   "foto": "kadikoy.jpg",
+   "etiket": "40 YILLIK İSTATİSTİK"
   },
-  "yayin": {
-    "youtube": "2026-12-21 17:30"
+  {
+   "kelime": "ligde",
+   "grafik": {
+    "tip": "halka",
+    "deger": 39,
+    "max": 48,
+    "kicker": "16 MAÇ",
+    "baslik": "FENERBAHÇE",
+    "alt_baslik": "GOL",
+    "etiket": "AVERAJ +24"
+   }
+  },
+  {
+   "kelime": "attı,",
+   "video": "fb-gol.mp4",
+   "bas": 2.0,
+   "etiket": "BU SEZON 39 GOL"
+  },
+  {
+   "kelime": "sadece",
+   "foto": "kasimpasa2.jpg",
+   "etiket": "SADECE 15 GOL YEDİ"
+  },
+  {
+   "kelime": "Ama",
+   "video": "fb-gol.mp4",
+   "bas": 9.0,
+   "etiket": "GOL VAR, PUAN YOK"
+  },
+  {
+   "kelime": "sekiz",
+   "foto": "kasimpasa.jpg",
+   "odak_x": 0.55,
+   "etiket": "8G · 4B · 4M · 28 PUAN"
+  },
+  {
+   "kelime": "Lider",
+   "grafik": {
+    "tip": "kiyas",
+    "kicker": "16. HAFTA",
+    "baslik": "PUAN",
+    "satirlar": [
+     {
+      "ad": "GALATASARAY",
+      "deger": 39
+     },
+     {
+      "ad": "FENERBAHÇE",
+      "deger": 28
+     }
+    ],
+    "rozet": "-11 PUAN"
+   }
+  },
+  {
+   "kelime": "beşinci",
+   "foto": "gs-sevinc.jpg",
+   "etiket": "LİDER GALATASARAY · 39"
+  },
+  {
+   "kelime": "Son",
+   "grafik": {
+    "tip": "halka",
+    "deger": 9,
+    "max": 10,
+    "kicker": "39+ GOLLÜ 10 SEZON",
+    "baslik": "FENERBAHÇE",
+    "alt_baslik": "İLK DÖRT",
+    "etiket": "TEK İSTİSNA: BU SEZON"
+   }
+  },
+  {
+   "kelime": "Dokuzunda",
+   "foto": "fb-sevinc.jpg",
+   "etiket": "9'UNDA İLK DÖRT"
+  },
+  {
+   "kelime": "tek",
+   "foto": "kasimpasa2.jpg",
+   "etiket": "30 PUAN ALTINDA TEK SEZON"
+  },
+  {
+   "kelime": "Emre",
+   "foto": "emre-uzgun.jpg",
+   "kesim": true,
+   "etiket": "\"BİTİRİCİLİK SORUNU\""
+  },
+  {
+   "kelime": "transferin",
+   "foto": "kasimpasa.jpg",
+   "odak_x": 0.55,
+   "etiket": "ARA TRANSFER"
+  },
+  {
+   "kelime": "Cristhian",
+   "foto": "mosquera.jpg",
+   "kesim": true,
+   "etiket": "OCAKTA GELMİYOR"
+  },
+  {
+   "kelime": "İtalyan",
+   "foto": "kadikoy.jpg",
+   "etiket": "MATTEO MORETTO DUYURDU"
+  },
+  {
+   "kelime": "oyuncunun",
+   "foto": "mosquera.jpg",
+   "kesim": true,
+   "etiket": "OCAKTA AYRILMIYOR"
+  },
+  {
+   "kelime": "Sence",
+   "foto": "fb-sevinc.jpg",
+   "son": [
+    "SORUN NE?",
+    "YORUMLARA YAZ"
+   ]
   }
+ ],
+ "kapak": {
+  "kesim": "fenerbahce-39-gol/kesim/emre-kapak.png",
+  "boy": 1.2,
+  "ust": "39 GOL",
+  "buyuk": "YİNE 5."
+ },
+ "yayin": {
+  "youtube": "2026-12-21 17:30"
+ }
 }

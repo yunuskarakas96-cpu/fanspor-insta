@@ -1,60 +1,65 @@
 {
-  "baslik": "Salah yok, Fabinho şüpheli: Trabzonspor Belgrad'a eksik gidiyor",
-  "metin": "{Muhammed Salah|Mohamed Salah}, Trabzonspor'un Avrupa'daki kritik maçında yok. Trabzonspor, Konferans Ligi'nde Kızılyıldız deplasmanına iki yıldızının sakatlık haberiyle gidiyor. Salah'ın sol uyluğunun ön tarafında gerilme ve ödem var. Tedavisi sürüyor, kadroya alınmadı. Fabinho ise Fenerbahçe maçında kalçasından sakatlanmıştı. MR sonucu: hafif gerilme ve ödem. Tedavisine başlandı. Üstelik Belgrad, Avrupa'nın en sert atmosferlerinden biriyle bilinir. Sence Trabzonspor, Salah'sız Kızılyıldız'ı yenebilir mi? Yorumlara yaz.",
-  "aciklama": "Salah yok, Fabinho'nun durumu belirsiz.\n\nTrabzonspor, Konferans Ligi'nde Kızılyıldız deplasmanına Salah'sız gidiyor: Sol uylukta gerilme ve ödem. Fenerbahçe maçında sakatlanan Fabinho'nun MR'ında kalçada hafif gerilme çıktı.\n\nSence Trabzonspor, Salah'sız Kızılyıldız'ı yenebilir mi? Yorumlara yaz.\n\n#trabzonspor #salah #konferansligi",
-  "etiketler": [
-    "trabzonspor",
-    "salah",
-    "fabinho",
-    "kızılyıldız",
-    "konferans ligi"
-  ],
-  "kaynak": "Takvim, Yeni Şafak, Ajansspor, CNN Türk (16 Aralık 2026, Trabzonspor sağlık açıklaması)",
-  "ai_fotolar": {
-    "forma.jpg": "a single burgundy and light blue football shirt hanging alone in an empty dressing room locker, no logos, number 11, moody light",
-    "fizyo.jpg": "physiotherapist treating a footballer's thigh on a treatment table, close-up on the leg, faces not visible",
-    "buz.jpg": "ice pack strapped on a footballer's hip, close-up, dressing room, faces not visible",
-    "belgrad.jpg": "intense European football stadium at night full of red flares and smoke, ultras seen from behind, no logos"
+ "baslik": "Salah yok, Fabinho şüpheli: Trabzonspor Belgrad'a eksik gidiyor",
+ "metin": "{Muhammed Salah|Mohamed Salah}, Trabzonspor'un Avrupa'daki kritik maçında yok. Trabzonspor, Konferans Ligi'nde Kızılyıldız deplasmanına iki yıldızının sakatlık haberiyle gidiyor. Salah'ın sol uyluğunun ön tarafında gerilme ve ödem var. Tedavisi sürüyor, kadroya alınmadı. Fabinho ise Fenerbahçe maçında kalçasından sakatlanmıştı. MR sonucu: hafif gerilme ve ödem. Tedavisine başlandı. Üstelik Belgrad, Avrupa'nın en sert atmosferlerinden biriyle bilinir. Sence Trabzonspor, Salah'sız Kızılyıldız'ı yenebilir mi? Yorumlara yaz.",
+ "aciklama": "Salah yok, Fabinho'nun durumu belirsiz.\n\nTrabzonspor, Konferans Ligi'nde Kızılyıldız deplasmanına Salah'sız gidiyor: Sol uylukta gerilme ve ödem. Fenerbahçe maçında sakatlanan Fabinho'nun MR'ında kalçada hafif gerilme çıktı.\n\nSence Trabzonspor, Salah'sız Kızılyıldız'ı yenebilir mi? Yorumlara yaz.\n\n#trabzonspor #salah #konferansligi",
+ "etiketler": [
+  "trabzonspor",
+  "salah",
+  "fabinho",
+  "kızılyıldız",
+  "konferans ligi"
+ ],
+ "kaynak": "Takvim, Yeni Şafak, Ajansspor, CNN Türk (16 Aralık 2026, Trabzonspor sağlık açıklaması)",
+ "ai_fotolar": {
+  "forma.jpg": "a single burgundy and light blue football shirt hanging alone in an empty dressing room locker, no logos, number 11, moody light",
+  "fizyo.jpg": "physiotherapist treating a footballer's thigh on a treatment table, close-up on the leg, faces not visible",
+  "buz.jpg": "ice pack strapped on a footballer's hip, close-up, dressing room, faces not visible",
+  "belgrad.jpg": "intense European football stadium at night full of red flares and smoke, ultras seen from behind, no logos"
+ },
+ "kareler": [
+  {
+   "kelime": "Trabzonspor'un",
+   "foto": "forma.jpg",
+   "hook": [
+    "SALAH",
+    "YOK!"
+   ]
   },
-  "kareler": [
-    {
-      "kelime": "Trabzonspor'un",
-      "foto": "forma.jpg",
-      "hook": [
-        "SALAH",
-        "YOK!"
-      ]
-    },
-    {
-      "kelime": "uyluğunun",
-      "foto": "fizyo.jpg",
-      "etiket": "SOL UYLUK: GERİLME + ÖDEM"
-    },
-    {
-      "kelime": "Fabinho",
-      "foto": "buz.jpg",
-      "etiket": "FABİNHO: KALÇADA HAFİF GERİLME"
-    },
-    {
-      "kelime": "Üstelik",
-      "foto": "belgrad.jpg",
-      "etiket": "BELGRAD DEPLASMANI"
-    },
-    {
-      "kelime": "Sence",
-      "foto": "belgrad.jpg",
-      "son": [
-        "SALAH'SIZ",
-        "KAZANIR MI?"
-      ]
-    }
-  ],
-  "tarz": "foto",
-  "muzik": {
-    "prompt": "dark tense cinematic news beat, hybrid trap, punchy drums, no vocals",
-    "ses": 0.22
+  {
+   "kelime": "uyluğunun",
+   "foto": "fizyo.jpg",
+   "etiket": "SOL UYLUK: GERİLME + ÖDEM"
   },
-  "yayin": {
-    "youtube": "2026-12-17 12:00"
+  {
+   "kelime": "Fabinho",
+   "foto": "buz.jpg",
+   "etiket": "FABİNHO: KALÇADA HAFİF GERİLME"
+  },
+  {
+   "kelime": "Üstelik",
+   "foto": "belgrad.jpg",
+   "etiket": "BELGRAD DEPLASMANI"
+  },
+  {
+   "kelime": "Sence",
+   "foto": "belgrad.jpg",
+   "son": [
+    "SALAH'SIZ",
+    "KAZANIR MI?"
+   ]
   }
+ ],
+ "tarz": "foto",
+ "muzik": {
+  "prompt": "dark tense cinematic news beat, hybrid trap, punchy drums, no vocals",
+  "ses": 0.22
+ },
+ "yayin": {
+  "youtube": "2026-12-17 12:00"
+ },
+ "kapak": {
+  "kesim": "kapak-ortak/salah.png",
+  "ust": "BELGRAD'A",
+  "buyuk": "SALAHSIZ"
+ }
 }

@@ -1,114 +1,120 @@
 {
-  "tarz": "remotion",
-  "durum": "hazır",
-  "baslik": "Futbolcuyu tahmin et: sonuncuyu bilebilir misin?",
-  "oyuncular": [
-    {
-      "ad": "Lionel Messi",
-      "takimlar": [
-        [
-          "barcelona",
-          2004
-        ],
-        [
-          "psg",
-          2021
-        ],
-        [
-          "inter-miami",
-          2023
-        ]
-      ]
-    },
-    {
-      "ad": "Cristiano Ronaldo",
-      "takimlar": [
-        [
-          "sporting",
-          2002
-        ],
-        [
-          "manchester-united",
-          2003
-        ],
-        [
-          "real-madrid",
-          2009
-        ],
-        [
-          "juventus",
-          2018
-        ],
-        [
-          "manchester-united",
-          2021
-        ],
-        [
-          "al-nassr",
-          2023
-        ]
-      ]
-    },
-    {
-      "ad": "João Félix (videoda söylenmez, cevap yorumlarda)",
-      "takimlar": [
-        [
-          "benfica",
-          2018
-        ],
-        [
-          "atletico-madrid",
-          2019
-        ],
-        [
-          "chelsea",
-          2023
-        ],
-        [
-          "barcelona",
-          2023
-        ],
-        [
-          "chelsea",
-          2024
-        ],
-        [
-          "milan",
-          2025
-        ],
-        [
-          "al-nassr",
-          2025
-        ]
-      ]
-    }
-  ],
-  "muzik": {
-    "prompt": "dark cinematic hybrid instrumental for a football guessing game short, pulsing synth bass, ticking clock tension, big punchy drums, stadium atmosphere, rising suspense, no vocals",
-    "ses": 0.22
+ "tarz": "remotion",
+ "durum": "hazır",
+ "baslik": "Futbolcuyu tahmin et: sonuncuyu bilebilir misin?",
+ "oyuncular": [
+  {
+   "ad": "Lionel Messi",
+   "takimlar": [
+    [
+     "barcelona",
+     2004
+    ],
+    [
+     "psg",
+     2021
+    ],
+    [
+     "inter-miami",
+     2023
+    ]
+   ]
   },
-  "tema": "Gece Stadı (mavi), onaylandı 23 Aralık 2026",
-  "not": "Dış ses yok (kullanıcı 23 Aralık): sesler animasyon efektleri. Oyuncular: Messi, Ronaldo, sonuncu João Félix (cevap yorumlarda).",
-  "kurgu": {
-    "kompozisyon": "video/remotion/src/Tahmin.tsx",
-    "zaman": "video/remotion/src/tahmin_zaman.json",
-    "katman": "video/remotion/araclar/tahmin_katman.py",
-    "ses": "video/remotion/araclar/tahmin_ses.py",
-    "render": "video/remotion/araclar/tahmin_render.mjs",
-    "sure": 28.4
+  {
+   "ad": "Cristiano Ronaldo",
+   "takimlar": [
+    [
+     "sporting",
+     2002
+    ],
+    [
+     "manchester-united",
+     2003
+    ],
+    [
+     "real-madrid",
+     2009
+    ],
+    [
+     "juventus",
+     2018
+    ],
+    [
+     "manchester-united",
+     2021
+    ],
+    [
+     "al-nassr",
+     2023
+    ]
+   ]
   },
-  "aciklama": "3 futbolcu, 3'er saniye. Sadece giydikleri formalara bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: Benfica, Atletico Madrid, Chelsea, Barcelona, yine Chelsea, Milan ve Al Nassr. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #futbolquiz",
-  "etiketler": [
-    "futbolcuyu tahmin et",
-    "futbolcu tahmin",
-    "futbol quiz",
-    "futbol bilgi yarışması",
-    "transfer geçmişi",
-    "kariyerinden futbolcuyu bul",
-    "messi",
-    "ronaldo"
-  ],
-  "yayin": {
-    "youtube": "2026-12-23 23:40"
+  {
+   "ad": "João Félix (videoda söylenmez, cevap yorumlarda)",
+   "takimlar": [
+    [
+     "benfica",
+     2018
+    ],
+    [
+     "atletico-madrid",
+     2019
+    ],
+    [
+     "chelsea",
+     2023
+    ],
+    [
+     "barcelona",
+     2023
+    ],
+    [
+     "chelsea",
+     2024
+    ],
+    [
+     "milan",
+     2025
+    ],
+    [
+     "al-nassr",
+     2025
+    ]
+   ]
   }
+ ],
+ "muzik": {
+  "prompt": "dark cinematic hybrid instrumental for a football guessing game short, pulsing synth bass, ticking clock tension, big punchy drums, stadium atmosphere, rising suspense, no vocals",
+  "ses": 0.22
+ },
+ "tema": "Gece Stadı (mavi), onaylandı 23 Aralık 2026",
+ "not": "Dış ses yok (kullanıcı 23 Aralık): sesler animasyon efektleri. Oyuncular: Messi, Ronaldo, sonuncu João Félix (cevap yorumlarda).",
+ "kurgu": {
+  "kompozisyon": "video/remotion/src/Tahmin.tsx",
+  "zaman": "video/remotion/src/tahmin_zaman.json",
+  "katman": "video/remotion/araclar/tahmin_katman.py",
+  "ses": "video/remotion/araclar/tahmin_ses.py",
+  "render": "video/remotion/araclar/tahmin_render.mjs",
+  "sure": 28.4
+ },
+ "aciklama": "3 futbolcu, 3'er saniye. Sadece giydikleri formalara bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: Benfica, Atletico Madrid, Chelsea, Barcelona, yine Chelsea, Milan ve Al Nassr. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #futbolquiz",
+ "etiketler": [
+  "futbolcuyu tahmin et",
+  "futbolcu tahmin",
+  "futbol quiz",
+  "futbol bilgi yarışması",
+  "transfer geçmişi",
+  "kariyerinden futbolcuyu bul",
+  "messi",
+  "ronaldo"
+ ],
+ "yayin": {
+  "youtube": "2026-12-23 23:40"
+ },
+ "kapak": {
+  "kesim": "tahmin-et-2/kesim/osimhen.png",
+  "siluet": true,
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET"
+ }
 }

@@ -1,110 +1,117 @@
 {
-  "tarz": "remotion",
-  "durum": "hazır",
-  "baslik": "Bu 3 futbolcudan kaçını bilirsin? Sonuncusu çok zor",
-  "aciklama": "3 futbolcu, 5'er saniye. Sadece giydikleri formalara bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: Ajax, Real Madrid, Inter, Galatasaray, Nice ve Al-Gharafa. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #futbolquiz",
-  "etiketler": [
-    "futbolcuyu tahmin et",
-    "futbolcu tahmin",
-    "futbol quiz",
-    "futbol bilgi yarışması",
-    "transfer geçmişi",
-    "salah",
-    "osimhen",
-    "trabzonspor",
-    "galatasaray"
-  ],
-  "not": "Dış ses yok. Son oyuncu Wesley Sneijder (cevap yorumlarda). Kullanıcı 24 Aralık'ta sormadan paylaşma izni verdi.",
-  "oyuncular": [
-    {
-      "ad": "MOHAMED SALAH",
-      "takimlar": [
-        [
-          "basel",
-          2012
-        ],
-        [
-          "chelsea",
-          2014
-        ],
-        [
-          "fiorentina",
-          2015
-        ],
-        [
-          "roma",
-          2015
-        ],
-        [
-          "liverpool",
-          2017
-        ],
-        [
-          "trabzonspor",
-          2026
-        ]
-      ]
-    },
-    {
-      "ad": "VICTOR OSIMHEN",
-      "takimlar": [
-        [
-          "wolfsburg",
-          2017
-        ],
-        [
-          "charleroi",
-          2018
-        ],
-        [
-          "lille",
-          2019
-        ],
-        [
-          "napoli",
-          2020
-        ],
-        [
-          "galatasaray",
-          2024
-        ]
-      ]
-    },
-    {
-      "ad": "Wesley Sneijder",
-      "takimlar": [
-        [
-          "ajax",
-          2002
-        ],
-        [
-          "real-madrid",
-          2007
-        ],
-        [
-          "inter",
-          2009
-        ],
-        [
-          "galatasaray",
-          2013
-        ],
-        [
-          "nice",
-          2017
-        ],
-        [
-          "al-gharafa",
-          2018
-        ]
-      ]
-    }
-  ],
-  "kurgu": {
-    "kompozisyon": "video/remotion/src/Tahmin.tsx",
-    "sure": 41.4
+ "tarz": "remotion",
+ "durum": "hazır",
+ "baslik": "Bu 3 futbolcudan kaçını bilirsin? Sonuncusu çok zor",
+ "aciklama": "3 futbolcu, 5'er saniye. Sadece giydikleri formalara bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: Ajax, Real Madrid, Inter, Galatasaray, Nice ve Al-Gharafa. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #futbolquiz",
+ "etiketler": [
+  "futbolcuyu tahmin et",
+  "futbolcu tahmin",
+  "futbol quiz",
+  "futbol bilgi yarışması",
+  "transfer geçmişi",
+  "salah",
+  "osimhen",
+  "trabzonspor",
+  "galatasaray"
+ ],
+ "not": "Dış ses yok. Son oyuncu Wesley Sneijder (cevap yorumlarda). Kullanıcı 24 Aralık'ta sormadan paylaşma izni verdi.",
+ "oyuncular": [
+  {
+   "ad": "MOHAMED SALAH",
+   "takimlar": [
+    [
+     "basel",
+     2012
+    ],
+    [
+     "chelsea",
+     2014
+    ],
+    [
+     "fiorentina",
+     2015
+    ],
+    [
+     "roma",
+     2015
+    ],
+    [
+     "liverpool",
+     2017
+    ],
+    [
+     "trabzonspor",
+     2026
+    ]
+   ]
   },
-  "yayin": {
-    "youtube": "2026-12-24 19:30"
+  {
+   "ad": "VICTOR OSIMHEN",
+   "takimlar": [
+    [
+     "wolfsburg",
+     2017
+    ],
+    [
+     "charleroi",
+     2018
+    ],
+    [
+     "lille",
+     2019
+    ],
+    [
+     "napoli",
+     2020
+    ],
+    [
+     "galatasaray",
+     2024
+    ]
+   ]
+  },
+  {
+   "ad": "Wesley Sneijder",
+   "takimlar": [
+    [
+     "ajax",
+     2002
+    ],
+    [
+     "real-madrid",
+     2007
+    ],
+    [
+     "inter",
+     2009
+    ],
+    [
+     "galatasaray",
+     2013
+    ],
+    [
+     "nice",
+     2017
+    ],
+    [
+     "al-gharafa",
+     2018
+    ]
+   ]
   }
+ ],
+ "kurgu": {
+  "kompozisyon": "video/remotion/src/Tahmin.tsx",
+  "sure": 41.4
+ },
+ "yayin": {
+  "youtube": "2026-12-24 19:30"
+ },
+ "kapak": {
+  "kesim": "tahmin-et-2/kesim/salah.png",
+  "siluet": true,
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET",
+  "dx": -70
+ }
 }

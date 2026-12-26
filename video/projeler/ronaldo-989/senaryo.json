@@ -1,121 +1,126 @@
 {
-  "tarz": "foto",
-  "baslik": "41 yaşında. Tarihe sadece 11 gol kaldı. | Ronaldo 989 gol",
-  "aciklama": "41 yaşında. Tarih yazmasına sadece 11 gol kaldı.\n\nCristiano Ronaldo kariyerinde 989 resmi gole ulaştı. Son golünü Al Nassr'ın Al Shabab'ı 2-1 yendiği maçta attı. Manchester United'da 145, Real Madrid'de 451, Juventus'ta 101 ve Portekiz'de 146 gol.\n\nSence bininci gol ne zaman gelecek? Yorumlara yaz.\n\n#ronaldo #cr7 #futbol",
-  "etiketler": [
-    "ronaldo",
-    "cristiano ronaldo",
-    "cr7",
-    "1000 gol",
-    "al nassr",
-    "futbol"
-  ],
-  "metin": "41 yaşında. Tarih yazmasına sadece 11 gol kaldı. Cristiano Ronaldo, bin resmi gole yaklaşıyor. Her şey 2002'de, Sporting'de başladı. {Mançester Yunayted'da|Manchester United'da} 145 gol. Real Madrid'de 451 golle kulübün tarihindeki en golcü oyuncu oldu. {Yuventus'ta|Juventus'ta} 101 gol daha. Portekiz formasıyla 146 gol. Bu bir dünya rekoru. Ve şimdi {El Nasr'da|Al Nassr'da} sayaç durmuyor. Son golü {El Şebab'a|Al Shabab'a} karşı geldi. Toplam: 989. Bin gole 11 gol kaldı. Sence bininci gol ne zaman gelecek? Yorumlara yaz. Geri sayım başladı.",
-  "muzik": {
-    "prompt": "dark cinematic hybrid trap instrumental for a football documentary short, tense pulsing synth bass, big punchy drums, rising tension, epic and modern, no vocals",
-    "ses": 0.22
+ "tarz": "foto",
+ "baslik": "41 yaşında. Tarihe sadece 11 gol kaldı. | Ronaldo 989 gol",
+ "aciklama": "41 yaşında. Tarih yazmasına sadece 11 gol kaldı.\n\nCristiano Ronaldo kariyerinde 989 resmi gole ulaştı. Son golünü Al Nassr'ın Al Shabab'ı 2-1 yendiği maçta attı. Manchester United'da 145, Real Madrid'de 451, Juventus'ta 101 ve Portekiz'de 146 gol.\n\nSence bininci gol ne zaman gelecek? Yorumlara yaz.\n\n#ronaldo #cr7 #futbol",
+ "etiketler": [
+  "ronaldo",
+  "cristiano ronaldo",
+  "cr7",
+  "1000 gol",
+  "al nassr",
+  "futbol"
+ ],
+ "metin": "41 yaşında. Tarih yazmasına sadece 11 gol kaldı. Cristiano Ronaldo, bin resmi gole yaklaşıyor. Her şey 2002'de, Sporting'de başladı. {Mançester Yunayted'da|Manchester United'da} 145 gol. Real Madrid'de 451 golle kulübün tarihindeki en golcü oyuncu oldu. {Yuventus'ta|Juventus'ta} 101 gol daha. Portekiz formasıyla 146 gol. Bu bir dünya rekoru. Ve şimdi {El Nasr'da|Al Nassr'da} sayaç durmuyor. Son golü {El Şebab'a|Al Shabab'a} karşı geldi. Toplam: 989. Bin gole 11 gol kaldı. Sence bininci gol ne zaman gelecek? Yorumlara yaz. Geri sayım başladı.",
+ "muzik": {
+  "prompt": "dark cinematic hybrid trap instrumental for a football documentary short, tense pulsing synth bass, big punchy drums, rising tension, epic and modern, no vocals",
+  "ses": 0.22
+ },
+ "kareler": [
+  {
+   "kelime": "41",
+   "foto": "nassr_sus.jpg",
+   "kesim": true,
+   "hook": [
+    "TARİHE",
+    "11 GOL"
+   ]
   },
-  "kareler": [
-    {
-      "kelime": "41",
-      "foto": "nassr_sus.jpg",
-      "kesim": true,
-      "hook": [
-        "TARİHE",
-        "11 GOL"
-      ]
-    },
-    {
-      "kelime": "Cristiano",
-      "foto": "portekiz_portre.jpg",
-      "kesim": true,
-      "etiket": "CRISTIANO RONALDO"
-    },
-    {
-      "kelime": "Her",
-      "foto": "genc_united.jpg",
-      "kesim": true,
-      "etiket": "2002 · İLK ADIM"
-    },
-    {
-      "kelime": "Manchester",
-      "foto": "united_sirt.jpg",
-      "kesim": true,
-      "etiket": "MANCHESTER UNITED",
-      "sayac": 145
-    },
-    {
-      "kelime": "Real",
-      "foto": "real_formasiz.jpg",
-      "kesim": true,
-      "etiket": "REAL MADRID",
-      "sayac": 451
-    },
-    {
-      "kelime": "kulübün",
-      "foto": "real_portre.jpg",
-      "kesim": true,
-      "etiket": "REAL MADRID",
-      "sayac": 451,
-      "sayac_sabit": true
-    },
-    {
-      "kelime": "Juventus'ta",
-      "foto": "real_yuruyus.jpg",
-      "kesim": false,
-      "sadece_zemin": true,
-      "etiket": "JUVENTUS",
-      "sayac": 101
-    },
-    {
-      "kelime": "Portekiz",
-      "foto": "portekiz_kupa.jpg",
-      "kesim": true,
-      "etiket": "PORTEKİZ",
-      "sayac": 146
-    },
-    {
-      "kelime": "Ve",
-      "foto": "nassr_gulus.jpg",
-      "kesim": true,
-      "etiket": "AL NASSR"
-    },
-    {
-      "kelime": "Son",
-      "foto": "nassr_penalti.jpg",
-      "kesim": false,
-      "etiket": "SON GOL · 2-1 GALİBİYET",
-      "odak_x": 0.22
-    },
-    {
-      "kelime": "Toplam:",
-      "foto": "real_yuruyus.jpg",
-      "kesim": true,
-      "sayac": 989,
-      "sayac_alt": "KARİYER GOLÜ"
-    },
-    {
-      "kelime": "Bin",
-      "foto": "nassr_neon.jpg",
-      "kesim": false,
-      "sadece_zemin": true,
-      "ilerleme": [
-        989,
-        1000
-      ],
-      "ilerleme_alt": "11 GOL KALDI"
-    },
-    {
-      "kelime": "Sence",
-      "foto": "nassr_sus.jpg",
-      "kesim": true,
-      "son": [
-        "989 / 1000",
-        "GERİ SAYIM BAŞLADI"
-      ]
-    }
-  ],
-  "yayin": {
-    "youtube": "2026-12-13 19:00"
+  {
+   "kelime": "Cristiano",
+   "foto": "portekiz_portre.jpg",
+   "kesim": true,
+   "etiket": "CRISTIANO RONALDO"
+  },
+  {
+   "kelime": "Her",
+   "foto": "genc_united.jpg",
+   "kesim": true,
+   "etiket": "2002 · İLK ADIM"
+  },
+  {
+   "kelime": "Manchester",
+   "foto": "united_sirt.jpg",
+   "kesim": true,
+   "etiket": "MANCHESTER UNITED",
+   "sayac": 145
+  },
+  {
+   "kelime": "Real",
+   "foto": "real_formasiz.jpg",
+   "kesim": true,
+   "etiket": "REAL MADRID",
+   "sayac": 451
+  },
+  {
+   "kelime": "kulübün",
+   "foto": "real_portre.jpg",
+   "kesim": true,
+   "etiket": "REAL MADRID",
+   "sayac": 451,
+   "sayac_sabit": true
+  },
+  {
+   "kelime": "Juventus'ta",
+   "foto": "real_yuruyus.jpg",
+   "kesim": false,
+   "sadece_zemin": true,
+   "etiket": "JUVENTUS",
+   "sayac": 101
+  },
+  {
+   "kelime": "Portekiz",
+   "foto": "portekiz_kupa.jpg",
+   "kesim": true,
+   "etiket": "PORTEKİZ",
+   "sayac": 146
+  },
+  {
+   "kelime": "Ve",
+   "foto": "nassr_gulus.jpg",
+   "kesim": true,
+   "etiket": "AL NASSR"
+  },
+  {
+   "kelime": "Son",
+   "foto": "nassr_penalti.jpg",
+   "kesim": false,
+   "etiket": "SON GOL · 2-1 GALİBİYET",
+   "odak_x": 0.22
+  },
+  {
+   "kelime": "Toplam:",
+   "foto": "real_yuruyus.jpg",
+   "kesim": true,
+   "sayac": 989,
+   "sayac_alt": "KARİYER GOLÜ"
+  },
+  {
+   "kelime": "Bin",
+   "foto": "nassr_neon.jpg",
+   "kesim": false,
+   "sadece_zemin": true,
+   "ilerleme": [
+    989,
+    1000
+   ],
+   "ilerleme_alt": "11 GOL KALDI"
+  },
+  {
+   "kelime": "Sence",
+   "foto": "nassr_sus.jpg",
+   "kesim": true,
+   "son": [
+    "989 / 1000",
+    "GERİ SAYIM BAŞLADI"
+   ]
   }
+ ],
+ "yayin": {
+  "youtube": "2026-12-13 19:00"
+ },
+ "kapak": {
+  "kesim": "ronaldo-989/kesim/nassr_gulus.png",
+  "ust": "1000 GOLE",
+  "buyuk": "11 KALDI"
+ }
 }

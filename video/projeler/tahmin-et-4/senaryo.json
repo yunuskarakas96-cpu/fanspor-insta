@@ -1,90 +1,96 @@
 {
-  "tarz": "remotion",
-  "durum": "hazır",
-  "baslik": "Bu 3 futbolcudan kaçını bilirsin? Hepsi Fransa'da oynadı",
-  "aciklama": "3 futbolcu, 5'er saniye. Üçü de Fransa Ligi'nde oynadı. Sadece giydikleri formalara bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: PSG, Celtic, Lille, Juventus ve Marsilya. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #futbolquiz",
-  "etiketler": [
-    "futbolcuyu tahmin et",
-    "futbolcu tahmin",
-    "futbol quiz",
-    "futbol bilgi yarışması",
-    "transfer geçmişi",
-    "donnarumma",
-    "lucas moura",
-    "psg",
-    "fransa ligi"
-  ],
-  "not": "Dış ses yok. Son oyuncu Timothy Weah (cevap yorumlarda). Plandaki Neymar (Al-Hilal logosu yok), Cavani (Danubio, Palermo, Valencia logoları yok) ve Valbuena (7'den fazla kulüp) değiştirildi. Neymar ve Cavani fotoğrafları bu klasörde duruyor, kullanılmadı.",
-  "oyuncular": [
-    {
-      "ad": "GIANLUIGI DONNARUMMA",
-      "takimlar": [
-        [
-          "milan",
-          2015
-        ],
-        [
-          "psg",
-          2021
-        ],
-        [
-          "manchester-city",
-          2025
-        ]
-      ]
-    },
-    {
-      "ad": "LUCAS MOURA",
-      "takimlar": [
-        [
-          "sao-paulo",
-          2010
-        ],
-        [
-          "psg",
-          2013
-        ],
-        [
-          "tottenham-beyaz",
-          2018
-        ],
-        [
-          "sao-paulo",
-          2023
-        ]
-      ]
-    },
-    {
-      "ad": "GİZLİ",
-      "takimlar": [
-        [
-          "psg",
-          2018
-        ],
-        [
-          "celtic",
-          2019
-        ],
-        [
-          "lille",
-          2019
-        ],
-        [
-          "juventus",
-          2023
-        ],
-        [
-          "marsilya",
-          2025
-        ]
-      ]
-    }
-  ],
-  "kurgu": {
-    "kompozisyon": "video/remotion/src/Tahmin.tsx",
-    "sure": 38.15
+ "tarz": "remotion",
+ "durum": "hazır",
+ "baslik": "Bu 3 futbolcudan kaçını bilirsin? Hepsi Fransa'da oynadı",
+ "aciklama": "3 futbolcu, 5'er saniye. Üçü de Fransa Ligi'nde oynadı. Sadece giydikleri formalara bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: PSG, Celtic, Lille, Juventus ve Marsilya. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #futbolquiz",
+ "etiketler": [
+  "futbolcuyu tahmin et",
+  "futbolcu tahmin",
+  "futbol quiz",
+  "futbol bilgi yarışması",
+  "transfer geçmişi",
+  "donnarumma",
+  "lucas moura",
+  "psg",
+  "fransa ligi"
+ ],
+ "not": "Dış ses yok. Son oyuncu Timothy Weah (cevap yorumlarda). Plandaki Neymar (Al-Hilal logosu yok), Cavani (Danubio, Palermo, Valencia logoları yok) ve Valbuena (7'den fazla kulüp) değiştirildi. Neymar ve Cavani fotoğrafları bu klasörde duruyor, kullanılmadı.",
+ "oyuncular": [
+  {
+   "ad": "GIANLUIGI DONNARUMMA",
+   "takimlar": [
+    [
+     "milan",
+     2015
+    ],
+    [
+     "psg",
+     2021
+    ],
+    [
+     "manchester-city",
+     2025
+    ]
+   ]
   },
-  "yayin": {
-    "youtube": "2026-12-26 19:30"
+  {
+   "ad": "LUCAS MOURA",
+   "takimlar": [
+    [
+     "sao-paulo",
+     2010
+    ],
+    [
+     "psg",
+     2013
+    ],
+    [
+     "tottenham-beyaz",
+     2018
+    ],
+    [
+     "sao-paulo",
+     2023
+    ]
+   ]
+  },
+  {
+   "ad": "GİZLİ",
+   "takimlar": [
+    [
+     "psg",
+     2018
+    ],
+    [
+     "celtic",
+     2019
+    ],
+    [
+     "lille",
+     2019
+    ],
+    [
+     "juventus",
+     2023
+    ],
+    [
+     "marsilya",
+     2025
+    ]
+   ]
   }
+ ],
+ "kurgu": {
+  "kompozisyon": "video/remotion/src/Tahmin.tsx",
+  "sure": 38.15
+ },
+ "yayin": {
+  "youtube": "2026-12-26 19:30"
+ },
+ "kapak": {
+  "kesim": "tahmin-et-4/kesim/neymar.png",
+  "siluet": true,
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET"
+ }
 }

@@ -1,155 +1,154 @@
 {
-  "tarz": "foto",
-  "durum": "hazır",
-  "baslik": "Ronaldo 991, Messi 937: aradaki fark | 1000 gole geri sayım",
-  "kanca": "Ronaldo 991. Messi 937. Aradaki farka inanmayacaksın.",
-  "kanca_en": "Ronaldo 991. Messi 937. You won't believe how big the gap is.",
-  "kanca_puan": 83.0,
-  "metin": "Ronaldo 991. {Mesi|Messi} 937. Aradaki farka inanmayacaksın. Cristiano Ronaldo 41 yaşında. 16 Aralık'ta {El Feyha'ya|Al Fayha'ya} iki gol attı ve 991'e çıktı. Bine sadece 9 gol kaldı. Lionel {Mesi|Messi} ise 937'de. Aradaki fark tam 54 gol. {Mesi'nin|Messi'nin} bir yılda attığı en çok gol 91. O da 14 yıl önceydi. Ve Ronaldo durmuyor. Sence {Mesi|Messi} bine ulaşabilir mi? Yorumlara yaz.",
-  "aciklama": "Ronaldo 991, Messi 937. Aradaki fark 54 gol.\n\nCristiano Ronaldo 16 Aralık'ta Al Fayha'ya iki gol attı ve 991'e çıktı: 1000'e 9 gol kaldı. Lionel Messi aynı tarihte 937 golde. Messi'nin bir takvim yılındaki rekoru 91 gol (2012).\n\nSence Messi 1000'e ulaşabilir mi? Yorumlara yaz.\n\n#ronaldo #messi #1000gol",
-  "etiketler": [
-    "ronaldo",
-    "messi",
-    "ronaldo 1000 gol",
-    "ronaldo messi",
-    "cr7"
-  ],
-  "muzik": {
-    "prompt": "dark cinematic hybrid trap instrumental for a football documentary short, tense pulsing synth bass, big punchy drums, rising tension, no vocals",
-    "ses": 0.22
+ "tarz": "foto",
+ "durum": "hazır",
+ "baslik": "Ronaldo 991, Messi 937: aradaki fark | 1000 gole geri sayım",
+ "kanca": "Ronaldo 991. Messi 937. Aradaki farka inanmayacaksın.",
+ "kanca_en": "Ronaldo 991. Messi 937. You won't believe how big the gap is.",
+ "kanca_puan": 83.0,
+ "metin": "Ronaldo 991. {Mesi|Messi} 937. Aradaki farka inanmayacaksın. Cristiano Ronaldo 41 yaşında. 16 Aralık'ta {El Feyha'ya|Al Fayha'ya} iki gol attı ve 991'e çıktı. Bine sadece 9 gol kaldı. Lionel {Mesi|Messi} ise 937'de. Aradaki fark tam 54 gol. {Mesi'nin|Messi'nin} bir yılda attığı en çok gol 91. O da 14 yıl önceydi. Ve Ronaldo durmuyor. Sence {Mesi|Messi} bine ulaşabilir mi? Yorumlara yaz.",
+ "aciklama": "Ronaldo 991, Messi 937. Aradaki fark 54 gol.\n\nCristiano Ronaldo 16 Aralık'ta Al Fayha'ya iki gol attı ve 991'e çıktı: 1000'e 9 gol kaldı. Lionel Messi aynı tarihte 937 golde. Messi'nin bir takvim yılındaki rekoru 91 gol (2012).\n\nSence Messi 1000'e ulaşabilir mi? Yorumlara yaz.\n\n#ronaldo #messi #1000gol",
+ "etiketler": [
+  "ronaldo",
+  "messi",
+  "ronaldo 1000 gol",
+  "ronaldo messi",
+  "cr7"
+ ],
+ "muzik": {
+  "prompt": "dark cinematic hybrid trap instrumental for a football documentary short, tense pulsing synth bass, big punchy drums, rising tension, no vocals",
+  "ses": 0.22
+ },
+ "kareler": [
+  {
+   "kelime": "Ronaldo",
+   "foto": "nassr_sus.jpg",
+   "kesim": true,
+   "hook": [
+    "991",
+    "VS 937"
+   ]
   },
-  "kareler": [
-    {
-      "kelime": "Ronaldo",
-      "foto": "nassr_sus.jpg",
-      "kesim": true,
-      "hook": [
-        "991",
-        "VS 937"
-      ]
-    },
-    {
-      "kelime": "Messi",
-      "grafik": {
-        "tip": "halka",
-        "deger": 937,
-        "max": 1000,
-        "kicker": "KARİYER GOLÜ",
-        "baslik": "LIONEL MESSI",
-        "alt_baslik": "GOL",
-        "etiket": "16 ARALIK İTİBARIYLA"
-      }
-    },
-    {
-      "kelime": "Aradaki",
-      "foto": "portekiz_portre.jpg",
-      "kesim": true,
-      "etiket": "FARK KAÇ GOL?"
-    },
-    {
-      "kelime": "Cristiano",
-      "foto": "nassr_gulus.jpg",
-      "kesim": true,
-      "etiket": "41 YAŞINDA"
-    },
-    {
-      "kelime": "16",
-      "foto": "nassr_penalti.jpg",
-      "kesim": false,
-      "odak_x": 0.22,
-      "etiket": "16 ARALIK · AL FAYHA'YA 2 GOL"
-    },
-    {
-      "kelime": "991'e",
-      "grafik": {
-        "tip": "halka",
-        "deger": 991,
-        "max": 1000,
-        "kicker": "KARİYER GOLÜ",
-        "baslik": "CRISTIANO RONALDO",
-        "alt_baslik": "GOL",
-        "etiket": "9 GOL KALDI"
-      }
-    },
-    {
-      "kelime": "Lionel",
-      "foto": "messi_portre.jpg",
-      "kesim": true,
-      "etiket": "LIONEL MESSI · 937"
-    },
-    {
-      "kelime": "fark",
-      "grafik": {
-        "tip": "kiyas",
-        "baslik": "KARİYER GOLÜ",
-        "satirlar": [
-          {
-            "ad": "RONALDO",
-            "deger": 991,
-            "not": "41 YAŞ"
-          },
-          {
-            "ad": "MESSI",
-            "deger": 937,
-            "not": "39 YAŞ"
-          }
-        ],
-        "rozet": "+54 RONALDO"
-      }
-    },
-    {
-      "kelime": "Messi'nin",
-      "foto": "messi_arjantin.jpg",
-      "kesim": false,
-      "odak_x": 0.5,
-      "etiket": "EN İYİ YILI?"
-    },
-    {
-      "kelime": "91.",
-      "grafik": {
-        "tip": "halka",
-        "deger": 91,
-        "max": 91,
-        "kicker": "2012 · REKOR YIL",
-        "baslik": "LIONEL MESSI",
-        "alt_baslik": "GOL",
-        "etiket": "BİR YILDA EN ÇOK"
-      }
-    },
-    {
-      "kelime": "14",
-      "foto": "messi_sevinc.jpg",
-      "kesim": true,
-      "etiket": "2012 · 14 YIL ÖNCE"
-    },
-    {
-      "kelime": "durmuyor.",
-      "foto": "real_yuruyus.jpg",
-      "kesim": true,
-      "etiket": "SAYAÇ DÖNÜYOR"
-    },
-    {
-      "kelime": "Sence",
-      "foto": "messi_gulus.jpg",
-      "kesim": true,
-      "son": [
-        "MESSI",
-        "1000'E ULAŞIR MI?"
-      ]
-    }
-  ],
-  "kapak": {
-    "foto": "portekiz_portre.jpg",
-    "ust": "RONALDO",
-    "buyuk": "VS MESSI",
-    "rozet": "+54",
-    "rozet_alt": "GOL FARK"
+  {
+   "kelime": "Messi",
+   "grafik": {
+    "tip": "halka",
+    "deger": 937,
+    "max": 1000,
+    "kicker": "KARİYER GOLÜ",
+    "baslik": "LIONEL MESSI",
+    "alt_baslik": "GOL",
+    "etiket": "16 ARALIK İTİBARIYLA"
+   }
   },
-  "fotograf_istegi": [
-    "tamam: kullanıcı 4 Messi fotoğrafı gönderdi (21 Aralık)"
-  ],
-  "kaynak": "991: The National, Türkiye Today (16-17 Aralık 2026). 937: Bolavip, Messistat (Aralık 2026). 91 gol/2012: ESPN, FC Barcelona.",
-  "yayin": {
-    "youtube": "2026-12-21 17:15"
+  {
+   "kelime": "Aradaki",
+   "foto": "portekiz_portre.jpg",
+   "kesim": true,
+   "etiket": "FARK KAÇ GOL?"
+  },
+  {
+   "kelime": "Cristiano",
+   "foto": "nassr_gulus.jpg",
+   "kesim": true,
+   "etiket": "41 YAŞINDA"
+  },
+  {
+   "kelime": "16",
+   "foto": "nassr_penalti.jpg",
+   "kesim": false,
+   "odak_x": 0.22,
+   "etiket": "16 ARALIK · AL FAYHA'YA 2 GOL"
+  },
+  {
+   "kelime": "991'e",
+   "grafik": {
+    "tip": "halka",
+    "deger": 991,
+    "max": 1000,
+    "kicker": "KARİYER GOLÜ",
+    "baslik": "CRISTIANO RONALDO",
+    "alt_baslik": "GOL",
+    "etiket": "9 GOL KALDI"
+   }
+  },
+  {
+   "kelime": "Lionel",
+   "foto": "messi_portre.jpg",
+   "kesim": true,
+   "etiket": "LIONEL MESSI · 937"
+  },
+  {
+   "kelime": "fark",
+   "grafik": {
+    "tip": "kiyas",
+    "baslik": "KARİYER GOLÜ",
+    "satirlar": [
+     {
+      "ad": "RONALDO",
+      "deger": 991,
+      "not": "41 YAŞ"
+     },
+     {
+      "ad": "MESSI",
+      "deger": 937,
+      "not": "39 YAŞ"
+     }
+    ],
+    "rozet": "+54 RONALDO"
+   }
+  },
+  {
+   "kelime": "Messi'nin",
+   "foto": "messi_arjantin.jpg",
+   "kesim": false,
+   "odak_x": 0.5,
+   "etiket": "EN İYİ YILI?"
+  },
+  {
+   "kelime": "91.",
+   "grafik": {
+    "tip": "halka",
+    "deger": 91,
+    "max": 91,
+    "kicker": "2012 · REKOR YIL",
+    "baslik": "LIONEL MESSI",
+    "alt_baslik": "GOL",
+    "etiket": "BİR YILDA EN ÇOK"
+   }
+  },
+  {
+   "kelime": "14",
+   "foto": "messi_sevinc.jpg",
+   "kesim": true,
+   "etiket": "2012 · 14 YIL ÖNCE"
+  },
+  {
+   "kelime": "durmuyor.",
+   "foto": "real_yuruyus.jpg",
+   "kesim": true,
+   "etiket": "SAYAÇ DÖNÜYOR"
+  },
+  {
+   "kelime": "Sence",
+   "foto": "messi_gulus.jpg",
+   "kesim": true,
+   "son": [
+    "MESSI",
+    "1000'E ULAŞIR MI?"
+   ]
   }
+ ],
+ "kapak": {
+  "kesim": "ronaldo-messi-54/kesim/portekiz_portre.png",
+  "kesim2": "ronaldo-messi-54/kesim/messi_portre.png",
+  "ust": "ARADAKİ FARK",
+  "buyuk": "54 GOL"
+ },
+ "fotograf_istegi": [
+  "tamam: kullanıcı 4 Messi fotoğrafı gönderdi (21 Aralık)"
+ ],
+ "kaynak": "991: The National, Türkiye Today (16-17 Aralık 2026). 937: Bolavip, Messistat (Aralık 2026). 91 gol/2012: ESPN, FC Barcelona.",
+ "yayin": {
+  "youtube": "2026-12-21 17:15"
+ }
 }
