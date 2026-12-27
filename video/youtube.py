@@ -35,6 +35,9 @@ def yukle(proje, tok):
         "status": {"privacyStatus": sen.get("gizlilik", "public"), "selfDeclaredMadeForKids": False, 
                    "containsSyntheticMedia": bool(sen.get("ai_fotolar") or sen.get("yapay_zeka") or sen.get("tarz") in ("klip", "anime"))},
     }
+    if sen.get("youtube_zamanla"):  # simdi gizli yuklenir, YouTube bu saatte (TR) kendisi herkese acar
+        meta["status"]["privacyStatus"] = "private"
+        meta["status"]["publishAt"] = datetime.strptime(sen["youtube_zamanla"], "%Y-%m-%d %H:%M").replace(tzinfo=TR).isoformat()
     boy = os.path.getsize(video)
     r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                       headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
