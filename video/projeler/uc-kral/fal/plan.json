@@ -1,1 +1,54 @@
-{"cekimler":[{"id":"k1_stat","onay":true,"sure":5,"prompt":"Real helicopter aerial footage at night of a huge modern open-air football stadium during a match, camera slowly drifting forward and descending toward the bowl. Stands completely packed with tens of thousands of tiny spectators, bright white floodlights along the roof rim, vivid green natural grass pitch with accurate football markings, thin haze glowing in the light. Parking lots, highways with moving car headlights and a distant city skyline on the horizon. Shot on a gyro-stabilized broadcast camera, natural colors, realistic exposure, fine sensor grain, sharp detail, documentary realism."}]}
+{
+ "cekimler": [
+  {
+   "id": "k1_stat",
+   "onay": true,
+   "sure": 5,
+   "prompt": "Real helicopter aerial footage at night of a huge modern open-air football stadium during a match, camera slowly drifting forward and descending toward the bowl. Stands completely packed with tens of thousands of tiny spectators, bright white floodlights along the roof rim, vivid green natural grass pitch with accurate football markings, thin haze glowing in the light. Parking lots, highways with moving car headlights and a distant city skyline on the horizon. Shot on a gyro-stabilized broadcast camera, natural colors, realistic exposure, fine sensor grain, sharp detail, documentary realism."
+  },
+  {
+   "id": "k0_metlife",
+   "onay": true,
+   "sure": 5,
+   "prompt": "Real helicopter aerial shot at dusk. The camera drifts very slowly forward toward the stadium with a slight smooth orbit to the right, natural parallax between stadium and distant skyline. Cars move along the roads with headlights on, tiny people walk on the plaza, city lights twinkle softly on the horizon. The stadium structure, its lights and its signs stay perfectly rigid and unchanged. Photorealistic broadcast footage.",
+   "kare": "k0_kare.jpg",
+   "neg": "morphing, warping building, changing letters, distorted text, cartoon, CGI, video game, blur, flicker, fast motion, low quality"
+  },
+  {
+   "id": "k2_krampon",
+   "onay": true,
+   "sure": 5,
+   "prompt": "Extreme close-up in a football dressing room: the hands of a teenage player tightening and tying the white laces of a plain, slightly worn black leather football boot, one foot resting on a wooden bench. Only hands, boot, sock and shin visible, five natural fingers on each hand. Fingers pull the laces tight and finish a bow. Soft overhead light, shallow depth of field, a few blades of dried grass on the studs. Slow handheld push-in. Real documentary footage shot on a full-frame cinema camera, natural light falloff, realistic skin and material texture, subtle sensor grain, true-to-life colors, no stylization."
+  },
+  {
+   "id": "k3_soyunma",
+   "onay": true,
+   "sure": 5,
+   "prompt": "Empty professional football dressing room late at night, nobody present. Plain unmarked sky blue shirts hang in open wooden lockers, benches along the walls, a damp towel left on the bench, a single pair of boots on the tiled floor. One row of ceiling lights is on, the rest is dim. Camera pushes in very slowly at bench height toward one empty seat. Quiet, lonely mood. Real documentary footage shot on a full-frame cinema camera, natural light falloff, realistic skin and material texture, subtle sensor grain, true-to-life colors, no stylization."
+  },
+  {
+   "id": "k4_tunel",
+   "onay": true,
+   "sure": 5,
+   "prompt": "Inside an empty concrete stadium players' tunnel seen from its dark end, nobody present. At the far opening, intense white floodlight and a strip of green pitch with thin mist drifting in. Damp floor reflecting the light. Camera glides slowly forward at eye level toward the light. Real documentary footage shot on a full-frame cinema camera, natural light falloff, realistic skin and material texture, subtle sensor grain, true-to-life colors, no stylization."
+  },
+  {
+   "id": "k5_penalti",
+   "onay": true,
+   "sure": 5,
+   "prompt": "Ground-level close shot of a plain white football resting motionless on the painted white penalty spot, wet natural grass with sharp individual blades and water drops in the foreground. Eleven meters behind it the goal frame and net are softly out of focus with an empty goal, blurred stadium lights as large bokeh, night, light drizzle falling. Camera creeps slowly forward just above the grass. The ball does not move. Real documentary footage shot on a full-frame cinema camera, natural light falloff, realistic skin and material texture, subtle sensor grain, true-to-life colors, no stylization."
+  },
+  {
+   "id": "k6_telefon",
+   "onay": true,
+   "sure": 5,
+   "prompt": "View from behind over the shoulder of an anonymous man sitting on a sofa in a dark living room at night, only the back of his head and shoulder visible, his face never seen. He holds a smartphone and slowly scrolls a long page of text with his thumb; the screen is out of focus and its text is an unreadable blur, its cool glow lighting his hand and the edge of his hair. A dim warm lamp far in the background. Nearly static camera with slight handheld breathing. Real documentary footage shot on a full-frame cinema camera, natural light falloff, realistic skin and material texture, subtle sensor grain, true-to-life colors, no stylization."
+  },
+  {
+   "id": "k7_kulube",
+   "onay": true,
+   "sure": 5,
+   "prompt": "Empty football substitutes' bench at night under stadium floodlights: a row of plain dark padded seats beneath a transparent curved dugout roof with raindrops on it, nobody present, one crumpled training bib and a water bottle left on the last seat. Dark empty stands behind, wet green touchline in the foreground. Camera tracks slowly sideways along the empty seats. Real documentary footage shot on a full-frame cinema camera, natural light falloff, realistic skin and material texture, subtle sensor grain, true-to-life colors, no stylization."
+  }
+ ]
+}
