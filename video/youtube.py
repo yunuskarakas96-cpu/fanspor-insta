@@ -132,6 +132,28 @@ def kapak_ayarla(proje, tok):
         json.dump(y, open(yj, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def saat_guncelle(proje, tok):
+    """Yuklenmis ama zamanlanmis videoda "youtube_zamanla" degistiyse YouTube'daki saati gunceller ve sonucu yazar."""
+    sen = json.load(open(os.path.join(proje, "senaryo.json"), encoding="utf-8"))
+    yj = os.path.join(proje, "youtube.json")
+    y = json.load(open(yj, encoding="utf-8"))
+    if not sen.get("youtube_zamanla"):
+        return
+    h = datetime.strptime(sen["youtube_zamanla"], "%Y-%m-%d %H:%M").replace(tzinfo=TR)
+    eski = y.get("durum", {}).get("publishAt")
+    if h < datetime.now(TR) or (eski and datetime.fromisoformat(eski.replace("Z", "+00:00")) == h):
+        return
+    st = {"privacyStatus": "private", "publishAt": h.isoformat(), "selfDeclaredMadeForKids": False,
+          "containsSyntheticMedia": bool(sen.get("yapay_zeka")), "embeddable": True, "license": "youtube", "publicStatsViewable": True}
+    r = requests.put("https://www.googleapis.com/youtube/v3/videos", params={"part": "status"},
+                     headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"},
+                     data=json.dumps({"id": y["id"], "status": st}), timeout=60)
+    print("saat", y["id"], r.status_code, r.text[:600])
+    r.raise_for_status()
+    y["durum"] = r.json()["status"]
+    json.dump(y, open(yj, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def sil(vid, tok):
     r = requests.delete("https://www.googleapis.com/youtube/v3/videos", params={"id": vid},
                         headers={"Authorization": f"Bearer {tok}"}, timeout=60)
@@ -195,6 +217,9 @@ def main():
         sen = json.load(open(sf, encoding="utf-8"))
         zaman = (sen.get("yayin") or {}).get("youtube")
         if os.path.exists(os.path.join(proje, "youtube.json")):
+            if sen.get("youtube_zamanla") and datetime.strptime(sen["youtube_zamanla"], "%Y-%m-%d %H:%M") > simdi:
+                tok = tok or erisim_anahtari()
+                saat_guncelle(proje, tok)
             if os.path.exists(os.path.join(proje, "kapak.jpg")):
                 tok = tok or erisim_anahtari()
                 try:
