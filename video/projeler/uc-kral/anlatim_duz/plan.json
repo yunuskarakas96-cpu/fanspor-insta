@@ -1,0 +1,45 @@
+{
+ "ses_ayar": {
+  "stability": 0.75,
+  "similarity_boost": 0.75,
+  "clone_strength": 0
+ },
+ "parcalar": [
+  {
+   "id": "b01",
+   "metin": "[neutral, matter-of-fact, everyday talking voice, steady pace] Tamam, devam ediyoruz.\n\nNew York'un hemen dışında bi stat var. Ve bu stat, hem Neymar'ın hem Messi'nin hikâyesinde çok garip bi yerde duruyor. Neymar, Brezilya formasını ilk kez burada giydi, on altı yıl sonra da son kez yine burada çıkardı. Messi iki bin on altıda burada penaltı kaçırıp, ben milli takımı bıraktım dedi. On yıl sonra da son Dünya Kupası finalini yine burada kaybetti.\n\nRonaldo'nun ise bi veda maçı bile olmadı. Bi açıklama okuduk ve yirmi üç yıl öylece kapandı. İki bin yirmi altıda üçü birden milli takımı bıraktı ve bence bu üç vedayı yan yana koymadan, ne kaybettiğimizi tam anlayamıyoruz.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b02a",
+   "metin": "[neutral, matter-of-fact, everyday talking voice, steady pace] Tamam, devam ediyoruz.\n\nBaşa dönelim, çünkü başlangıçları da en az sonları kadar ilginç. Üçü de milli formayı ilk giydiğinde on sekiz yaşındaydı. Ronaldo iki bin üçte, Kazakistan'a karşı oynanan sıradan bi hazırlık maçında sahaya çıktı. O akşam o maçı izleyenlerden kaçı, tarihin en golcü milli futbolcusunu izlediğini düşünmüştür?\n\nMessi'nin ilk maçı ise tam bi kâbus aslında. Düşünsenize, çocukluğunuzdan beri bu formayı hayal etmişsiniz. Macaristan maçında oyuna giriyorsunuz, topu alıp ilk hamlenizi yapıyorsunuz, rakip formanızdan çekiyor, siz de kolunuzu savuruyorsunuz ve hakem size kırmızı kart gösteriyor. Fifa'nın hesabına göre oyuna gireli kırk yedi saniye olmuş. O gece soyunma odasında oturan çocuğa, sen bu formayla iki yüz sekiz maç oynayacaksın deseniz, herhalde yüzünüze bakmazdı.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b02b",
+   "metin": "[neutral, matter-of-fact, everyday talking voice, steady pace] Tamam, devam ediyoruz.\n\nNeymar ise bunun tam tersini yaşadı. Bütün Brezilya onu iki bin on Dünya Kupası'nda görmek istemişti ama kadroya alınmadı. Turnuva bitti, bi ay sonra Amerika maçında ilk kez forma verdiler, o da yirmi sekizinci dakikada golünü attı. O stadı unutmayın, çünkü oraya geri döneceğiz.\n\nBi de üçünün sırtına konan yüke bakın. Ronaldo'dan, o güne kadar hiç büyük kupa kazanmamış bi ülkeye ilk kupayı getirmesi bekleniyordu. Messi'den Maradona olması bekleniyordu, hem de Maradona'yı canlı izlemiş insanların önünde. Neymar'dan ise Pele'nin ülkesinde, beş kere dünya şampiyonu olmuş bi takımı yeniden zirveye çıkarması. On sekiz yaşında benim en büyük derdim neydi diye düşünüyorum da, herhalde bunların onda biri bile değildi.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b03a",
+   "metin": "[neutral, matter-of-fact, everyday talking voice, steady pace] Tamam, devam ediyoruz.\n\nÖnce Ronaldo'dan başlayalım. Onun milli takım hikâyesi bi final yenilgisiyle açıldı. İki bin dört Avrupa Şampiyonası'nda, kendi evlerinde, Lizbon'da finali Yunanistan'a kaybettiler ve on dokuz yaşındaki Ronaldo sahanın ortasında hıçkıra hıçkıra ağladı. O kupayı kaldırmak için tam on iki yıl bekledi.\n\nSonra iki bin on altı finali geldi. Karşılarında ev sahibi Fransa vardı ve daha maçın başında Ronaldo dizinden sakatlandı. Biraz denedi, olmadı, yine ağlayarak sedyeyle çıktı. Normalde hikâye burada biter, değil mi? Ama adam dizi sarılı halde kenara geldi, hocanın yanında durup, takımı o yönetiyormuş gibi bağırmaya başladı. Uzatmalarda Eder'in golü geldi ve Portekiz tarihindeki ilk büyük kupayı, en büyük yıldızı kenarda topallarken kazandı.\n\nEder maçtan sonra çok güzel bi şey anlattı. Ronaldo ona, galibiyet golünü sen atacaksın demiş. Yani yirmi beş dakika oynayabildiği bi finalde bile, takımına bi şekilde dokunmuş.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b05a",
+   "metin": "[neutral, matter-of-fact, everyday talking voice, steady pace] Tamam, devam ediyoruz.\n\nGelelim Neymar'a. Onun hikâyesi aslında çok iyi başlamıştı. İki bin on üçte Konfederasyon Kupası finalinde Brezilya, o günün dünya şampiyonu İspanya'yı ezdi geçti ve turnuvanın en iyi oyuncusu yirmi bir yaşındaki Neymar seçildi. O gün Brezilya'da kime sorsanız, ertesi yılki Dünya Kupası'nı cebine koymuştu bile.\n\nErtesi yıl Dünya Kupası Brezilya'da, takımın bütün yükü yirmi iki yaşındaki bi çocuğun sırtında. Çeyrek finalde Kolombiya maçında tam o sırta bi diz yedi, omurunda kırık çıktı ve turnuva onun için bitti. Dört gün sonra Brezilya, onsuz çıktığı yarı finalde Almanya'dan yedi gol yedi.\n\nKendisi o maçı televizyondan izledi ve sonradan, izlemek korkunçtu dedi. Kupa sizin evinizde, takım sizin takımınız, siz sakat yatıyorsunuz ve goller peş peşe geliyor. Neymar sahada olsa ne olurdu? Bunu hâlâ tartışıyoruz.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b08",
+   "metin": "[neutral, matter-of-fact, everyday talking voice, steady pace] Tamam, devam ediyoruz.\n\nMessi'nin vedası bi bayram gibiydi, Neymar'ınki yarım kalmış bi cümle, Ronaldo'nunki ise bi kavga. Üçü de hâlâ kulüplerinde oynuyor, yani onları izlemeye devam edeceğiz. Ama bi Dünya Kupası açıldığında ilk onların adını aramayacağımız günlere geldik ve ben buna daha alışamadım.\n\nSize sorayım. Bu üç vedadan hangisi içinize oturdu? Bi de şunu merak ediyorum, Ronaldo böyle bi sonu hak etti mi, yoksa bu sonu kendisi mi hazırladı? Yorumlarda konuşalım.",
+   "adet": 1,
+   "model": "eleven_v4"
+  }
+ ]
+}
