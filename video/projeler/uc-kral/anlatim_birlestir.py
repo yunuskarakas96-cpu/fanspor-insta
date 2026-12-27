@@ -13,7 +13,7 @@ def cumle(W):
     return o+([c] if c else [])
 def orta(y,a,b):  # a-b sn arasındaki en sessiz yer
     n=int(.02*SR);i0,i1=int((a-.02)*SR),int((b+.02)*SR);e=[np.abs(y[i:i+n]).mean() for i in range(i0,max(i0+1,i1-n),n//4)];return i0+int(np.argmin(e))*(n//4)+n//2
-BAS=2.6;ARA=.5;BOLUM=3.4;KUY=7.0
+BAS=3.4;ARA=.8;BOLUM=4.2;KUY=20.0
 o=[np.zeros(int(BAS*SR))];T=len(o[0]);Z=[]
 for n,i in enumerate(S):
     k=B+('/anlatim_duz/' if i in DUZ else '/anlatim/')+i+'_1'
