@@ -12,8 +12,8 @@ API = "https://api.elevenlabs.io/v1"
 SES_ID = os.environ.get("ELEVENLABS_VOICE_ID", "r03Swd5M1ECHPsKk7Ibb")  # fanspor yunus
 MODEL_SIRASI = ["eleven_v4", "eleven_v3", "eleven_multilingual_v2"]
 # 27 Aralık 2026: Yunus'un onayladığı "sakin podcast" sesi (bkz. ANLATIM.md); son ton video/ses_ton.sh ile verilir
-AYAR = {"stability": 0.6, "similarity_boost": 0.75, "clone_strength": 0}
-ETIKET = "[calm, relaxed podcast host, soft even voice] "
+AYAR = {"stability": 1.0, "similarity_boost": 0.75, "clone_strength": 0}
+ETIKET = ""
 TOKEN = re.compile(r"\{([^|}]*)\|([^}]*)\}")
 
 

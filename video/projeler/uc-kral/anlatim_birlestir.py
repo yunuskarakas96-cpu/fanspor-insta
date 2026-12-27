@@ -15,6 +15,7 @@ class Kayit:
         n=int(.02*SR);i0,i1=max(0,int((a-.03)*SR)),int((b+.03)*SR);e=[np.abs(s.y[i:i+n]).mean() for i in range(i0,max(i0+1,i1-n),n//4)];return i0+int(np.argmin(e))*(n//4)+n//2
     def bul(s,t,ilerle=True):
         k=s.c.find(t,s.f)
+        if k<0: t=t.replace('Nou Kampta','Nou Kampda');k=s.c.find(t,s.f)
         if k<0: raise SystemExit('metin yok: '+t[:60])
         z=k+len(t)
         if ilerle: s.f=z
@@ -32,7 +33,7 @@ for y in Y:
 o=[np.zeros(int(BAS*SR))];T=len(o[0]);Z=[]
 def ekle(k,a,b,ta,te,cz):
     global T
-    x=k.y[a:b].copy();f=int(.008*SR);x[:f]*=np.linspace(0,1,f);x[-f:]*=np.linspace(1,0,f);W=k.kel(ta,te);cz.append([[w['text'],round((T-a)/SR+w['start'],2),round((T-a)/SR+w['end'],2)] for w in W]);o.append(x);T+=len(x)
+    x=k.y[a:b].copy();f=int(.008*SR);x[:f]*=np.linspace(0,1,f);x[-f:]*=np.linspace(1,0,f);W=[w for w in k.kel(ta,te) if a/SR-.02<=(w['start']+w['end'])/2<=b/SR];cz.append([[w['text'],round((T-a)/SR+w['start'],2),round((T-a)/SR+w['end'],2)] for w in W]);o.append(x);T+=len(x)
 def bos(s):
     global T
     n=int(s*SR);o.append(np.zeros(n));T+=n
@@ -47,6 +48,7 @@ for n,i in enumerate(S):
         kal=[x for q,x in enumerate(c) if q>=(u[2] if u else 0) and (i,p,q) not in ATLA]
         for x in c[:len(c)-len(kal)]: k.bul(duzelt(x))
         if kal:
+            if u: bos(.12)
             r=[k.bul(duzelt(x)) for x in kal];ekle(k,r[0][0],r[-1][1],r[0][2],r[-1][3],cz)
     Z.append(dict(id=i,bas=round(bas/SR,2),son=round(T/SR,2),cumle=cz));bos(KUY if n==len(S)-1 else (ARA if S[n+1][:3]==i[:3] else BOLUM))
 o=np.concatenate(o);sf.write(O+'anlatim.wav',o,SR,subtype='PCM_16');json.dump(Z,open(O+'zaman.json','w'),ensure_ascii=False);print('toplam',round(len(o)/SR/60,2),'dk')

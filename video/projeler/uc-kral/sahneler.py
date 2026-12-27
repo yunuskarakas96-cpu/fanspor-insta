@@ -81,6 +81,7 @@ L=[
 ('b03a','eder maçtan',c('r16o')),
 ('b03a','yani 25',f('r16k',YZ,oy=.42)),
 ('b03b','2018 dünya',f('rser',UZ,yazi=('15 Haziran 2018','Portekiz - İspanya, Soçi'),d=1)),
+('b03b','portekiz 3 2',s('Dünya Kupası 2018','PORTEKİZ','İSPANYA','2','3',alt='Dakika 88',bg='rser')),
 ('b03b','o duruşu',f('rser',YZ,oy=.3,ox=.335)),
 ('b03b','topu köşeye',f('rser',(1.7,1.5,0,0),oy=.95,ox=.45)),
 ('b03b','maç 3 3',s('Dünya Kupası 2018','PORTEKİZ','İSPANYA','3','3',alt='Ronaldo 4’  44’  88’',bg='rser')),

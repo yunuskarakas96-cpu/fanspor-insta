@@ -55,8 +55,11 @@ Metinler bu ağızla yazılır. Kullanıcı bu kaydı kendisi "iyi oldu" diye on
 
 ## ONAYLI STANDART SES (27 Aralık 2026, kullanıcı: "bu ses iyi, beğendim, ayarlarını kaydet")
 Dış sesli her videoda bu kullanılır; eski ton ve robotlaşma notlarının yerine geçer.
-- Model eleven_v4, ses "fanspor yunus", stability 0.6, similarity_boost 0.75, clone_strength 0.
-- Her parçanın başında yalnız şu etiket: `[calm, relaxed podcast host, soft even voice]`. Başka duygu etiketi KULLANILMAZ ([sad], [surprised], [exhales] denendi: "psikopat gibi, duygu çok sert" bulundu).
+- Model eleven_v4, ses "fanspor yunus", **stability 1.0**, similarity_boost 0.75, clone_strength 0, **etiket YOK** (kullanıcının seçtiği "B").
+- Eski ayar (stability 0.6 + `[calm, ... soft even voice]`) her paragraf başını yas tutar gibi okuyordu ("sanki ölmüş gibi"); kullanılmaz. Nedeni: kısa giriş cümlesi + paragraf boşluğu.
+- Bu yüzden seslendirme metninde paragraf boşluğu bırakılmaz (tek akış) ve paragraf başındaki kısa cümle bir sonrakine virgülle/bağlaçla bağlanır ("Kenarda ise Neymar ağlıyordu, bunlar ..."). Boşluklar kurguda eklenir.
+- Tek cümle düzeltmek için parça baştan okutulmaz: yalnız o cümle okutulup sessizlikten değiştirilir (örnek: projeler/uc-kral/anlatim_birlestir.py).
+- Duygu etiketi KULLANILMAZ ([sad], [surprised], [exhales] denendi: "psikopat gibi, duygu çok sert" bulundu).
 - Son işlem yalnız `video/ses_ton.sh` (yumuşak podcast tonu). Perde/hız değiştirme (WSOLA, PSOLA), Sidon ve tiz artırma YOK.
 - Örnek kayıt: video/projeler/uc-kral/anlatim_sakin/s60_1.mp3
 
