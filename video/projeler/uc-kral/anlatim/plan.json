@@ -1,1 +1,111 @@
-{"bilgi": 1, "parcalar": []}
+{
+ "ses_ayar": {
+  "stability": 0.6,
+  "similarity_boost": 0.75,
+  "clone_strength": 0
+ },
+ "parcalar": [
+  {
+   "id": "b01",
+   "metin": "[calm, relaxed podcast host, soft even voice] New York'un hemen dışında bi stat var. Ve bu stat, hem Neymar'ın hem Messi'nin hikâyesinde çok garip bi yerde duruyor. Neymar, Brezilya formasını ilk kez burada giydi, on altı yıl sonra da son kez yine burada çıkardı. Messi iki bin on altıda burada penaltı kaçırıp, ben milli takımı bıraktım dedi. On yıl sonra da son Dünya Kupası finalini yine burada kaybetti.\n\nPeki ya Ronaldo? Onun bi veda maçı bile olmadı. Bi açıklama okuduk ve yirmi üç yıl öylece kapandı. İki bin yirmi altıda üçü birden milli takımı bıraktı ve bence bu üç vedayı yan yana koymadan, ne kaybettiğimizi tam anlayamıyoruz.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b02a",
+   "metin": "[calm, relaxed podcast host, soft even voice] Başa dönelim, çünkü başlangıçları da en az sonları kadar ilginç. Üçü de milli formayı ilk giydiğinde on sekiz yaşındaydı. Ronaldo iki bin üçte, Kazakistan'a karşı oynanan sıradan bi hazırlık maçında sahaya çıktı. O akşam o maçı izleyenlerden kaçı, tarihin en golcü milli futbolcusunu izlediğini düşünmüştür?\n\nMessi'nin ilk maçı ise tam bi kâbus aslında. Düşünsenize, çocukluğunuzdan beri bu formayı hayal etmişsiniz. Macaristan maçında oyuna giriyorsunuz, topu alıp ilk hamlenizi yapıyorsunuz, rakip formanızdan çekiyor, siz de kolunuzu savuruyorsunuz ve hakem size kırmızı kart gösteriyor. Fifa'nın hesabına göre oyuna gireli kırk yedi saniye olmuş. O gece soyunma odasında oturan çocuğa, sen bu formayla iki yüz sekiz maç oynayacaksın deseniz, herhalde yüzünüze bakmazdı.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b02b",
+   "metin": "[calm, relaxed podcast host, soft even voice] Neymar'da ise işler tam tersi gitti. Bütün Brezilya onu iki bin on Dünya Kupası'nda görmek istemişti ama kadroya alınmadı. Turnuva bitti, bi ay sonra Amerika maçında ilk kez forma verdiler, o da yirmi sekizinci dakikada golünü attı. O stadı unutmayın, çünkü oraya geri döneceğiz.\n\nBi de üçünün sırtına konan yüke bakın. Ronaldo'dan, o güne kadar hiç büyük kupa kazanmamış bi ülkeye ilk kupayı getirmesi bekleniyordu. Messi'den Maradona olması bekleniyordu, hem de Maradona'yı canlı izlemiş insanların önünde. Neymar'dan ise Pele'nin ülkesinde, beş kere dünya şampiyonu olmuş bi takımı yeniden zirveye çıkarması. On sekiz yaşında benim en büyük derdim neydi diye düşünüyorum da, herhalde bunların onda biri bile değildi.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b03a",
+   "metin": "[calm, relaxed podcast host, soft even voice] Ronaldo'nun milli takım hikâyesi gözyaşıyla başladı. İki bin dört Avrupa Şampiyonası'nda, kendi evlerinde, Lizbon'da finali Yunanistan'a kaybettiler ve on dokuz yaşındaki Ronaldo sahanın ortasında hıçkıra hıçkıra ağladı. O kupayı kaldırmak için tam on iki yıl bekledi.\n\nSonra iki bin on altı finali geldi. Karşılarında ev sahibi Fransa vardı ve daha maçın başında Ronaldo dizinden sakatlandı. Biraz denedi, olmadı, yine ağlayarak sedyeyle çıktı. Normalde hikâye burada biter, değil mi? Ama adam dizi sarılı halde kenara geldi, hocanın yanında durup, takımı o yönetiyormuş gibi bağırmaya başladı. Uzatmalarda Eder'in golü geldi ve Portekiz tarihindeki ilk büyük kupayı, en büyük yıldızı kenarda topallarken kazandı.\n\nEder maçtan sonra çok güzel bi şey anlattı. Ronaldo ona, galibiyet golünü sen atacaksın demiş. Yani yirmi beş dakika oynayabildiği bi finalde bile, takımına bi şekilde dokunmuş.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b03b",
+   "metin": "[calm, relaxed podcast host, soft even voice] İki bin on sekiz Dünya Kupası'na da müthiş başladı. İlk maç, rakip İspanya. Portekiz üç iki geride, maç bitmek üzere ve Ronaldo serbest vuruşun başında. O duruşu gözünüzün önüne getirin, bacaklar açık, derin bi nefes. Topu köşeye bıraktı, maç üç üç bitti, üç golü de o attı. İspanya adını aklınızda tutun, çünkü bu hikâyede karşımıza sürekli onlar çıkacak.\n\nBi tek Dünya Kupası eksik kaldı. İki bin yirmi ikide kendisini hiç alışık olmadığı bi yerde buldu, yedek kulübesinde. İsviçre maçına onun yerine Gonçalo Ramos başladı ve ne yaptı dersiniz? Üç gol attı. Portekiz altı bir kazandı. Siz Ronaldo'sunuz, takımınız sizsiz altı gol atıyor. Sevinseniz olmuyor, üzülseniz hiç olmuyor. Çeyrek finalde de Fas'a elendiler ve tünele ağlayarak, tek başına yürüdü. Herkes bitti dedi.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b03c",
+   "metin": "[calm, relaxed podcast host, soft even voice] Bitmedi. İki bin yirmi beşte Uluslar Ligi finalinde karşılarında yine İspanya vardı. Portekiz iki bir gerideyken beraberlik golünü kırk yaşındaki Ronaldo attı, penaltılarda beş üç kazandılar ve adam yine ağladı, bu sefer sevinçten. Maçtan sonra da, kulüplerde çok kupam var ama hiçbir şey Portekiz için kazanmak kadar güzel değil dedi. Bu cümleyi bi kenara yazın, bi yıl sonra yaşananları düşününce insana daha çok dokunuyor.\n\nSonra son Dünya Kupası geldi. Kırk bir yaşında bi kere daha oradaydı ve altı ayrı Dünya Kupası'nda gol atan ilk futbolcu oldu. Son on altı turunda rakip kim? Yine İspanya. Maç uzatmaya gidiyor derken, doksan artı birinci dakikada Merino golü attı. Ronaldo yine gözyaşları içindeydi.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b04a",
+   "metin": "[calm, relaxed podcast host, soft even voice] Messi'nin derdi başkaydı. Barcelona'da kazanmadığı kupa kalmamıştı ama ülkesinde birçok kişi ona hâlâ mesafeliydi. İki bin on dörtte Dünya Kupası finalini kaybetti. Ertesi yıl Copa America finalini penaltılarla kaybetti. Bi yıl sonra yine Copa America finali, yine Şili, yine penaltılar ve bu sefer penaltıyı kaçıran kendisiydi. O maç, başta anlattığım statta oynanmıştı. Yirmi dokuz yaşındaydı ve benim için milli takım bitti dedi.\n\nBen olsam dönmezdim herhalde. O kısa süre sonra döndü. Döndü ama çilesi bitmedi. Otuz Haziran iki bin on sekiz, Dünya Kupası'nda son on altı turu. Önce Messi'nin Arjantin'i Fransa'ya dört üç kaybetti. Birkaç saat sonra da Ronaldo'nun Portekiz'i Uruguay'a iki bir yenildi. İkisi de kazansaydı çeyrek finalde karşı karşıya geleceklerdi. Yani yıllarca hayalini kurduğumuz, Dünya Kupası'nda Messi Ronaldo maçının takvimde yeri bile hazırdı ve ikisi aynı gün evine döndü. O maç bi daha da hiç oynanmadı.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b04b",
+   "metin": "[calm, relaxed podcast host, soft even voice] Sonra iki bin yirmi bir geldi. Yer Maracanã, yani Messi'nin yedi yıl önce Dünya Kupası finalini kaybettiği stat. Karşısında Brezilya, hem de Brezilya'nın evinde. Di Maria attı, Arjantin bir sıfır kazandı ve maç biter bitmez Messi dizlerinin üstüne çöküp yüzünü kapattı. Yirmi sekiz yıldır kupa görmemiş bi takımın oyuncuları kupaya değil, önce ona koştu ve onu havaya attı.\n\nKenarda ise Neymar ağlıyordu. Bunlar Barcelona'da dört yıl yan yana oynamış iki arkadaş. Messi onu buldu ve uzun uzun sarıldı. O kareyi görmüşsünüzdür. Biri hayatının en mutlu gecesini yaşıyor, öteki en kötülerinden birini ve ikisi birbirini bırakmıyor.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b04c",
+   "metin": "[calm, relaxed podcast host, soft even voice] Bi yıl sonra da Katar. Ama Katar nasıl başladı, hatırlıyor musunuz? Otuz altı maçtır kaybetmeyen Arjantin, ilk maçta Suudi Arabistan'a iki bir yenildi. O akşam herkesin aklından aynı şey geçti, Messi'nin son şansı da böyle gidiyor. Sonra toparlandılar ve finale kadar geldiler.\n\nO finali anlatmaya kalksam ayrı bi video olur. Arjantin iki sıfır öne geçti, Mbappe iki dakikada iki gol attı. Uzatmada Messi bi daha attı, Mbappe bi daha attı. Üç üç. Penaltılarda Arjantin dört iki kazandı ve otuz beş yaşındaki Messi, sekiz yıl önce önünden bakıp geçtiği kupayı bu sefer öptü. Artık tartışacak bi şey kalmamıştı.\n\nBırakabilirdi, hiç kimse de bi şey diyemezdi. Ama otuz dokuz yaşında bi daha geldi, sekiz gol attı, takımını yine finale taşıdı. Yine o stat. Bu sefer İspanya, yüz altıncı dakikada Ferran Torres'in golüyle kazandı. Yani aynı turnuvada Ronaldo'yu da Messi'yi de bir sıfırla İspanya gönderdi. Size o adı aklınızda tutun demiştim.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b05a",
+   "metin": "[calm, relaxed podcast host, soft even voice] Neymar'ın hikâyesini anlatırken insanın içi biraz buruluyor, çünkü aslında harika başlamıştı. İki bin on üçte Konfederasyon Kupası finalinde Brezilya, o günün dünya şampiyonu İspanya'yı ezdi geçti ve turnuvanın en iyi oyuncusu yirmi bir yaşındaki Neymar seçildi. O gün Brezilya'da kime sorsanız, ertesi yılki Dünya Kupası'nı cebine koymuştu bile.\n\nErtesi yıl Dünya Kupası Brezilya'da, takımın bütün yükü yirmi iki yaşındaki bi çocuğun sırtında. Çeyrek finalde Kolombiya maçında tam o sırta bi diz yedi, omurunda kırık çıktı ve turnuva onun için bitti. Dört gün sonra Brezilya, onsuz çıktığı yarı finalde Almanya'dan yedi gol yedi.\n\nKendisi o maçı televizyondan izledi ve sonradan, izlemek korkunçtu dedi. Kupa sizin evinizde, takım sizin takımınız, siz sakat yatıyorsunuz ve goller peş peşe geliyor. Neymar sahada olsa ne olurdu? Bunu hâlâ tartışıyoruz.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b05b",
+   "metin": "[calm, relaxed podcast host, soft even voice] İki yıl sonra rakip yine Almanya, yer Maracanã, bu sefer olimpiyat finali. Neymar serbest vuruştan nefis bi gol attı ama maç penaltılara kaldı ve son penaltı da ona düştü. Topu aldı, öptü, noktaya koydu, attı ve olduğu yere çöküp ağlamaya başladı. Brezilya futbolda ilk olimpiyat altınını böyle kazandı. Güzel bi teselliydi ama herkes biliyordu ki, bu ülke ondan başka bi kupa bekliyordu.\n\nEn çok yaklaştığını hissettiğimiz an, belki de iki bin yirmi ikideki Hırvatistan maçıydı. Uzatmada müthiş bi gol attı, Pele'nin rekorunu yakaladı, yarı finale dakikalar kalmıştı. Hırvatlar beraberliği buldu, maç penaltılara gitti ve Neymar beşinci penaltıyı beklerken Brezilya elendi. En iyi penaltıcınız sırasını bekliyor ama sıra ona hiç gelmiyor.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b05c",
+   "metin": "[calm, relaxed podcast host, soft even voice] Asıl darbe ise bi yıl sonra geldi. İki bin yirmi üç ekiminde Uruguay maçında ön çapraz bağları koptu ve milli takıma dönmesi iki buçuk yıldan fazla sürdü. Bu arada hoca değişti, yeni oyuncular geldi, birçok kişi o defteri kapattı. Sonra bu mayısta Ancelotti Dünya Kupası kadrosunu tek tek okurken, en büyük alkış bi isimde koptu. Neymar. Demek ki Brezilya da o defteri aslında hiç kapatmamış.\n\nBu yaz son bi kez denedi. İlk on birde değildi, turnuvada iki maçta sonradan oyuna girdi, toplasanız otuz yedi dakika. Norveç karşısında Haaland iki gol atmıştı, doksan artı onuncu dakikada Neymar penaltıyı gole çevirdi ama yetmedi, iki bir kaybettiler. Maçtan sonra, denedim, artık bitti, burada başladım, burada bitirdim dedi. Çünkü o stat, on altı yıl önce ilk golünü attığı statla aynı yerdi.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b06a",
+   "metin": "[calm, relaxed podcast host, soft even voice] Şimdi asıl anlatmak istediğim yere geldik. Altı Ekim iki bin yirmi altı, salı. Buenos Aires'te seksen beş bin kişi Messi için toplanmış. Üç oğluyla birlikte sahada, marşı söylemeye çalışıyor ama gözyaşından söyleyemiyor. Arjantin, Benin'i üç sıfır yeniyor, Messi iki asist yapıyor, son golünü de penaltıdan atıyor. Bi futbolcunun vedası bundan daha güzel nasıl olur, bilmiyorum.\n\nAynı gün Ronaldo ne yapıyordu dersiniz? Neredeyse iki bin kelimelik bi açıklama yayınlıyordu ve o açıklamada özür diliyordu.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b06b",
+   "metin": "[calm, relaxed podcast host, soft even voice] Ne olmuştu, baştan alalım. Dünya Kupası'ndan sonra bırakmayı düşünmüş, veda mektubunu bile yazmış, sonra vazgeçmişti. Takımın başına da yeni hoca olarak Jorge Jesus gelmişti. Eylülde Galler maçında ilk on birdeydi, altmış yedinci dakikada oyundan alındı ve sahadan öfkeyle çıktı. Üç gün sonra Norveç maçında yedekti. Hoca ısın dedi, ısındı, bekledi, maç bitti, oyuna girmedi. İki yüz otuz dört kez bu formayı giymiş bi adamdan bahsediyoruz, kenarda ısınıyor ve kimse onu çağırmıyor.\n\nBi sonraki maç Danimarka'ylaydı ama Ronaldo o maçı beklemedi, kampı bırakıp gitti. Ona göre hoca verdiği sözü tutmamıştı, hoca ise bi hata yaptığını kabul etmedi. Kim haklı, onu size bırakıyorum. Ama onsuz Portekiz kazanmaya devam etti ve yerine oynayan Gonçalo Ramos üç gol attı. Bu ismi Katar'dan hatırladınız, değil mi?",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b06c",
+   "metin": "[calm, relaxed podcast host, soft even voice] O uzun açıklamada taraftarına bi söz de vermişti, bir ya da birkaç veda maçımız olacak demişti. Federasyon ceza verdi, ceza bitti, herkes o veda maçını beklerken, Ronaldo birkaç gün sonra yedi numaralı formayı geri verme zamanının geldiğini açıkladı. O maç hiç oynanmadı.\n\nİki yüz otuz dört maç, yüz kırk altı gol. Erkek milli takımlar tarihinde bu sayılara ulaşan başka kimse yok. Ve o Galler maçında kenara yürürken, bunun son maçı olduğunu muhtemelen kendisi de bilmiyordu.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b07",
+   "metin": "[calm, relaxed podcast host, soft even voice] Bitirmeden size bi fotoğraf anlatmak istiyorum. İki bin yedi yılı, Camp Nou'da misafir takımın soyunma odası. UNICEF yararına bi takvim için çekim yapılıyor. Yirmi yaşındaki Messi'nin önünde küçük bi küvet, küvette beş aylık bi bebek ve Messi o bebeği yıkıyor. Bebeğin annesi yanlarında, yardım ediyor. Kimin hangi futbolcuyla poz vereceği tamamen şansa kalmış.\n\nO bebeğin adı, Lamine Yamal'dı.\n\nOn dokuz yıl sonra ikisi Dünya Kupası finalinde karşı karşıya geldi. Yani Messi'nin kazanamadığı o son kupayı, bi zamanlar kendi eliyle yıkadığı bebek kaldırdı. İlk duyduğumda fotoğrafı sahte sandım, değilmiş. Maçtan sonra birbirlerine sarıldılar ve ben o kareye bakınca şunu düşündüm. Biz bi devrin bittiğini konuşuyoruz ama yenisi, on dokuz yıl önce o küvette zaten başlamış.",
+   "adet": 1,
+   "model": "eleven_v4"
+  },
+  {
+   "id": "b08",
+   "metin": "[calm, relaxed podcast host, soft even voice] Messi'nin vedası bi bayram gibiydi, Neymar'ınki yarım kalmış bi cümle, Ronaldo'nunki ise bi kavga. Üçü de hâlâ kulüplerinde oynuyor, yani onları izlemeye devam edeceğiz. Ama bi Dünya Kupası açıldığında ilk onların adını aramayacağımız günlere geldik ve ben buna daha alışamadım.\n\nSize sorayım. Bu üç vedadan hangisi içinize oturdu? Bi de şunu merak ediyorum, Ronaldo böyle bi sonu hak etti mi, yoksa bu sonu kendisi mi hazırladı? Yorumlarda konuşalım.",
+   "adet": 1,
+   "model": "eleven_v4"
+  }
+ ]
+}
