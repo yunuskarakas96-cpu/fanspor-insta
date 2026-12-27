@@ -34,9 +34,10 @@
   },
   {
    "id": "k5_penalti",
-   "onay": true,
+   "onay": false,
    "sure": 5,
-   "prompt": "Ground-level close shot of a plain white football resting motionless on the painted white penalty spot, wet natural grass with sharp individual blades and water drops in the foreground. Eleven meters behind it the goal frame and net are softly out of focus with an empty goal, blurred stadium lights as large bokeh, night, light drizzle falling. Camera creeps slowly forward just above the grass. The ball does not move. Real documentary footage shot on a full-frame cinema camera, natural light falloff, realistic skin and material texture, subtle sensor grain, true-to-life colors, no stylization."
+   "prompt": "Ground-level close shot of a plain white football resting motionless on the painted white penalty spot, wet natural grass with sharp individual blades and water drops in the foreground. Eleven meters behind it the goal frame and net are softly out of focus with an empty goal, blurred stadium lights as large bokeh, night, light drizzle falling. Camera creeps slowly forward just above the grass. The ball does not move. Real documentary footage shot on a full-frame cinema camera, natural light falloff, realistic skin and material texture, subtle sensor grain, true-to-life colors, no stylization.",
+   "not": "top çizgide, kale yana kaymış; kullanılmıyor"
   },
   {
    "id": "k6_telefon",
@@ -49,6 +50,13 @@
    "onay": true,
    "sure": 5,
    "prompt": "Empty football substitutes' bench at night under stadium floodlights: a row of plain dark padded seats beneath a transparent curved dugout roof with raindrops on it, nobody present, one crumpled training bib and a water bottle left on the last seat. Dark empty stands behind, wet green touchline in the foreground. Camera tracks slowly sideways along the empty seats. Real documentary footage shot on a full-frame cinema camera, natural light falloff, realistic skin and material texture, subtle sensor grain, true-to-life colors, no stylization."
+  },
+  {
+   "id": "k5b_penalti",
+   "onay": true,
+   "sure": 5,
+   "prompt": "Night, professional stadium. Low symmetrical shot from directly behind a plain white football placed on the penalty spot. The penalty spot is a small isolated round dot of white paint on the grass directly under the ball, surrounded only by green grass. Exactly centered behind the ball, eleven meters away, stands a full-size regulation goal seen perfectly front-on: two white posts and a crossbar fully visible in frame, white net, empty, slightly out of focus. Behind the goal, a dark packed grandstand dissolved into soft bokeh from phone lights and floodlights. Short natural grass, damp. The ball does not move. Camera creeps slowly forward toward the ball, staying perfectly centered. Real documentary footage shot on a full-frame cinema camera, natural light falloff, subtle sensor grain, true-to-life colors, no stylization.",
+   "neg": "line under ball, white stripe under ball, touchline, goal off-center, angled goal, goal on wheels, training goal, moving ball, people on the pitch, text, logo, watermark, cartoon, CGI, video game, distort, low quality"
   }
  ]
 }
