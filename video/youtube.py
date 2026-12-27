@@ -26,7 +26,7 @@ def yukle(proje, tok):
     sen = json.load(open(os.path.join(proje, "senaryo.json"), encoding="utf-8"))
     video = os.path.join(proje, "video.mp4")
     baslik = sen.get("baslik", "")[:95]
-    if "#shorts" not in baslik.lower():
+    if not sen.get("uzun") and "#shorts" not in baslik.lower():
         baslik = (baslik[:86] + " #shorts").strip()
     meta = {
         "snippet": {"title": baslik, "description": sen.get("aciklama", ""),
@@ -50,8 +50,23 @@ def yukle(proje, tok):
     json.dump({"id": d["id"], "durum": d.get("status", {}), "zaman": datetime.now(TR).strftime("%Y-%m-%d %H:%M")},
               open(os.path.join(proje, "youtube.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("YouTube'a yüklendi:", proje, "->", d["id"], d.get("status", {}).get("privacyStatus"))
-    if sen.get("gizlilik", "public") == "public":
+    if sen.get("gizlilik", "public") == "public" and not sen.get("uzun"):
         instagram_kuyruk(proje, sen)
+
+
+def parcalari_birlestir(proje, sen):
+    """Uzun video 100 MB sinirini asar: senaryodaki "parca_dal" dalindan video.mp4.00, .01 ... alinip birlestirilir (sha256 denetimli)."""
+    import hashlib, subprocess
+    dal, hedef = sen["parca_dal"], os.path.join(proje, "video.mp4")
+    subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", dal], check=True)
+    h = hashlib.sha256()
+    with open(hedef + ".tmp", "wb") as o:
+        for n in range(sen["parca_sayisi"]):
+            b = subprocess.run(["git", "show", f"FETCH_HEAD:{proje}/video.mp4.{n:02d}"], check=True, capture_output=True).stdout
+            h.update(b); o.write(b)
+    if h.hexdigest() != sen["sha256"]:
+        raise SystemExit("video parcalari bozuk: " + proje)
+    os.replace(hedef + ".tmp", hedef)
 
 
 def instagram_kuyruk(proje, sen):
@@ -186,10 +201,12 @@ def main():
             continue
         if not zaman:
             continue
-        if not os.path.exists(os.path.join(proje, "video.mp4")):
-            continue
         if datetime.strptime(zaman, "%Y-%m-%d %H:%M") > simdi:
             continue
+        if not os.path.exists(os.path.join(proje, "video.mp4")):
+            if not sen.get("parca_dal"):
+                continue
+            parcalari_birlestir(proje, sen)
         tok = tok or erisim_anahtari()
         yukle(proje, tok)
 
