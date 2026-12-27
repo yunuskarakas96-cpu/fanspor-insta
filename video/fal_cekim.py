@@ -25,7 +25,9 @@ def yazidan(d, c):
             o = cagir("fal-ai/kling-video/v3/pro/image-to-video", g)
         else:
             o = cagir("fal-ai/kling-video/v3/pro/text-to-video", {**g, "aspect_ratio": "16:9"})
-        open(yol, "wb").write(requests.get(o["video"]["url"], timeout=300).content); print("klip", c["id"], flush=True)
+        v = requests.get(o["video"]["url"], timeout=300).content if o.get("video") else b""
+        if len(v) < 10000: return f"{c['id']}: video gelmedi (bakiye?)"
+        open(yol, "wb").write(v); print("klip", c["id"], flush=True)
     except (Exception, SystemExit) as e: return f"{c['id']}: {str(e)[:300]}"
 def main(d, asama):
     p = json.load(open(d + "/plan.json", encoding="utf-8"))
