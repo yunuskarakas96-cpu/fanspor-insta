@@ -6,7 +6,7 @@ on:
         description: "plan.json klasörü"
         required: true
       asama:
-        description: "gorsel ya da video"
+        description: "gorsel, video ya da yazi"
         required: true
 permissions:
   contents: write
