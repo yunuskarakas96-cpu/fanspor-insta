@@ -1,0 +1,26 @@
+{
+ "parcalar": [
+  {
+   "id": "s60",
+   "metin": "[calm, relaxed podcast host, soft even voice] New York'un hemen dışında bi stat var. Ve bu stat, hem Neymar'ın hem Messi'nin hikâyesinde çok garip bi yerde duruyor. Neymar, Brezilya formasını ilk kez burada giydi, on altı yıl sonra da son kez yine burada çıkardı. Messi iki bin on altıda burada penaltı kaçırıp, ben milli takımı bıraktım dedi. On yıl sonra son Dünya Kupası finalini geldi, yine burada kaybetti.\n\nPeki ya Ronaldo? Onun bi veda maçı bile olmadı. Bi açıklama okuduk ve yirmi üç yıl öylece kapandı.\n\nMessi'nin ilk maçı da tam bi kâbus aslında. Düşünsenize, çocukluğunuzdan beri bu formayı hayal etmişsiniz. Macaristan maçında oyuna giriyorsunuz, topu alıyorsunuz, daha ilk hamleniz, rakip formanızdan çekiyor, siz de kolunuzu bi savuruyorsunuz ve hakem kırmızı kartı gösteriyor. Oyuna gireli kırk yedi saniye olmuş. O gece soyunma odasında oturan çocuğa, sen bu formayla iki yüz sekiz maç oynayacaksın deseniz, herhalde yüzünüze bakmazdı.",
+   "adet": 1,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  },
+  {
+   "id": "s80",
+   "metin": "[calm, relaxed podcast host, soft even voice] New York'un hemen dışında bi stat var. Ve bu stat, hem Neymar'ın hem Messi'nin hikâyesinde çok garip bi yerde duruyor. Neymar, Brezilya formasını ilk kez burada giydi, on altı yıl sonra da son kez yine burada çıkardı. Messi iki bin on altıda burada penaltı kaçırıp, ben milli takımı bıraktım dedi. On yıl sonra son Dünya Kupası finalini geldi, yine burada kaybetti.\n\nPeki ya Ronaldo? Onun bi veda maçı bile olmadı. Bi açıklama okuduk ve yirmi üç yıl öylece kapandı.\n\nMessi'nin ilk maçı da tam bi kâbus aslında. Düşünsenize, çocukluğunuzdan beri bu formayı hayal etmişsiniz. Macaristan maçında oyuna giriyorsunuz, topu alıyorsunuz, daha ilk hamleniz, rakip formanızdan çekiyor, siz de kolunuzu bi savuruyorsunuz ve hakem kırmızı kartı gösteriyor. Oyuna gireli kırk yedi saniye olmuş. O gece soyunma odasında oturan çocuğa, sen bu formayla iki yüz sekiz maç oynayacaksın deseniz, herhalde yüzünüze bakmazdı.",
+   "adet": 1,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 0.8,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  }
+ ]
+}
