@@ -31,3 +31,9 @@ Y=[('b01',0,2,"New York'un hemen dışında bi stat var ve bu stat, hem Neymar'�
 ('b07',1,1,"O bebeğin adı Lamine Yamal'dı ve on dokuz yıl sonra ikisi Dünya Kupası finalinde karşı karşıya geldi."),
 ('b08',0,2,"Messi'nin vedası bi bayram gibiydi, Neymar'ınki yarım kalmış bi cümle, Ronaldo'nunki ise bi kavga, üçü de hâlâ kulüplerinde oynuyor, yani onları izlemeye devam edeceğiz."),
 ('b08',1,2,"Size sorayım, bu üç vedadan hangisi içinize oturdu?")]
+Y+=[('b05a',1,1,"Ertesi yıl Dünya Kupası Brezilya'da ve takımın bütün yükü yirmi iki yaşındaki bi çocuğun sırtında."),
+('b05a',2,1,"Kendisi o maçı televizyondan izledi ve sonradan, izlemek korkunçtu dedi."),
+('b05b',1,2,"En çok yaklaştığını hissettiğimiz an, belki de iki bin yirmi ikideki Hırvatistan maçıydı, uzatmada müthiş bi gol attı, Pele'nin rekorunu yakaladı, yarı finale dakikalar kalmıştı."),
+('b06b',1,1,"Bi sonraki maç Danimarka'ylaydı ama Ronaldo o maçı beklemedi, kampı bırakıp gitti."),
+('b06c',0,1,"O uzun açıklamada taraftarına bi söz de vermişti, bir ya da birkaç veda maçımız olacak demişti.")]
+B1=[('b01',1),('b02a',1),('b02b',0),('b03a',0),('b03c',1),('b04a',0),('b04b',1),('b05a',0),('b05c',1),('b06a',0)]  # anlatim_bas_b; kalani anlatim_bas_b2

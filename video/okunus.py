@@ -4,7 +4,7 @@
 3) Yabancı adların okunuşu. Rakam kalırsa uyarır (sayılar yazıyla yazılmalı)."""
 import re
 KES = "['’ʼ‘]"
-AD = {"Maracanã": "Marakana", "Mbappé": "Embape", "Mbappe": "Embape", "Haaland": "Haland", "Gonçalo": "Gonsalo", "Ancelotti": "Ançelotti",
+AD = {"Camp Nou'da": "Nou Kampta", "Nou Camp'ta": "Nou Kampta", "Maracanã": "Marakana", "Mbappé": "Embape", "Mbappe": "Embape", "Haaland": "Haland", "Gonçalo": "Gonsalo", "Ancelotti": "Ançelotti",
       "Jorge Jesus": "Jorj Jezus", "Camp Nou": "Nou Kamp", "Nou Camp": "Nou Kamp", "Barcelona": "Barselona", "Copa America": "Kopa Amerika",
       "hat-trick": "hetrik", "UNICEF": "Yunisef", "FIFA": "Fifa", "Manchester United": "Mençıstır Yunaytıd"}
 YUM = {"k": "ğ", "t": "d", "p": "b", "ç": "c"}

@@ -1,0 +1,16 @@
+{
+ "bilgi": 1,
+ "ses_ayar": {
+  "stability": 1.0,
+  "similarity_boost": 0.75,
+  "clone_strength": 0
+ },
+ "parcalar": [
+  {
+   "id": "bas",
+   "metin": "New York'un hemen dışında bi stat var ve bu stat, hem Neymar'ın hem Messi'nin hikâyesinde çok garip bi yerde duruyor. Başa dönelim, çünkü başlangıçları da en az sonları kadar ilginç, üçü de milli formayı ilk giydiğinde on sekiz yaşındaydı. Bi de üçünün sırtına konan yüke bakın, Ronaldo'dan o güne kadar hiç büyük kupa kazanmamış bi ülkeye ilk kupayı getirmesi bekleniyordu. Sonra iki bin on altı finali geldi, karşılarında ev sahibi Fransa vardı ve daha maçın başında Ronaldo dizinden sakatlandı. Eder maçtan sonra çok güzel bi şey anlattı, Ronaldo ona, galibiyet golünü sen atacaksın demiş. İki bin on sekiz Dünya Kupası'na da müthiş başladı, ilk maçta rakip İspanya'ydı. Bi tek Dünya Kupası eksik kaldı ve iki bin yirmi ikide kendisini hiç alışık olmadığı bi yerde buldu, yedek kulübesinde. Ama bitmemişti, iki bin yirmi beşte Uluslar Ligi finalinde karşılarında yine İspanya vardı. Ben olsam dönmezdim herhalde ama o kısa süre sonra döndü. Sonra iki bin yirmi bir geldi, yer Maracanã, yani Messi'nin yedi yıl önce Dünya Kupası finalini kaybettiği stat. Bi yıl sonra da sıra Katar'daydı ama Katar nasıl başladı, hatırlıyor musunuz? O finali anlatmaya kalksam ayrı bi video olur, Arjantin iki sıfır öne geçti, Mbappe iki dakikada iki gol attı. Burada bırakabilirdi, hiç kimse de bi şey diyemezdi ama otuz dokuz yaşında bi daha geldi, sekiz gol attı, takımını yine finale taşıdı. İki yıl sonra rakip yine Almanya, yer Maracanã, bu sefer olimpiyat finali, Neymar serbest vuruştan nefis bi gol attı ama maç penaltılara kaldı ve son penaltı da ona düştü. Asıl darbe ise bi yıl sonra geldi, iki bin yirmi üç ekiminde Uruguay maçında ön çapraz bağları koptu ve milli takıma dönmesi iki buçuk yıldan fazla sürdü. Aynı gün Ronaldo ise neredeyse iki bin kelimelik bi açıklama yayınlıyordu ve o açıklamada özür diliyordu. Ne olmuştu, baştan alalım, Dünya Kupası'ndan sonra bırakmayı düşünmüş, veda mektubunu bile yazmış, sonra vazgeçmişti. İki yüz otuz dört maç, yüz kırk altı gol, erkek milli takımlar tarihinde bu sayılara ulaşan başka kimse yok. Bitirmeden size bi fotoğraf anlatmak istiyorum, iki bin yedi yılı, Camp Nou'da misafir takımın soyunma odası. O bebeğin adı Lamine Yamal'dı ve on dokuz yıl sonra ikisi Dünya Kupası finalinde karşı karşıya geldi. Messi'nin vedası bi bayram gibiydi, Neymar'ınki yarım kalmış bi cümle, Ronaldo'nunki ise bi kavga, üçü de hâlâ kulüplerinde oynuyor, yani onları izlemeye devam edeceğiz. Size sorayım, bu üç vedadan hangisi içinize oturdu? Ertesi yıl Dünya Kupası Brezilya'da ve takımın bütün yükü yirmi iki yaşındaki bi çocuğun sırtında. Kendisi o maçı televizyondan izledi ve sonradan, izlemek korkunçtu dedi. En çok yaklaştığını hissettiğimiz an, belki de iki bin yirmi ikideki Hırvatistan maçıydı, uzatmada müthiş bi gol attı, Pele'nin rekorunu yakaladı, yarı finale dakikalar kalmıştı. Bi sonraki maç Danimarka'ylaydı ama Ronaldo o maçı beklemedi, kampı bırakıp gitti. O uzun açıklamada taraftarına bi söz de vermişti, bir ya da birkaç veda maçımız olacak demişti.",
+   "adet": 1,
+   "model": "eleven_v4"
+  }
+ ]
+}
