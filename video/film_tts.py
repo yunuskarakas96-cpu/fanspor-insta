@@ -11,6 +11,15 @@ def main(yol):
         if os.path.exists(f"{d}/{f}.json"): continue
         q = requests.post(f"{API}/speech-to-text", headers=h, data={"model_id": "scribe_v1", "language_code": "tr", "tag_audio_events": "true"}, files={"file": (f, open(f"{d}/{f}", "rb"), "audio/mpeg")}, timeout=600)
         print(f, q.status_code); json.dump(q.json(), open(f"{d}/{f}.json", "w", encoding="utf-8"), ensure_ascii=False)
+    if p.get("bilgi"):  # hesap ve ses kopyasının model eğitim durumu
+        b = {}
+        for ad, yol2 in (("hak", "/user/subscription"), ("ses", f"/voices/{SES_ID}"), ("modeller", "/models")):
+            q = requests.get(API + yol2, headers=h, timeout=60); b[ad] = q.json() if q.ok else {"hata": q.status_code, "m": q.text[:300]}
+        v = b["ses"]; hk = b["hak"]
+        b = {"hak": {k: hk.get(k) for k in ("tier", "character_count", "character_limit", "next_character_count_reset_unix", "hata", "m") if k in hk},
+             "ses": {k: v.get(k) for k in ("name", "category", "fine_tuning", "settings", "high_quality_base_model_ids", "hata", "m") if k in v},
+             "modeller": [{k: m.get(k) for k in ("model_id", "maximum_text_length_per_request", "can_be_finetuned", "model_rates")} for m in b["modeller"]] if isinstance(b["modeller"], list) else b["modeller"]}
+        json.dump(b, open(f"{d}/bilgi.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if not p.get("parcalar"): return
     modeller = model_sec(h); stt = True
     for x in p["parcalar"]:
