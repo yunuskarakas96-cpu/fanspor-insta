@@ -1,0 +1,15 @@
+{
+ "ses_ayar": {
+  "stability": 1.0,
+  "similarity_boost": 0.75,
+  "clone_strength": 0
+ },
+ "parcalar": [
+  {
+   "id": "bas",
+   "metin": "Ronaldo'nun ise bi veda maçı bile olmadı, bi açıklama okuduk ve yirmi üç yıl öylece kapandı. Messi'nin ilk maçı ise tam bi kâbustu, düşünsenize, çocukluğunuzdan beri bu formayı hayal etmişsiniz. Neymar ise bunun tam tersini yaşadı, bütün Brezilya onu iki bin on Dünya Kupası'nda görmek istemişti ama kadroya alınmadı. Önce Ronaldo'dan başlayalım, onun milli takım hikâyesi bi final yenilgisiyle açıldı. Sonra son Dünya Kupası geldi, kırk bir yaşında bi kere daha oradaydı ve altı ayrı Dünya Kupası'nda gol atan ilk futbolcu oldu. Messi'nin derdi başkaydı, Barcelona'da kazanmadığı kupa kalmamıştı ama ülkesinde birçok kişi ona hâlâ mesafeliydi. Kenarda ise Neymar ağlıyordu, bunlar Barcelona'da dört yıl yan yana oynamış iki arkadaş. Gelelim Neymar'a, iki bin on üçte Konfederasyon Kupası finalinde Brezilya, o günün dünya şampiyonu İspanya'yı ezdi geçti ve turnuvanın en iyi oyuncusu yirmi bir yaşındaki Neymar seçildi. Bu yaz son bi kez denedi, ilk on birde değildi, turnuvada iki maçta sonradan oyuna girdi, toplasanız otuz yedi dakika. Şimdi asıl anlatmak istediğim yere geldik, altı Ekim iki bin yirmi altı, günlerden salı, Buenos Aires'te seksen beş bin kişi Messi için toplanmış.",
+   "adet": 1,
+   "model": "eleven_v4"
+  }
+ ]
+}
