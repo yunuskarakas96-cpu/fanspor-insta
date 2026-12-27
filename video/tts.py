@@ -6,11 +6,14 @@ Gerekli ortam değişkeni: ELEVENLABS_API_KEY
 """
 import base64, json, os, re, sys
 import requests
+from okunus import duzelt, denetle
 
 API = "https://api.elevenlabs.io/v1"
 SES_ID = os.environ.get("ELEVENLABS_VOICE_ID", "r03Swd5M1ECHPsKk7Ibb")  # fanspor yunus
 MODEL_SIRASI = ["eleven_v4", "eleven_v3", "eleven_multilingual_v2"]
-AYAR = {"stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": True}
+# 27 Aralık 2026: Yunus'un onayladığı "sakin podcast" sesi (bkz. ANLATIM.md); son ton video/ses_ton.sh ile verilir
+AYAR = {"stability": 0.6, "similarity_boost": 0.75, "clone_strength": 0}
+ETIKET = "[calm, relaxed podcast host, soft even voice] "
 TOKEN = re.compile(r"\{([^|}]*)\|([^}]*)\}")
 
 
@@ -47,6 +50,8 @@ def main(proje):
     h = {"xi-api-key": anahtar, "Content-Type": "application/json"}
     sen = json.load(open(os.path.join(proje, "senaryo.json"), encoding="utf-8"))
     ses_metni, parcalar = metinleri_ayir(sen["metin"])
+    ses_metni = duzelt(ses_metni); parcalar = [(duzelt(a), b) for a, b in parcalar]
+    for u in denetle(ses_metni): print("UYARI", u)
     hata = None
     for model in model_sec(h):
         body = {"text": ses_metni, "model_id": model, "voice_settings": {**AYAR, **sen.get("ses_ayar", {})}, "language_code": "tr"}

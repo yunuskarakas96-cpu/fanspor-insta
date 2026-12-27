@@ -52,3 +52,15 @@ Metinler bu ağızla yazılır. Kullanıcı bu kaydı kendisi "iyi oldu" diye on
 - Hızlandırma cümle başına en çok %18; fazlası kelime yutuyor. Vurucu cümleler yavaş kalır.
 - Kullanıcı 2. sürümün tonunu ve konuşma şeklini beğendi, bazı yerlerde robotlaşma duydu. Perde/süre PSOLA ile YENİDEN ÜRETİLMEZ (kaliteyi en çok düşüren adım buydu). klon_agiz.py: perde yavaş kaydırma, süre WSOLA.
 - Netleştirme modeli (Sidon) yapay sese gerekmeyebilir, bazı kısa cümleleri bozuyor; ton klon_esle.py ile EQ'dan verilir. Kullanılırsa parçalara 3 sn bağlam eklenir.
+
+## ONAYLI STANDART SES (27 Aralık 2026, kullanıcı: "bu ses iyi, beğendim, ayarlarını kaydet")
+Dış sesli her videoda bu kullanılır; eski ton ve robotlaşma notlarının yerine geçer.
+- Model eleven_v4, ses "fanspor yunus", stability 0.6, similarity_boost 0.75, clone_strength 0.
+- Her parçanın başında yalnız şu etiket: `[calm, relaxed podcast host, soft even voice]`. Başka duygu etiketi KULLANILMAZ ([sad], [surprised], [exhales] denendi: "psikopat gibi, duygu çok sert" bulundu).
+- Son işlem yalnız `video/ses_ton.sh` (yumuşak podcast tonu). Perde/hız değiştirme (WSOLA, PSOLA), Sidon ve tiz artırma YOK.
+- Örnek kayıt: video/projeler/uc-kral/anlatim_sakin/s60_1.mp3
+
+## Ek ve yumuşama (27 Aralık 2026)
+- `video/okunus.py` metni seslendirmeden önce otomatik düzeltir: New York'un -> "New Yorkun" (ek kelimeye bağlanır), Aralık'ında -> "Aralığında" (k yumuşar). Yeni bir hata duyulursa oraya eklenir.
+- Metin yazarken de doğru yaz: "2011 yılının aralığında", "aralık ayında". "2011 Aralık'ında" yazma.
+- Sayılar seslendirme metninde yazıyla.

@@ -4,6 +4,7 @@ Parça: {"id","metin","ses_ayar"?,"adet"?,"model"?,"onceki"?,"sonraki"?}. Var ol
 import base64, json, os, sys
 import requests
 from tts import API, AYAR, SES_ID, model_sec
+from okunus import duzelt, denetle
 
 def main(yol):
     h = {"xi-api-key": os.environ["ELEVENLABS_API_KEY"]}; d = os.path.dirname(yol); p = json.load(open(yol, encoding="utf-8"))
@@ -23,11 +24,13 @@ def main(yol):
     if not p.get("parcalar"): return
     modeller = model_sec(h); stt = True
     for x in p["parcalar"]:
+        metin = duzelt(x["metin"]) if x.get("okunus", True) else x["metin"]
+        for u in denetle(metin): print("UYARI", x["id"], u)
         for k in range(1, x.get("adet", 1) + 1):
             ad = f"{d}/{x['id']}_{k}"
             if os.path.exists(ad + ".mp3"): continue
             for m in ([x["model"]] if x.get("model") else modeller):
-                b = {"text": x["metin"], "model_id": m, "voice_settings": {**AYAR, **p.get("ses_ayar", {}), **x.get("ses_ayar", {})}, "language_code": "tr", "seed": 1000 + k * 77}
+                b = {"text": metin, "model_id": m, "voice_settings": {**AYAR, **p.get("ses_ayar", {}), **x.get("ses_ayar", {})}, "language_code": "tr", "seed": 1000 + k * 77}
                 r = requests.post(f"{API}/text-to-speech/{SES_ID}/with-timestamps?output_format=mp3_44100_192", headers=h, json=b, timeout=300)
                 if r.ok: break
                 print(x["id"], m, r.status_code, r.text[:200])
