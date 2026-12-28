@@ -41,7 +41,7 @@ def kalp():
     for a,g in((0,1),(.17,.7)):i=int(a*SR);b=boom(.3,46,.05)*g;x[i:i+len(b)]+=b[:len(x)-i]
     return x
 def sek():return metal(330,.25)*.4+boom(.25,95,.5)
-R2=[0,3,5,7,10,12,15,17,19]   # armalar yükselen notayla gelir
+R2=[0,3,5,7,10,12,15,17,19,22]   # armalar yükselen notayla gelir
 # açılış
 ekle(lamba(),.03,.75,-.6);ekle(lamba(),.27,.75,.6)
 ekle(boom(.7,70,1.1),.34,.6);ekle(whoosh(.4,300,5000,.8,0,0),.28,.35);ekle(boom(1.5,44,1.3),.66,.95);ekle(metal(660,.7),.68,.25)

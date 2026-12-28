@@ -17,7 +17,7 @@ const dar = (t: number, a: number, k = 9) => (t < a ? 0 : Math.exp(-(t - a) * k)
 type P2 = [number, number];
 type Tur = (typeof Z.turlar)[number];
 const MX = 540, MY = 940;
-const yer = (n: number): P2[] => Array.from({ length: n }, (_, i) => [i % 2 ? 850 : 230, n === 3 ? 560 + i * 330 : 480 + (i * 880) / (n - 1)] as P2);
+const yer = (n: number): P2[] => Array.from({ length: n }, (_, i) => [i % 2 ? 850 : 230, n === 3 ? 560 + i * 330 : (n > 8 ? 450 : 480) + (i * (n > 8 ? 960 : 880)) / (n - 1)] as P2);
 const bez = (a: P2, b: P2): [P2, P2, P2, P2] => { const g = b[0] > a[0] ? 1 : -1; return [[a[0] + g * 116, a[1] + 8], [a[0] + g * 300, a[1] + 10], [b[0] - g * 300, b[1] - 10], [b[0] - g * 128, b[1] - 6]]; };
 const bn = (q: P2[], u: number): P2 => { const v = 1 - u; return [0, 1].map((k) => v * v * v * q[0][k] + 3 * v * v * u * q[1][k] + 3 * v * u * u * q[2][k] + u * u * u * q[3][k]) as P2; };
 const topYol = (P: P2[], s: number): P2 => { const n = P.length - 1, x = Math.max(0, Math.min(n - 1e-6, s * n)), i = Math.floor(x), u = x - i, a = P[i], b = P[i + 1], g = b[0] > a[0] ? 1 : -1; return bn([a, [a[0] + g * 330, a[1]], [b[0] - g * 330, b[1]], b], u); };
@@ -94,7 +94,7 @@ const TurS: React.FC<{ t: number; T: Tur; no: number }> = ({ t, T, no }) => {
     {/* armalar */}
     {T.t.map(([ad, yil], i) => { const a = ses(i); if (t < a - 0.16) return null; const in1 = ip(t, a - 0.16, a, 0, 1, E.in), otur = 0.16 * dar(t, a, 10) * Math.cos((t - a) * 34), gz = T.say + (SN * i) / (N - 1), gecti = t >= gz && t < 900, vr = 0.2 * dar(t, gz, 8) + 0.12 * dar(t, son0 + 0.3, 8);
       const q = acik ? ip(t, vur + 0.12 + i * 0.045, vur + 0.62 + i * 0.045, 0, 1, E.io) : 0, hx = MX + (i - (N - 1) / 2) * Math.min(138, 910 / (N - 1)), x = P[i][0] + (hx - P[i][0]) * q, y = P[i][1] + (1690 - P[i][1]) * q - Math.sin(q * Math.PI) * 60;
-      const k = (3.2 - 2.2 * in1 - (t >= a ? otur : 0) + vr) * (1 - (N > 7 ? 0.47 : 0.42) * q), sal = Math.sin(t * 1.7 + i * 1.3) * 5 * (1 - q), yl = yay(t, a + 0.1, 22, 0.55);
+      const k = (3.2 - 2.2 * in1 - (t >= a ? otur : 0) + vr) * (N > 8 ? 0.8 : 1) * (1 - (N > 8 ? 0.42 : N > 7 ? 0.47 : 0.42) * q), sal = Math.sin(t * 1.7 + i * 1.3) * 5 * (1 - q), yl = yay(t, a + 0.1, 22, 0.55);
       return <div key={i} style={{ position: "absolute", left: x - 150, top: y - 150 + sal, width: 300, height: 300, transform: `scale(${k})`, opacity: in1 * (1 - (no === 0 ? ip(t, T.son - 0.62, T.son - 0.4, 0, 1) : 0)) }}>
         <Img src={S(`${ad}${gecti && !acik ? "_t" : ""}.png`)} style={{ position: "absolute", width: 300, height: 300 }} />
         <div style={{ position: "absolute", left: 150, top: 250, transform: `translate(-50%,-50%) scale(${yl * (1 - q)})`, fontFamily: "Barlow", fontSize: 48, lineHeight: 1, color: "white", background: "#05070D", border: `3px solid ${gecti ? ATES : BUZ}`, borderRadius: 10, padding: "5px 17px 8px" }}>{yil}</div></div>; })}
