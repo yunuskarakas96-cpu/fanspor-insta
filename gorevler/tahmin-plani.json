@@ -1,5 +1,5 @@
 {
- "kural": "Her gün 1 bölüm. 1 ve 2 fotoğraflı, 3 gizli. Takım/yıllar üretimden önce doğrulanır; 7 takımı geçen değiştirilir. 7. bölümden sonra izlenmeye bakılıp formata karar verilir.",
+ "kural": "Her gün 1 bölüm. 1 ve 2 fotoğraflı, 3 gizli. Takım/yıllar üretimden önce doğrulanır; 10 takıma kadar sığar; kullanıcının seçtiği oyuncu değiştirilmez. 7. bölümden sonra izlenmeye bakılıp formata karar verilir.",
  "plan": [
   [
    "2026-12-25",
@@ -39,7 +39,7 @@
    "Fenerbahçe'de oynadılar",
    "19:30",
    "Fotoğraf hazır",
-   "Planlandı"
+   "Yayınlandı"
   ],
   [
    "2026-12-29",
