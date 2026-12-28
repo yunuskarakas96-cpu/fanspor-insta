@@ -1,0 +1,119 @@
+{
+ "tarz": "remotion",
+ "durum": "hazır",
+ "baslik": "Bu 3 futbolcudan kaçını bilirsin? Hepsi Fenerbahçe'de oynadı",
+ "aciklama": "3 futbolcu, 5'er saniye. Üçü de Fenerbahçe forması giydi. Sadece oynadıkları kulüplere bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: Utrecht, Feyenoord, Liverpool, Fenerbahçe ve yeniden Feyenoord. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #fenerbahçe",
+ "etiketler": [
+  "futbolcuyu tahmin et",
+  "futbolcu tahmin",
+  "futbol quiz",
+  "futbol bilgi yarışması",
+  "transfer geçmişi",
+  "fenerbahçe",
+  "van persie",
+  "tadic"
+ ],
+ "not": "Dış ses yok. Son oyuncu Dirk Kuyt (cevap yorumlarda). 27 Aralık bölümü, günlük görev bulunamadığı için 28 Aralık'ta yapıldı. Tadić 2026 yazında NEC'e geçti (8 kulüp).",
+ "oyuncular": [
+  {
+   "ad": "ROBIN VAN PERSIE",
+   "takimlar": [
+    [
+     "feyenoord",
+     2001
+    ],
+    [
+     "arsenal",
+     2004
+    ],
+    [
+     "manchester-united",
+     2012
+    ],
+    [
+     "fenerbahce",
+     2015
+    ],
+    [
+     "feyenoord",
+     2018
+    ]
+   ]
+  },
+  {
+   "ad": "DUŠAN TADIĆ",
+   "takimlar": [
+    [
+     "vojvodina",
+     2006
+    ],
+    [
+     "groningen",
+     2010
+    ],
+    [
+     "twente",
+     2012
+    ],
+    [
+     "southampton",
+     2014
+    ],
+    [
+     "ajax",
+     2018
+    ],
+    [
+     "fenerbahce",
+     2023
+    ],
+    [
+     "al-wahda",
+     2025
+    ],
+    [
+     "nec-nijmegen",
+     2026
+    ]
+   ]
+  },
+  {
+   "ad": "GİZLİ",
+   "takimlar": [
+    [
+     "utrecht",
+     1998
+    ],
+    [
+     "feyenoord",
+     2003
+    ],
+    [
+     "liverpool",
+     2006
+    ],
+    [
+     "fenerbahce",
+     2012
+    ],
+    [
+     "feyenoord",
+     2015
+    ]
+   ]
+  }
+ ],
+ "kurgu": {
+  "kompozisyon": "video/remotion/src/Tahmin.tsx",
+  "sure": 41.9
+ },
+ "yayin": {
+  "youtube": "2026-12-28 20:40"
+ },
+ "kapak": {
+  "kesim": "tahmin-et-5/kesim/vanpersie.png",
+  "siluet": true,
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET"
+ }
+}

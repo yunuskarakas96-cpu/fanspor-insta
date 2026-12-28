@@ -1,6 +1,6 @@
 # Futbolcuyu Tahmin Et: günlük üretim ve yayın
 
-Kullanıcı (24 Aralık 2026): seri her gün yapılsın, bitince **sormadan paylaşılsın**. Kullanıcı fotoğraf göndermiyor.
+Kullanıcı (24 Aralık 2026): seri her gün yapılsın, bitince **sormadan paylaşılsın**. Oyuncu fotoğraflarını kullanıcı gönderir; gelmeyen oyuncu formayla çıkar.
 Plan: `gorevler/tahmin-plani.json` (tarih, 1. oyuncu, 2. oyuncu, 3. gizli oyuncu, tema, saat). Kurallar: `video/KURALLAR.md` "Futbolcuyu Tahmin Et serisi".
 
 **Görsel kuralı:** İnternetten oyuncu fotoğrafı İNDİRİLMEZ, yapay zekâyla oyuncu yüzü üretilmez. Cevap, arkadan forma ile verilir (isim + numara; arma ve marka yok). Kullanıcı fotoğraf gönderirse `tahmin_katman.py` içindeki `oyuncu()` kullanılır.
@@ -8,7 +8,7 @@ Plan: `gorevler/tahmin-plani.json` (tarih, 1. oyuncu, 2. oyuncu, 3. gizli oyuncu
 **Kullanıcı fotoğrafı:** Kullanıcı bazı günler fotoğraf gönderir. Bugünkü bölümün `video/projeler/tahmin-et-N/foto/` klasörü varsa bölüm başlamış demektir, aynı numarayı kullan. `tahmin_katman.py` içindeki `FOTO` listesinde olan oyuncu fotoğrafla, olmayan forma ile yapılır. Kesimi olmayan yeni fotoğrafta rembg (isnet-general-use) kullan; arka plandaki başka kişileri maskeyle ayır. Oyuncunun gövdesi (omuzdan omuza) 500 pikselden darsa fotoğrafı kullanma, forma yap.
 25 Aralık (tahmin-et-3): Icardi fotoğrafı hazır (FOTO listesinde, kulüpler: Sampdoria 2011, Inter 2013, PSG 2019, Galatasaray 2022). Mertens'in fotoğrafı çok küçük (gövde yaklaşık 130 piksel): foto klasöründe `mertens_buyuk` varsa onu kullan, yoksa forma yap (MERTENS 10).
 
-Fotoğrafı hazır bölümler (FOTO listesinde, kullanıcı 24 Aralık'ta gönderdi), `g` adları: 26 Aralık tahmin-et-4 `neymar`, `cavani`; 27 Aralık tahmin-et-5 `vanpersie`, `tadic`; 28 Aralık tahmin-et-6 `debruyne`, `gundogan`; 29 Aralık tahmin-et-7 `haaland`, `nurisahin`. Bu bölümlerde forma yapma, bu fotoğrafları kullan.
+Fotoğrafı hazır bölümler (FOTO listesinde, kullanıcı 24 Aralık'ta gönderdi), `g` adları: 30 Aralık `debruyne`, `gundogan` (kesimler tahmin-et-6 klasöründe); 31 Aralık `haaland`, `nurisahin` (kesimler tahmin-et-7 klasöründe). foto/kesim klasörünün olması bölümün yapıldığı anlamına gelmez; yapıldıysa youtube.json vardır. Bu bölümlerde forma yapma, bu fotoğrafları kullan.
 
 ## Eksik malzeme kontrolü (26 Aralık 2026, HER GÜN zorunlu)
 Kullanıcı logoları ve fotoğrafları göndermişti ama depoya kaydedilmedi; eksikler de önceden söylenmedi. Tekrarlanmayacak:
@@ -18,12 +18,14 @@ Kullanıcı logoları ve fotoğrafları göndermişti ama depoya kaydedilmedi; e
 - Bir logoyu istemeden önce depoda (bütün dallarda) VE kullanıcının bilgisayarındaki arşivde aranır: Belgeler/Fanspor-arşiv/logolar (cihaz bağlıysa mcp__remote-devices ile, salt okunur). 26 Aralık'ta "eksik" denen dört logonun hepsi oradaydı; oradaki logolar artık `logolar/` içinde.
 - Fotoğrafı gelmiş oyuncu ASLA başka oyuncuyla değiştirilmez.
 
-27 Aralık logoları tam: Van Persie (feyenoord, arsenal, manchester-united, fenerbahce, feyenoord), Tadić (vojvodina, groningen, twente, southampton, ajax, fenerbahce, al-wahda), Kuyt (utrecht, feyenoord, liverpool, fenerbahce, feyenoord). Yılları yine doğrula. 28 Aralık için Cannes, 29 Aralık için Aimar'ın kulüpleri kontrol edilecek (football-logos.cc + logo_kes.py ile kendin al).
+**29 Aralık (kullanıcının seçimi, değiştirilmez):** Ibrahimović, Dani Alves, gizli oyuncu Luis Suárez. Zaman dosyası hazır: `gorevler/tahmin-29aralik-zaman.json`, logoların hepsi `logolar/` içinde, 10 kulübe kadar ekrana sığıyor. Fotoğrafları kullanıcıdan istendi (`g`: `ibrahimovic`, `danialves`); 17:00'ye kadar gelmezse forma (IBRAHIMOVIĆ, DANI ALVES; numaraları doğrula).
+
+30 Aralık (De Bruyne, Gündoğan, Clichy) için Cannes, 31 Aralık için Aimar'ın kulüpleri kontrol edilecek (football-logos.cc + logo_kes.py ile kendin al).
 
 ## Adımlar
 1. Depoyu `/home/claude/fanspor-insta` yoluna klonla (betikler bu yolu kullanır). `cd video/remotion && npm ci`. Python: opencv, pillow, scipy, playwright. Tarayıcı yolları farklıysa `tahmin_katman.py`, `tahmin_forma.py`, `tahmin_render.mjs` içinde düzelt.
 2. Bugünün satırını bul. Bugünkü bölüm `video/projeler/` altında zaten varsa ve `youtube.json` oluşmuşsa DUR (ikinci kez yayınlama).
-3. **Doğrula:** üç oyuncunun A takım kulüplerini ve geçiş yıllarını en az 2 kaynaktan kontrol et (güncel kulüp dahil). Kiralık dahil, sıra doğru. 7 kulübü geçen ya da bilgisi çelişen oyuncuyu benzer biriyle değiştir (plandaki 90 isimle ve Messi, Ronaldo, João Félix, Salah, Osimhen, Sneijder ile tekrar etmesin). Forma numarasını da doğrula: oyuncunun en tanındığı ya da Türkiye'deki kulübü.
+3. **Doğrula:** üç oyuncunun A takım kulüplerini ve geçiş yıllarını en az 2 kaynaktan kontrol et (güncel kulüp dahil). Kiralık dahil, sıra doğru. 8 kulübü geçen (8 kulüp ekrana sığar) ya da bilgisi çelişen oyuncuyu benzer biriyle değiştir (plandaki 90 isimle ve Messi, Ronaldo, João Félix, Salah, Osimhen, Sneijder ile tekrar etmesin). Forma numarasını da doğrula: oyuncunun en tanındığı ya da Türkiye'deki kulübü.
 4. **Logolar:** `logolar/` içinde yoksa football-logos.cc kulüp sayfasındaki 700x700 PNG adresini WebFetch ile bul, tarayıcıda aç (pencere 1040x992), ekran görüntüsünü `python3 araclar/logo_kes.py ekran.jpg kulup-adi` ile kes, gözle kontrol et. Tarayıcı yoksa logosu eksik oyuncuyu, bütün logoları olan biriyle değiştir.
 5. `src/tahmin_zaman.json` yaz (örnek: `video/projeler/tahmin-et-2/zaman.json`). `g` = küçük harf ad; `yanSil` = 2. oyuncunun `<ad>_sil.png` dosyası. Tempo: ara 0,7-0,85 sn; `say` = son takım + yaklaşık 1,15 sn; `sayim` 5; `son` = say + 7,5; sonraki `bas` = önceki `son` - 0,3 (3. tur: - 0,2); `ilk` = bas + 0,7; `sure` = son say + 9,2. Toplam 38-43 sn.
 6. `python3 araclar/tahmin_katman.py`, sonra her iki oyuncu için `python3 araclar/tahmin_forma.py ad İSİM NO tür renk1 renk2 yazı kenar` (tür: yarim, duz, cubuk). Örnek: `icardi ICARDI 9 yarim '#F9B000' '#A3121F' '#FFFFFF' '#A3121F'`. İsim ve numara formada okunaklı olmalı.
@@ -33,4 +35,4 @@ Kullanıcı logoları ve fotoğrafları göndermişti ama depoya kaydedilmedi; e
 10. **Yayın:** GitHub zamanlayıcısı güvenilmez. Plandaki saatte (bekle ya da o saate send_later kur) `git pull`; `youtube.json` yoksa `gh workflow run youtube.yml --ref main`. Bitince `kuyruk/` içinde Reels dosyası varsa `gh workflow run yayinla.yml --ref main`. `youtube.json` ve `yayinlandi/` ile ikisini de doğrula. Hata olursa çift yayın yapmadan düzelt.
 11. Kullanıcıya kısa Türkçe mesaj: yayınlandı, YouTube bağlantısı, gizli oyuncunun adı. Değiştirilen oyuncu varsa söyle.
 
-7. bölümden sonra (31 Aralık) izlenme ve yorumları (`youtube.yml` test=1 kaydı) kanal ortalamasıyla karşılaştır, sonucu 3-4 satırda yaz. Plan 23 Ocak 2027'de biter: sonrasında üretme, kullanıcıya bittiğini söyle.
+7. bölümden sonra (30 Aralık) izlenme ve yorumları (`youtube.yml` test=1 kaydı) kanal ortalamasıyla karşılaştır, sonucu 3-4 satırda yaz. Plan 25 Ocak 2027'de biter: sonrasında üretme, kullanıcıya bittiğini söyle.

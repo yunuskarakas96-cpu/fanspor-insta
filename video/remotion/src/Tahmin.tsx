@@ -93,8 +93,8 @@ const TurS: React.FC<{ t: number; T: Tur; no: number }> = ({ t, T, no }) => {
     </svg>
     {/* armalar */}
     {T.t.map(([ad, yil], i) => { const a = ses(i); if (t < a - 0.16) return null; const in1 = ip(t, a - 0.16, a, 0, 1, E.in), otur = 0.16 * dar(t, a, 10) * Math.cos((t - a) * 34), gz = T.say + (SN * i) / (N - 1), gecti = t >= gz && t < 900, vr = 0.2 * dar(t, gz, 8) + 0.12 * dar(t, son0 + 0.3, 8);
-      const q = acik ? ip(t, vur + 0.12 + i * 0.045, vur + 0.62 + i * 0.045, 0, 1, E.io) : 0, hx = MX + (i - (N - 1) / 2) * 138, x = P[i][0] + (hx - P[i][0]) * q, y = P[i][1] + (1690 - P[i][1]) * q - Math.sin(q * Math.PI) * 60;
-      const k = (3.2 - 2.2 * in1 - (t >= a ? otur : 0) + vr) * (1 - 0.42 * q), sal = Math.sin(t * 1.7 + i * 1.3) * 5 * (1 - q), yl = yay(t, a + 0.1, 22, 0.55);
+      const q = acik ? ip(t, vur + 0.12 + i * 0.045, vur + 0.62 + i * 0.045, 0, 1, E.io) : 0, hx = MX + (i - (N - 1) / 2) * Math.min(138, 910 / (N - 1)), x = P[i][0] + (hx - P[i][0]) * q, y = P[i][1] + (1690 - P[i][1]) * q - Math.sin(q * Math.PI) * 60;
+      const k = (3.2 - 2.2 * in1 - (t >= a ? otur : 0) + vr) * (1 - (N > 7 ? 0.47 : 0.42) * q), sal = Math.sin(t * 1.7 + i * 1.3) * 5 * (1 - q), yl = yay(t, a + 0.1, 22, 0.55);
       return <div key={i} style={{ position: "absolute", left: x - 150, top: y - 150 + sal, width: 300, height: 300, transform: `scale(${k})`, opacity: in1 * (1 - (no === 0 ? ip(t, T.son - 0.62, T.son - 0.4, 0, 1) : 0)) }}>
         <Img src={S(`${ad}${gecti && !acik ? "_t" : ""}.png`)} style={{ position: "absolute", width: 300, height: 300 }} />
         <div style={{ position: "absolute", left: 150, top: 250, transform: `translate(-50%,-50%) scale(${yl * (1 - q)})`, fontFamily: "Barlow", fontSize: 48, lineHeight: 1, color: "white", background: "#05070D", border: `3px solid ${gecti ? ATES : BUZ}`, borderRadius: 10, padding: "5px 17px 8px" }}>{yil}</div></div>; })}
