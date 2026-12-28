@@ -18,7 +18,9 @@ Kullanıcı logoları ve fotoğrafları göndermişti ama depoya kaydedilmedi; e
 - Bir logoyu istemeden önce depoda (bütün dallarda) VE kullanıcının bilgisayarındaki arşivde aranır: Belgeler/Fanspor-arşiv/logolar (cihaz bağlıysa mcp__remote-devices ile, salt okunur). 26 Aralık'ta "eksik" denen dört logonun hepsi oradaydı; oradaki logolar artık `logolar/` içinde.
 - Fotoğrafı gelmiş oyuncu ASLA başka oyuncuyla değiştirilmez.
 
-**29 Aralık (kullanıcının seçimi, değiştirilmez):** Ibrahimović, Dani Alves, gizli oyuncu Luis Suárez. Zaman dosyası hazır: `gorevler/tahmin-29aralik-zaman.json`, logoların hepsi `logolar/` içinde, 10 kulübe kadar ekrana sığıyor. Fotoğrafları kullanıcıdan istendi (`g`: `ibrahimovic`, `danialves`); 17:00'ye kadar gelmezse forma (IBRAHIMOVIĆ, DANI ALVES; numaraları doğrula).
+**29 Aralık: VİDEO HAZIR** (`video/projeler/tahmin-et-8/`, Ibrahimović, Dani Alves, gizli Luis Suárez; 28 Aralık'ta üretildi ve kontrol edildi). Yeniden üretme; yalnızca 10. adımı (19:30'da yayın), plan ve tablo güncellemesini ve 11. adımı yap.
+
+**Genel kural:** Bugünün satırında durum "Video hazır" ise üretim adımlarını atla, sadece yayınla.
 
 30 Aralık (De Bruyne, Gündoğan, Clichy) için Cannes, 31 Aralık için Aimar'ın kulüpleri kontrol edilecek (football-logos.cc + logo_kes.py ile kendin al).
 

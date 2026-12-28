@@ -1,0 +1,155 @@
+{
+ "tarz": "remotion",
+ "durum": "hazır",
+ "baslik": "Bu 3 futbolcudan kaçını bilirsin? Hepsi Barcelona'da oynadı",
+ "aciklama": "3 futbolcu, 5'er saniye. Üçü de Barcelona forması giydi. Sadece oynadıkları kulüplere bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: Nacional, Groningen, Ajax, Liverpool, Barcelona, Atletico Madrid, yeniden Nacional, Gremio ve Inter Miami. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #barcelona",
+ "etiketler": [
+  "futbolcuyu tahmin et",
+  "futbolcu tahmin",
+  "futbol quiz",
+  "futbol bilgi yarışması",
+  "transfer geçmişi",
+  "barcelona",
+  "ibrahimovic",
+  "dani alves"
+ ],
+ "not": "Dış ses yok. Son oyuncu Luis Suárez (cevap yorumlarda). Oyuncuları kullanıcı seçti, fotoğrafları 28 Aralık'ta gönderdi. Video 28 Aralık akşamı hazırlandı.",
+ "oyuncular": [
+  {
+   "ad": "ZLATAN IBRAHIMOVIĆ",
+   "takimlar": [
+    [
+     "malmo",
+     1999
+    ],
+    [
+     "ajax",
+     2001
+    ],
+    [
+     "juventus",
+     2004
+    ],
+    [
+     "inter",
+     2006
+    ],
+    [
+     "barcelona",
+     2009
+    ],
+    [
+     "milan",
+     2010
+    ],
+    [
+     "psg",
+     2012
+    ],
+    [
+     "manchester-united",
+     2016
+    ],
+    [
+     "la-galaxy",
+     2018
+    ],
+    [
+     "milan",
+     2020
+    ]
+   ]
+  },
+  {
+   "ad": "DANI ALVES",
+   "takimlar": [
+    [
+     "bahia",
+     2001
+    ],
+    [
+     "sevilla",
+     2002
+    ],
+    [
+     "barcelona",
+     2008
+    ],
+    [
+     "juventus",
+     2016
+    ],
+    [
+     "psg",
+     2017
+    ],
+    [
+     "sao-paulo",
+     2019
+    ],
+    [
+     "barcelona",
+     2021
+    ],
+    [
+     "pumas",
+     2022
+    ]
+   ]
+  },
+  {
+   "ad": "GİZLİ",
+   "takimlar": [
+    [
+     "nacional",
+     2005
+    ],
+    [
+     "groningen",
+     2006
+    ],
+    [
+     "ajax",
+     2007
+    ],
+    [
+     "liverpool",
+     2011
+    ],
+    [
+     "barcelona",
+     2014
+    ],
+    [
+     "atletico-madrid",
+     2020
+    ],
+    [
+     "nacional",
+     2022
+    ],
+    [
+     "gremio",
+     2023
+    ],
+    [
+     "inter-miami",
+     2024
+    ]
+   ]
+  }
+ ],
+ "kurgu": {
+  "kompozisyon": "video/remotion/src/Tahmin.tsx",
+  "sure": 47.8
+ },
+ "yayin": {
+  "youtube": "2026-12-29 19:30"
+ },
+ "kapak": {
+  "kesim": "tahmin-et-8/kesim/ibrahimovic.png",
+  "siluet": true,
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET"
+ }
+}
