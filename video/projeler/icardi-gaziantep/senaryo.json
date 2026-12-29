@@ -1,0 +1,11 @@
+{
+ "tarz": "remotion",
+ "durum": "ses",
+ "baslik": "Icardi Türkiye'ye dönüyor iddiası: Bu kez Galatasaray'a rakip!",
+ "kanca": "Icardi Türkiye'ye dönüyor iddiası var, ama Galatasaray'a değil, Galatasaray'ın karşısına.",
+ "metin": "{İkardi|Icardi} Türkiye'ye dönüyor iddiası var, ama Galatasaray'a değil, Galatasaray'ın karşısına. İddiaya göre Gaziantep, {İkardi'nin|Icardi'nin} menajeriyle görüştü. Galatasaray'da yetmiş yedi gol atan adamdan bahsediyoruz yani. Peki Gaziantep'in hocası kim, biliyor musun? Volkan Demirel, hani şu Fenerbahçe'nin efsane kalecisi. Dahası da var, Galatasaray ocak ayında dört gün içinde iki kez Gaziantep'e gidiyor. Başkan görüşme yok diyor, ama bu iddia kolay kolay susacak gibi değil. Sence {İkardi|Icardi} Galatasaray'a gol atsa sevinir mi? Yorumlara yaz.",
+ "aciklama": "Icardi Türkiye'ye dönüyor iddiası: Bu kez Galatasaray'ın karşısında!\n\nİddiaya göre Gaziantep FK, boşta olan Mauro Icardi'nin menajeriyle görüştü. Takımın başında Volkan Demirel var ve Galatasaray 12 Ocak'ta kupada, 15 Ocak'ta ligde Gaziantep deplasmanına gidiyor. Gaziantep FK Başkanı Müslüm Özmen ise görüşme yapılmadığını açıkladı.\n\nSence Icardi Galatasaray'a gol atsa sevinir mi? Yorumlara yaz.\n\n#icardi #galatasaray #gaziantepfk",
+ "etiketler": ["icardi", "mauro icardi", "galatasaray", "gaziantep fk", "volkan demirel", "icardi transfer", "süper lig", "ara transfer"],
+ "muzik": {"prompt": "dark cinematic hybrid trap instrumental for a football transfer rumor short, suspenseful plucks, ticking, big punchy drums, tension build then hard drop, no vocals", "ses": 0.22},
+ "kaynak": "İddia: Güvenç Kurtar, Ali Budak (29 Aralık 2026; Haberler, Sözcü, Milli Gazete). Yalanlama: Müslüm Özmen (Ajansspor, NTV Spor, Yeni Şafak). 134 maç 77 gol: AA. 12 Ocak kupa, 15 Ocak lig, ikisi de Gaziantep'te: Fanatik. Volkan Demirel Gaziantep FK teknik direktörü."
+}
