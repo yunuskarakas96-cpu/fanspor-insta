@@ -63,3 +63,4 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ru
 2026-12-25 20:13:56 | YAYINLANDI 2026-12-25_tahmin-et-3.json -> 17891674299691735
 2026-12-26 20:14:23 | YAYINLANDI 2026-12-26_tahmin-et-4.json -> 18137903353809006
 2026-12-28 20:48:14 | YAYINLANDI 2026-12-28_tahmin-et-5.json -> 18122669858589225
+2026-12-29 19:00:19 | YAYINLANDI 2026-12-29_arda-maradona-odulu.json -> 18114298661116721
