@@ -1,6 +1,6 @@
 {
  "tarz": "remotion",
- "durum": "taslak - kullanıcı onayı bekliyor",
+ "durum": "hazır",
  "baslik": "Icardi Türkiye'ye dönüyor iddiası: Bu kez Galatasaray'a rakip!",
  "kanca": "Icardi Türkiye'ye dönüyor iddiası var, ama Galatasaray'a değil, Galatasaray'ın karşısına.",
  "metin": "{İkardi|Icardi} Türkiye'ye dönüyor iddiası var, ama Galatasaray'a değil, Galatasaray'ın karşısına. İddiaya göre Gaziantep, {İkardi'nin|Icardi'nin} menajeriyle görüştü. Galatasaray'da yetmiş yedi gol atan adamdan bahsediyoruz yani. Peki Gaziantep'in hocası kim, biliyor musun? Volkan Demirel, hani şu Fenerbahçe'nin efsane kalecisi. Dahası da var, Galatasaray ocak ayında dört gün içinde iki kez Gaziantep'e gidiyor. Başkan görüşme yok diyor, ama bu iddia kolay kolay susacak gibi değil. Sence {İkardi|Icardi} Galatasaray'a gol atsa sevinir mi? Yorumlara yaz.",
@@ -31,5 +31,9 @@
   "ses": "video/remotion/araclar/icardi_ses.py",
   "render": "video/remotion/araclar/icardi_render.mjs",
   "sure": 32.0
- }
+ },
+ "yayin": {
+  "youtube": "2026-12-29 21:00"
+ },
+ "not": "Kullanıcı 29 Aralık'ta izleyip 21:00 için 'Paylaş' dedi."
 }
