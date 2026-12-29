@@ -1,6 +1,6 @@
 {
  "tarz": "remotion",
- "durum": "taslak - kullanıcı onayı bekliyor",
+ "durum": "hazır",
  "baslik": "Ronaldo, Bellingham, Yamal ve şimdi Arda Güler: Maradona Ödülü bir Türk'te",
  "kanca": "Bu ödülü Ronaldo aldı, Bellingham aldı, Yamal aldı, şimdi ise bir Türk aldı.",
  "metin": "Bu ödülü Ronaldo aldı, {Belingım|Bellingham} aldı, Yamal aldı, şimdi ise bir Türk aldı. Maradona Ödülü'nün yeni sahibi Arda Güler. Aynı gece bir ödül daha kazandı, çünkü sezonun en güzel golü de onun. Hani şu {Elçe'ye|Elche'ye} kendi yarı sahasından attığı gol var ya, işte o. Dakika seksen dokuz, kalecinin öne çıktığını görüyor ve altmış sekiz metreden topu ağlara gönderiyor. La Liga'da son on beş sezonun en uzak golüydü bu. Üstelik daha yirmi bir yaşında. Sence Arda bir gün {Balon Dor|Ballon d'Or} alır mı? Yorumlara yaz.",
@@ -32,5 +32,9 @@
   "ses": "video/remotion/araclar/arda_ses.py",
   "render": "video/remotion/araclar/arda_render.mjs",
   "sure": 31.9
- }
+ },
+ "yayin": {
+  "youtube": "2026-12-29 18:50"
+ },
+ "not": "Kullanıcı 29 Aralık'ta izleyip 'Paylaş' dedi."
 }
