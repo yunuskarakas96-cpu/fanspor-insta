@@ -1,0 +1,301 @@
+{
+ "ronaldo-989": {
+  "kesim": "ronaldo-989/kesim/nassr_gulus.png",
+  "etiket": "1000 GOLE GERİ SAYIM",
+  "ust": "RONALDO",
+  "buyuk": "11 GOL KALDI",
+  "st": 2,
+  "logo": "al-nassr"
+ },
+ "ronaldinho": {
+  "kesim": "ronaldinho/kesim/barca_gulus.png",
+  "etiket": "BARCELONA EFSANESİ",
+  "ust": "RONALDINHO",
+  "buyuk": "EN YETENEKLİSİ Mİ?",
+  "st": 2,
+  "logo": "barcelona"
+ },
+ "arda-gulerinho": {
+  "kesim": "arda-gulerinho/kesim/arda_portre.png",
+  "etiket": "ADI BU OLSAYDI?",
+  "ust": "ARDA",
+  "buyuk": "GÜLERİNHO?",
+  "st": 1,
+  "logo": "real-madrid",
+  "boy": 1.3
+ },
+ "gs-ilk8": {
+  "kesim": "gs-ilk8/kesim/okan_kapak.png",
+  "etiket": "ŞAMPİYONLAR LİGİ",
+  "ust": "GALATASARAY",
+  "buyuk": "İLK 8'E GİRER Mİ?",
+  "st": 2,
+  "logo": "galatasaray"
+ },
+ "burak-yilmaz-corum": {
+  "kesim": "burak-yilmaz-corum/kesim/burak_corum.png",
+  "etiket": "ÇORUM FK DÖNEMİ",
+  "ust": "BURAK YILMAZ",
+  "buyuk": "9 MAÇTA BİTTİ",
+  "st": 3,
+  "logo": "corum",
+  "boy": 0.74,
+  "dx": 40
+ },
+ "arda-100-milyon": {
+  "kesim": "arda-gulerinho/kesim/arda_2032.png",
+  "etiket": "TÜRK FUTBOLUNDA BİR İLK",
+  "ust": "ARDA GÜLER",
+  "buyuk": "100 MİLYON €",
+  "st": 1,
+  "logo": "real-madrid",
+  "kirp": [
+   0,
+   0,
+   1179,
+   1560
+  ],
+  "boy": 1.1
+ },
+ "umit-ozat-erzincan": {
+  "kesim": "umit-ozat-erzincan/kesim/ozat-kulube.png",
+  "etiket": "ONA DEDİLER Kİ",
+  "ust": "ÜMİT ÖZAT",
+  "buyuk": "BAŞARIN YOK!",
+  "st": 4,
+  "logo": "fenerbahce",
+  "boy": 1.72
+ },
+ "ronaldo-siu-990": {
+  "kesim": "duello-uzun/kesim/k01.png",
+  "etiket": "OLD TRAFFORD SALLANDI",
+  "ust": "RONALDO",
+  "buyuk": "SIUUU!",
+  "st": 1,
+  "logo": "manchester-united"
+ },
+ "ronaldo-siu-990-v2": {
+  "kesim": "duello-uzun/kesim/k01.png",
+  "etiket": "OLD TRAFFORD SALLANDI",
+  "ust": "RONALDO",
+  "buyuk": "SIUUU!",
+  "st": 1,
+  "logo": "manchester-united"
+ },
+ "ronaldo-siu-990-v3": {
+  "kesim": "duello-uzun/kesim/k01.png",
+  "etiket": "OLD TRAFFORD SALLANDI",
+  "ust": "RONALDO",
+  "buyuk": "SIUUU!",
+  "st": 1,
+  "logo": "manchester-united"
+ },
+ "kerem-guendouzi-tokat": {
+  "kesim": "kerem-guendouzi-tokat/kesim/kerem.png",
+  "etiket": "DEVRE ARASINDA",
+  "ust": "KEREM",
+  "buyuk": "TOKAT İDDİASI",
+  "st": 4,
+  "logo": "fenerbahce"
+ },
+ "hakem-bahis-hesap": {
+  "kesim": "hakem-bahis-hesap/kesim/kol-portre.png",
+  "etiket": "HAKEMLER DOSYASI",
+  "ust": "YASİN KOL",
+  "buyuk": "BAHİS İDDİASI",
+  "st": 3,
+  "boy": 1.1
+ },
+ "arda-ronaldo-rekor": {
+  "kesim": "arda-ronaldo-rekor/kesim/arda-yakin.png",
+  "etiket": "SADECE 17 HAFTADA",
+  "ust": "ARDA GÜLER",
+  "buyuk": "RONALDO'YU GEÇTİ",
+  "st": 2,
+  "logo": "real-madrid"
+ },
+ "ronaldo-messi-54": {
+  "kesim": "ronaldo-messi-54/kesim/portekiz_portre.png",
+  "etiket": "RONALDO 991 - MESSI 937",
+  "ust": "ARADAKİ FARK",
+  "buyuk": "54 GOL",
+  "st": 1,
+  "kesim2": "ronaldo-messi-54/kesim/messi_portre.png"
+ },
+ "fenerbahce-39-gol": {
+  "kesim": "fenerbahce-39-gol/kesim/emre-kapak.png",
+  "etiket": "SON 40 SEZONDA İLK",
+  "ust": "39 GOL ATTI",
+  "buyuk": "YİNE 5. SIRADA",
+  "st": 4,
+  "logo": "fenerbahce",
+  "boy": 1.75
+ },
+ "montella-corum": {
+  "kesim": "montella-corum/kesim/montella_portre.png",
+  "etiket": "YILDA 5 MİLYON €",
+  "ust": "MONTELLA",
+  "buyuk": "ÇORUM'A MI?",
+  "st": 3,
+  "logo": "corum",
+  "boy": 1.08
+ },
+ "ronaldo-messi-ucl": {
+  "kesim": "ronaldo-messi-ucl/kesim/ronaldo-ballondor.png",
+  "etiket": "ŞAMPİYONLAR LİGİ KRALI KİM?",
+  "ust": "RONALDO 140",
+  "buyuk": "MESSI 129",
+  "st": 2,
+  "kesim2": "ronaldo-messi-ucl/kesim/messi-ballondor.png"
+ },
+ "trabzon-salah": {
+  "kesim": "kapak-ortak/salah.png",
+  "etiket": "BELGRAD DEPLASMANI",
+  "ust": "TRABZONSPOR",
+  "buyuk": "SALAHSIZ GİDİYOR",
+  "st": 3,
+  "logo": "trabzonspor"
+ },
+ "fb-buyu": {
+  "kesim": "kapak-ortak/muriqi.png",
+  "etiket": "KULÜPTEN SERT YALANLAMA",
+  "ust": "KADIKÖY'DE",
+  "buyuk": "BÜYÜ MÜ VAR?",
+  "st": 4,
+  "logo": "fenerbahce"
+ },
+ "sane-gol-basina": {
+  "kesim": "sane-gol-basina/kesim/sane_neon.png",
+  "etiket": "18 MİLYON €, 7 GOL",
+  "ust": "HER GOLÜ",
+  "buyuk": "2,5 MİLYON €",
+  "st": 2,
+  "logo": "galatasaray",
+  "yumusat": 7
+ },
+ "simeone-15-yil": {
+  "kesim": "simeone-15-yil/kesim/profil.png",
+  "etiket": "825 MAÇ, 8 KUPA",
+  "ust": "SIMEONE",
+  "buyuk": "15 YIL TEK KULÜP",
+  "st": 1,
+  "logo": "atletico-madrid",
+  "logo_x": -60,
+  "dx": -90
+ },
+ "ali-dia": {
+  "kesim": "ali-dia/kesim/ali_dia.png",
+  "etiket": "TEK TELEFONLA",
+  "ust": "ALI DIA",
+  "buyuk": "PREMIER LİG'DE",
+  "st": 3,
+  "logo": "southampton",
+  "boy": 1.75,
+  "renk": [
+   1.12,
+   1,
+   0.88
+  ]
+ },
+ "arda-maradona-odulu": {
+  "kesim": "arda-maradona-odulu/kesim/bakis.png",
+  "etiket": "İLK KEZ BİR TÜRK",
+  "ust": "ARDA GÜLER",
+  "buyuk": "MARADONA ÖDÜLÜ",
+  "st": 2,
+  "logo": "real-madrid"
+ },
+ "icardi-gaziantep": {
+  "kesim": "icardi-gaziantep/kesim/kulak.png",
+  "etiket": "TÜRKİYE'YE DÖNÜŞ İDDİASI",
+  "ust": "ICARDI",
+  "buyuk": "RAKİP OLUYOR?",
+  "st": 3,
+  "logo": "galatasaray"
+ },
+ "kislyak-galatasaray": {
+  "kesim": "kislyak-galatasaray/kesim/yakin.png",
+  "etiket": "YENİ TRANSFER PLANI",
+  "ust": "KISLYAK",
+  "buyuk": "SADECE 5 MAÇ",
+  "st": 2,
+  "logo": "galatasaray",
+  "boy": 1.12
+ },
+ "fenerbahce-golcu": {
+  "kesim": "fenerbahce-golcu/kesim/can.png",
+  "etiket": "FİYATI 25 MİLYON € DÜŞTÜ",
+  "ust": "CAN UZUN",
+  "buyuk": "FENERBAHÇE'YE Mİ?",
+  "st": 4,
+  "logo": "fenerbahce",
+  "boy": 1.12
+ },
+ "rashford-756": {
+  "kesim": "rashford-756/kesim/sevinc.png",
+  "etiket": "UNITED FORMASIYLA GOL",
+  "ust": "RASHFORD",
+  "buyuk": "756 GÜN SONRA",
+  "st": 1,
+  "logo": "manchester-united",
+  "yuz": [
+   425,
+   60,
+   290
+  ]
+ },
+ "tahmin-et-1": {
+  "kesim": "tahmin-et-2/kesim/osimhen.png",
+  "etiket": "SONUNCUYU BİLEBİLİR MİSİN?",
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET",
+  "siluet": true,
+  "st": 1,
+  "boy": 1.3
+ },
+ "tahmin-et-2": {
+  "kesim": "tahmin-et-2/kesim/salah.png",
+  "etiket": "SONUNCUSU ÇOK ZOR",
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET",
+  "siluet": true,
+  "st": 2
+ },
+ "tahmin-et-3": {
+  "kesim": "tahmin-et-3/kesim/icardi.png",
+  "etiket": "SONUNCUSU EN ZORU",
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET",
+  "siluet": true,
+  "st": 3
+ },
+ "tahmin-et-4": {
+  "kesim": "tahmin-et-4/kesim/neymar.png",
+  "etiket": "HEPSİ FRANSA'DA OYNADI",
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET",
+  "siluet": true,
+  "st": 1
+ },
+ "tahmin-et-5": {
+  "kesim": "tahmin-et-5/kesim/vanpersie.png",
+  "etiket": "HEPSİ FENERBAHÇE'DE OYNADI",
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET",
+  "siluet": true,
+  "st": 4,
+  "logo": "fenerbahce"
+ },
+ "tahmin-et-8": {
+  "kesim": "tahmin-et-8/kesim/ibrahimovic.png",
+  "etiket": "HEPSİ BARCELONA'DA OYNADI",
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET",
+  "siluet": true,
+  "st": 2,
+  "logo": "barcelona",
+  "dx": 120,
+  "boy": 0.95,
+  "yumusat": 3
+ }
+}

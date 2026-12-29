@@ -36,3 +36,7 @@ foto_istek ile futbolcu yerine "<takim> taraftari / tribun" fotografi iste, "tri
 - Mac sonu icin once "mac_sonu" yerlesimini kullan.
 - Aciklamalar samimi ve KISA: 1 vurucu satir + en fazla 1 kisa satir + soru. Bulten dili yok.
 - mac_poster icin "bold": true kullan (dev rakam, saat, ust/alt yazilar Anton). Ince serif varsayilan eski gorunumdur.
+
+
+## Kapaklar: NEON GECE (30 Aralık 2026, kullanıcının seçimi)
+Bütün Shorts/Reels kapakları `video/kapak_neon.py` ile yapılır; ayarlar `video/kapaklar.json`. Koyu yeşil bulanık stat, bulanık büyük kulüp logosu, kareyi dolduran tek oyuncu, altta etiket + beyaz ad + neon (#C8FF00) vurgu. Eski kırmızı parıltılı kalıp kullanılmaz.

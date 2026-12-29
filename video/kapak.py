@@ -167,8 +167,12 @@ def ciz(k, yol):
 
 def uret(proje):
     sen = json.load(open(os.path.join(proje, "senaryo.json"), encoding="utf-8"))
-    k = dict(sen["kapak"])
     ad = os.path.basename(os.path.normpath(proje))
+    kj = os.path.join(BU, "kapaklar.json")
+    if ad in json.load(open(kj, encoding="utf-8")) or "etiket" in sen.get("kapak", {}):   # 30 Aralık 2026'dan beri kalıp: NEON GECE
+        import kapak_neon
+        return kapak_neon.uret(ad)
+    k = dict(sen["kapak"])
     for s in ("", "2"):
         if k.get("foto" + s) and not k.get("kesim" + s):
             yol = os.path.join(ad, "kesim", os.path.splitext(k["foto" + s])[0] + ".png")
