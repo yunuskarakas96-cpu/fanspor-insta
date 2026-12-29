@@ -1,6 +1,6 @@
 {
  "tarz": "remotion",
- "durum": "ses",
+ "durum": "hazır",
  "baslik": "Galatasaray'ın Kislyak planı: Sadece 5 maç!",
  "kanca": "Galatasaray'ın yeni transfer planı sadece beş maç.",
  "metin": "Galatasaray'ın yeni transfer planı sadece beş maç. Adamın adı Kislyak, yirmi bir yaşında bir Rus orta saha. Moskova onun için otuz beş milyon euro istiyor, Galatasaray ise bu parayı yüksek buluyor. İddiaya göre bulunan formül şu, önce kirala, beş maç oynarsa satın almak zorunda kal. Yani beşinci maça çıktığı an, kasadan milyonlar çıkacak. Üstelik İstanbul'da yalnız da kalmayacak, çünkü milli takımdan arkadaşı Batrakov zaten Galatasaray'da. Sence Kislyak otuz beş milyon eder mi? Yorumlara yaz.",
@@ -19,5 +19,21 @@
   "prompt": "dark confident trap instrumental for a football transfer short, hard 808, russian choir pads, tense strings, starts with impact, big drop, no vocals",
   "ses": 0.22
  },
- "kaynak": "35 milyon: Hürriyet 27.12, Fanatik 29.12. 5 maç formülü: Sabah, Takvim, Ajansspor 29.12.2026. Batrakov milli takım arkadaşı: Hürriyet; yazın Galatasaray'a geldi: Sporx."
+ "kaynak": "35 milyon: Hürriyet 27.12, Fanatik 29.12. 5 maç formülü: Sabah, Takvim, Ajansspor 29.12.2026. Batrakov milli takım arkadaşı: Hürriyet; yazın Galatasaray'a geldi: Sporx.",
+ "kapak": {
+  "kesim": "kislyak-galatasaray/kesim/yakin.png",
+  "ust": "KISLYAK",
+  "buyuk": "SADECE 5 MAÇ"
+ },
+ "yayin": {
+  "youtube": "2026-12-30 00:00"
+ },
+ "youtube_zamanla": "2026-12-30 12:00",
+ "kurgu": {
+  "kompozisyon": "video/remotion/src/Kislyak.tsx",
+  "ses": "video/remotion/araclar/kislyak_ses.py",
+  "render": "video/remotion/araclar/kislyak_render.mjs",
+  "sure": 30.8
+ },
+ "not": "Kullanıcı 29 Aralık 23:26: 30 Aralık 12:00 yayında olsun."
 }

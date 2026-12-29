@@ -1,6 +1,6 @@
 {
  "tarz": "remotion",
- "durum": "ses",
+ "durum": "hazır",
  "baslik": "Can Uzun'un fiyatı 25 milyon düştü: Fenerbahçe masada!",
  "kanca": "Can Uzun'un fiyatı yazdan bu yana tam yirmi beş milyon euro düştü.",
  "metin": "Can Uzun'un fiyatı yazdan bu yana tam yirmi beş milyon euro düştü, ve şimdi masada Fenerbahçe var. Yazın Galatasaray da istemişti ama {Frankfırt|Frankfurt} altmış milyon deyince o iş olmadı. Şimdi istenen para otuz beş milyon. İddiaya göre Fenerbahçe yirmi beş milyona hazır, yani arada sadece on milyon kaldı. Peki değer mi? Bu sezon on dört maçta dört gol attı, sekiz de asist yaptı. Emre Belözoğlu'nun onu ikna etmek için bizzat görüşeceği söyleniyor. Sence Can Uzun Fenerbahçe'ye gelmeli mi? Yorumlara yaz.",
@@ -19,5 +19,21 @@
   "prompt": "energetic cinematic trap instrumental for a football transfer short, falling pitch synths, punchy drums, suspense then triumphant drop, starts with impact, no vocals",
   "ses": 0.22
  },
- "kaynak": "60'tan 35 milyona: Sabah, Taraftar Haber, Sözcü. 25 milyona hazır (iddia): Yeni Birlik 29.12.2026. 14 maç 4 gol 8 asist: NTV/Yeni Şafak. Emre bizzat görüşecek: A Spor, Hürriyet."
+ "kaynak": "60'tan 35 milyona: Sabah, Taraftar Haber, Sözcü. 25 milyona hazır (iddia): Yeni Birlik 29.12.2026. 14 maç 4 gol 8 asist: NTV/Yeni Şafak. Emre bizzat görüşecek: A Spor, Hürriyet.",
+ "kapak": {
+  "kesim": "fenerbahce-golcu/kesim/can.png",
+  "ust": "CAN UZUN",
+  "buyuk": "FENERBAHÇE'YE Mİ?"
+ },
+ "yayin": {
+  "youtube": "2026-12-30 00:00"
+ },
+ "youtube_zamanla": "2026-12-30 15:00",
+ "kurgu": {
+  "kompozisyon": "video/remotion/src/CanUzun.tsx",
+  "ses": "video/remotion/araclar/canuzun_ses.py",
+  "render": "video/remotion/araclar/canuzun_render.mjs",
+  "sure": 31.8
+ },
+ "not": "Kullanıcı 29 Aralık 23:26: 30 Aralık 15:00 yayında olsun."
 }

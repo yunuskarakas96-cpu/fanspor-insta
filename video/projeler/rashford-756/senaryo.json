@@ -1,6 +1,6 @@
 {
  "tarz": "remotion",
- "durum": "ses",
+ "durum": "hazır",
  "baslik": "756 gün sonra gelen gol: Rashford geri döndü!",
  "kanca": "Tam yedi yüz elli altı gün.",
  "metin": "Tam yedi yüz elli altı gün. {Reşfırd|Rashford}, {Mançıstır|Manchester} United formasıyla yeniden gol atabilmek için tam bu kadar bekledi. Son golünü attığında takvim bir Aralık iki bin yirmi dördü gösteriyordu. Sonra kapının önüne kondu, önce {Estın|Aston} Villa'ya, ardından {Barselona'ya|Barcelona'ya} kiralandı. Herkes bu defter kapandı derken geri döndü ve {Old Traford'da|Old Trafford'da} golünü attı. Üstelik o galibiyetle United küme düşme hattından çıktı. Evet yanlış duymadın, koskoca United küme düşme hattındaydı. Sence {Reşfırd|Rashford} takımda kalmalı mı? Yorumlara yaz.",
@@ -19,5 +19,21 @@
   "prompt": "emotional cinematic comeback instrumental for a football short, ticking clock, piano, rising strings, then powerful hybrid trap drop, starts with impact, no vocals",
   "ses": 0.22
  },
- "kaynak": "756 gün, 2-0, düşme hattı, son gol 1 Aralık 2024 Everton: ESPN 27.12.2026, Irish News/PA, BBC."
+ "kaynak": "756 gün, 2-0, düşme hattı, son gol 1 Aralık 2024 Everton: ESPN 27.12.2026, Irish News/PA, BBC.",
+ "kapak": {
+  "kesim": "rashford-756/kesim/sevinc.png",
+  "ust": "RASHFORD",
+  "buyuk": "756 GÜN SONRA"
+ },
+ "yayin": {
+  "youtube": "2026-12-30 00:00"
+ },
+ "youtube_zamanla": "2026-12-30 18:00",
+ "kurgu": {
+  "kompozisyon": "video/remotion/src/Rashford.tsx",
+  "ses": "video/remotion/araclar/rashford_ses.py",
+  "render": "video/remotion/araclar/rashford_render.mjs",
+  "sure": 32.0
+ },
+ "not": "Kullanıcı 29 Aralık 23:26: 30 Aralık 18:00 yayında olsun."
 }

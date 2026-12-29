@@ -77,7 +77,9 @@ def instagram_kuyruk(proje, sen):
     import re, shutil
     if sen.get("instagram") is False:
         return
-    ad = datetime.now(TR).strftime("%Y-%m-%d") + "_" + os.path.basename(proje.rstrip("/"))
+    simdi = datetime.now(TR).strftime("%Y-%m-%d %H:%M")
+    saat = max(simdi, sen.get("youtube_zamanla") or simdi)  # YouTube ileri saate kurulduysa Reels de aynı saatte çıkar
+    ad = saat[:10] + "_" + os.path.basename(proje.rstrip("/"))
     os.makedirs(os.path.join(KOK, "hazir_video"), exist_ok=True)
     os.makedirs(os.path.join(KOK, "kuyruk"), exist_ok=True)
     shutil.copy(os.path.join(proje, "video.mp4"), os.path.join(KOK, "hazir_video", ad + ".mp4"))
@@ -89,7 +91,7 @@ def instagram_kuyruk(proje, sen):
     etiketler = re.findall(r"#\w+", metin)[:3]
     metin = re.sub(r"\s*#\w+", "", metin).strip()
     json.dump({"id": ad, "type": "reel", "video_file": f"hazir_video/{ad}.mp4", "caption": metin,
-               "hashtags": etiketler, "publish_at": datetime.now(TR).strftime("%Y-%m-%d %H:%M"),
+               "hashtags": etiketler, "publish_at": saat,
                **({"cover_file": kapak} if kapak else {})},
               open(os.path.join(KOK, "kuyruk", ad + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("Instagram kuyruğuna eklendi:", ad)
