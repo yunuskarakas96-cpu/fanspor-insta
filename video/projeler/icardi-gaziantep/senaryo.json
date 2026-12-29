@@ -23,7 +23,8 @@
  "kapak": {
   "kesim": "icardi-gaziantep/kesim/kulak.png",
   "ust": "ICARDI",
-  "buyuk": "DÖNÜYOR MU?"
+  "buyuk": "RAKİP OLUYOR?",
+  "boy": 1.12
  },
  "kurgu": {
   "kompozisyon": "video/remotion/src/Icardi.tsx",
