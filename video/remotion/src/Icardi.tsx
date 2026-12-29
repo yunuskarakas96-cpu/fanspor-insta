@@ -154,7 +154,7 @@ const Baskan: React.FC = () => {
 /* ---------- 7. sevinir mi, sevinmez mi (28.15 - son) ---------- */
 const Final: React.FC = () => {
   const t = useT(), u = t - 28.15, a = ip(t, 28.15, 28.6, 0, 1), son = ip(t, 30.62, 30.94, 0, 1, E.io), q = yay(t, 30.0, 17, 0.55), metin = "Bence ", tus = Math.floor(Math.max(0, (t - 31.0) / 0.07)), imlec = Math.floor(t * 2.6) % 2 === 0;
-  return (<><AbsoluteFill style={{ background: ZEMIN, overflow: "hidden" }}>
+  return (<><AbsoluteFill style={{ background: t > 28.6 ? ZEMIN : undefined, overflow: "hidden" }}>
     <div style={{ position: "absolute", inset: 0, clipPath: "polygon(0 0,100% 0,100% 40%,0 52%)", transform: `translateX(${(1 - a) * -1100}px)` }}><Fon s="bg_tribun" k={1.15 + u * 0.02} f="brightness(1.3) saturate(1.2)" /><Kat s="kulak" ax={700} ay={0} x={540} y={255 - u * 6} k={0.72 + u * 0.01} /><Golge g="linear-gradient(180deg, rgba(5,7,13,.55) 0%, rgba(5,7,13,0) 20%, rgba(5,7,13,.4) 50%)" /></div>
     <div style={{ position: "absolute", inset: 0, clipPath: "polygon(0 52.6%,100% 40.6%,100% 100%,0 100%)", transform: `translateX(${(1 - a) * 1100}px)` }}><Fon s="bg_mavi" k={1.2 + u * 0.02} f="brightness(.75)" /><Kat s="salla" ax={620} ay={0} x={540} y={905 - u * 6} k={0.78 + u * 0.01} f="saturate(.75)" /><Golge g="linear-gradient(180deg, rgba(5,7,13,0) 60%, rgba(5,7,13,.95) 92%)" /></div>
     <Yuksel t={t} a={28.9} x={620} y={150} b={80} aile="Barlow">GALATASARAY'A GOL ATSA</Yuksel>
