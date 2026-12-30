@@ -1,0 +1,26 @@
+{
+ "parcalar": [
+  {
+   "id": "p",
+   "metin": "Otuz altı maçın sonunda Messi on altı, Ronaldo on bir kez kazandı. Goller ise yirmi iki, yirmi bir. Topu topu bir gol fark var.\n\nİki bin on dokuzda bir törende yan yana oturuyorlardı. Ronaldo gülerek, daha beraber yemek yemedik ama umarım bir gün yeriz, dedi. Düşünsene, on beş sene aynı sahnedeler, bir kere aynı sofraya oturmamışlar.\n\nBu sayılara bakıp bir şeyler söylemek mümkün.",
+   "adet": 3,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  },
+  {
+   "id": "q",
+   "metin": "[calm, low-key, talking quietly to a friend, even tone] Otuz altı maçın sonunda Messi on altı, Ronaldo on bir kez kazandı. Goller ise yirmi iki, yirmi bir. Topu topu bir gol fark var.\n\nİki bin on dokuzda bir törende yan yana oturuyorlardı. Ronaldo gülerek, daha beraber yemek yemedik ama umarım bir gün yeriz, dedi. Düşünsene, on beş sene aynı sahnedeler, bir kere aynı sofraya oturmamışlar.\n\nBu sayılara bakıp bir şeyler söylemek mümkün.",
+   "adet": 3,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  }
+ ]
+}
