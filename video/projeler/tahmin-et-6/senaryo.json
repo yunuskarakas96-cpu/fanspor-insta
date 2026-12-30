@@ -1,0 +1,135 @@
+{
+ "tarz": "remotion",
+ "durum": "hazır",
+ "baslik": "Bu 3 futbolcudan kaçını bilirsin? Hepsi Manchester City'de oynadı",
+ "aciklama": "3 futbolcu, 5'er saniye. Üçü de Manchester City forması giydi. Sadece oynadıkları kulüplere bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: Benfica, Valencia, Inter, Juventus, Manchester City, Bayern Münih, Barcelona, Al-Hilal ve yeniden Barcelona. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #manchestercity",
+ "etiketler": [
+  "futbolcuyu tahmin et",
+  "futbolcu tahmin",
+  "futbol quiz",
+  "futbol bilgi yarışması",
+  "transfer geçmişi",
+  "manchester city",
+  "de bruyne",
+  "ilkay gündoğan"
+ ],
+ "not": "Dış ses yok. Son oyuncu João Cancelo (cevap yorumlarda). Planda Gaël Clichy vardı; Cannes logosu alınamadığı için (football-logos.cc bu oturumdan erişime kapalı) değiştirildi. Fotoğrafları kullanıcı 24 Aralık'ta gönderdi.",
+ "oyuncular": [
+  {
+   "ad": "KEVIN DE BRUYNE",
+   "takimlar": [
+    [
+     "genk",
+     2009
+    ],
+    [
+     "chelsea",
+     2012
+    ],
+    [
+     "werder-bremen",
+     2012
+    ],
+    [
+     "wolfsburg",
+     2014
+    ],
+    [
+     "manchester-city",
+     2015
+    ],
+    [
+     "napoli",
+     2025
+    ]
+   ]
+  },
+  {
+   "ad": "İLKAY GÜNDOĞAN",
+   "takimlar": [
+    [
+     "nurnberg",
+     2009
+    ],
+    [
+     "dortmund",
+     2011
+    ],
+    [
+     "manchester-city",
+     2016
+    ],
+    [
+     "barcelona",
+     2023
+    ],
+    [
+     "manchester-city",
+     2024
+    ],
+    [
+     "galatasaray",
+     2025
+    ]
+   ]
+  },
+  {
+   "ad": "GİZLİ",
+   "takimlar": [
+    [
+     "benfica",
+     2014
+    ],
+    [
+     "valencia",
+     2014
+    ],
+    [
+     "inter",
+     2017
+    ],
+    [
+     "juventus",
+     2018
+    ],
+    [
+     "manchester-city",
+     2019
+    ],
+    [
+     "bayern",
+     2023
+    ],
+    [
+     "barcelona",
+     2023
+    ],
+    [
+     "al-hilal",
+     2024
+    ],
+    [
+     "barcelona",
+     2026
+    ]
+   ]
+  }
+ ],
+ "kurgu": {
+  "kompozisyon": "video/remotion/src/Tahmin.tsx",
+  "sure": 44.6
+ },
+ "yayin": {
+  "youtube": "2026-12-30 19:30"
+ },
+ "kapak": {
+  "kesim": "tahmin-et-6/kesim/debruyne.png",
+  "etiket": "HEPSİ MANCHESTER CITY'DE OYNADI",
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET",
+  "siluet": true,
+  "st": 3,
+  "logo": "manchester-city",
+  "dx": 55
+ }
+}
