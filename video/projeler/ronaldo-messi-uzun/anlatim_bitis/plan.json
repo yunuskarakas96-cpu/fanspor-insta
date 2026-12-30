@@ -1,0 +1,37 @@
+{
+ "parcalar": [
+  {
+   "id": "b100",
+   "metin": "Yani bi gün ikisi de bırakacak bu işi, biliyoruz. Yerlerine birileri gelir, rekorları da kırılır belki. Ama böyle iki adam, aynı anda, aynı ligde, her sene karşı karşıya. Ben bi daha göreceğimizi pek sanmıyorum açıkçası.\n\nHangisi daha iyiydi, onu da söylemeyeceğim. Çünkü bilmiyorum. Bildiğim tek şey, o maçların olduğu akşamlar çok güzeldi. Biz de denk geldik işte, izledik.\n\nSizin aklınızda en çok hangi maç kaldı, onu merak ediyorum.",
+   "adet": 2,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  },
+  {
+   "id": "b80",
+   "metin": "Yani bi gün ikisi de bırakacak bu işi, biliyoruz. Yerlerine birileri gelir, rekorları da kırılır belki. Ama böyle iki adam, aynı anda, aynı ligde, her sene karşı karşıya. Ben bi daha göreceğimizi pek sanmıyorum açıkçası.\n\nHangisi daha iyiydi, onu da söylemeyeceğim. Çünkü bilmiyorum. Bildiğim tek şey, o maçların olduğu akşamlar çok güzeldi. Biz de denk geldik işte, izledik.\n\nSizin aklınızda en çok hangi maç kaldı, onu merak ediyorum.",
+   "adet": 2,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 0.8,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  },
+  {
+   "id": "b60",
+   "metin": "Yani bi gün ikisi de bırakacak bu işi, biliyoruz. Yerlerine birileri gelir, rekorları da kırılır belki. Ama böyle iki adam, aynı anda, aynı ligde, her sene karşı karşıya. Ben bi daha göreceğimizi pek sanmıyorum açıkçası.\n\nHangisi daha iyiydi, onu da söylemeyeceğim. Çünkü bilmiyorum. Bildiğim tek şey, o maçların olduğu akşamlar çok güzeldi. Biz de denk geldik işte, izledik.\n\nSizin aklınızda en çok hangi maç kaldı, onu merak ediyorum.",
+   "adet": 2,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  }
+ ]
+}
