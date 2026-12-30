@@ -1,6 +1,6 @@
 {
- "alinma": "2026-12-29 19:40",
- "gonderi_sayisi": 35,
+ "alinma": "2026-12-30 03:44",
+ "gonderi_sayisi": 36,
  "eksik": [
   "ig_reels_avg_watch_time: (#10) Application does not have permission for this action",
   "reach: (#10) Application does not have permission for this action",
@@ -11,12 +11,28 @@
  ],
  "gonderiler": [
   {
+   "id": "18350449174285298",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-29T18:34:25+0000",
+   "permalink": "https://www.instagram.com/reel/Dhiu0IWspUC/",
+   "like_count": 4,
+   "comments_count": 1,
+   "ilk_satir": "Icardi Türkiye'ye dönüyor iddiası: Bu kez Galatasaray'ın karşısında!",
+   "reach": null,
+   "views": null,
+   "saved": null,
+   "shares": null,
+   "total_interactions": null,
+   "ig_reels_avg_watch_time": null
+  },
+  {
    "id": "17920573854480282",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-12-29T16:39:19+0000",
    "permalink": "https://www.instagram.com/reel/DhihmsSteCM/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "ilk_satir": "3 futbolcu, 5'er saniye. Üçü de Barcelona forması giydi. Sadece oynadıkları kulüplere bakarak kaçını bildin?",
    "reach": null,
