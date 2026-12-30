@@ -1,0 +1,48 @@
+{
+ "parcalar": [
+  {
+   "id": "a",
+   "metin": "Otuz altı maçın sonunda Messi on altı, Ronaldo on bir kez kazandı. Goller ise yirmi iki, yirmi bir. Yani arada sadece bir gol var. İki bin on dokuzda bir törende yan yana oturuyorlardı.",
+   "adet": 4,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  },
+  {
+   "id": "at",
+   "metin": "[neutral, matter-of-fact, normal speaking volume] Otuz altı maçın sonunda Messi on altı, Ronaldo on bir kez kazandı. Goller ise yirmi iki, yirmi bir. Yani arada sadece bir gol var. İki bin on dokuzda bir törende yan yana oturuyorlardı.",
+   "adet": 3,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  },
+  {
+   "id": "c",
+   "metin": "Bu iki adam bize çok güzel şeyler izletti. İki bin dokuzdan iki bin on sekize kadar aynı ligde oynadılar. Yani dokuz sezon boyunca her El Klasiko, biraz da Messi Ronaldo maçıydı. Bir gece Messi, Madrid savunmasının içinden geçip o golü attı.",
+   "adet": 4,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  },
+  {
+   "id": "ct",
+   "metin": "[neutral, matter-of-fact, normal speaking volume] Bu iki adam bize çok güzel şeyler izletti. İki bin dokuzdan iki bin on sekize kadar aynı ligde oynadılar. Yani dokuz sezon boyunca her El Klasiko, biraz da Messi Ronaldo maçıydı. Bir gece Messi, Madrid savunmasının içinden geçip o golü attı.",
+   "adet": 3,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  }
+ ]
+}
