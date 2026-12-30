@@ -40,3 +40,6 @@ foto_istek ile futbolcu yerine "<takim> taraftari / tribun" fotografi iste, "tri
 
 ## Kapaklar: NEON GECE (30 Aralık 2026, kullanıcının seçimi)
 Bütün Shorts/Reels kapakları `video/kapak_neon.py` ile yapılır; ayarlar `video/kapaklar.json`. Koyu yeşil bulanık stat, bulanık büyük kulüp logosu, kareyi dolduran tek oyuncu, altta etiket + beyaz ad + neon (#C8FF00) vurgu. Eski kırmızı parıltılı kalıp kullanılmaz.
+
+## Video dili: Neon Gece (kullanıcı onayı 30.12.2026, kalıcı)
+Yeşil neon stadyum zemini, #C8FF00 vurgu, sola yaslı dar kalın yazı (ana satırlar y 1290 / 1510), neon çizgili etiket, arkada bulanık kulüp logosu, sahne geçişi çapraz silme. Turuncu kullanılmaz. Şablon: video/remotion/src/Ornek.tsx ve araclar/s_ornek.py; son örnek Baris.tsx / s_baris.py. Etiket ile üst satır arasında en az 40 px boşluk; İ/Ü noktalı kelimede satır boyu m≈190-210.

@@ -297,5 +297,13 @@
   "dx": 120,
   "boy": 0.95,
   "yumusat": 3
+ },
+ "baris-alper-palace": {
+  "kesim": "baris-alper-palace/kesim/selam.png",
+  "etiket": "İNGİLTERE İSTİYOR",
+  "ust": "BARIŞ ALPER",
+  "buyuk": "40 MİLYON €",
+  "st": 2,
+  "logo": "galatasaray"
  }
 }
