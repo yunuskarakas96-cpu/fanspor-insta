@@ -11,14 +11,10 @@ Bir gece Messi, Madrid savunmasının içinden geçip o golü attı. Bir gece Ro
 
 Messi bir yılda doksan bir gol attı. Ronaldo, Şampiyonlar Ligi'nde yüz kırk gole ulaştı. Bu rakamlara öyle alıştık ki, gol atmadıkları maçlara şaşırır olduk.
 
-İkisi de buraya kolay gelmedi. Ronaldo on iki yaşında Madeira'dan ayrıldı, ilk günlerini ağlayarak geçirdi. Messi on üç yaşında okyanusu geçti. Boyu uzamıyordu, tedavisi pahalıydı.
-
 Kaybettikleri geceler de oldu. Messi iki bin on dörtte, Dünya Kupası'nın yanından sadece bakarak geçti. Sekiz yıl sonra o kupayı kaldırdı. Ronaldo, Katar'da tünele ağlayarak girdi. Bugün kırk bir yaşında, ve hâlâ bininci golünün peşinde.
-
-Bu yaz ikisi de Dünya Kupası'ndaydı. İkisini de aynı takım durdurdu. İspanya. Yani yıllarca birbirlerine karşı oynadıkları ülke.
 
 Bir gün ikisi de futbolu bırakacak. Yeni yıldızlar gelecek, yeni rekorlar kırılacak. Ama aynı dönemde, aynı ligde, birbirini bu kadar yukarı çeken iki oyuncuyu bir daha görür müyüz, bilmiyoruz.
 
 O yüzden bu hikâyenin sonunda bir kazanan aramayacağız. Onlar otuz altı kez karşılaştı. Biz de o maçları izleyecek kadar şanslıydık.
 
-Sizin aklınızda en çok hangi an kaldı? Yorumlara yazın.
+Sizin aklınızda en çok hangi an kaldı?
