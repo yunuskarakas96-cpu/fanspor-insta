@@ -1,0 +1,14 @@
+{
+ "parcalar": [
+  {
+   "id": "r",
+   "metin": "Bu kaleci, yüz kırk bin kişinin önünde kendi yüzünü jiletle kesti, hem de sırf Dünya Kupasına gidebilmek için. Sene bin dokuz yüz seksen dokuz, Marakana Stadı. Şilinin Brezilyayı yenmesi lazım, yoksa eleniyorlar. Ama ikinci yarının başında Kareka golü atıyor, Brezilya bir sıfır öne geçiyor. Derken altmış yedinci dakikada tribünden sahaya bir meşale düşüyor. Duman dağılıyor, bir bakıyorsunuz, kaleci Rohas yerde, yüzü kan içinde. Arkadaşları onu taşıyıp çıkarıyor ve Şili bir daha sahaya dönmüyor. Düşünsenize, Brezilya tarihinde ilk kez Dünya Kupasını kaçırabilir, hem de bir taraftarın attığı meşale yüzünden. Ama saha kenarında bir fotoğrafçı var, adam tam o anı çekmiş. Fotoğraflara bakıyorlar, meşale Rohasa değmemiş bile, bir metre ötesine düşmüş. Yarayı inceliyorlar, yanık izi yok, bildiğin kesik. Sonunda Rohas itiraf ediyor: jileti eldivenine saklamış, dumanın içinde kendi kaşını kendisi kesmiş. Brezilya maçı hükmen kazanıyor, Şili bir sonraki Dünya Kupasının elemelerinden de atılıyor, Rohas ise futboldan ömür boyu men ediliyor. İşin en garip yanı ne biliyor musunuz? Yıllar sonra ona kaleci antrenörlüğü işini veren, yine bir Brezilya takımı oluyor. Sizce affedilmeyi hak etti mi?",
+   "adet": 1,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75
+   }
+  }
+ ]
+}
