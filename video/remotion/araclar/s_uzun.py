@@ -31,7 +31,7 @@ F(B-.9,'mia',.5,.12,1.0,1.08,-10,1.1),F(W('hatta',1,B)-.3,'k22',.5,.3,1.0,1.08,8
 F(W('ama ondan',1,B)-.5,'tanitim',.5,.3,1.12,1.2,-12,1.1),C(W('bu iki adam',1,B)-.3,'messi11',0,.85,.6),F(W('futbola gönül',1,B)-.4,'formarb',.5,.1,1.0,1.07,8),
 C(W('el clásico gecelerini',1,B)-.5,'gol17',60,.8,.9),F(W('maç saatine',1,B)-.3,'formam',.35,.4,1.12,1.2,-10,.6),F(W('ertesi gün',1,B)-.4,'ikili',.5,.2,1.1,1.17,8),F(W('messi mi',1,B)-.3,'port_m',.5,.08,1.1,1.14,-6,.45),F(W('ronaldo mu',1,B)-.2,'port_r',.5,.08,1.1,1.14,6,.4),
 F(W('o soruyu',1,B)-.35,'walk',.55,.35,1.12,1.2,-10),F(W('galiba',1,B)-.35,'monaco',.35,.25,1.2,1.27,-8),
-vur(W('bir gece messi',1,B)-.45,'solo11',172,W('golü attı',1,B)+.35,.8),vur(W('bir gece ronaldo',1,B)-.35,'rov',26,W('havalandı',1,B)+.35,.6),C(W('juventus tribünü',1,B)-.15,'rovk',0,.6,.4),F(W('kendilerine',1,B)-.3,'real18',.5,.3,1.0,1.07,-8,.6),
+vur(W('bir gece messi',1,B)-.45,'solo11',172,W('golü attı',1,B)+.35,.8),C(W('bir gece ronaldo',1,B)-.35,'rovw',0,1.7,.6),C(W('sırtını',1,B)-.25,'rovy',0,1.34,.3),C(W('juventus tribünü',1,B)+.1,'rovt',24,1.7,.4),C(W('kendilerine',1,B)-.15,'rovh',0,1.12,.45),
 F(W('messi bir yılda',1,B)-.45,'m91',.5,.0,1.03,1.1,-8,.9),F(W('ronaldo şampiyonlar',1,B)-.35,'ucl_r',.5,.2,1.0,1.08,8),F(W('bu rakamlara',1,B)-.4,'gencm',.5,.2,1.05,1.12,-8),
 F(W('kaybettikleri',1,B)-.5,'k14',.5,.4,1.0,1.1,-8,1.1),F(W('sekiz yıl',1,B)-.35,'k22',.5,.25,1.05,1.12,8),F(W("ronaldo katar'da",1,B)-.4,'tunel',.5,.3,1.0,1.08,-8,.9),F(W('bugün',1,B)-.35,'nassr',.45,.4,1.08,1.16,8),
 F(W('bir gün ikisi',1,B)-.5,'veda',.5,.3,1.0,1.07,-6,1.1),C(W('futbolu bırakacak',1,B)-.1,'ron26',0,.55,.8),F(W('yeni rekorlar',1,B)-.45,'arda',.5,.2,1.0,1.06,8),
