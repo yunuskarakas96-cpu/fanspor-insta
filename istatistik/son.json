@@ -1,6 +1,6 @@
 {
- "alinma": "2026-12-30 03:44",
- "gonderi_sayisi": 36,
+ "alinma": "2026-12-30 15:04",
+ "gonderi_sayisi": 38,
  "eksik": [
   "ig_reels_avg_watch_time: (#10) Application does not have permission for this action",
   "reach: (#10) Application does not have permission for this action",
@@ -10,6 +10,38 @@
   "views: (#10) Application does not have permission for this action"
  ],
  "gonderiler": [
+  {
+   "id": "17957951721050181",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-30T12:02:14+0000",
+   "permalink": "https://www.instagram.com/reel/Dhkmr44i_CZ/",
+   "like_count": 0,
+   "comments_count": 0,
+   "ilk_satir": "Can Uzun'un fiyatı 60 milyondan 35 milyona düştü, Fenerbahçe yeniden masada!",
+   "reach": null,
+   "views": null,
+   "saved": null,
+   "shares": null,
+   "total_interactions": null,
+   "ig_reels_avg_watch_time": null
+  },
+  {
+   "id": "18118099781081288",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-30T09:00:35+0000",
+   "permalink": "https://www.instagram.com/reel/DhkR8H_zd3n/",
+   "like_count": 0,
+   "comments_count": 0,
+   "ilk_satir": "Galatasaray'ın Kislyak için planı: Önce kirala, 5 maç oynarsa satın al!",
+   "reach": null,
+   "views": null,
+   "saved": null,
+   "shares": null,
+   "total_interactions": null,
+   "ig_reels_avg_watch_time": null
+  },
   {
    "id": "18350449174285298",
    "media_type": "VIDEO",
