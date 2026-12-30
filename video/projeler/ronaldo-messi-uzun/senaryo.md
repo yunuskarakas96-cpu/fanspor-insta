@@ -5,7 +5,7 @@ Bu sayılara bakıp bir şeyler söylemek mümkün. Evet, hatta işin içine kup
 
 Ama ondan önce görmemiz gereken bir şey var. Bu iki adam bize çok güzel şeyler izletti. Futbola gönül vermiş bir nesil için bu, büyük bir nimetti.
 
-El Clásico gecelerini hatırlayın. Maç saatine göre yapılan planları. Kalabalık salonları. Ertesi gün okulda, işte, kahvede sorulan o aynı soruyu: Messi mi, Ronaldo mu? O soruyu belki yüzlerce kez tartıştık. Cevabını bulamadık. Galiba bulmak da istemedik.
+El Clásico olduğu akşam başka plan yapılmazdı, öyle söyleyeyim. Maç doksan dakika sürer, muhabbeti bir hafta. Ertesi gün kimi görsen aynı soru: Messi mi, Ronaldo mu? Bu yüzden tartışmayan iki arkadaş kalmamıştır herhalde.
 
 Bir gece Messi, Madrid savunmasının içinden geçip o golü attı. Bir gece Ronaldo, Torino'da sırtını kaleye döndü ve havalandı. Juventus tribünü ayağa kalktı, kendilerine gol atan adamı alkışladı.
 

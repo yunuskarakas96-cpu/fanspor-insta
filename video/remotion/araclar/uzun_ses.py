@@ -41,7 +41,7 @@ i1=bul(ka,'Ronaldo','yirmi');i2=bul(ka,'Ronaldo','maçın');A1=parca(A,ka,0,i1);
 j1=[i for i,x in enumerate(kx) if x[0]=='Ronaldo'];X1=parca(X,kx,j1[0],j1[1])
 b1=bul(kb,'El','Clásico');b2=bul(kb,'Bir','gece','Messi,');B1=parca(B,kb,0,b1);B2=parca(B,kb,b2,len(kb))
 y1=next(i for i,x in enumerate(ky) if x[0]=='El');y2=bul(ky,'Bir','gece');Y1=parca(Y,ky,y1,y2)
-cik=[];K=[];BAS=1.4;t=BAS;son=0;ns=[]
+cik=[];NEF=[];K=[];BAS=1.4;t=BAS;son=0;ns=[]
 def ekle(a,kel,ek,ilk):
     global t,son
     i0=0;bas=max(0,kel[0][1]-.05)
@@ -60,7 +60,7 @@ def ekle(a,kel,ek,ilk):
 def nefes(bs):
     global son
     x=N[int(rng.integers(len(N)))] if not ns else N[(ns[-1][2]+int(rng.integers(1,len(N)-1)))%len(N)];k=[i for i,y in enumerate(N) if y is x][0]
-    g=10**((SPK-27.5+rng.uniform(-2,1.5))/20);d=len(x)/SR;cik.append((bs-.05-d,x*g));ns.append((round(bs-.05-d,2),round(d,2),k));son=bs
+    g=10**((SPK-27.5+rng.uniform(-2,1.5))/20);d=len(x)/SR;NEF.append((bs-.05-d,x*g*10**(-12/20)));ns.append((round(bs-.05-d,2),round(d,2),k));son=bs
 def ek_a(kel,i):
     w=kel[i+1][0];n=kel[i+2][0] if i+2<len(kel) else ''
     if (w,n) in(('İlki,','yirmi'),('Bir','yıl'),('O','yaz'),('İki','bin'),('Nisan','iki'),('Son','maç'),('Otuz','altı'),('Ronaldo','yıllar'),('Belki','de')):return .45
@@ -75,6 +75,16 @@ nefes(BAS+.05);ekle(*A1,ek_a,True);t+=.12;ekle(*X1,lambda k,i:.05,False);t+=.16;
 D=SON+5.0;V=np.zeros(int(D*SR),np.float32)
 for a,x in cik:
     i=max(0,int(a*SR));V[i:i+len(x)]+=x[:len(V)-i].astype(np.float32)
+# kaydın kendi içindeki nefesler: kelime dışı ve konuşmadan belirgin kısık yerler 11 dB iner
+e=np.sqrt(np.convolve(V**2,np.ones(1440)/1440,'same'));dis=np.ones(len(V),bool)
+for q in K:dis[int((q['s']-.05)*SR):int((q['e']+.07)*SR)]=False
+hed=np.where(dis&(20*np.log10(e+1e-9)<SPK-13),10**(-11/20),1.);pn=np.hanning(int(.05*SR));V*=np.convolve(hed,pn/pn.sum(),'same').astype(np.float32)
+ic=[(round(a,2)) for a in np.where(np.diff((dis&(20*np.log10(e+1e-9)<SPK-13)&(20*np.log10(e+1e-9)>SPK-38)).astype(int))==1)[0]/SR]
+son2=-9;kal=0
+for a,x in NEF:
+    if a-son2<11 or a<3:continue
+    son2=a;kal+=1;i=int(a*SR);V[i:i+len(x)]+=x.astype(np.float32)
+print('kalan nefes',kal)
 # oda tonu: tam sessizlik yapay durur
 r=sosfilt(butter(1,[60,3500],'band',fs=SR,output='sos'),rng.normal(0,1,len(V)));r/=np.sqrt((r**2).mean());V+=(r*10**(-63/20)).astype(np.float32)
 wavfile.write('/home/claude/w/uzun_v.wav',SR,V);subprocess.run(['ffmpeg','-v','error','-y','-i','/home/claude/w/uzun_v.wav','-b:a','192k',U+'ses.mp3'],check=True)
