@@ -67,3 +67,4 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ru
 2026-12-29 19:39:26 | YAYINLANDI 2026-12-29_tahmin-et-8.json -> 17920573854480282
 2026-12-29 21:34:33 | YAYINLANDI 2026-12-29_icardi-gaziantep.json -> 18350449174285298
 2026-12-30 12:00:44 | YAYINLANDI 2026-12-30_kislyak-galatasaray.json -> 18118099781081288
+2026-12-30 15:02:22 | YAYINLANDI 2026-12-30_fenerbahce-golcu.json -> 17957951721050181
