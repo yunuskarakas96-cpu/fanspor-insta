@@ -305,5 +305,13 @@
   "buyuk": "40 MİLYON €",
   "st": 2,
   "logo": "galatasaray"
+ },
+ "ronaldo-messi-36": {
+  "kesim": "ronaldo-messi-36/kesim/port_r.png",
+  "kesim2": "ronaldo-messi-36/kesim/port_m.png",
+  "etiket": "RONALDO · MESSI",
+  "ust": "36 MAÇ",
+  "buyuk": "1 GOL FARK",
+  "st": 3
  }
 }
