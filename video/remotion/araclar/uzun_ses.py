@@ -42,6 +42,8 @@ j1=[i for i,x in enumerate(kx) if x[0]=='Ronaldo'];X1=parca(X,kx,j1[0],j1[1])
 b1=bul(kb,'El','Clásico');b2=bul(kb,'Bir','gece','Messi,');B1=parca(B,kb,0,b1);B2=parca(B,kb,b2,len(kb))
 y1=next(i for i,x in enumerate(ky) if x[0]=='El');y2=bul(ky,'Bir','gece');Y1=parca(Y,ky,y1,y2)
 Q=oku(U+'anlatim_yemek/q_2.mp3');kq=kel_oku('anlatim_yemek/q_2');A2=parca(A,ka,i2,bul(ka,'On','iki','yıl,'));Q1=parca(Q,kq,bul(kq,'Topu','topu'),bul(kq,'Bu','sayılara'))
+G=oku(U+'anlatim_duz2/d_1.mp3');kg=kel_oku('anlatim_duz2/d_1');G1=parca(G,kg,bul(kg,'Yani','arada'),bul(kg,"2019'da",'bir'));Q1=parca(Q,kq,bul(kq,"2019'da",'bir'),bul(kq,'Bu','sayılara'))
+H=oku(U+'anlatim_duz/ct_1.mp3');kh=kel_oku('anlatim_duz/ct_1');Y1=parca(H,kh,next(i for i,x in enumerate(kh) if x[0].startswith('2009')),bul(kh,'Bir','gece'))
 cik=[];NEF=[];K=[];BAS=1.4;t=BAS;son=0;ns=[]
 def ekle(a,kel,ek,ilk):
     global t,son
@@ -72,11 +74,11 @@ def ek_b(kel,i):
     return .17 if rng.random()<.65 else .05
 def ek_y(kel,i):return .12 if kel[i+1][0] in('Ertesi','Bu') else .04
 def ek_c(kel,i):return .42 if kel[i+1][0]=='Hangisi' else .5 if kel[i+1][0]=='Sizin' else .1
-nefes(BAS+.05);ekle(*A1,ek_a,True);t+=.12;ekle(*X1,lambda k,i:.05,False);t+=.16;ekle(*A2,ek_a,False);t+=1.5;t-=1.5;t+=.22;ekle(*Q1,lambda k,i:.42 if k[i+1][0].startswith('2019') else .3 if k[i+1][0]=='Düşünsene,' else .06,False);t+=1.4
+nefes(BAS+.05);ekle(*A1,ek_a,True);t+=.12;ekle(*X1,lambda k,i:.05,False);t+=.16;ekle(*A2,ek_a,False);t+=1.5;t-=1.5;t+=.22;ekle(*G1,lambda k,i:.05,False);t+=.4;ekle(*Q1,lambda k,i:.42 if k[i+1][0].startswith('2019') else .3 if k[i+1][0]=='Düşünsene,' else .06,False);t+=1.4
 # sonrası eski sürümle kare kare aynı kalsın: kayma tam kare, rastgele akış aynı
 import pickle
 _e=82.83197916666664;t=_e+np.ceil((t-_e)*30)/30;_s,_n=pickle.load(open('/home/claude/w/uzun_rng.pkl','rb'));rng.bit_generator.state=_s;ns.append(_n);print('kayma kare',(t-_e)*30)
-bB=t;son=0;nefes(t+.05);ekle(*B1,ek_b,False);t+=.6;nefes(t+.05);ekle(*Y1,ek_y,False);t+=.45;ekle(*B2,ek_b,False);t+=.62;nefes(t+.05);ekle(C,kc,ek_c,False);SON=t
+bB=t;son=0;nefes(t+.05);ekle(*B1,ek_b,False);t+=.6;nefes(t+.05);ekle(*Y1,ek_y,False);t+=.45;_e2,_s,_n=pickle.load(open('/home/claude/w/uzun_rng2.pkl','rb'));_x=_e2+np.round((t-_e2)*30)/30;print('kayma2',(_x-_e2)*30);t=_x;rng.bit_generator.state=_s;ns.append(_n);ekle(*B2,ek_b,False);t+=.62;nefes(t+.05);ekle(C,kc,ek_c,False);SON=t
 D=SON+5.0;V=np.zeros(int(D*SR),np.float32)
 for a,x in cik:
     i=max(0,int(a*SR));V[i:i+len(x)]+=x[:len(V)-i].astype(np.float32)
