@@ -1,0 +1,10 @@
+{
+ "tarz": "remotion",
+ "durum": "ses",
+ "baslik": "Ronaldo ve Messi: İzlediğimiz En Güzel Rekabet",
+ "metin": "bkz. senaryo.md",
+ "muzik": {
+  "prompt": "calm cinematic instrumental for a three minute football documentary about two rivals, warm felt piano motif, soft low strings, light steady pulse; restrained and even for the first seventy seconds, then more open and nostalgic with gentle strings, a warm lift around two minutes ten, slow tender ending that resolves and fades, no vocals, no trailer hits, no heavy drums",
+  "ses": 0.2
+ }
+}
