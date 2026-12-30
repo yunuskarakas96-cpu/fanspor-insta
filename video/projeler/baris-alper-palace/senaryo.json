@@ -1,6 +1,6 @@
 {
  "tarz": "remotion",
- "durum": "ses",
+ "durum": "hazır",
  "baslik": "Barış Alper satılırsa 8 milyon euro kime gidecek?",
  "kanca": "Galatasaray iki milyon euroya aldığı Barış Alper'i, kırk milyona satabilir.",
  "metin": "Galatasaray iki milyon euroya aldığı Barış Alper'i, kırk milyona satabilir. Crystal Palace istiyor, iddiaya göre Newcastle da şartları sordu. Menajeri İngiltere'ye gitti ve açıklama yaptı, Crystal Palace bize Barış Alper'in şartlarını sordu dedi. Ama asıl sürpriz şu, bu satışa Galatasaray'dan çok sevinecek bir kulüp var. Eski takımı Keçiörengücü, bonservisten yüzde yirmi pay alacak. Yani kırk milyona satılırsa, bir birinci lig takımının kasasına tam sekiz milyon euro girecek. Peki Galatasaray ne diyor? Henüz resmi teklif yok, iddiaya göre yönetim devre arasında satmak istemiyor. Sence kırk milyona satılmalı mı? Yorumlara yaz.",
@@ -20,11 +20,15 @@
   "etiket": "İNGİLTERE İSTİYOR",
   "ust": "BARIŞ ALPER",
   "buyuk": "40 MİLYON €",
-  "logo": "galatasaray"
+  "logo": "galatasaray",
+  "kesim": "baris-alper-palace/kesim/selam.png"
  },
  "muzik": {
   "prompt": "dark confident luxury trap instrumental for a football transfer short, hard 808, tense strings, starts with impact immediately, steady driving energy throughout, big drop at 10 seconds, no vocals",
   "ses": 0.22
  },
- "not": "Metin ve yeşil tasarım kullanıcı onaylı, 30 Aralık 17:42: biter bitmez yayınla."
+ "not": "Metin ve yeşil tasarım kullanıcı onaylı, 30 Aralık 17:42: biter bitmez yayınla.",
+ "yayin": {
+  "youtube": "2026-12-30 18:00"
+ }
 }
