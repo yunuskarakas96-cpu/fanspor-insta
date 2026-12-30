@@ -1,9 +1,9 @@
 {
  "tarz": "remotion",
- "durum": "taslak: metin ve tasarım onayı bekleniyor",
+ "durum": "ses",
  "baslik": "Barış Alper satılırsa 8 milyon euro kime gidecek?",
  "kanca": "Galatasaray iki milyon euroya aldığı Barış Alper'i, kırk milyona satabilir.",
- "metin": "Galatasaray iki milyon euroya aldığı Barış Alper'i, kırk milyona satabilir. Crystal Palace istiyor, iddiaya göre Newcastle da şartları sordu. Menajeri İngiltere'ye gitti ve açıkladı, Crystal Palace bana Barış'ı sordu. Ama asıl sürpriz şu, bu satışa Galatasaray'dan çok sevinecek bir kulüp var. Eski takımı Keçiörengücü, bonservisten yüzde yirmi pay alacak. Yani kırk milyona satılırsa, bir birinci lig takımının kasasına tam sekiz milyon euro girecek. Peki Galatasaray ne diyor? Henüz resmi teklif yok, iddiaya göre yönetim devre arasında satmak istemiyor. Sence kırk milyona satılmalı mı? Yorumlara yaz.",
+ "metin": "Galatasaray iki milyon euroya aldığı Barış Alper'i, kırk milyona satabilir. Crystal Palace istiyor, iddiaya göre Newcastle da şartları sordu. Menajeri İngiltere'ye gitti ve açıklama yaptı, Crystal Palace bize Barış Alper'in şartlarını sordu dedi. Ama asıl sürpriz şu, bu satışa Galatasaray'dan çok sevinecek bir kulüp var. Eski takımı Keçiörengücü, bonservisten yüzde yirmi pay alacak. Yani kırk milyona satılırsa, bir birinci lig takımının kasasına tam sekiz milyon euro girecek. Peki Galatasaray ne diyor? Henüz resmi teklif yok, iddiaya göre yönetim devre arasında satmak istemiyor. Sence kırk milyona satılmalı mı? Yorumlara yaz.",
  "aciklama": "Barış Alper Yılmaz için İngiltere iddiası: Crystal Palace istiyor, Newcastle şartları sordu.\n\nMenajeri Tuncay Maldan, Crystal Palace'ın oyuncunun durumunu sorduğunu açıkladı. Galatasaray'a ulaşan resmi bir teklif yok ve yönetimin devre arasında satışa sıcak bakmadığı belirtiliyor. Keçiörengücü'nün satıştan yüzde 20 pay hakkı var.\n\nSence Galatasaray 40 milyona satmalı mı? Yorumlara yaz.\n\n#galatasaray #barışalperyılmaz #transfer",
  "etiketler": [
   "barış alper yılmaz",
@@ -21,5 +21,10 @@
   "ust": "BARIŞ ALPER",
   "buyuk": "40 MİLYON €",
   "logo": "galatasaray"
- }
+ },
+ "muzik": {
+  "prompt": "dark confident luxury trap instrumental for a football transfer short, hard 808, tense strings, starts with impact immediately, steady driving energy throughout, big drop at 10 seconds, no vocals",
+  "ses": 0.22
+ },
+ "not": "Metin ve yeşil tasarım kullanıcı onaylı, 30 Aralık 17:42: biter bitmez yayınla."
 }
