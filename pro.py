@@ -260,6 +260,10 @@ def generate(post_file):
             res["cover_file"] = post["cover_file"]
         json.dump(res, open(os.path.join(out, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         return res
+    if post.get("image_files"):  # önceden hazırlanmış görseller (Neon Gece kaydırmalı: video/kaydirmali.py)
+        res = {"id": post["id"], "type": post["type"], "images": [os.path.join(ROOT, p) for p in post["image_files"]], "caption": build_caption(post)}
+        json.dump(res, open(os.path.join(out, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        return res
     used, paths = set(), []
     for i, s in enumerate(post.get("slides", [])[:10]):
         paths.append(render(s, os.path.join(out, f"slide_{i + 1:02d}.jpg"), used))
