@@ -4,6 +4,7 @@ Senaryoda: "yayin": {"youtube": "2026-12-14 19:00"}  (Türkiye saati)
 Yüklenince projeye youtube.json yazılır (video kimliği), tekrar yüklenmez.
 Gerekli ortam değişkenleri: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 """
+import time
 import glob, json, os, sys
 from datetime import datetime, timedelta, timezone
 import requests
@@ -214,6 +215,23 @@ def main():
         return
     simdi = datetime.now(TR).replace(tzinfo=None)
     tok = None
+    if os.environ.get("YT_KAPAK_BEKLE"):  # yeni yüklenen videonun işlenmesini bekle, kapağı hemen koy
+        for _ in range(40):
+            eksik = []
+            for yj in glob.glob("video/projeler/*/youtube.json"):
+                pr = os.path.dirname(yj)
+                if os.path.exists(os.path.join(pr, "kapak.jpg")) and not json.load(open(yj, encoding="utf-8")).get("kapak_tamam"):
+                    eksik.append(pr)
+            if not eksik:
+                return
+            tok = tok or erisim_anahtari()
+            for pr in eksik:
+                try:
+                    kapak_ayarla(pr, tok)
+                except Exception as e:
+                    print("kapak hatası:", pr, e)
+            time.sleep(20)
+        return
     for sf in sorted(glob.glob("video/projeler/*/senaryo.json")):
         proje = os.path.dirname(sf)
         sen = json.load(open(sf, encoding="utf-8"))
