@@ -1,0 +1,272 @@
+[
+ {
+  "foto": [
+   [
+    "bir-devrin-sonu/foto/ronaldo_2026.jpg",
+    0,
+    0,
+    582,
+    1350,
+    50,
+    0,
+    1.0,
+    "polygon(0 0,100% 0,86% 100%,0 100%)"
+   ],
+   [
+    "bir-devrin-sonu/foto/messi_2026.jpg",
+    498,
+    0,
+    582,
+    1350,
+    50,
+    0,
+    1.0,
+    "polygon(14% 0,100% 0,100% 100%,0 100%)"
+   ]
+  ],
+  "cizgi": [
+   [
+    581,
+    0,
+    499,
+    1350
+   ]
+  ],
+  "etiket": "RONALDO · MESSI",
+  "ust": "BİR DEVRİN",
+  "buyuk": "SONU",
+  "m": 235,
+  "kara": 46
+ },
+ {
+  "foto": [
+   [
+    "duello-uzun/foto/04-ronaldo-cocuk.jpg",
+    0,
+    0,
+    582,
+    1350,
+    48,
+    20,
+    1.0,
+    "polygon(0 0,100% 0,86% 100%,0 100%)"
+   ],
+   [
+    "duello-uzun/foto/05b-messi-cocuk-top.jpg",
+    498,
+    0,
+    582,
+    1350,
+    42,
+    10,
+    1.0,
+    "polygon(14% 0,100% 0,100% 100%,0 100%)"
+   ]
+  ],
+  "cizgi": [
+   [
+    581,
+    0,
+    499,
+    1350
+   ]
+  ],
+  "etiket": "HER ŞEY BÖYLE BAŞLADI",
+  "ust": "İKİ KÜÇÜK",
+  "buyuk": "ÇOCUK",
+  "alt": "Biri Madeira'dan, biri Rosario'dan. İkisi de evinden çok uzaklara gitti."
+ },
+ {
+  "foto": [
+   [
+    "duello-uzun/foto/01-ronaldo-united-2008.jpg",
+    0,
+    0,
+    582,
+    1350,
+    45,
+    0,
+    1.0,
+    "polygon(0 0,100% 0,86% 100%,0 100%)"
+   ],
+   [
+    "duello-uzun/foto/02-messi-2008.jpg",
+    498,
+    0,
+    582,
+    1350,
+    59,
+    0,
+    1.0,
+    "polygon(14% 0,100% 0,100% 100%,0 100%)"
+   ]
+  ],
+  "cizgi": [
+   [
+    581,
+    0,
+    499,
+    1350
+   ]
+  ],
+  "etiket": "23 NİSAN 2008",
+  "ust": "İLK KEZ",
+  "buyuk": "KARŞI KARŞIYA",
+  "alt": "Ronaldo 23 yaşındaydı, Messi 20. Maç 0-0 bitti."
+ },
+ {
+  "foto": [
+   [
+    "duello-uzun/foto/10-ikili-mucadele-elclasico.jpg",
+    0,
+    0,
+    1080,
+    905,
+    50,
+    0,
+    1.0,
+    "",
+    "-webkit-mask-image:linear-gradient(#000 62%,transparent 98%);"
+   ]
+  ],
+  "etiket": "2008 - 2020",
+  "ust": "12 YIL",
+  "buyuk": "36 MAÇ",
+  "kara": 36,
+  "alt": "Messi 22 gol attı, Ronaldo 21."
+ },
+ {
+  "foto": [
+   [
+    "duello-uzun/foto/21-messi-forma-2017.jpg",
+    0,
+    0,
+    1080,
+    590,
+    40,
+    30,
+    1.0,
+    "polygon(0 0,100% 0,100% 86%,0 100%)"
+   ],
+   [
+    "duello-uzun/foto/22-ronaldo-forma-2017.jpg",
+    0,
+    500,
+    1080,
+    850,
+    50,
+    0,
+    1.0,
+    "polygon(0 10.6%,100% 0,100% 100%,0 100%)"
+   ]
+  ],
+  "cizgi": [
+   [
+    0,
+    592,
+    1080,
+    506
+   ]
+  ],
+  "etiket": "2017",
+  "ust": "AYNI YIL",
+  "buyuk": "AYNI HAREKET",
+  "kara": 56,
+  "alt": "Nisan'da Messi, Ağustos'ta Ronaldo. İkisi de rakibin stadında."
+ },
+ {
+  "foto": [
+   [
+    "ronaldo-messi-ucl/foto/ronaldo-ucl-kupa.jpg",
+    0,
+    0,
+    582,
+    1350,
+    50,
+    20,
+    1.0,
+    "polygon(0 0,100% 0,86% 100%,0 100%)"
+   ],
+   [
+    "duello-uzun/foto/29b-messi-kupa-dikey-2022.jpg",
+    498,
+    0,
+    582,
+    1350,
+    50,
+    10,
+    1.0,
+    "polygon(14% 0,100% 0,100% 100%,0 100%)"
+   ]
+  ],
+  "cizgi": [
+   [
+    581,
+    0,
+    499,
+    1350
+   ]
+  ],
+  "etiket": "İKİSİ DE ZİRVEYİ GÖRDÜ",
+  "ust": "KUPALARA",
+  "buyuk": "DOYDULAR",
+  "alt": "Ronaldo 5 kez Şampiyonlar Ligi'ni, Messi 2022'de Dünya Kupası'nı kaldırdı."
+ },
+ {
+  "foto": [
+   [
+    "duello-uzun/foto/30-ronaldo-2026-veda.jpg",
+    0,
+    0,
+    582,
+    1350,
+    82,
+    10,
+    1.0,
+    "polygon(0 0,100% 0,86% 100%,0 100%)"
+   ],
+   [
+    "duello-uzun/foto/31c-messi-2026-kupa-arkadan.jpg",
+    498,
+    0,
+    582,
+    1350,
+    50,
+    40,
+    1.0,
+    "polygon(14% 0,100% 0,100% 100%,0 100%)"
+   ]
+  ],
+  "cizgi": [
+   [
+    581,
+    0,
+    499,
+    1350
+   ]
+  ],
+  "etiket": "DÜNYA KUPASI 2026",
+  "ust": "İKİSİNİ DE AYNI",
+  "buyuk": "RAKİP DURDURDU",
+  "alt": "Ronaldo son 16'da, Messi finalde İspanya'ya 1-0 kaybetti."
+ },
+ {
+  "foto": [
+   [
+    "ronaldo-messi-ucl/foto/clasico-ikili.jpg",
+    0,
+    0,
+    1080,
+    1350,
+    50,
+    100,
+    1.0
+   ]
+  ],
+  "etiket": "NE ŞANSLIYIZ Kİ",
+  "ust": "BİZ CANLI",
+  "buyuk": "İZLEDİK",
+  "kara": 47,
+  "alt": "Sen en çok hangisini özleyeceksin? Yorumlara yaz, takipte kal: @fanspor.tr"
+ }
+]
