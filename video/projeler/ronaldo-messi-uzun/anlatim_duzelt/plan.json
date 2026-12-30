@@ -1,0 +1,26 @@
+{
+ "parcalar": [
+  {
+   "id": "y",
+   "metin": "[calm, low-key, talking quietly to a friend, even tone] Futbola gönül vermiş bir nesil için bu, büyük bir nimetti.\n\nEl Klasiko olduğu akşam başka plan yapılmazdı, öyle söyleyeyim. Maç doksan dakika sürer, muhabbeti bi hafta. Ertesi gün kimi görsen aynı soru. Messi mi, Ronaldo mu? Bu yüzden tartışmayan iki arkadaş kalmamıştır herhalde.\n\nBir gece Messi, Madrid savunmasının içinden geçip o golü attı.",
+   "adet": 3,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  },
+  {
+   "id": "x",
+   "metin": "İlki, yirmi üç Nisan iki bin sekizde, Nou Kamptaydı. Ronaldo yirmi üç yaşındaydı, Messi yirmi birine girmek üzereydi. Ronaldo maçın başında penaltı kaçırdı. Maç sıfır sıfır bitti.",
+   "adet": 2,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  }
+ ]
+}
