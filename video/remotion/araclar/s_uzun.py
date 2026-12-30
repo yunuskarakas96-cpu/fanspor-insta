@@ -12,6 +12,7 @@ B=bB
 # (baş, ad, tür, odak x, odak y, zoom0, zoom1, kayma px, geçiş sn, klip: ilk kare, hız)
 F=lambda t,ad,ox=.5,oy=.3,z0=1.0,z1=1.07,dx=0,g=.8:dict(a=t,ad=ad,tur='foto',ox=ox,oy=oy,z0=z0,z1=z1,dx=dx,g=g)
 C=lambda t,ad,ilk=0,hiz=1.,g=.35:dict(a=t,ad=ad,tur='klip',ilk=ilk,hiz=hiz,g=g,z0=1.0,z1=1.03)
+def gercek(t0,ad,kare,anh,g=.35,h=1.0):return C(t0,ad,round(kare-(anh-t0)*30*h),h,g) # hızlandırma yok, klip ortasından başlar
 def vur(t0,ad,kare,anh,g=.35): # 'kare' numaralı kare tam 'anh' anına denk gelsin
     return C(t0,ad,0,round(kare/30/(anh-t0),3),g)
 S=[F(0,'port_r',.5,.1,1.08,1.14,-10,0),F(W('lionel messi')-.35,'port_m',.5,.1,1.06,1.12,10,.9),F(W('kariyerleri')-.45,'walk',.5,.35,1.0,1.08,-14,1.),
@@ -20,18 +21,18 @@ vur(W('ronaldo maçın')-.3,'pen08',48,W('kaçırdı')+.1),C(W('kaçırdı')+.75
 F(W('bir yıl sonra')-.35,'roma',.4,.35,1.0,1.08,8),F(W("kupa barcelona'nın")-.3,'romab',.5,.2,1.0,1.08,-8),
 F(W('o yaz')-.35,'tanitim',.5,.3,1.0,1.1,14),
 C(W('iki bin on bir')-.35,'gol11',0,.9,.6),F(W('bu kez kafayla')-.3,'kafa',.4,.2,1.0,1.08,6,.5),C(W("ronaldo'ydu")+.05,'kosu11',0,.75),
-F(W('bir hafta')-.35,'bern',.5,.2,1.0,1.08,-8),vur(W("madrid'de iki")-.1,'messi11',78,W('cevap verdi')+.15),
-F(W('iki bin on ikide')-.35,'m91',.5,.0,1.0,1.06,10),C(W('ikisi de ikişer')-.1,'sakin',0,.8,.5),
+F(W('bir hafta')-.4,'bern',.5,.2,1.0,1.08,-8,.5),gercek(W('messi',4)-.2,'messi11',106,W('cevap verdi')+.75,.4),
+F(W('iki bin on ikide')-.08,'m91',.5,.0,1.0,1.06,10),C(W('ikisi de ikişer')-.1,'sakin',0,.8,.5),
 vur(W('nisan',2)-.4,'gol17',72,W('golü attı')+.2,.6),C(W('ve formasını')-.05,'forma17',12,.8),F(W('tribününe')+.15,'formam',.5,.5,1.0,1.09,-10,.6),
 F(W('dört ay')-.35,'formar',.5,.1,1.0,1.08,8),F(W("barselona'da yaptı")-.1,'formarb',.5,.1,1.0,1.06,-6,.6),
-F(W('son maç')-.4,'camp',.45,.1,1.0,1.08,-10,.9),vur(W('topun başında')-.3,'pen20',62,W('attı',3)+.15,.6),C(W('hem de')-.05,'gol20',0,.6),
+F(W('son maç')-.4,'camp',.45,.1,1.0,1.08,-10,.9),vur(W('ronaldo vardı')-.4,'pen20',62,W('attı',4)+.15,.6),C(W('hem de')-.05,'gol20',0,.6),
 F(W('otuz altı maçın')-.4,'m26',.5,.1,1.0,1.07,-10,.9),F(W('ronaldo on bir')-.25,'formar',.35,.1,1.08,1.14,10,.6),F(W('goller ise')-.35,'ikili',.5,.2,1.0,1.08,-8),
 F(W('ronaldo yıllar')-.4,'monaco',.45,.3,1.0,1.08,-10,.9),F(W('belki de')-.35,'camp',.45,.05,1.22,1.3,8,.9),
 F(B-.9,'mia',.5,.12,1.0,1.08,-10,1.1),F(W('hatta',1,B)-.3,'k22',.5,.3,1.0,1.08,8),F(W('biri sekiz',1,B)-.3,'bdm',.5,.2,1.0,1.06,-8),F(W('öteki beş',1,B)-.25,'bdr',.5,.2,1.0,1.06,8,.6),F(W('biri şampiyonlar',1,B)-.3,'kupa08',.5,.3,1.0,1.06,-8),F(W('öteki dört',1,B)-.25,'romab',.5,.15,1.05,1.12,6,.6),F(W('liste uzar',1,B)-.35,'formay',.5,.3,1.0,1.08,-10),
 F(W('ama ondan',1,B)-.5,'tanitim',.5,.3,1.12,1.2,-12,1.1),C(W('bu iki adam',1,B)-.3,'messi11',0,.85,.6),F(W('futbola gönül',1,B)-.4,'formarb',.5,.1,1.0,1.07,8),
 C(W('el clásico olduğu',1,B)-.5,'gol17',60,.8,.9),F(W('maç 90',1,B)-.35,'formam',.35,.4,1.1,1.18,-10,.7),F(W('muhabbeti',1,B)-.3,'walk',.55,.35,1.12,1.18,-10,.7),F(W('ertesi gün',1,B)-.4,'ikili',.5,.2,1.1,1.17,8),F(W('messi mi',1,B)-.3,'port_m',.5,.08,1.1,1.14,-6,.45),F(W('ronaldo mu',1,B)-.2,'port_r',.5,.08,1.1,1.14,6,.4),
 F(W('bu yüzden tartışmayan',1,B)-.35,'monaco',.35,.25,1.15,1.23,-8),
-vur(W('bir gece messi',1,B)-.45,'solo11',172,W('golü attı',1,B)+.35,.8),C(W('bir gece ronaldo',1,B)-.35,'rovw',0,1.7,.6),C(W('sırtını',1,B)-.25,'rovy',0,1.34,.3),C(W('juventus tribünü',1,B)+.1,'rovt',24,1.7,.4),C(W('kendilerine',1,B)-.15,'rovh',0,1.12,.45),
+gercek(W('bir gece messi',1,B)-.45,'solo11',172,W('golü attı',1,B)+.35,.8),C(W('bir gece ronaldo',1,B)-.35,'rovw',45,1.0,.6),C(W('sırtını',1,B)-.25,'rovy',0,1.34,.3),C(W('juventus tribünü',1,B)+.1,'rovt',40,1.0,.4),C(W('kendilerine',1,B)-.15,'rovh',0,1.12,.45),
 F(W('messi bir yılda',1,B)-.45,'m91',.5,.0,1.03,1.1,-8,.9),F(W('ronaldo şampiyonlar',1,B)-.35,'ucl_r',.5,.2,1.0,1.08,8),F(W('bu rakamlara',1,B)-.4,'gencm',.5,.2,1.05,1.12,-8),
 F(W('kaybettikleri',1,B)-.5,'k14',.5,.4,1.0,1.1,-8,1.1),F(W('sekiz yıl',1,B)-.35,'k22',.5,.25,1.05,1.12,8),F(W("ronaldo katar'da",1,B)-.4,'tunel',.5,.3,1.0,1.08,-8,.9),F(W('bugün',1,B)-.35,'nassr',.45,.4,1.08,1.16,8),
 F(W('yani bir gün',1,B)-.5,'veda',.5,.3,1.0,1.07,-6,1.1),C(W('bırakacak',1,B)-.1,'ron26',0,.7,.8),F(W('yerlerine',1,B)-.4,'arda',.5,.2,1.0,1.06,8),
@@ -41,6 +42,7 @@ F(W('sizin aklınızda',1,B)-.6,'monaco',.35,.25,1.12,1.24,-6,1.3)]
 S.sort(key=lambda x:x['a'])
 for i,s in enumerate(S):s['b']=round((S[i+1]['a']+S[i+1]['g']) if i+1<len(S) else D+1,3);s['a']=round(s['a'],3)
 import glob
+print([(x['ad'],round(x['a'],1),x['hiz']) for x in S if x['tur']=='klip'])
 for s in S:
     if s['tur']=='klip':
         n=len(glob.glob(R+f"public/uzun/{s['ad']}_*.jpg"));s['n']=n;ih=s['ilk']+(s['b']-s['a'])*30*s['hiz']
