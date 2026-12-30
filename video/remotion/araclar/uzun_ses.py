@@ -1,0 +1,66 @@
+# iki seslendirmeyi birleştirir: duraklar uzar, kısık gerçek nefes ve oda tonu eklenir; kelime zamanlarını yazar
+import numpy as np,subprocess,json
+from scipy.signal import butter,sosfilt
+from scipy.io import wavfile
+SR=48000;P='/home/claude/fanspor-insta/video/projeler/';U=P+'ronaldo-messi-uzun/';rng=np.random.default_rng(5)
+def oku(f,ton=True):
+    if ton:subprocess.run(['bash','/home/claude/fanspor-insta/video/ses_ton.sh',f,'/tmp/t.wav'],check=True);f='/tmp/t.wav'
+    return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).copy()
+db=lambda x:10*np.log10((x**2).mean()+1e-12)
+A=oku(P+'ronaldo-messi-36/ses.mp3');B=oku(U+'anlatim/u_1.mp3')
+ka=[]
+for x in json.load(open(P+'ronaldo-messi-36/zamanlama.json'))['kelimeler']:
+    if x['w'].strip() in ',.!?:' and ka:ka[-1][0]+=x['w'].strip()
+    else:ka.append([x['w'].strip(),x['s'],x['e']])
+SENCE=next(x[1] for x in ka if x[0]=='Sence');ka=ka[:next(i for i,x in enumerate(ka) if x[0]=='Sence')]
+j=json.load(open(U+'anlatim/u_1.json'))['yazi']['words'];kb=[[x['text'],x['start'],x['end']] for x in j if x['type']!='spacing']
+def bosluk(a,s,e): # iki kelime arasındaki en sessiz nokta
+    i,k=int(s*SR),int(e*SR)
+    if k-i<960:return (s+e)/2
+    h=240;q=[(a[i+n*h:i+n*h+480]**2).mean() for n in range((k-i)//h)];return s+(np.argmin(q)*h+240)/SR
+# nefes bankası (ses kopyasının kendi nefesi)
+N=[]
+for f,L in(('n1_1',[(.03,.52),(1.56,1.99),(3.02,3.5),(4.72,5.1),(6.22,6.6),(7.88,8.28)]),('n1_2',[(1.52,1.98),(3.06,3.45),(4.74,5.1),(6.2,6.58),(7.74,8.1)])):
+    q=oku(U+f'anlatim_nefes/{f}.mp3')
+    for a,b in L:
+        x=q[int(a*SR):int(b*SR)].copy();x=sosfilt(butter(2,[180,6800],'band',fs=SR,output='sos'),x);n=len(x);f1,f2=int(.12*SR),int(.09*SR);x[:f1]*=np.linspace(0,1,f1)**1.5;x[-f2:]*=np.linspace(1,0,f2)**1.2;N.append(x/np.sqrt((x**2).mean()))
+SPK=np.mean([db(A[int(x[1]*SR):int(x[2]*SR)]) for x in ka[10:60]]);print('konusma dB',SPK)
+par_a={'İlki,':.35,'Bir':0,'O':.35}
+_i=bosluk(A,ka[-1][1]+.38,SENCE-.03);A=A[:int(_i*SR)];ka[-1][2]=min(ka[-1][2],_i-.02);print('kesim',_i)
+cik=[];K=[];BAS=1.4;t=BAS;son=0;ns=[]
+def ekle(a,kel,ek,ilk):
+    global t,son
+    i0=0;bas=max(0,kel[0][1]-.05)
+    for i in range(len(kel)):
+        bitis=i==len(kel)-1;sonraki=None if bitis else kel[i+1]
+        nokta=kel[i][0][-1] in '.?!:'
+        if bitis or (nokta and sonraki[1]-kel[i][1]>.3):
+            c=min(len(a)/SR,kel[i][2]+.3) if bitis else bosluk(a,min(kel[i][2]+.05,sonraki[1]-.2) if sonraki[1]-kel[i][2]>.2 else kel[i][1]+.55*(sonraki[1]-kel[i][1]),sonraki[1]-.03)
+            seg=a[int(bas*SR):int(c*SR)].copy();f=int(.008*SR);seg[:f]*=np.linspace(0,1,f);seg[-f:]*=np.linspace(1,0,f);cik.append((t,seg))
+            for q in kel[i0:i+1]:K.append(dict(w=q[0],s=round(q[1]-bas+t,3),e=round(q[2]-bas+t,3)))
+            t+=len(seg)/SR;i0=i+1
+            if not bitis:
+                bas=c;y=sonraki[0];x=ek(kel,i);t+=x
+                bs=t+(sonraki[1]-c) # sonraki kelimenin çıktıdaki anı
+                if x>=.12 and (bs-son)>4.6:nefes(bs)
+def nefes(bs):
+    global son
+    x=N[int(rng.integers(len(N)))] if not ns else N[(ns[-1][2]+int(rng.integers(1,len(N)-1)))%len(N)];k=[i for i,y in enumerate(N) if y is x][0]
+    g=10**((SPK-27.5+rng.uniform(-2,1.5))/20);d=len(x)/SR;cik.append((bs-.05-d,x*g));ns.append((round(bs-.05-d,2),round(d,2),k));son=bs
+def ek_a(kel,i):
+    w=kel[i+1][0];n=kel[i+2][0] if i+2<len(kel) else ''
+    if (w,n) in(('İlki,','yirmi'),('Bir','yıl'),('O','yaz'),('İki','bin'),('Nisan','iki'),('Son','maç'),('Otuz','altı'),('Ronaldo','yıllar'),('Belki','de')):return .45
+    return .16 if rng.random()<.6 else .05
+def ek_b(kel,i):
+    w=kel[i+1][0];n=kel[i+2][0] if i+2<len(kel) else ''
+    if (w,n) in(('Ama','ondan'),('El','Clásico'),('Bir','gece'),('Messi','bir'),('Kaybettikleri','geceler'),('Bir','gün'),('O','yüzden'),('Sizin','aklınızda')):return .55 if w!='Bir' or n!='gece' or kel[i][0].startswith('istemedik') else .3
+    return .17 if rng.random()<.65 else .05
+nefes(BAS+.05);ekle(A,ka,ek_a,True);t+=1.5;bB=t;son=0;nefes(t+.05);ekle(B,kb,ek_b,False);SON=t
+D=SON+5.0;V=np.zeros(int(D*SR),np.float32)
+for a,x in cik:
+    i=max(0,int(a*SR));V[i:i+len(x)]+=x[:len(V)-i].astype(np.float32)
+# oda tonu: tam sessizlik yapay durur
+r=sosfilt(butter(1,[60,3500],'band',fs=SR,output='sos'),rng.normal(0,1,len(V)));r/=np.sqrt((r**2).mean());V+=(r*10**(-63/20)).astype(np.float32)
+wavfile.write('/home/claude/w/uzun_v.wav',SR,V);subprocess.run(['ffmpeg','-v','error','-y','-i','/home/claude/w/uzun_v.wav','-b:a','192k',U+'ses.mp3'],check=True)
+json.dump(K,open('/home/claude/w/uzun_k.json','w'),ensure_ascii=False);json.dump(dict(bB=bB,SON=SON,D=D,BAS=BAS),open('/home/claude/w/uzun_t.json','w'))
+print('B bas',bB,'son',SON,'toplam',D,'nefes',len(ns),ns);print(' | '.join(f"{x['w']} {x['s']:.1f}" for x in K))
