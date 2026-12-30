@@ -15,7 +15,7 @@ C=lambda t,ad,ilk=0,hiz=1.,g=.35:dict(a=t,ad=ad,tur='klip',ilk=ilk,hiz=hiz,g=g,z
 def vur(t0,ad,kare,anh,g=.35): # 'kare' numaralı kare tam 'anh' anına denk gelsin
     return C(t0,ad,0,round(kare/30/(anh-t0),3),g)
 S=[F(0,'port_r',.5,.1,1.08,1.14,-10,0),F(W('lionel messi')-.35,'port_m',.5,.1,1.06,1.12,10,.9),F(W('kariyerleri')-.45,'walk',.5,.35,1.0,1.08,-14,1.),
-F(W('ilki')-.35,'gencr',.5,.2,1.02,1.09,10),F(W('messi yirmi')-.35,'gencm',.5,.3,1.02,1.09,-10),
+F(W('ilki')-.35,'gencr',.5,.2,1.02,1.09,10),F(W("messi 21'ine")-.35,'gencm',.5,.3,1.02,1.09,-10),
 vur(W('ronaldo maçın')-.3,'pen08',48,W('kaçırdı')+.1),C(W('kaçırdı')+.75,'yuz08',10,.8,.4),F(W('maç sıfır')+.35,'pen',.5,.3,1.0,1.06,-8),
 F(W('bir yıl sonra')-.35,'roma',.4,.35,1.0,1.08,8),F(W("kupa barcelona'nın")-.3,'romab',.5,.2,1.0,1.08,-8),
 F(W('o yaz')-.35,'tanitim',.5,.3,1.0,1.1,14),
@@ -29,8 +29,8 @@ F(W('otuz altı maçın')-.4,'m26',.5,.1,1.0,1.07,-10,.9),F(W('ronaldo on bir')-
 F(W('ronaldo yıllar')-.4,'monaco',.45,.3,1.0,1.08,-10,.9),F(W('belki de')-.35,'camp',.45,.05,1.22,1.3,8,.9),
 F(B-.9,'mia',.5,.12,1.0,1.08,-10,1.1),F(W('hatta',1,B)-.3,'k22',.5,.3,1.0,1.08,8),F(W('biri sekiz',1,B)-.3,'bdm',.5,.2,1.0,1.06,-8),F(W('öteki beş',1,B)-.25,'bdr',.5,.2,1.0,1.06,8,.6),F(W('biri şampiyonlar',1,B)-.3,'kupa08',.5,.3,1.0,1.06,-8),F(W('öteki dört',1,B)-.25,'romab',.5,.15,1.05,1.12,6,.6),F(W('liste uzar',1,B)-.35,'formay',.5,.3,1.0,1.08,-10),
 F(W('ama ondan',1,B)-.5,'tanitim',.5,.3,1.12,1.2,-12,1.1),C(W('bu iki adam',1,B)-.3,'messi11',0,.85,.6),F(W('futbola gönül',1,B)-.4,'formarb',.5,.1,1.0,1.07,8),
-C(W('el clásico gecelerini',1,B)-.5,'gol17',60,.8,.9),F(W('maç saatine',1,B)-.3,'formam',.35,.4,1.12,1.2,-10,.6),F(W('ertesi gün',1,B)-.4,'ikili',.5,.2,1.1,1.17,8),F(W('messi mi',1,B)-.3,'port_m',.5,.08,1.1,1.14,-6,.45),F(W('ronaldo mu',1,B)-.2,'port_r',.5,.08,1.1,1.14,6,.4),
-F(W('o soruyu',1,B)-.35,'walk',.55,.35,1.12,1.2,-10),F(W('galiba',1,B)-.35,'monaco',.35,.25,1.2,1.27,-8),
+C(W('el clásico olduğu',1,B)-.5,'gol17',60,.8,.9),F(W('maç 90',1,B)-.35,'formam',.35,.4,1.1,1.18,-10,.7),F(W('muhabbeti',1,B)-.3,'walk',.55,.35,1.12,1.18,-10,.7),F(W('ertesi gün',1,B)-.4,'ikili',.5,.2,1.1,1.17,8),F(W('messi mi',1,B)-.3,'port_m',.5,.08,1.1,1.14,-6,.45),F(W('ronaldo mu',1,B)-.2,'port_r',.5,.08,1.1,1.14,6,.4),
+F(W('bu yüzden tartışmayan',1,B)-.35,'monaco',.35,.25,1.15,1.23,-8),
 vur(W('bir gece messi',1,B)-.45,'solo11',172,W('golü attı',1,B)+.35,.8),C(W('bir gece ronaldo',1,B)-.35,'rovw',0,1.7,.6),C(W('sırtını',1,B)-.25,'rovy',0,1.34,.3),C(W('juventus tribünü',1,B)+.1,'rovt',24,1.7,.4),C(W('kendilerine',1,B)-.15,'rovh',0,1.12,.45),
 F(W('messi bir yılda',1,B)-.45,'m91',.5,.0,1.03,1.1,-8,.9),F(W('ronaldo şampiyonlar',1,B)-.35,'ucl_r',.5,.2,1.0,1.08,8),F(W('bu rakamlara',1,B)-.4,'gencm',.5,.2,1.05,1.12,-8),
 F(W('kaybettikleri',1,B)-.5,'k14',.5,.4,1.0,1.1,-8,1.1),F(W('sekiz yıl',1,B)-.35,'k22',.5,.25,1.05,1.12,8),F(W("ronaldo katar'da",1,B)-.4,'tunel',.5,.3,1.0,1.08,-8,.9),F(W('bugün',1,B)-.35,'nassr',.45,.4,1.08,1.16,8),

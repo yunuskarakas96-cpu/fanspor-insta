@@ -29,6 +29,18 @@ for f,L in(('n1_1',[(.03,.52),(1.56,1.99),(3.02,3.5),(4.72,5.1),(6.22,6.6),(7.88
 SPK=np.mean([db(A[int(x[1]*SR):int(x[2]*SR)]) for x in ka[10:60]]);print('konusma dB',SPK)
 par_a={'İlki,':.35,'Bir':0,'O':.35}
 _i=bosluk(A,ka[-1][1]+.38,SENCE-.03);A=A[:int(_i*SR)];ka[-1][2]=min(ka[-1][2],_i-.02);print('kesim',_i)
+def kel_oku(f):return [[x['text'].strip('"“”'),x['start'],x['end']] for x in json.load(open(U+f+'.json'))['yazi']['words'] if x['type']=='word']
+def parca(a,k,i,j):
+    q=[list(x) for x in k[i:j]]
+    if j<len(k):
+        c=bosluk(a,q[-1][1]+.55*(k[j][1]-q[-1][1]),k[j][1]-.03);a=a[:int(c*SR)];q[-1][2]=min(q[-1][2],c-.02)
+    return a,q
+def bul(k,*w):return next(i for i in range(len(k)) if [x[0] for x in k[i:i+len(w)]]==list(w))
+X=oku(U+'anlatim_duzelt/x_2.mp3');kx=kel_oku('anlatim_duzelt/x_2');Y=oku(U+'anlatim_duzelt/y_1.mp3');ky=kel_oku('anlatim_duzelt/y_1')
+i1=bul(ka,'Ronaldo','yirmi');i2=bul(ka,'Ronaldo','maçın');A1=parca(A,ka,0,i1);A2=parca(A,ka,i2,len(ka))
+j1=[i for i,x in enumerate(kx) if x[0]=='Ronaldo'];X1=parca(X,kx,j1[0],j1[1])
+b1=bul(kb,'El','Clásico');b2=bul(kb,'Bir','gece','Messi,');B1=parca(B,kb,0,b1);B2=parca(B,kb,b2,len(kb))
+y1=next(i for i,x in enumerate(ky) if x[0]=='El');y2=bul(ky,'Bir','gece');Y1=parca(Y,ky,y1,y2)
 cik=[];K=[];BAS=1.4;t=BAS;son=0;ns=[]
 def ekle(a,kel,ek,ilk):
     global t,son
@@ -57,8 +69,9 @@ def ek_b(kel,i):
     w=kel[i+1][0];n=kel[i+2][0] if i+2<len(kel) else ''
     if (w,n) in(('Ama','ondan'),('El','Clásico'),('Bir','gece'),('Messi','bir'),('Kaybettikleri','geceler'),('Bir','gün'),('O','yüzden'),('Sizin','aklınızda')):return .55 if w!='Bir' or n!='gece' or kel[i][0].startswith('istemedik') else .3
     return .17 if rng.random()<.65 else .05
+def ek_y(kel,i):return .12 if kel[i+1][0] in('Ertesi','Bu') else .04
 def ek_c(kel,i):return .42 if kel[i+1][0]=='Hangisi' else .5 if kel[i+1][0]=='Sizin' else .1
-nefes(BAS+.05);ekle(A,ka,ek_a,True);t+=1.5;bB=t;son=0;nefes(t+.05);ekle(B,kb,ek_b,False);t+=.62;nefes(t+.05);ekle(C,kc,ek_c,False);SON=t
+nefes(BAS+.05);ekle(*A1,ek_a,True);t+=.12;ekle(*X1,lambda k,i:.05,False);t+=.16;ekle(*A2,ek_a,False);t+=1.5;bB=t;son=0;nefes(t+.05);ekle(*B1,ek_b,False);t+=.6;nefes(t+.05);ekle(*Y1,ek_y,False);t+=.45;ekle(*B2,ek_b,False);t+=.62;nefes(t+.05);ekle(C,kc,ek_c,False);SON=t
 D=SON+5.0;V=np.zeros(int(D*SR),np.float32)
 for a,x in cik:
     i=max(0,int(a*SR));V[i:i+len(x)]+=x[:len(V)-i].astype(np.float32)
