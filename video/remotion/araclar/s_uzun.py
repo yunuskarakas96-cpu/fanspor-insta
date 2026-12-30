@@ -27,7 +27,7 @@ vur(W('nisan',2)-.4,'gol17',72,W('golü attı')+.2,.6),C(W('ve formasını')-.05
 F(W('dört ay')-.35,'formar',.5,.1,1.0,1.08,8),F(W("barselona'da yaptı")-.1,'formarb',.5,.1,1.0,1.06,-6,.6),
 F(W('son maç')-.4,'camp',.45,.1,1.0,1.08,-10,.9),vur(W('ronaldo vardı')-.4,'pen20',62,W('attı',4)+.15,.6),C(W('hem de')-.05,'gol20',0,.6),
 F(W('otuz altı maçın')-.4,'m26',.5,.1,1.0,1.07,-10,.9),F(W('ronaldo on bir')-.25,'formar',.35,.1,1.08,1.14,10,.6),F(W('goller ise')-.35,'ikili',.5,.2,1.0,1.08,-8),
-F(W('ronaldo yıllar')-.4,'monaco',.45,.3,1.0,1.08,-10,.9),F(W('belki de')-.35,'camp',.45,.05,1.22,1.3,8,.9),
+F(W('2019\'da bir')-.4,'monaco',.45,.3,1.0,1.08,-10,.9),F(W('ronaldo gülerek')-.3,'monaco',.62,.3,1.4,1.48,8,.7),F(W('düşünsene')-.35,'camp',.45,.05,1.22,1.3,8,.9),
 F(B-.9,'mia',.5,.12,1.0,1.08,-10,1.1),F(W('hatta',1,B)-.3,'k22',.5,.3,1.0,1.08,8),F(W('biri sekiz',1,B)-.3,'bdm',.5,.2,1.0,1.06,-8),F(W('öteki beş',1,B)-.25,'bdr',.5,.2,1.0,1.06,8,.6),F(W('biri şampiyonlar',1,B)-.3,'kupa08',.5,.3,1.0,1.06,-8),F(W('öteki dört',1,B)-.25,'romab',.5,.15,1.05,1.12,6,.6),F(W('liste uzar',1,B)-.35,'formay',.5,.3,1.0,1.08,-10),
 F(W('ama ondan',1,B)-.5,'tanitim',.5,.3,1.12,1.2,-12,1.1),C(W('bu iki adam',1,B)-.3,'messi11',0,.85,.6),F(W('futbola gönül',1,B)-.4,'formarb',.5,.1,1.0,1.07,8),
 C(W('el clásico olduğu',1,B)-.5,'gol17',60,.8,.9),F(W('maç 90',1,B)-.35,'formam',.35,.4,1.1,1.18,-10,.7),F(W('muhabbeti',1,B)-.3,'walk',.55,.35,1.12,1.18,-10,.7),F(W('ertesi gün',1,B)-.4,'ikili',.5,.2,1.1,1.17,8),F(W('messi mi',1,B)-.3,'port_m',.5,.08,1.1,1.14,-6,.45),F(W('ronaldo mu',1,B)-.2,'port_r',.5,.08,1.1,1.14,6,.4),
@@ -48,7 +48,7 @@ for s in S:
         n=len(glob.glob(R+f"public/uzun/{s['ad']}_*.jpg"));s['n']=n;ih=s['ilk']+(s['b']-s['a'])*30*s['hiz']
         if ih>n+2:print('klip bitiyor',s['ad'],round(s['a'],1),round(ih),n)
     if s['b']-s['a']>6.4:print('uzun plan',s['ad'],round(s['a'],1),round(s['b']-s['a'],1))
-E=[(W('ilki')+.3,'23 Nisan 2008','Camp Nou'),(W("roma'da"),'27 Mayıs 2009','Roma'),(W('o yaz')+.2,'2009','Madrid'),(W('iki bin on bir'),'20 Nisan 2011','Valencia'),(W('bir hafta'),'27 Nisan 2011','Madrid'),(W('iki bin on ikide'),'2012','Camp Nou'),(W('nisan',2),'23 Nisan 2017','Madrid'),(W('dört ay'),'13 Ağustos 2017','Camp Nou'),(W('son maç'),'8 Aralık 2020','Camp Nou'),(W('messi on altı'),'Messi 16, Ronaldo 11','9 beraberlik'),(W('goller ise')+.4,'22 - 21','Goller'),(W('ronaldo yıllar')+.4,'Ağustos 2019','Monaco')]
+E=[(W('ilki')+.3,'23 Nisan 2008','Camp Nou'),(W("roma'da"),'27 Mayıs 2009','Roma'),(W('o yaz')+.2,'2009','Madrid'),(W('iki bin on bir'),'20 Nisan 2011','Valencia'),(W('bir hafta'),'27 Nisan 2011','Madrid'),(W('iki bin on ikide'),'2012','Camp Nou'),(W('nisan',2),'23 Nisan 2017','Madrid'),(W('dört ay'),'13 Ağustos 2017','Camp Nou'),(W('son maç'),'8 Aralık 2020','Camp Nou'),(W('messi on altı'),'Messi 16, Ronaldo 11','9 beraberlik'),(W('goller ise')+.4,'22 - 21','Goller'),(W('2019\'da bir')+.3,'Ağustos 2019','Monaco')]
 X=r'''// Ronaldo-Messi uzun video (16:9): tam ekran görüntü, az yazı
 import React from "react";
 import { AbsoluteFill, Audio, Composition, Easing, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
