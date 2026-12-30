@@ -1,0 +1,37 @@
+{
+ "parcalar": [
+  {
+   "id": "d",
+   "metin": "Otuz altı maçın sonunda Messi on altı, Ronaldo on bir kez kazandı. Goller ise yirmi iki, yirmi bir, yani arada sadece bir gol var. İki bin on dokuzda bir törende yan yana oturuyorlardı.",
+   "adet": 4,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  },
+  {
+   "id": "e",
+   "metin": "[neutral, matter-of-fact, normal speaking volume] Otuz altı maçın sonunda Messi on altı, Ronaldo on bir kez kazandı. Goller ise yirmi iki, yirmi bir, yani arada sadece bir gol var. İki bin on dokuzda bir törende yan yana oturuyorlardı.",
+   "adet": 4,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  },
+  {
+   "id": "f",
+   "metin": "[neutral, matter-of-fact, normal speaking volume] Son maç iki bin yirmideydi. Yine Nou Kamp, ama tribünler bomboştu. Otuz altı maçın sonunda Messi on altı, Ronaldo on bir kez kazandı. Goller ise yirmi iki, yirmi bir.\n\nYani arada sadece bir gol var.\n\nİki bin on dokuzda bir törende yan yana oturuyorlardı.",
+   "adet": 4,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75,
+    "clone_strength": 0
+   }
+  }
+ ]
+}
