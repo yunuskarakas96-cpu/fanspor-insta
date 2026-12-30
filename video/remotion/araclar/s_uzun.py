@@ -34,9 +34,9 @@ F(W('o soruyu',1,B)-.35,'walk',.55,.35,1.12,1.2,-10),F(W('galiba',1,B)-.35,'mona
 vur(W('bir gece messi',1,B)-.45,'solo11',172,W('golü attı',1,B)+.35,.8),C(W('bir gece ronaldo',1,B)-.35,'rovw',0,1.7,.6),C(W('sırtını',1,B)-.25,'rovy',0,1.34,.3),C(W('juventus tribünü',1,B)+.1,'rovt',24,1.7,.4),C(W('kendilerine',1,B)-.15,'rovh',0,1.12,.45),
 F(W('messi bir yılda',1,B)-.45,'m91',.5,.0,1.03,1.1,-8,.9),F(W('ronaldo şampiyonlar',1,B)-.35,'ucl_r',.5,.2,1.0,1.08,8),F(W('bu rakamlara',1,B)-.4,'gencm',.5,.2,1.05,1.12,-8),
 F(W('kaybettikleri',1,B)-.5,'k14',.5,.4,1.0,1.1,-8,1.1),F(W('sekiz yıl',1,B)-.35,'k22',.5,.25,1.05,1.12,8),F(W("ronaldo katar'da",1,B)-.4,'tunel',.5,.3,1.0,1.08,-8,.9),F(W('bugün',1,B)-.35,'nassr',.45,.4,1.08,1.16,8),
-F(W('bir gün ikisi',1,B)-.5,'veda',.5,.3,1.0,1.07,-6,1.1),C(W('futbolu bırakacak',1,B)-.1,'ron26',0,.55,.8),F(W('yeni rekorlar',1,B)-.45,'arda',.5,.2,1.0,1.06,8),
-F(W('ama aynı',1,B)-.45,'ikili',.5,.2,1.05,1.14,-8,.9),F(W('bir daha görür',1,B)-.5,'camp',.45,.05,1.25,1.33,10,.9),
-F(W('o yüzden',1,B)-.5,'m26',.5,.15,1.1,1.16,8,1.),C(W('kazanan aramayacağız',1,B)-.3,'ron26b',0,.7,.7),F(W('onlar',1,B)-.4,'walk',.5,.35,1.0,1.06,-10,.9),C(W('biz de',1,B)-.4,'gol17',66,.75,.7),
+F(W('yani bir gün',1,B)-.5,'veda',.5,.3,1.0,1.07,-6,1.1),C(W('bırakacak',1,B)-.1,'ron26',0,.7,.8),F(W('yerlerine',1,B)-.4,'arda',.5,.2,1.0,1.06,8),
+F(W('ama böyle iki',1,B)-.4,'ikili',.5,.2,1.05,1.14,-8,.8),F(W('ben bir daha',1,B)-.4,'camp',.45,.05,1.25,1.33,10,.9),
+F(W('hangisi daha',1,B)-.5,'m26',.5,.15,1.05,1.12,8,.9),C(W('çünkü bilmiyorum',1,B)-.5,'ron26b',0,.7,.7),C(W('bildiğim tek',1,B)-.35,'gol17',60,.75,.8),F(W('biz de denk',1,B)-.4,'formam',.3,.4,1.0,1.08,-10,.8),
 F(W('sizin aklınızda',1,B)-.6,'monaco',.35,.25,1.12,1.24,-6,1.3)]
 S.sort(key=lambda x:x['a'])
 for i,s in enumerate(S):s['b']=round((S[i+1]['a']+S[i+1]['g']) if i+1<len(S) else D+1,3);s['a']=round(s['a'],3)

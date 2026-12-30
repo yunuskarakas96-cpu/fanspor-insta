@@ -14,6 +14,8 @@ for x in json.load(open(P+'ronaldo-messi-36/zamanlama.json'))['kelimeler']:
     else:ka.append([x['w'].strip(),x['s'],x['e']])
 SENCE=next(x[1] for x in ka if x[0]=='Sence');ka=ka[:next(i for i,x in enumerate(ka) if x[0]=='Sence')]
 j=json.load(open(U+'anlatim/u_1.json'))['yazi']['words'];kb=[[x['text'],x['start'],x['end']] for x in j if x['type']!='spacing']
+kb=kb[:next(i for i,x in enumerate(kb) if x[0]=='peşinde.')+1]
+C=oku(U+'anlatim_bitis2/t100_2.mp3');kc=[[x['text'],x['start'],x['end']] for x in json.load(open(U+'anlatim_bitis2/t100_2.json'))['yazi']['words'] if x['type']=='word'];kc=kc[next(i for i,x in enumerate(kc) if x[0].startswith('Yani')):]
 def bosluk(a,s,e): # iki kelime arasındaki en sessiz nokta
     i,k=int(s*SR),int(e*SR)
     if k-i<960:return (s+e)/2
@@ -55,7 +57,8 @@ def ek_b(kel,i):
     w=kel[i+1][0];n=kel[i+2][0] if i+2<len(kel) else ''
     if (w,n) in(('Ama','ondan'),('El','Clásico'),('Bir','gece'),('Messi','bir'),('Kaybettikleri','geceler'),('Bir','gün'),('O','yüzden'),('Sizin','aklınızda')):return .55 if w!='Bir' or n!='gece' or kel[i][0].startswith('istemedik') else .3
     return .17 if rng.random()<.65 else .05
-nefes(BAS+.05);ekle(A,ka,ek_a,True);t+=1.5;bB=t;son=0;nefes(t+.05);ekle(B,kb,ek_b,False);SON=t
+def ek_c(kel,i):return .42 if kel[i+1][0]=='Hangisi' else .5 if kel[i+1][0]=='Sizin' else .1
+nefes(BAS+.05);ekle(A,ka,ek_a,True);t+=1.5;bB=t;son=0;nefes(t+.05);ekle(B,kb,ek_b,False);t+=.62;nefes(t+.05);ekle(C,kc,ek_c,False);SON=t
 D=SON+5.0;V=np.zeros(int(D*SR),np.float32)
 for a,x in cik:
     i=max(0,int(a*SR));V[i:i+len(x)]+=x[:len(V)-i].astype(np.float32)

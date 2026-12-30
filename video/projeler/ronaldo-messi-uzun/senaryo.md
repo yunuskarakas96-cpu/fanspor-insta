@@ -13,8 +13,4 @@ Messi bir yılda doksan bir gol attı. Ronaldo, Şampiyonlar Ligi'nde yüz kırk
 
 Kaybettikleri geceler de oldu. Messi iki bin on dörtte, Dünya Kupası'nın yanından sadece bakarak geçti. Sekiz yıl sonra o kupayı kaldırdı. Ronaldo, Katar'da tünele ağlayarak girdi. Bugün kırk bir yaşında, ve hâlâ bininci golünün peşinde.
 
-Bir gün ikisi de futbolu bırakacak. Yeni yıldızlar gelecek, yeni rekorlar kırılacak. Ama aynı dönemde, aynı ligde, birbirini bu kadar yukarı çeken iki oyuncuyu bir daha görür müyüz, bilmiyoruz.
-
-O yüzden bu hikâyenin sonunda bir kazanan aramayacağız. Onlar otuz altı kez karşılaştı. Biz de o maçları izleyecek kadar şanslıydık.
-
-Sizin aklınızda en çok hangi an kaldı?
+Yani bi gün ikisi de bırakacak bu işi, biliyoruz. Yerlerine birileri gelir, rekorları da kırılır belki. Ama böyle iki adam, aynı anda, aynı ligde, her sene karşı karşıya. Ben bi daha göreceğimizi pek sanmıyorum açıkçası. Hangisi daha iyiydi, onu da söylemeyeceğim. Çünkü bilmiyorum. Bildiğim tek şey, o maçların olduğu akşamlar çok güzeldi. Biz de denk geldik işte, izledik. Sizin aklınızda en çok hangi maç kaldı, onu merak ediyorum.
