@@ -31,7 +31,7 @@ F(W('2019\'da bir')-.4,'monaco',.45,.3,1.0,1.08,-10,.9),F(W('ronaldo gülerek')-
 F(B-.9,'mia',.5,.12,1.0,1.08,-10,1.1),F(W('hatta',1,B)-.3,'k22',.5,.3,1.0,1.08,8),F(W('biri sekiz',1,B)-.3,'bdm',.5,.2,1.0,1.06,-8),F(W('öteki beş',1,B)-.25,'bdr',.5,.2,1.0,1.06,8,.6),F(W('biri şampiyonlar',1,B)-.3,'kupa08',.5,.3,1.0,1.06,-8),F(W('öteki dört',1,B)-.25,'romab',.5,.15,1.05,1.12,6,.6),F(W('liste uzar',1,B)-.35,'formay',.5,.3,1.0,1.08,-10),
 F(W('ama ondan',1,B)-.5,'tanitim',.5,.3,1.12,1.2,-12,1.1),C(W('bu iki adam',1,B)-.3,'messi11',0,.85,.6),F(W('futbola gönül',1,B)-.4,'formarb',.5,.1,1.0,1.07,8),
 F(W("2009'dan",1,B)-.45,'walk',.5,.35,1.04,1.12,-12,.9),C(W('dokuz sezon',1,B)-.45,'gol17',60,.8,.6),F(W('messi-ronaldo maçıydı',1,B)-.35,'monaco',.35,.25,1.15,1.23,-8,.6),
-gercek(W('bir gece messi',1,B)-.45,'solo11',172,W('golü attı',1,B)+.35,.8),C(W('bir gece ronaldo',1,B)-.35,'rovw',45,1.0,.6),C(W('sırtını',1,B)-.25,'rovy',0,1.34,.3),C(W('juventus tribünü',1,B)+.1,'rovt',40,1.0,.4),C(W('kendilerine',1,B)-.15,'rovh',0,1.12,.45),
+gercek(W('bir gece messi',1,B)-.45,'solo11',172,W('golü attı',1,B)+.35,.8),C(W('bir gece ronaldo',1,B)-.35,'rovw',45,1.0,.6),C(W('sırtını',1,B)-.25,'rovy',18,1.0,.3),C(W('juventus tribünü',1,B)+.1,'rovt',40,1.0,.4),C(W('kendilerine',1,B)-.15,'rovh',0,1.0,.45),
 F(W('messi bir yılda',1,B)-.45,'m91',.5,.0,1.03,1.1,-8,.9),F(W('ronaldo şampiyonlar',1,B)-.35,'ucl_r',.5,.2,1.0,1.08,8),F(W('bu rakamlara',1,B)-.4,'gencm',.5,.2,1.05,1.12,-8),
 F(W('kaybettikleri',1,B)-.5,'k14',.5,.4,1.0,1.1,-8,1.1),F(W('sekiz yıl',1,B)-.35,'k22',.5,.25,1.05,1.12,8),F(W("ronaldo katar'da",1,B)-.4,'tunel',.5,.3,1.0,1.08,-8,.9),F(W('bugün',1,B)-.35,'nassr',.45,.4,1.08,1.16,8),
 F(W('yani bir gün',1,B)-.5,'veda',.5,.3,1.0,1.07,-6,1.1),C(W('bırakacak',1,B)-.1,'ron26',0,.7,.8),F(W('yerlerine',1,B)-.4,'arda',.5,.2,1.0,1.06,8),
@@ -83,7 +83,9 @@ export const Uzun: React.FC<{ ses?: boolean }> = ({ ses = false }) => {
 };
 export const UzunComposition = () => <Composition id="Uzun" component={Uzun} durationInFrames={Math.round(SURE * FPS)} fps={FPS} width={W} height={H} defaultProps={{ ses: false }} />;
 '''
-kat=[a for a in json.load(open(R+'src/uzun_olcu.json')) if glob.glob(R+f'public/uzun/{a}_k.png')]
+kat=[] # kişi/arka plan ayrı kaymaz: tek parça, net fotoğraf, yalnız hafif yaklaşma
+for p in S:
+    if p['tur']=='foto':p['dx']=0
 for k,x in dict(D=round(D,2),SON=round(SON,2),S=json.dumps(S,ensure_ascii=False),E=json.dumps([[round(a,2),b,c] for a,b,c in E],ensure_ascii=False),KAT=json.dumps(kat)).items():X=X.replace('@@'+k+'@@',str(x))
 open(R+'src/Uzun.tsx','w').write(X)
 rd=lambda p:open(R+p).read()
