@@ -7,5 +7,5 @@ Ses: onaylı standart ElevenLabs sesi, ses.mp3 (71,4 sn). Geri dinlemede bütün
 Ana görüntü: youtube 7pVQ9q6SyZ8 (640x480, 5:51), kullanıcı indirip gönderecek. Kaynaktaki saniyeler:
 5 Rojas seremonide (kaptan pazubandı) · 19-63 Şili dizilişi · 34 iki takım · 91-120 kurtarışlar · 221-235 Careca golü (235'te GOL yazısı) · 260 skor 1-0 · 270,9-273 duman ve yerde Rojas · 274-277 yakın plan yerde · 278-298 arkadaşları · 299-304 meşale ve duman tekrar · 306-314 formada kan, yakın · 316-326 yetkililer · 328-345 hakemler, Brezilya bekliyor · 348 stat
 Fotoğraflar: Alfieri'nin meşale dizisi (El Gráfico), kanlı yüz (Goal), Rojas'ın sonraki hali (Wikipedia).
-Durum (30 Aralık): video.mp4 ve kapak.jpg hazır, KULLANICI ONAYI BEKLENİYOR. Kaynak: src/Rojas.tsx, araclar/rojas_klip.py, rojas_ses.py.
+YAYINLANDI 31 Aralık: youtube GPHbjgitpCo ve Reels.
 Kullanıcı (30 Aralık 22:41): kendisi 'paylaş' demeden HİÇBİR YERE yüklenmez; durum taslak kalır.

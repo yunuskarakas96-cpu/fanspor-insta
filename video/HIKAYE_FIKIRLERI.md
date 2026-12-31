@@ -4,7 +4,7 @@ Hepsinin gerçekliği web'den kontrol edildi. Metin yazılmadan önce ayrıntıl
 | Durum | Hikâye | Kapak yazısı |
 |---|---|---|
 | ses bekleniyor | Barbados - Grenada 1994 (projeler/barbados-grenada) | TARİHİN EN ŞİKELİ MAÇI |
-| YAPILIYOR | Eldivenine jilet saklayan kaleci Rojas, Brezilya - Şili 1989 (projeler/rojas-jilet) | KENDİNİ KESEN KALECİ |
+| YAYINLANDI (31 Aralık) | Eldivenine jilet saklayan kaleci Rojas, Brezilya - Şili 1989 (projeler/rojas-jilet) | KENDİNİ KESEN KALECİ |
 | sırada (önerilen) | Türkiye'yi 1954 Dünya Kupası'na gönderen kura: 17 Mart 1954 Roma, İspanya 2-2, 14 yaşındaki Luigi Franco Gemma gözü bağlı çekiyor | İSPANYA'YI ELEYEN ÇOCUK |
 | sırada | Fransa - Kuveyt 1982: Şeyh Fahad sahaya iniyor, hakem Stupar Giresse'in golünü iptal ediyor (maç 4-1) | GOLÜ PRENS İPTAL ETTİ |
 | sırada | Sahte Togo millî takımı: 7 Eylül 2010, Bahreyn 3-0 | BU MİLLÎ TAKIM SAHTE |
