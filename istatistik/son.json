@@ -1,6 +1,6 @@
 {
- "alinma": "2026-12-31 14:03",
- "gonderi_sayisi": 43,
+ "alinma": "2026-12-31 18:12",
+ "gonderi_sayisi": 44,
  "eksik": [
   "ig_reels_avg_watch_time: (#10) Application does not have permission for this action",
   "reach: (#10) Application does not have permission for this action",
@@ -10,6 +10,22 @@
   "views: (#10) Application does not have permission for this action"
  ],
  "gonderiler": [
+  {
+   "id": "18085402625392764",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-31T15:11:08+0000",
+   "permalink": "https://www.instagram.com/reel/DhnhHZsoX6L/",
+   "like_count": 0,
+   "comments_count": 0,
+   "ilk_satir": "3 futbolcu, 5'er saniye. Üçü de Borussia Dortmund forması giydi. Sadece oynadıkları kulüplere bakarak kaçını bildin?",
+   "reach": null,
+   "views": null,
+   "saved": null,
+   "shares": null,
+   "total_interactions": null,
+   "ig_reels_avg_watch_time": null
+  },
   {
    "id": "18124387328001224",
    "media_type": "VIDEO",
