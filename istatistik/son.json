@@ -1,6 +1,6 @@
 {
- "alinma": "2026-12-31 05:48",
- "gonderi_sayisi": 42,
+ "alinma": "2026-12-31 10:47",
+ "gonderi_sayisi": 43,
  "eksik": [
   "ig_reels_avg_watch_time: (#10) Application does not have permission for this action",
   "reach: (#10) Application does not have permission for this action",
@@ -10,6 +10,22 @@
   "views: (#10) Application does not have permission for this action"
  ],
  "gonderiler": [
+  {
+   "id": "18124387328001224",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-31T07:46:02+0000",
+   "permalink": "https://www.instagram.com/reel/DhmuDbpBnMI/",
+   "like_count": 0,
+   "comments_count": 0,
+   "ilk_satir": "3 Eylül 1989, Maracanã. Brezilya 1-0 önde, Şili eleniyor. 67. dakikada sahaya bir meşale düşüyor ve kaleci Roberto Rojas",
+   "reach": null,
+   "views": null,
+   "saved": null,
+   "shares": null,
+   "total_interactions": null,
+   "ig_reels_avg_watch_time": null
+  },
   {
    "id": "18093380243707243",
    "media_type": "VIDEO",
