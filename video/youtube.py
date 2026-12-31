@@ -196,6 +196,12 @@ def main():
         ids = ",".join(i["contentDetails"]["videoId"] for i in pl.get("items", []))
         vs = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "snippet,statistics", "id": ids},
                           headers={"Authorization": f"Bearer {tok}"}, timeout=30).json()
+        ek = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "status,contentDetails,processingDetails", "id": ",".join(ids.split(",")[:6])},
+                          headers={"Authorization": f"Bearer {tok}"}, timeout=30).json()
+        for v in ek.get("items", []):  # telif / ülke engeli ve işlenme durumu
+            c, d = v.get("contentDetails", {}), v.get("status", {})
+            print("DURUM", v["id"], d.get("uploadStatus"), d.get("privacyStatus"), d.get("rejectionReason"), "| lisansli", c.get("licensedContent"),
+                  "| cozunurluk", c.get("definition"), "| engel", json.dumps(c.get("regionRestriction")), "| islem", v.get("processingDetails", {}).get("processingStatus"))
         for v in vs.get("items", []):
             st = v["statistics"]
             print("VIDEO", v["id"], v["snippet"]["publishedAt"][:16], "| izlenme", st.get("viewCount"), "| beğeni", st.get("likeCount"),
