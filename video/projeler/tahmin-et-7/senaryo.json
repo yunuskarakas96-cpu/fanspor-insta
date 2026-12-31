@@ -1,0 +1,122 @@
+{
+ "tarz": "remotion",
+ "durum": "hazır",
+ "baslik": "Bu 3 futbolcudan kaçını bilirsin? Hepsi Dortmund'da oynadı",
+ "aciklama": "3 futbolcu, 5'er saniye. Üçü de Borussia Dortmund forması giydi. Sadece oynadıkları kulüplere bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: Bayern Münih, Dortmund, yeniden Bayern Münih, yeniden Dortmund ve Roma. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #dortmund",
+ "etiketler": [
+  "futbolcuyu tahmin et",
+  "futbolcu tahmin",
+  "futbol quiz",
+  "futbol bilgi yarışması",
+  "transfer geçmişi",
+  "dortmund",
+  "haaland",
+  "nuri şahin"
+ ],
+ "not": "Dış ses yok. Son oyuncu Mats Hummels (cevap yorumlarda). Planda Pablo Aimar vardı; River Plate, Zaragoza ve Johor logoları alınamadığı için (football-logos.cc bu oturumdan erişime kapalı) değiştirildi. Haaland ve Nuri Şahin fotoğraflarını kullanıcı 24 Aralık'ta gönderdi.",
+ "oyuncular": [
+  {
+   "ad": "ERLING HAALAND",
+   "takimlar": [
+    [
+     "bryne",
+     2016
+    ],
+    [
+     "molde",
+     2017
+    ],
+    [
+     "salzburg",
+     2019
+    ],
+    [
+     "dortmund",
+     2020
+    ],
+    [
+     "manchester-city",
+     2022
+    ]
+   ]
+  },
+  {
+   "ad": "NURİ ŞAHİN",
+   "takimlar": [
+    [
+     "dortmund",
+     2005
+    ],
+    [
+     "feyenoord",
+     2007
+    ],
+    [
+     "dortmund",
+     2008
+    ],
+    [
+     "real-madrid",
+     2011
+    ],
+    [
+     "liverpool",
+     2012
+    ],
+    [
+     "dortmund",
+     2013
+    ],
+    [
+     "werder-bremen",
+     2018
+    ],
+    [
+     "antalyaspor",
+     2020
+    ]
+   ]
+  },
+  {
+   "ad": "GİZLİ",
+   "takimlar": [
+    [
+     "bayern",
+     2007
+    ],
+    [
+     "dortmund",
+     2008
+    ],
+    [
+     "bayern",
+     2016
+    ],
+    [
+     "dortmund",
+     2019
+    ],
+    [
+     "roma",
+     2024
+    ]
+   ]
+  }
+ ],
+ "kurgu": {
+  "kompozisyon": "video/remotion/src/Tahmin.tsx",
+  "sure": 42.9
+ },
+ "yayin": {
+  "youtube": "2026-12-31 18:00"
+ },
+ "kapak": {
+  "kesim": "tahmin-et-7/kesim/haaland.png",
+  "etiket": "HEPSİ DORTMUND'DA OYNADI",
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET",
+  "siluet": true,
+  "st": 3,
+  "logo": "dortmund"
+ }
+}
