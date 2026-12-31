@@ -89,11 +89,10 @@ hed=np.where(dis&(20*np.log10(e+1e-9)<SPK-13),10**(-11/20),1.);pn=np.hanning(int
 ic=[(round(a,2)) for a in np.where(np.diff((dis&(20*np.log10(e+1e-9)<SPK-13)&(20*np.log10(e+1e-9)>SPK-38)).astype(int))==1)[0]/SR]
 son2=-9;kal=0
 for a,x in NEF:
-    if a-son2<11 or a<3:continue
+    continue # eklenen nefes yok: kaydın kendi nefesi yeter, ekleme hışırtı yapıyor
     son2=a;kal+=1;i=int(a*SR);V[i:i+len(x)]+=x.astype(np.float32)
 print('kalan nefes',kal)
-# oda tonu: tam sessizlik yapay durur
-r=sosfilt(butter(1,[60,3500],'band',fs=SR,output='sos'),rng.normal(0,1,len(V)));r/=np.sqrt((r**2).mean());V+=(r*10**(-63/20)).astype(np.float32)
+# YAPAY ODA TONU YOK: televizyonda hışırtı olarak duyuldu (1 Ocak 2027). Cümle araları temiz kalır.
 wavfile.write('/home/claude/w/uzun_v.wav',SR,V);subprocess.run(['ffmpeg','-v','error','-y','-i','/home/claude/w/uzun_v.wav','-b:a','192k',U+'ses.mp3'],check=True)
 json.dump(K,open('/home/claude/w/uzun_k.json','w'),ensure_ascii=False);json.dump(dict(bB=bB,SON=SON,D=D,BAS=BAS),open('/home/claude/w/uzun_t.json','w'))
 print('B bas',bB,'son',SON,'toplam',D,'nefes',len(ns),ns);print(' | '.join(f"{x['w']} {x['s']:.1f}" for x in K))

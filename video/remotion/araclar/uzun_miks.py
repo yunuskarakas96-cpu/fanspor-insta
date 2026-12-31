@@ -13,6 +13,7 @@ A=np.zeros((N,2),np.float32);tr=yuk('/home/claude/fanspor-insta/video/sfx/tribun
 W=lambda x,n=0:[c['s'] for c in K if c['w'].strip('.,').lower()==x][n]
 for c,d in((W('havalandı'),-31),(W('kalktı'),-29),([c['e'] for c in K if c['w']=='attı.'][-2],-32)):
     i=int(c*SR);A[i:i+q]+=(tr*10**(d/20))[:N-i].astype(np.float32)
-mix=V+M*duck.astype(np.float32)+A;print('konusma-muzik',round(r(V,s)-r(M*duck,s),1));wavfile.write('/home/claude/w/uham.wav',SR,(mix/max(1,np.abs(mix).max())).astype(np.float32))
+mix=V+M*duck.astype(np.float32) # tribün sesi (A) yok: hışırtı gibi duyuluyor
+print('konusma-muzik',round(r(V,s)-r(M*duck,s),1));wavfile.write('/home/claude/w/uham.wav',SR,(mix/max(1,np.abs(mix).max())).astype(np.float32))
 f='acompressor=threshold=-14dB:ratio=1.6:attack=20:release=200';x=subprocess.run(['ffmpeg','-hide_banner','-i','/home/claude/w/uham.wav','-af',f+',ebur128','-f','null','-'],capture_output=True,text=True).stderr;vol=-14.2-float(x.split('I:')[-1].split('LUFS')[0])
 subprocess.run(['ffmpeg','-v','error','-y','-i','/home/claude/w/uham.wav','-af',f+f',volume={vol:.2f}dB,aresample=192000,alimiter=limit=0.82:level=0:attack=4:release=80,aresample=48000','-ar',str(SR),'-c:a','pcm_s16le','/home/claude/fanspor-insta/video/remotion/public/uzun/miks.wav'],check=True);print('tamam',vol)
