@@ -1,13 +1,13 @@
 {
  "tarz": "remotion",
- "durum": "taslak - kullanıcı onayı bekliyor",
+ "durum": "hazır",
  "baslik": "Ronaldo ve Messi: Bir Daha Gelir mi?",
  "metin": "bkz. senaryo.md",
  "muzik": {
   "prompt": "calm cinematic instrumental for a three minute football documentary about two rivals, warm felt piano motif, soft low strings, light steady pulse; restrained and even for the first seventy seconds, then more open and nostalgic with gentle strings, a warm lift around two minutes ten, slow tender ending that resolves and fades, no vocals, no trailer hits, no heavy drums",
   "ses": 0.2
  },
- "not": "16:9, 3:15. Az yazı: köşede ince tarih. Nefes: ses kopyasının kendi nefesi, konuşmadan ~28 dB kısık.",
+ "not": "16:9, 3:11. Az yazı: köşede ince tarih. Nefes: ses kopyasının kendi nefesi, konuşmadan ~28 dB kısık.",
  "parca_dal": "film-ronaldo-messi-uzun-9",
  "parca_sayisi": 3,
  "sha256": "4de02af3e4a685e27d50ba5de5fa454feaf8c9a930d340d2006333d8a74ac8a1",
@@ -24,5 +24,8 @@
   "real madrid",
   "barcelona"
  ],
- "uzun": true
+ "uzun": true,
+ "yayin": {
+  "youtube": "2026-12-31 20:50"
+ }
 }
