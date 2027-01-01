@@ -1,6 +1,6 @@
 {
- "alinma": "2027-01-01 11:28",
- "gonderi_sayisi": 42,
+ "alinma": "2027-01-01 19:43",
+ "gonderi_sayisi": 43,
  "eksik": [
   "ig_reels_avg_watch_time: (#10) Application does not have permission for this action",
   "reach: (#10) Application does not have permission for this action",
@@ -10,6 +10,22 @@
   "views: (#10) Application does not have permission for this action"
  ],
  "gonderiler": [
+  {
+   "id": "17937554097163291",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2027-01-01T16:42:22+0000",
+   "permalink": "https://www.instagram.com/reel/DhqQVVWhCk7/",
+   "like_count": 0,
+   "comments_count": 0,
+   "ilk_satir": "3 futbolcu, 5'er saniye. Üçü de Almanya Milli Takımı'nda oynadı. Sadece oynadıkları kulüplere bakarak kaçını bildin?",
+   "reach": null,
+   "views": null,
+   "saved": null,
+   "shares": null,
+   "total_interactions": null,
+   "ig_reels_avg_watch_time": null
+  },
   {
    "id": "18085402625392764",
    "media_type": "VIDEO",
