@@ -26,9 +26,12 @@ Kullanıcı logoları ve fotoğrafları göndermişti ama depoya kaydedilmedi; e
 
 **31 Aralık durumu:** tahmin-et-7 yayınlandı (Aimar yerine Mats Hummels; Aimar'ın River Plate, Zaragoza, Johor logoları yok). football-logos.cc günlük görevin ortamından kapalı.
 Doğrulanan kulüpler ve `logolar/` içinde eksik olanlar (31 Aralık):
-- 1 Ocak: Klose için kaiserslautern, homburg eksik. Özil ve Gomez tam.
+- 1 Ocak: Klose yerine Antonio Rüdiger yapıldı (kaiserslautern, homburg logosu yoktu). tahmin-et-9.
 - 2 Ocak: Hagi için farul (FC Constanța), sportul-studentesc, steaua, brescia; Batistuta için newells-old-boys, river-plate, al-arabi eksik. Kaká tam.
 - 3 Ocak: Ronaldo için cruzeiro, corinthians; Shevchenko için dinamo-kiev; Nedvěd için dukla-prag, sparta-prag eksik.
+- 4 Ocak: Arda Turan için manisaspor; Hamit Altıntop için wattenscheid, darmstadt eksik. Nihat tam.
+- npm `football-badges` paketinde cruzeiro.svg ve corinthians.svg var (npm bu ortamdan açık).
+- Fotoğrafsız bölümde kapak: tahmin-et-9/kesim/siluet.png (çizim siluet) tekrar kullanılabilir.
 
 ## Adımlar
 1. Depoyu `/home/claude/fanspor-insta` yoluna klonla (betikler bu yolu kullanır). `cd video/remotion && npm ci`. Python: opencv, pillow, scipy, playwright. Tarayıcı yolları farklıysa `tahmin_katman.py`, `tahmin_forma.py`, `tahmin_render.mjs` içinde düzelt.

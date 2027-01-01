@@ -1,0 +1,119 @@
+{
+ "tarz": "remotion",
+ "durum": "hazır",
+ "baslik": "Bu 3 futbolcudan kaçını bilirsin? Hepsi Alman yıldız",
+ "aciklama": "3 futbolcu, 5'er saniye. Üçü de Almanya Milli Takımı'nda oynadı. Sadece oynadıkları kulüplere bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: Stuttgart, Roma, Chelsea ve Real Madrid. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #almanya",
+ "etiketler": [
+  "futbolcuyu tahmin et",
+  "futbolcu tahmin",
+  "futbol quiz",
+  "futbol bilgi yarışması",
+  "transfer geçmişi",
+  "almanya",
+  "mesut özil",
+  "mario gomez"
+ ],
+ "not": "Dış ses yok. Son oyuncu Antonio Rüdiger (cevap yorumlarda). Planda Miroslav Klose vardı; Homburg ve Kaiserslautern logoları alınamadığı için (football-logos.cc bu oturumdan kapalı) değiştirildi. Özil ve Gomez formayla; kapak silueti çizim, gerçek kişi değil.",
+ "oyuncular": [
+  {
+   "ad": "MESUT ÖZİL",
+   "takimlar": [
+    [
+     "schalke",
+     2006
+    ],
+    [
+     "werder-bremen",
+     2008
+    ],
+    [
+     "real-madrid",
+     2010
+    ],
+    [
+     "arsenal",
+     2013
+    ],
+    [
+     "fenerbahce",
+     2021
+    ],
+    [
+     "basaksehir",
+     2022
+    ]
+   ]
+  },
+  {
+   "ad": "MARIO GOMEZ",
+   "takimlar": [
+    [
+     "stuttgart",
+     2003
+    ],
+    [
+     "bayern",
+     2009
+    ],
+    [
+     "fiorentina",
+     2013
+    ],
+    [
+     "besiktas",
+     2015
+    ],
+    [
+     "wolfsburg",
+     2016
+    ],
+    [
+     "stuttgart",
+     2018
+    ]
+   ]
+  },
+  {
+   "ad": "GİZLİ",
+   "takimlar": [
+    [
+     "stuttgart",
+     2012
+    ],
+    [
+     "roma",
+     2015
+    ],
+    [
+     "chelsea",
+     2017
+    ],
+    [
+     "real-madrid",
+     2022
+    ]
+   ]
+  }
+ ],
+ "kurgu": {
+  "kompozisyon": "video/remotion/src/Tahmin.tsx",
+  "sure": 41.6
+ },
+ "yayin": {
+  "youtube": "2027-01-01 19:30"
+ },
+ "kapak": {
+  "kesim": "tahmin-et-9/kesim/siluet.png",
+  "etiket": "HEPSİ ALMAN YILDIZ",
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET",
+  "siluet": true,
+  "st": 2,
+  "logo": "bayern",
+  "yuz": [
+   413,
+   150,
+   350
+  ]
+ }
+}
