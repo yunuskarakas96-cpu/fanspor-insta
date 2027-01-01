@@ -1,0 +1,14 @@
+{
+ "parcalar": [
+  {
+   "id": "p",
+   "metin": "Bu adam bir prens ve Dünya Kupası maçının ortasında tribünden sahaya inip hakeme golü iptal ettirdi. Sene bin dokuz yüz seksen iki, İspanyadaki Dünya Kupası, Fransa Kuveyte karşı üç bir önde. Bitime on dakika kala tribünden bir düdük sesi geliyor, Kuveytliler hakem çaldı sanıp olduğu yerde kalıyor. Ama Fransızlar durmuyor, Jires bomboş kalıyor ve golü atıyor, hakem de golü veriyor. Düşünsenize, siz oyun durdu sanmışsınız, adam gelip golü atmış. Kuveytliler çıldırıyor, hakemin etrafını sarıyor. Tam o sırada tribünde biri ayağa kalkıyor: Kuveyt emirinin kardeşi, aynı zamanda federasyon başkanı, Şeyh Fahad. Adam tribünden iniyor, sahaya giriyor, hakemin karşısına dikiliyor ve takımı sahadan çekmekle tehdit ediyor. Peki hakem ne yapıyor biliyor musunuz? Az önce verdiği golü iptal ediyor! Bu sefer de Fransızlar çıldırıyor. İşin komik tarafı, maçın sonunda Fransa dördüncü golü yine atıyor ve maç dört bir bitiyor, yani prens boşuna inmiş oluyor. Ama bunun faturası ağır: prense para cezası kesiliyor, hakem Stupar ise bir daha uluslararası maç yönetemiyor. Sizce hakem prensten korktu mu, yoksa doğru olanı mı yaptı?",
+   "adet": 1,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75
+   }
+  }
+ ]
+}
