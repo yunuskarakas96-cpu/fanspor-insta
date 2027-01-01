@@ -4,3 +4,9 @@ Doğrulananlar: 3-1 iken 79. dk Giresse golü; tribünden düdük; Şeyh Fahad e
 Doğrulanamayan, kullanılmadı: Hidalgo ve polis.
 Kaynak: Ouest-France, Daily Star, Middle East Eye, beIN, DFB.
 Dil (kullanıcı, 2 Ocak): samimi anlatım, giriş Körfez'in parasal gücüyle. Geçerli ses: anlatim/s_1.mp3
+
+Ses hazır: ses.mp3 (76,7 sn), geri dinlemede kelimeler tam.
+Ana görüntü: youtube MAuVqs8HtwA (640x480, 99 sn), kullanıcı indirip gönderecek. Saniyeler: 12 Kuveytli oyuncu yakın · 20 tabela FRANCIA 3-1 KUWAIT · ~24-30 Giresse golü ve sevinç · 45 Şeyh tribünde ayakta · 54 kenardan giriş · 64 şeyh sahada kalabalıkta · 84 tartışma · 94 yedek kulübesi.
+Sağ üstte beIN + Arapça yazı, altta Arapça altyazı var: kırparken sol 2/3 kullanılacak, alt şerit dışarıda.
+Giriş için elde olanlar: logolar/psg.png, manchester-city.png, tahmin-et-4/foto/neymar.jpg.
+Bekleniyor: video + fotoğraf.
