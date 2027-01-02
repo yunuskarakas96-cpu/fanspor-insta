@@ -1,6 +1,6 @@
 {
- "alinma": "2027-01-02 17:34",
- "gonderi_sayisi": 44,
+ "alinma": "2027-01-02 23:06",
+ "gonderi_sayisi": 45,
  "eksik": [
   "ig_reels_avg_watch_time: (#10) Application does not have permission for this action",
   "reach: (#10) Application does not have permission for this action",
@@ -11,12 +11,28 @@
  ],
  "gonderiler": [
   {
+   "id": "18019818293993674",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2027-01-02T16:40:02+0000",
+   "permalink": "https://www.instagram.com/reel/Dhs0425u6Ao/",
+   "like_count": 1,
+   "comments_count": 0,
+   "ilk_satir": "3 efsane futbolcu, 5'er saniye. Sadece oynadıkları kulüplere bakarak kaçını bildin?",
+   "reach": null,
+   "views": null,
+   "saved": null,
+   "shares": null,
+   "total_interactions": null,
+   "ig_reels_avg_watch_time": null
+  },
+  {
    "id": "18201924292398836",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2027-01-02T14:25:02+0000",
    "permalink": "https://www.instagram.com/reel/DhslWF5RvxM/",
-   "like_count": 0,
+   "like_count": 12,
    "comments_count": 0,
    "ilk_satir": "21 Haziran 1982, Fransa 3-1 önde. Giresse golü atıyor, hakem golü veriyor. Sonra Kuveytli Şeyh Fahad tribünden sahaya in",
    "reach": null,
