@@ -1,5 +1,15 @@
 # Fan Spor video kuralları (her senaryoda uygulanır)
 
+## GEÇERLİ: anlatımlı Shorts ekran yazısı, "Örnek 2 / Sade" (kullanıcı seçti, 2 Ocak 2027)
+Kullanıcı: "sonradan eklediğin yazılar çok fazla ve ebat olarak büyük". Bu bölüm, aşağıdaki ve eski kompozisyonlardaki (Baris, Rojas, Prens) büyük başlık ve altyazı ölçülerinin YERİNE geçer. Kapaklar ve "Futbolcuyu tahmin et" serisi değişmez.
+- Büyük başlık (Satir), üst etiket (Et), kutu ve kart yığını YOK. Söylenen söz ekranda iki kez yazılmaz.
+- Altyazı: Archivo genis ("Genis") 58 px, satır 1.28, cümle düzeni (BÜYÜK HARF değil), en çok 2 satır, ortalı, üst kenarı y=1392; söylenen kelime #C8FF00, diğerleri beyaz, yumuşak gölge.
+- Bilgi satırı: yalnız yeni isim, skor ya da yıl geçtiğinde, 2-3 sn. Genis 34 px beyaz, solunda 6x52 px yeşil çizgi, x=60 y=1236. Örn. "Şeyh Fahad · Federasyon başkanı". Aynı anda tek satır; altyazıdaki sözü tekrar etmez.
+- Görüntü daha büyük: panel 1080x1760, alt kenar zemine erir. Logo 88 px, x=56 y=96. İlerleme çizgisi 6 px.
+- Grafik (ok, ölçü çizgisi, damga) yalnız hikâyenin kilit anında ve küçük.
+- Yazı dosyalarında "ı" için latin aralığına U+0131 eklenir, yoksa başka yazı tipine düşer.
+- Örnek çizim: projeler/kuveyt-prens/yazi_ornegi.py
+
 **Dış sesli her videoda önce `video/ANLATIM.md` okunur ve uygulanır (metin dili, üretim sırası, fotoğraf listesi, seslendirme).**
 
 ## SHORTS STANDARDI (23 Aralık 2026, kullanıcı kesin talimatı: "bu saniyeden itibaren her shorts bu profesyonellikte")

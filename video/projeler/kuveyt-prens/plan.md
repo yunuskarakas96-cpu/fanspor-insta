@@ -11,6 +11,6 @@ Sağ üstte beIN + Arapça yazı, altta Arapça altyazı var: kırparken sol 2/3
 Giriş için elde olanlar: logolar/psg.png, manchester-city.png, tahmin-et-4/foto/neymar.jpg.
 Bekleniyor: video + fotoğraf.
 
-YAYINLANDI 2 Ocak 17:17: youtube AD9iUZH0998 ve Reels. Kullanıcı geri bildirimi: ekrana eklenen yazılar çok fazla ve büyük; az yazılı örnek gönderildi, seçimi bekleniyor.
+YAYINLANDI 2 Ocak 17:17: youtube AD9iUZH0998 ve Reels. Kullanıcı geri bildirimi: ekrana eklenen yazılar çok fazla ve büyük; kullanıcı Örnek 2yi seçti (KURALLAR.md, en üst bölüm).
 Giriş kullanıcının cümlesi: "Arapların parayla futbolda bir şeyleri değiştirdiğini çok duyduk, ama ..." (anlatim_giris/g_1.mp3 + anlatim/s_1.mp3, birleşik ham.mp3).
 Kaynaklar: src/Prens.tsx, araclar/prens_klip.py (kanal yazıları x>458, kırpıldı), prens_ses.py, foto_yap.py, kapak_yap.py.
