@@ -92,3 +92,4 @@ Referans: video/projeler/tahmin-et-1, kurgu video/remotion/src/Tahmin.tsx. Yeni 
 
 ## Anlatım dili eki (kullanıcı, 2 Ocak 2027)
 - "Fransızlar durur mu" gibi fıkra/masal ağzı kalıplar yok. Samimi dil kalır ama cümle olanı düz anlatır: "Ama Fransızlar oyuna devam edip pozisyonu golle bitiriyor."
+- Bozuk para / para şıngırtısı efekti kullanılmaz (kullanıcı, 2 Ocak 2027).
