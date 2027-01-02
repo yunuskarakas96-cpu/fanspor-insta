@@ -10,3 +10,7 @@ Ana görüntü: youtube MAuVqs8HtwA (640x480, 99 sn), kullanıcı indirip gönde
 Sağ üstte beIN + Arapça yazı, altta Arapça altyazı var: kırparken sol 2/3 kullanılacak, alt şerit dışarıda.
 Giriş için elde olanlar: logolar/psg.png, manchester-city.png, tahmin-et-4/foto/neymar.jpg.
 Bekleniyor: video + fotoğraf.
+
+Durum (2 Ocak): video.mp4 (76 sn) ve kapak.jpg hazır, KULLANICI ONAYI BEKLENİYOR ("paylaş" demeden yüklenmez, senaryo taslak).
+Giriş kullanıcının cümlesi: "Arapların parayla futbolda bir şeyleri değiştirdiğini çok duyduk, ama ..." (anlatim_giris/g_1.mp3 + anlatim/s_1.mp3, birleşik ham.mp3).
+Kaynaklar: src/Prens.tsx, araclar/prens_klip.py (kanal yazıları x>458, kırpıldı), prens_ses.py, foto_yap.py, kapak_yap.py.
