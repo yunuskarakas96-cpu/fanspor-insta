@@ -66,7 +66,7 @@ vur(0,.5);ekle(para(),.5,.3);sil(1.5)
 for a in(1.66,1.94):ekle(damga(),a,.22)
 ekle(para(),2.95,.32);sil(3.43,-.6);yaz(4.0);ekle(whoosh(.45,300,3200,.6),4.6,.3);yaz(6.45);ekle(riser(.9),6.75,.22);vur(7.62,.75,42);sil(9.0);yaz(9.4);ekle(boom(.4,75,.9),12.55,.26)
 sil(14.87,-.6);yaz(15.72);ekle(duduk(.5),17.36,.5,.35);yaz(19.68);ekle(whoosh(.5,2600,160,.35,0,0),20.7,.4);vur(20.95,.6,40)
-sil(21.9);ekle(boom(.3,90,1.3),24.95,.35);vur(25.3,.65);ekle(metal(1240,1.2),25.31,.14);yaz(26.1);sil(27.07,-.6);yaz(29.36);sil(31.97);yaz(33.1)
+sil(21.9);ekle(boom(.3,90,1.3),24.5,.35);vur(24.85,.65);ekle(metal(1240,1.2),24.86,.14);yaz(26.1);sil(27.07,-.6);yaz(29.36);sil(31.97);yaz(33.1)
 sil(34.65,-.6)
 for a,g in((35.1,.35),(35.9,.45),(36.7,.55)):ekle(kalp(),a,g)
 vur(36.64,.5,40);sil(37.4);ekle(riser(1.2),41.05,.25);vur(42.2,.45,40)
@@ -79,7 +79,7 @@ sil(62.77);ekle(para(),66.88,.4);vur(70.83,.5,40);sil(71.63,-.6);yaz(72.4);vur(7
 trb=yuk(R+'sfx/tribun.mp3')
 def trib(t,d,g):
     b=np.concatenate([trb,trb[::-1]])[:int(d*SR)].copy();n=len(b);b*=np.minimum(1,np.minimum(np.arange(n)/(.15*SR),(n-np.arange(n))/(.8*SR)))[:,None];ekle(b/np.abs(b).max(),t,g)
-trib(0,1.8,.3);trib(8.9,6,.25);trib(14.9,4.5,.25);trib(21.9,3.4,.2);trib(25.2,3.,.5);trib(32.,2.9,.35);trib(43.3,7,.3);trib(53.5,3,.5);trib(60.4,2.6,.18);trib(71.6,4,.25)
+trib(0,1.8,.3);trib(8.9,6,.25);trib(14.9,4.5,.25);trib(21.9,3.4,.2);trib(24.8,3.4,.5);trib(32.,2.9,.35);trib(43.3,7,.3);trib(53.5,3,.5);trib(60.4,2.6,.18);trib(71.6,4,.25)
 e=np.abs(V).max(1);w=int(.03*SR);e=np.convolve(e,np.ones(w)/w,'same');a=np.clip(e/.06,0,1);k=np.exp(-1/(.18*SR));o=np.clip(np.maximum(a,lfilter([1-k],[1,-k],a)),0,1)
 M*=.09/np.sqrt((M[int(43*SR):int(50*SR)]**2).mean());M*=np.where(T<42.2,1.3,1.)[:,None]
 mix=V+M*(1-.79*o[:,None])+S*.36*(1-.82*o[:,None]);son=o>.6;r=lambda x:20*np.log10(np.sqrt((x[son]**2).mean()));print('konusma-hepsi dB',round(r(V)-r(mix-V),1))

@@ -72,7 +72,7 @@ const Yer: React.FC = () => { const t = useT(); return <Yer_ a={8.95}>{t < 11.4 
 const Duduk: React.FC = () => { const t = useT(), d = t >= 20.95, g = ip(t, 20.95, 21.2, 0, 1); return <Yer_ a={14.85}>{t < 16.72 ? <Klip ad="yan" a={14.9} b={17} fx={0.85} /> : t < 18.6 ? <Klip ad="beyaz" a={16.7} hiz={1.1} fx={0.52} /> : <Klip ad="dur" a={18.6} b={20.95} fx={0.62} k={1 + 0.05 * g} f={d ? `grayscale(${0.8 * g}) brightness(${1 + 0.5 * Math.exp(-(t - 20.95) * 8)})` : undefined} />}
   {t > 17.3 && t < 18.6 && <svg width={W} height={H} style={{ position: "absolute" }}>{[0, 1, 2].map((i) => { const q = (t - 17.34) * 1.3 - i * 0.28; return q > 0 && q < 1 ? <circle key={i} cx={540} cy={640} r={40 + q * 420} fill="none" stroke={LIME} strokeWidth={7 * (1 - q)} opacity={0.8 * (1 - q)} /> : null; })}</svg>}
   {g > 0 && <div style={{ position: "absolute", left: 505, top: 840, width: 70, height: 82, display: "flex", justifyContent: "space-between", opacity: g * 0.9, filter: "drop-shadow(0 6px 18px rgba(0,0,0,.6))" }}><div style={{ width: 24, background: "white", borderRadius: 5 }} /><div style={{ width: 24, background: "white", borderRadius: 5 }} /></div>}</Yer_>; };
-const Gol: React.FC = () => { const t = useT(); return <Yer_ a={21.85}>{t < 25.62 ? <Klip ad="gol" a={22.3} b={26.4} fx={[[0, 0.75, 0.9], [0.72, 0.72, 0.5]]} /> : <Klip ad="sevinc" a={25.62} b={27.6} fx={0.5} />}</Yer_>; };
+const Gol: React.FC = () => { const t = useT(); return <Yer_ a={21.85}>{t < 25.62 ? <Klip ad="gol" a={22.3} b={25.8} fx={[[0, 0.75, 0.9], [0.72, 0.72, 0.5]]} /> : <Klip ad="sevinc" a={25.62} b={27.6} fx={0.5} />}</Yer_>; };
 const Empati: React.FC = () => <Yer_ a={27.05}><Klip ad="itiraz" a={27.1} b={32.4} fx={0.55} harman /></Yer_>;
 const Cevre: React.FC = () => <Yer_ a={31.95}><Klip ad="cevir" a={32.0} b={35.2} fx={[[0, 1], [0.66, 0.5]]} /></Yer_>;
 const Seyh: React.FC = () => { const t = useT(); return <Yer_ a={34.65}>{t < 37.4 ? <Klip ad="seyh1" a={34.7} b={37.4} fx={0.5} oy="0%" k={1 + (t - 34.7) * 0.012} /> : t < 42.2 ? <Klip ad="seyh2" a={37.4} b={42.2} fx={SEYH2} oy="0%" k={1 + (t - 37.4) * 0.01} /> : <Pan ad="fb2" ax={1330} ay={800} x={540} y={840} k={1.18 + 0.1 * Math.exp(-(t - 42.2) * 6) + (t - 42.2) * 0.03} />}</Yer_>; };
@@ -85,14 +85,14 @@ const Fatura: React.FC = () => { const t = useT(); return <Yer_ a={62.75}>{t < 6
 const Final: React.FC = () => { const t = useT(); return <Yer_ a={71.6}><Pan ad="fb2" ax={1330} ay={800} x={540} y={840} k={1.16 + (t - 71.6) * 0.03} /></Yer_>; };
 
 /* ---------- bilgi satırı: yalnız yeni isim, skor ya da yıl ---------- */
-const BILGI: [number, number, React.ReactNode][] = [[2.2, 3.35, "Neymar · 222 milyon €"], [9.45, 12.35, "21 Haziran 1982 · Valladolid"], [12.7, 14.75, "Fransa 3 - 1 Kuveyt"], [23.4, 25.25, "Alain Giresse"], [25.35, 27.0, <>Fransa <b>4</b> - 1 Kuveyt</>], [42.35, 45.0, "Şeyh Fahad · Federasyon başkanı"], [50.6, 53.3, "Hakem Miroslav Stupar"], [53.55, 56.0, <>Fransa <b>3</b> - 1 Kuveyt</>], [60.45, 62.6, <>Fransa <b>4</b> - 1 Kuveyt</>]];
+const BILGI: [number, number, React.ReactNode][] = [[2.2, 3.35, "Neymar · 222 milyon €"], [9.45, 12.35, "21 Haziran 1982 · Valladolid"], [12.7, 14.75, "Fransa 3 - 1 Kuveyt"], [22.9, 24.7, "Alain Giresse"], [25.35, 27.0, <>Fransa <b>4</b> - 1 Kuveyt</>], [42.35, 45.0, "Şeyh Fahad · Federasyon başkanı"], [50.6, 53.3, "Hakem Miroslav Stupar"], [53.55, 56.0, <>Fransa <b>3</b> - 1 Kuveyt</>], [60.45, 62.6, <>Fransa <b>4</b> - 1 Kuveyt</>]];
 const Bilgi: React.FC = () => { const t = useT(), b = BILGI.find(([x, y]) => t >= x && t < y); if (!b) return null; const p = ip(t, b[0], b[0] + 0.4, 0, 1), q = ip(t, b[1] - 0.2, b[1], 1, 0, E.lin);
   return <div className="bil" style={{ position: "absolute", left: 60, top: 1262, display: "flex", alignItems: "center", gap: 18, opacity: q }}><style>{`.bil b{color:${LIME};font-weight:inherit}`}</style><div style={{ width: 6, height: 52, borderRadius: 3, background: LIME, transform: `scaleY(${p})` }} /><div style={{ fontFamily: "Genis", fontSize: 34, lineHeight: 1.2, color: "white", whiteSpace: "nowrap", opacity: p, transform: `translateX(${(1 - p) * -16}px)`, textShadow: "0 2px 12px rgba(0,0,0,.95), 0 0 4px rgba(0,0,0,.6)" }}>{b[2]}</div></div>; };
 
 /* ---------- altyazı: cümle düzeni, en çok iki satır ---------- */
 type K = { w: string; s: number; e: number };
 const uz = (p: K[]) => p.map((k) => k.w).join(" ").length;
-const BOL = new Set(["futbolda", "inip", "sanıp", "dikiliyor", "ise"]); // anlam bozulmasın diye burada sayfa biter
+const BOL = new Set(["futbolda", "inip", "sanıp", "edip", "dikiliyor", "ise"]); // anlam bozulmasın diye burada sayfa biter
 const SAYFA: K[][] = (() => {
   const c: K[][] = [[]]; (KEL as K[]).forEach((k) => { c[c.length - 1].push(k); if (/[.,?!:]$/.test(k.w) || BOL.has(k.w)) c.push([]); });
   const o: K[][] = []; c.filter((p) => p.length).forEach((p) => {

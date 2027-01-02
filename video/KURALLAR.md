@@ -89,3 +89,6 @@ Referans: video/projeler/tahmin-et-1, kurgu video/remotion/src/Tahmin.tsx. Yeni 
 - Logo eksikse football-logos.cc sayfasındaki 700x700 görsel kullanılır, logolar/ klasörüne eklenir.
 - Açılış: "BU 3 FUTBOLCUDAN KAÇINI BİLİRSİN?" (24 Aralık). Paylaşım saati 19:00-20:00.
 - **Cevap görseli (24 Aralık):** kullanıcı fotoğraf gönderemiyor; cevap arkadan formayla verilir (tahmin_forma.py). Üretim adımları: gorevler/tahmin-uretim.md. Seri videoları sormadan yayınlanır.
+
+## Anlatım dili eki (kullanıcı, 2 Ocak 2027)
+- "Fransızlar durur mu" gibi fıkra/masal ağzı kalıplar yok. Samimi dil kalır ama cümle olanı düz anlatır: "Ama Fransızlar oyuna devam edip pozisyonu golle bitiriyor."
