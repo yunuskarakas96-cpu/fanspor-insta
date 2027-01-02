@@ -2,7 +2,7 @@
 import numpy as np,subprocess,json
 from scipy.signal import butter,sosfilt,lfilter
 from scipy.io import wavfile
-SR=48000;D=76.0;N=int(SR*D);R='/home/claude/fanspor-insta/video/';rng=np.random.default_rng(3);T=np.arange(N)/SR
+SR=48000;D=75.0;N=int(SR*D);R='/home/claude/fanspor-insta/video/';rng=np.random.default_rng(3);T=np.arange(N)/SR
 def yuk(p,af=None):
     c=['ffmpeg','-v','error','-i',p]+(['-af',af] if af else [])+['-ac','2','-ar',str(SR),'-f','f32le','-'];return np.frombuffer(subprocess.run(c,capture_output=True,check=True).stdout,np.float32).reshape(-1,2).copy()
 subprocess.run(['bash',R+'ses_ton.sh','/tmp/kp/ham.wav','/tmp/kp/ses.wav'],check=True);v=yuk('/tmp/kp/ses.wav');V=np.zeros((N,2),np.float32);V[:len(v)]=v[:N]
@@ -63,21 +63,19 @@ def para():
         m_=metal(3200+rng.integers(0,1800),.3);k=int(i*.07*SR);x[k:k+len(m_)]+=m_[:len(x)-k]*(1-.1*i)
     return x/np.abs(x).max()
 vur(0,.5);ekle(para(),.5,.3);sil(1.5)
-for a in(1.66,1.94):ekle(damga(),a,.35)
-for i in range(10):ekle(tik(1700+i*80),2.3+i*.065,.12)
-ekle(para(),2.95,.32);sil(3.43,-.6);yaz(4.0);ekle(whoosh(.45,300,3200,.6),4.6,.3);ekle(damga(),5.4,.3);yaz(6.45);ekle(riser(.9),6.75,.22);vur(7.62,.75,42);sil(9.0);yaz(9.4);ekle(boom(.4,75,.9),12.55,.26);ekle(damga(),13.92,.3)
+for a in(1.66,1.94):ekle(damga(),a,.22)
+ekle(para(),2.95,.32);sil(3.43,-.6);yaz(4.0);ekle(whoosh(.45,300,3200,.6),4.6,.3);yaz(6.45);ekle(riser(.9),6.75,.22);vur(7.62,.75,42);sil(9.0);yaz(9.4);ekle(boom(.4,75,.9),12.55,.26)
 sil(14.87,-.6);yaz(15.72);ekle(duduk(.5),17.36,.5,.35);yaz(19.68);ekle(whoosh(.5,2600,160,.35,0,0),20.7,.4);vur(20.95,.6,40)
-sil(21.9);ekle(boom(.3,90,1.3),24.95,.35);vur(25.3,.65);ekle(metal(1240,1.2),25.31,.14);yaz(26.1);sil(27.07,-.6);yaz(29.36);ekle(damga(),31.05,.12);sil(31.97);yaz(33.1)
+sil(21.9);ekle(boom(.3,90,1.3),24.95,.35);vur(25.3,.65);ekle(metal(1240,1.2),25.31,.14);yaz(26.1);sil(27.07,-.6);yaz(29.36);sil(31.97);yaz(33.1)
 sil(34.65,-.6)
 for a,g in((35.1,.35),(35.9,.45),(36.7,.55)):ekle(kalp(),a,g)
-vur(36.64,.5,40);sil(37.4);ekle(damga(),38.95,.28);ekle(damga(),40.85,.32);ekle(riser(1.2),41.05,.25);vur(42.2,.45,40)
+vur(36.64,.5,40);sil(37.4);ekle(riser(1.2),41.05,.25);vur(42.2,.45,40)
 sil(43.33)
 for i in range(6):ekle(boom(.22,80,1.),43.8+i*.42,.2)
 ekle(whoosh(.45,300,3200,.6),46.4,.3);vur(47.48,.55,42);yaz(48.3);vur(48.75,.55,38);sil(50.3,-.6)
 for a,g in((50.45,.2),(51.4,.55),(52.2,.65),(52.8,.75)):ekle(kalp(),a,g)
-ekle(riser(1.3),52.2,.25);ekle(damga(),53.5,.95);vur(53.5,.85,38);sil(54.23);yaz(55.4);sil(56.23,-.6);yaz(57.1);vur(60.4,.3);ekle(metal(1240,1.2),60.42,.1);ekle(whoosh(.45,300,3200,.6),61.0,.3);ekle(whoosh(.7,1400,160,.3,0,0),62.0,.3)
-sil(62.77);ekle(damga(),64.55,.35);ekle(para(),66.88,.4);ekle(damga(),68.5,.5);vur(70.83,.5,40);sil(71.63,-.6);yaz(72.4);vur(73.08,.45);ekle(whoosh(.4,400,3500,.5,0,0),73.85,.28)
-for i in range(9):ekle(tik(2300+(i%3)*140),74.36+i*.08,.12)
+ekle(riser(1.3),52.2,.25);ekle(damga(),53.5,.7);vur(53.5,.65,38);sil(54.23);yaz(55.4);sil(56.23,-.6);yaz(57.1);vur(60.4,.3);ekle(metal(1240,1.2),60.42,.1);ekle(whoosh(.45,300,3200,.6),61.0,.3);ekle(whoosh(.7,1400,160,.3,0,0),62.0,.3)
+sil(62.77);ekle(para(),66.88,.4);vur(70.83,.5,40);sil(71.63,-.6);yaz(72.4);vur(73.08,.45)
 trb=yuk(R+'sfx/tribun.mp3')
 def trib(t,d,g):
     b=np.concatenate([trb,trb[::-1]])[:int(d*SR)].copy();n=len(b);b*=np.minimum(1,np.minimum(np.arange(n)/(.15*SR),(n-np.arange(n))/(.8*SR)))[:,None];ekle(b/np.abs(b).max(),t,g)
