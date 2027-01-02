@@ -1,0 +1,14 @@
+{
+ "parcalar": [
+  {
+   "id": "g",
+   "metin": "Arapların parayla futbolda bir şeyleri değiştirdiğini çok duyduk, ama bir prensin sahaya inip gol iptal ettirdiğini hiç duymamıştık, meğer o da olmuş. Sene bin dokuz yüz seksen iki, İspanyadaki Dünya Kupası, Fransa Kuveyte karşı üç bir önde.",
+   "adet": 1,
+   "model": "eleven_v4",
+   "ses_ayar": {
+    "stability": 1.0,
+    "similarity_boost": 0.75
+   }
+  }
+ ]
+}
