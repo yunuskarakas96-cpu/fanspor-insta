@@ -1,0 +1,107 @@
+{
+ "tarz": "remotion",
+ "durum": "hazır",
+ "baslik": "Bu 3 futbolcudan kaçını bilirsin? Hepsi efsane",
+ "aciklama": "3 efsane futbolcu, 5'er saniye. Sadece oynadıkları kulüplere bakarak kaçını bildin?\n\nSonuncunun cevabını videoda vermedik: Monaco, Parma, Juventus ve Barcelona. Bu futbolcu kim? Yorumlara yaz.\n\n#futbol #futbolcuyutahminet #efsaneler",
+ "etiketler": [
+  "futbolcuyu tahmin et",
+  "futbolcu tahmin",
+  "futbol quiz",
+  "futbol bilgi yarışması",
+  "transfer geçmişi",
+  "futbol efsaneleri",
+  "kaka",
+  "dennis bergkamp"
+ ],
+ "not": "Dış ses yok. Son oyuncu Lilian Thuram (cevap yorumlarda). Planda Hagi ve gizli Batistuta vardı; Farul, Sportul, Steaua, Brescia, Newell's, River Plate ve Al-Arabi logoları alınamadığı için değiştirildi. Oyuncular formayla; kapak silueti çizim, gerçek kişi değil.",
+ "oyuncular": [
+  {
+   "ad": "KAKÁ",
+   "takimlar": [
+    [
+     "sao-paulo",
+     2001
+    ],
+    [
+     "milan",
+     2003
+    ],
+    [
+     "real-madrid",
+     2009
+    ],
+    [
+     "milan",
+     2013
+    ],
+    [
+     "sao-paulo",
+     2014
+    ],
+    [
+     "orlando-city",
+     2015
+    ]
+   ]
+  },
+  {
+   "ad": "DENNIS BERGKAMP",
+   "takimlar": [
+    [
+     "ajax",
+     1986
+    ],
+    [
+     "inter",
+     1993
+    ],
+    [
+     "arsenal",
+     1995
+    ]
+   ]
+  },
+  {
+   "ad": "GİZLİ",
+   "takimlar": [
+    [
+     "monaco",
+     1991
+    ],
+    [
+     "parma",
+     1996
+    ],
+    [
+     "juventus",
+     2001
+    ],
+    [
+     "barcelona",
+     2006
+    ]
+   ]
+  }
+ ],
+ "kurgu": {
+  "kompozisyon": "video/remotion/src/Tahmin.tsx",
+  "sure": 39.3
+ },
+ "yayin": {
+  "youtube": "2027-01-02 19:30"
+ },
+ "kapak": {
+  "kesim": "tahmin-et-10/kesim/siluet.png",
+  "etiket": "HEPSİ EFSANE",
+  "ust": "FUTBOLCUYU",
+  "buyuk": "TAHMİN ET",
+  "siluet": true,
+  "st": 2,
+  "logo": "milan",
+  "yuz": [
+   413,
+   150,
+   350
+  ]
+ }
+}

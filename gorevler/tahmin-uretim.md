@@ -27,9 +27,10 @@ Kullanıcı logoları ve fotoğrafları göndermişti ama depoya kaydedilmedi; e
 **31 Aralık durumu:** tahmin-et-7 yayınlandı (Aimar yerine Mats Hummels; Aimar'ın River Plate, Zaragoza, Johor logoları yok). football-logos.cc günlük görevin ortamından kapalı.
 Doğrulanan kulüpler ve `logolar/` içinde eksik olanlar (31 Aralık):
 - 1 Ocak: Klose yerine Antonio Rüdiger yapıldı (kaiserslautern, homburg logosu yoktu). tahmin-et-9.
-- 2 Ocak: Hagi için farul (FC Constanța), sportul-studentesc, steaua, brescia; Batistuta için newells-old-boys, river-plate, al-arabi eksik. Kaká tam.
+- 2 Ocak: tahmin-et-10 (Kaká, Hagi yerine Dennis Bergkamp, gizli Batistuta yerine Lilian Thuram; Hagi ve Batistuta'nın logoları yoktu: farul, sportul-studentesc, steaua, brescia, newells-old-boys, river-plate, al-arabi). Bu iki yeni isim bir daha kullanılmaz.
 - 3 Ocak: Ronaldo tam; Shevchenko için dinamo-kiev; Nedvěd için dukla-prag, sparta-prag eksik.
 - 4 Ocak: Arda Turan için manisaspor; Hamit Altıntop için wattenscheid, darmstadt eksik. Nihat tam.
+- 5 Ocak: Mbappé tam; Škriniar için zilina, zlate-moravce; Makélélé için nantes, celta-vigo eksik (kulüpler 2 Ocak'ta iki kaynaktan doğrulandı).
 - npm `football-badges` paketinden cruzeiro ve corinthians logoları alındı (npm bu ortamdan açık; pakette Libertadores kulüpleri var).
 - Fotoğrafsız bölümde kapak: tahmin-et-9/kesim/siluet.png (çizim siluet) tekrar kullanılabilir.
 

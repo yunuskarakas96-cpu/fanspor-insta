@@ -1,4 +1,4 @@
-{"sure":41.6,"sayim":5,"acilis":1.75,"yanSil":"gomez_sil.png","turlar":[
-{"ad":["MESUT","ÖZİL"],"g":"ozil","bas":1.75,"ilk":2.45,"ara":0.8,"say":7.6,"son":15.1,"t":[["schalke",2006],["werder-bremen",2008],["real-madrid",2010],["arsenal",2013],["fenerbahce",2021],["basaksehir",2022]]},
-{"ad":["MARIO","GOMEZ"],"g":"gomez","bas":14.8,"ilk":15.5,"ara":0.8,"say":20.65,"son":28.15,"t":[["stuttgart",2003],["bayern",2009],["fiorentina",2013],["besiktas",2015],["wolfsburg",2016],["stuttgart",2018]]},
-{"ad":null,"g":null,"bas":27.95,"ilk":28.65,"ara":0.85,"say":32.35,"son":99,"t":[["stuttgart",2012],["roma",2015],["chelsea",2017],["real-madrid",2022]]}]}
+{"sure":39.3,"sayim":5,"acilis":1.75,"yanSil":"bergkamp_sil.png","turlar":[
+{"ad":["","KAKÁ"],"g":"kaka","bas":1.75,"ilk":2.45,"ara":0.8,"say":7.6,"son":15.1,"t":[["sao-paulo",2001],["milan",2003],["real-madrid",2009],["milan",2013],["sao-paulo",2014],["orlando-city",2015]]},
+{"ad":["DENNIS","BERGKAMP"],"g":"bergkamp","bas":14.8,"ilk":15.5,"ara":0.85,"say":18.35,"son":25.85,"t":[["ajax",1986],["inter",1993],["arsenal",1995]]},
+{"ad":null,"g":null,"bas":25.65,"ilk":26.35,"ara":0.85,"say":30.05,"son":99,"t":[["monaco",1991],["parma",1996],["juventus",2001],["barcelona",2006]]}]}
